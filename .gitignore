@@ -1,0 +1,8 @@
+# Over GitHub's 100 MB limit. Example baseline circuit only; not needed by any verifier.
+sample_submission/dqi.kmb
+
+# Shipped compressed as FeMoCo76o113e.fcidump.gz; decompress locally (see README).
+verifiers/dfthcsos/FeMoCo76o113e.fcidump
+
+__pycache__/
+*.pyc
