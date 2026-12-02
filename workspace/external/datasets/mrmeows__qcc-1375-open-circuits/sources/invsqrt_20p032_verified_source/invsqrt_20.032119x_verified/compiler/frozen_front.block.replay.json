@@ -1,0 +1,10 @@
+{
+  "status": "EXACT_DETERMINISTIC_FRONTIER_REPLAY_PASS",
+  "all_256_addresses": true,
+  "all_independent_measurement_phases_zero": true,
+  "random_X_measurements": 17,
+  "Toffolis": 38,
+  "byte_for_byte_equal": true,
+  "sha256": "85a0174df11d41c1f85c94f496ec2f2d879057eb5d89ad8d1b84a38fc38f157f",
+  "search_required": false
+}

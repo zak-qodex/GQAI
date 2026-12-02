@@ -1,0 +1,206 @@
+[{"stream_name":"stderr","time":11.261002407,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.261056257,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.261061032,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.261063815,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.147629966,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.147756121,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.14777141,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.147776728,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":61.6898857,"data":"table                                  shape           error_2    D(w)  vector  orbitals  overlap\n"}
+,{"stream_name":"stdout","time":61.689927258,"data":"public groups, recorded                (26, 60, 30)      19.84   17.42   0.810      17.7    0.127\n"}
+,{"stream_name":"stdout","time":62.232847063,"data":"eigen groups, Adam                     (27, 60, 30)      16.68    8.99   0.967      29.7    0.282\n"}
+,{"stream_name":"stdout","time":62.801814071,"data":"clustered groups, Adam                 (27, 60, 30)      11.23    5.06   0.945      15.6    0.097\n"}
+,{"stream_name":"stdout","time":62.80185153,"data":"public, merged, recorded               (9, 180, 90)      10.80   10.84   0.791      32.3    0.237\n"}
+,{"stream_name":"stdout","time":63.583635768,"data":"eigen, merged                          (9, 180, 90)       6.38    3.94   0.960      51.2    0.548\n"}
+,{"stream_name":"stdout","time":63.583676783,"data":"public, merged, early shrink, recorded (9, 176, 84)       8.42    4.84   0.809      31.5    0.233\n"}
+,{"stream_name":"stdout","time":64.323796493,"data":"eigen, merged, early shrink            (9, 173, 80)       7.27    4.12   0.966      49.5    0.520\n"}
+,{"stream_name":"stdout","time":64.323839542,"data":"public, merged and shrunk, recorded    (9, 143, 46)      13.51    5.70   0.943      29.0    0.224\n"}
+,{"stream_name":"stdout","time":64.783458426,"data":"eigen seed, direct                     (9, 143, 46)      19.09   13.81   0.949      46.2    0.445\n"}
+,{"stream_name":"stdout","time":65.249072663,"data":"clustered seed, direct                 (9, 143, 46)      12.08    6.01   0.928      20.4    0.092\n"}
+,{"stream_name":"stdout","time":65.899398663,"data":"eigen seed, same shape                 (9, 166, 70)       8.03    4.22   0.959      47.0    0.490\n"}
+,{"stream_name":"stdout","time":66.336317447,"data":"random start, same shape               (9, 166, 70)      17.46    8.55   0.870      38.5    0.351\n"}
+,{"stream_name":"stdout","time":66.979009917,"data":"414 Cholesky leaves reproduce the target to 7.07 mHa, the top 414 eigen-leaves to 3.51; one leaf lives on 7.2 orbitals, an eigen-leaf on 44.0\n"}
+,{"stream_name":"stdout","time":235.804682295,"data":"clustered    seed error_2   791.11 mHa, D(w)  204.9, 12.0 orbitals per group, overlap 0.021\n"}
+,{"stream_name":"stdout","time":236.17306428,"data":"round-robin  seed error_2  1104.97 mHa, D(w)   51.2, 23.9 orbitals per group, overlap 0.110\n"}
+,{"stream_name":"stdout","time":236.813924281,"data":"the seed of the long run: same weights to 2.2e-14, same vectors to 1.8e-15\n"}
+,{"stream_name":"stdout","time":283.097809414,"data":"500 k-means starts at C = 40 in 46 s: orbitals per group 11.94 (start 434) to 14.16, median 12.84, first start 12.83\n"}
+,{"stream_name":"stdout","time":353.22767297,"data":"C = 40, seed error_2 713.75 mHa, the seed of the (9, 143, 40) table: same weights to 2.3e-14, same vectors to 1.8e-15\n"}
+,{"stream_name":"stdout","time":395.016409991,"data":"500 k-means starts at (8, 45) in 42 s: orbitals per group 12.65 (start 162) to 16.26, median 13.92, first start 13.35\n"}
+,{"stream_name":"stdout","time":469.623674473,"data":"(8, 143, 45), seed error_2 814.31 mHa, the seed of the final table: same weights to 2.2e-14, same vectors to 1.6e-15\n"}
+,{"stream_name":"stdout","time":469.623727489,"data":"\n"}
+,{"stream_name":"stdout","time":469.623733868,"data":"def balanced_kmeans(X: np.ndarray, R: int, size: int, weight: np.ndarray, iters: int = 60, seed: int = 0) -\u003e np.ndarray:\n"}
+,{"stream_name":"stdout","time":469.623739649,"data":"    \"\"\"R clusters of exactly `size` rows of X (unit rows), weighted centroids; greedy balanced assignment.\"\"\"\n"}
+,{"stream_name":"stdout","time":469.623744872,"data":"    rng = np.random.default_rng(seed)\n"}
+,{"stream_name":"stdout","time":469.623749481,"data":"    n = len(X)\n"}
+,{"stream_name":"stdout","time":469.623753976,"data":"    lab = rng.permutation(np.repeat(np.arange(R), size))\n"}
+,{"stream_name":"stdout","time":469.623758646,"data":"    for _ in range(iters):\n"}
+,{"stream_name":"stdout","time":469.623763082,"data":"        cen = np.array([np.average(X[lab == r], axis=0, weights=weight[lab == r] + 1e-12) for r in range(R)])\n"}
+,{"stream_name":"stdout","time":469.623767978,"data":"        cen /= np.linalg.norm(cen, axis=1, keepdims=True)\n"}
+,{"stream_name":"stdout","time":469.623772821,"data":"        sim = X @ cen.T\n"}
+,{"stream_name":"stdout","time":469.623777748,"data":"        srt = np.sort(sim, axis=1)\n"}
+,{"stream_name":"stdout","time":469.623782459,"data":"        order = np.argsort(-(srt[:, -1] - srt[:, -2]))      # the most decided rows pick first\n"}
+,{"stream_name":"stdout","time":469.623787473,"data":"        left, new = np.full(R, size), np.zeros(n, int)\n"}
+,{"stream_name":"stdout","time":469.623792058,"data":"        for idx in order:\n"}
+,{"stream_name":"stdout","time":469.623796448,"data":"            for r in np.argsort(-sim[idx]):\n"}
+,{"stream_name":"stdout","time":469.62380099,"data":"                if left[r] \u003e 0:\n"}
+,{"stream_name":"stdout","time":469.623805526,"data":"                    new[idx] = r\n"}
+,{"stream_name":"stdout","time":469.623810198,"data":"                    left[r] -= 1\n"}
+,{"stream_name":"stdout","time":469.623814614,"data":"                    break\n"}
+,{"stream_name":"stdout","time":469.623819115,"data":"        if np.all(new == lab):\n"}
+,{"stream_name":"stdout","time":469.623823831,"data":"            break\n"}
+,{"stream_name":"stdout","time":469.623828192,"data":"        lab = new\n"}
+,{"stream_name":"stdout","time":469.623832556,"data":"    return lab\n"}
+,{"stream_name":"stdout","time":469.623836871,"data":"\n"}
+,{"stream_name":"stdout","time":471.195103951,"data":"iteration      eigen, round-robin   Cholesky, round-robin     Cholesky, clustered\n"}
+,{"stream_name":"stdout","time":471.195139246,"data":"     1000                   75.46                   68.24                   71.00\n"}
+,{"stream_name":"stdout","time":471.195146069,"data":"     2000                   55.17                   53.04                   49.25\n"}
+,{"stream_name":"stdout","time":471.195151249,"data":"     3000                   47.67                   46.34                   41.56\n"}
+,{"stream_name":"stdout","time":471.195156006,"data":"     4000                   43.77                   42.54                   37.40\n"}
+,{"stream_name":"stdout","time":471.195177498,"data":"     5000                   41.24                   40.13                   34.71\n"}
+,{"stream_name":"stdout","time":472.02480503,"data":"\n"}
+,{"stream_name":"stdout","time":472.024842129,"data":"round     eigen    D(w)   clustered    D(w)\n"}
+,{"stream_name":"stdout","time":472.024847043,"data":"    1     21.52   16.24       14.78    8.82\n"}
+,{"stream_name":"stdout","time":472.024851226,"data":"    2     20.07   14.25       13.35    7.13\n"}
+,{"stream_name":"stdout","time":472.024855072,"data":"    3     19.57   14.05       12.78    6.59\n"}
+,{"stream_name":"stdout","time":472.024858686,"data":"    4     19.27   13.90       12.46    6.39\n"}
+,{"stream_name":"stdout","time":472.024862195,"data":"    5     19.09   13.81       12.26    6.31\n"}
+,{"stream_name":"stdout","time":472.024865884,"data":"    6                         12.15    6.21\n"}
+,{"stream_name":"stdout","time":472.024869434,"data":"    7                         12.10    6.07\n"}
+,{"stream_name":"stdout","time":472.024873134,"data":"    8                         12.08    6.01\n"}
+,{"stream_name":"stdout","time":472.81864561,"data":"\n"}
+,{"stream_name":"stdout","time":472.818682669,"data":"(27, 60, 30), Adam: eigen groups 17.08 mHa after 3M steps, 16.66 (D(w) 8.97) after a warm restart; clustered groups 11.23 (D(w) 5.06) after 3M steps\n"}
+,{"stream_name":"stdout","time":473.578727558,"data":"\n"}
+,{"stream_name":"stdout","time":473.578762426,"data":"(9, 143, 43), the same eight rounds: 15.54, 13.97, 13.35, 13.08, 12.93, 12.83, 12.80, 12.79 mHa, D(w) 5.69\n"}
+,{"stream_name":"stdout","time":474.434360266,"data":"(9, 143, 44), after the same eight rounds: the first k-means start 13.27 mHa, the selected start 12.18\n"}
+,{"stream_name":"stdout","time":474.787105345,"data":"(9, 143, 42), its own screened start, the same eight rounds: 15.40, 13.97, 13.39, 13.04, 12.86, 12.76, 12.71, 12.70 mHa, D(w) 5.01\n"}
+,{"stream_name":"stdout","time":475.203700724,"data":"(9, 143, 41), its own screened start, the same eight rounds: 15.99, 14.48, 13.87, 13.53, 13.41, 13.31, 13.23, 13.20 mHa, D(w) 5.32\n"}
+,{"stream_name":"stdout","time":475.628395804,"data":"(9, 143, 40), the start screened in §2, the same eight rounds: 16.35, 15.00, 14.44, 14.15, 13.98, 13.87, 13.79, 13.75 mHa, D(w) 5.91\n"}
+,{"stream_name":"stdout","time":475.816915316,"data":"(8, 143, 45), the start screened in §2, the same eight rounds: 17.25, 15.83, 15.21, 14.81, 14.63, 14.55, 14.53, 14.53 mHa, D(w) 4.98\n"}
+,{"stream_name":"stdout","time":481.256361186,"data":"Adam table  error_2   D(w)  orbitals  overlap  heaviest block, as fit  dealt\n"}
+,{"stream_name":"stdout","time":481.256549125,"data":"    C = 46    11.69   5.85      20.4    0.093                    4.72   1.51\n"}
+,{"stream_name":"stdout","time":481.256555657,"data":"    C = 44    11.82   4.80      18.8    0.081                    5.01   1.26\n"}
+,{"stream_name":"stdout","time":481.256559658,"data":"    C = 43    12.39   5.47      19.3    0.077                    5.07   1.29\n"}
+,{"stream_name":"stdout","time":481.256563631,"data":"    C = 42    12.36   4.92      17.2    0.061                    5.39   1.30\n"}
+,{"stream_name":"stdout","time":481.256567514,"data":"    C = 41    12.80   5.26      17.1    0.059                    5.37   1.31\n"}
+,{"stream_name":"stdout","time":481.256571736,"data":"    C = 40    13.39   5.76      17.5    0.072                    5.53   1.30\n"}
+,{"stream_name":"stdout","time":481.256575602,"data":"    8 x 45    14.16   5.06      17.6    0.056                    5.38   1.26\n"}
+,{"stream_name":"stdout","time":481.256579464,"data":"\n"}
+,{"stream_name":"stdout","time":481.256583074,"data":"rounding                                       fit  rounded  noise\n"}
+,{"stream_name":"stdout","time":481.651388541,"data":"public, κ 5e-5, plain 8 bits                 13.51    20.36  15.23\n"}
+,{"stream_name":"stdout","time":482.005818616,"data":"public, κ 2e-5, plain 8 bits                 12.81    19.83  15.14\n"}
+,{"stream_name":"stdout","time":482.381099679,"data":"clustered, 12.08, plain 8 bits               12.08    18.81  14.42\n"}
+,{"stream_name":"stdout","time":482.727945991,"data":"clustered + Adam, plain 8 bits               11.69    18.40  14.20\n"}
+,{"stream_name":"stdout","time":483.089422633,"data":"clustered + Adam, coded bit 0                11.69    19.48  15.58\n"}
+,{"stream_name":"stdout","time":483.458233086,"data":"C = 44, selected start, coded bit 0          11.82    19.29  15.24\n"}
+,{"stream_name":"stdout","time":483.863422734,"data":"C = 43 + Adam, coded bit 0                   12.39    19.55  15.13\n"}
+,{"stream_name":"stdout","time":484.238376659,"data":"C = 42, screened start, coded bit 0          12.36    19.10  14.56\n"}
+,{"stream_name":"stdout","time":484.598571669,"data":"C = 41, screened start, coded bit 0          12.80    19.55  14.77\n"}
+,{"stream_name":"stdout","time":485.006911533,"data":"C = 40, screened start, coded bit 0          13.39    20.01  14.86\n"}
+,{"stream_name":"stdout","time":485.358779636,"data":"C = 40, the same, open patterns              13.39    19.46  14.12\n"}
+,{"stream_name":"stdout","time":485.742232134,"data":"C = 42, RM(2, 4) on bits 1 to 3 too          12.36    24.12  20.71\n"}
+,{"stream_name":"stdout","time":485.742266035,"data":"\n"}
+,{"stream_name":"stdout","time":485.742269607,"data":"schedule                         L-BFGS  Adam  noise² at 18%   final  noise²  in by 18%\n"}
+,{"stream_name":"stdout","time":485.742273084,"data":"C = 40, 33 stages, 12k               12    21            178  19.461     199        89%\n"}
+,{"stream_name":"stdout","time":486.245914652,"data":"C = 40, 33 stages, 30k               12    21            153  19.048     184        83%\n"}
+,{"stream_name":"stdout","time":486.629908384,"data":"C = 40, 33 stages, 60k               12    21            143  18.857     176        81%\n"}
+,{"stream_name":"stdout","time":486.957484204,"data":"C = 40, 59 stages, 12k               27    32            160  18.997     182        88%\n"}
+,{"stream_name":"stdout","time":487.289516314,"data":"(8, 45), 33 stages, 12k              12    21            208  20.850     234        89%\n"}
+,{"stream_name":"stdout","time":487.619211167,"data":"(8, 45), 33 stages, 30k              12    21            191  20.628     225        85%\n"}
+,{"stream_name":"stdout","time":487.775909238,"data":"(8, 45), 59 stages, 60k, no Adam     59     0            166  19.951     198        84%\n"}
+,{"stream_name":"stdout","time":487.775958019,"data":"\n"}
+,{"stream_name":"stdout","time":487.77596289,"data":"def deal(order_strength: np.ndarray, block: int) -\u003e np.ndarray:\n"}
+,{"stream_name":"stdout","time":487.775967452,"data":"    \"\"\"Positions for the rows ranked by strength: rank k goes to block k % nb, slot k // nb.\"\"\"\n"}
+,{"stream_name":"stdout","time":487.775971937,"data":"    B = len(order_strength)\n"}
+,{"stream_name":"stdout","time":487.775975687,"data":"    nb = -(-B // block)\n"}
+,{"stream_name":"stdout","time":487.775979478,"data":"    ranks = np.argsort(-order_strength)                       # row indices, strongest first\n"}
+,{"stream_name":"stdout","time":487.775983665,"data":"    perm = np.empty(B, dtype=int)                              # perm[position] = original row\n"}
+,{"stream_name":"stdout","time":487.775987917,"data":"    sizes = [min(block, B - j * block) for j in range(nb)]\n"}
+,{"stream_name":"stdout","time":487.776012586,"data":"    slots = [0] * nb\n"}
+,{"stream_name":"stdout","time":487.776016736,"data":"    j = 0\n"}
+,{"stream_name":"stdout","time":487.77602007,"data":"    for row in ranks:\n"}
+,{"stream_name":"stdout","time":487.776023675,"data":"        while slots[j] \u003e= sizes[j]:\n"}
+,{"stream_name":"stdout","time":487.776027057,"data":"            j = (j + 1) % nb\n"}
+,{"stream_name":"stdout","time":487.776031095,"data":"        perm[j * block + slots[j]] = row\n"}
+,{"stream_name":"stdout","time":487.776034781,"data":"        slots[j] += 1\n"}
+,{"stream_name":"stdout","time":487.776038186,"data":"        j = (j + 1) % nb\n"}
+,{"stream_name":"stdout","time":487.776041598,"data":"    return perm\n"}
+,{"stream_name":"stdout","time":487.776044987,"data":"\n"}
+,{"stream_name":"stdout","time":487.776048345,"data":"    nblocks = int(blk.max()) + 1\n"}
+,{"stream_name":"stdout","time":487.776051775,"data":"    r = np.zeros(t.shape, np.int64)\n"}
+,{"stream_name":"stdout","time":487.776055487,"data":"    for bit in range(deg.shape[1]):\n"}
+,{"stream_name":"stdout","time":487.776058943,"data":"        idx = np.flatnonzero(deg[:, bit])\n"}
+,{"stream_name":"stdout","time":487.776062519,"data":"        if not len(idx):\n"}
+,{"stream_name":"stdout","time":487.776065764,"data":"            break\n"}
+,{"stream_name":"stdout","time":487.77606887,"data":"        m = 1 \u003c\u003c bit\n"}
+,{"stream_name":"stdout","time":487.776072412,"data":"        cost = [c[:, idx] * (near(r[:, idx] + v * m, 2 * m, t[:, idx]) - t[:, idx]) ** 2 for v in (0, 1)]\n"}
+,{"stream_name":"stdout","time":487.77607603,"data":"        if reserved is not None:\n"}
+,{"stream_name":"stdout","time":487.776079525,"data":"            cost = [np.where(reserved[:, idx], 0.0, x) for x in cost]\n"}
+,{"stream_name":"stdout","time":487.776083181,"data":"        if fixed is not None:\n"}
+,{"stream_name":"stdout","time":487.776086971,"data":"            have = (value[:, idx] \u003e\u003e bit) \u0026 1\n"}
+,{"stream_name":"stdout","time":487.776091108,"data":"            big = 1e4 * max(float(x.max()) for x in cost) + 1e-300   # not larger: a double must still resolve the real costs\n"}
+,{"stream_name":"stdout","time":487.776094587,"data":"            cost = [np.where(fixed[:, idx], np.where(have == v, 0.0, big), cost[v]) for v in (0, 1)]\n"}
+,{"stream_name":"stdout","time":487.776098215,"data":"        table = [np.zeros((nblocks, 16, len(idx))) for _ in (0, 1)]\n"}
+,{"stream_name":"stdout","time":487.776102032,"data":"        for v in (0, 1):\n"}
+,{"stream_name":"stdout","time":487.776105953,"data":"            table[v][blk, pos] = cost[v]\n"}
+,{"stream_name":"stdout","time":487.776109208,"data":"        for d in np.unique(deg[idx, bit]):\n"}
+,{"stream_name":"stdout","time":487.776112565,"data":"            s = np.flatnonzero(deg[idx, bit] == d)\n"}
+,{"stream_name":"stdout","time":487.776116131,"data":"            words = code(int(d))\n"}
+,{"stream_name":"stdout","time":487.776119941,"data":"            gain = (table[1] - table[0])[:, :, s].transpose(0, 2, 1) @ words.T            # (blocks, columns, words)\n"}
+,{"stream_name":"stdout","time":487.776124011,"data":"            pick = words[gain.argmin(axis=2)]                                              # (blocks, columns, 16)\n"}
+,{"stream_name":"stdout","time":487.776130595,"data":"            r[:, idx[s]] += (pick[blk, :, pos] * m).astype(np.int64)\n"}
+,{"stream_name":"stdout","time":487.776134154,"data":"    return r, 1 \u003c\u003c (deg \u003e 0).sum(axis=1)\n"}
+,{"stream_name":"stdout","time":487.776137503,"data":"\n"}
+,{"stream_name":"stdout","time":487.972118513,"data":"    def lagrangian(z):\n"}
+,{"stream_name":"stdout","time":487.972171563,"data":"        x = z * scale\n"}
+,{"stream_name":"stdout","time":487.972177069,"data":"        w, W = x[:w0.size].reshape(w0.shape), x[w0.size:].reshape(W0.shape)\n"}
+,{"stream_name":"stdout","time":487.97218112,"data":"        (e2, gap, Lam), (de2, dgap, dLam) = wp.evaluate(w, W)\n"}
+,{"stream_name":"stdout","time":487.97218497,"data":"        rad = gap * (2 * Lam - gap)\n"}
+,{"stream_name":"stdout","time":487.972188929,"data":"        if rad \u003c= 0:\n"}
+,{"stream_name":"stdout","time":487.972193256,"data":"            return 1e12, np.zeros_like(z)\n"}
+,{"stream_name":"stdout","time":487.972196896,"data":"        f = 500.0 * np.log(rad)                         # 1e3 log lambda_eff: per mille\n"}
+,{"stream_name":"stdout","time":487.972206908,"data":"        gw, gW = [1e3 * ((Lam - gap) * g + gap * l) / rad for g, l in zip(dgap, dLam)]\n"}
+,{"stream_name":"stdout","time":487.97221067,"data":"        ce, cg = 1e3 * (e2 - target), 1e3 * (floor - gap)   # constraints in mHa: \u003c= 0 when satisfied\n"}
+,{"stream_name":"stdout","time":487.972215416,"data":"        pe, pg = max(0.0, y_e + rho * ce), max(0.0, y_g + rho * cg)\n"}
+,{"stream_name":"stdout","time":487.972219238,"data":"        f += (pe ** 2 - y_e ** 2 + pg ** 2 - y_g ** 2) / (2 * rho)\n"}
+,{"stream_name":"stdout","time":487.972223075,"data":"        gw = gw + 1e3 * pe * de2 - 1e3 * pg * dgap[0]\n"}
+,{"stream_name":"stdout","time":487.972226955,"data":"        gW = gW - 1e3 * pg * dgap[1]\n"}
+,{"stream_name":"stdout","time":487.972230521,"data":"        return f, np.concatenate([gw.ravel(), gW.ravel()]) * scale\n"}
+,{"stream_name":"stdout","time":487.972234347,"data":"\n"}
+,{"stream_name":"stdout","time":487.972237926,"data":"\n"}
+,{"stream_name":"stdout","time":487.972241381,"data":"error budget  error_2   λ_eff\n"}
+,{"stream_name":"stdout","time":488.372906817,"data":"       19.00    19.30  48.445\n"}
+,{"stream_name":"stdout","time":488.709123242,"data":"       19.49    19.49  47.255\n"}
+,{"stream_name":"stdout","time":489.079588585,"data":"       19.75    19.74  47.214\n"}
+,{"stream_name":"stdout","time":506.84126653,"data":"       19.98    19.98  47.163\n"}
+,{"stream_name":"stdout","time":523.907369463,"data":"\n"}
+,{"stream_name":"stdout","time":523.907408686,"data":"shipped (9, 143, 40) table: λ_eff 47.106, error_2 19.98 mHa, error_1 11.82 mHa, D(w) 4.25\n"}
+,{"stream_name":"stdout","time":524.359762522,"data":"C = 40, open patterns, its one pass, from its log: λ_eff 47.106, error_2 19.98 mHa, error_1 11.82 mHa\n"}
+,{"stream_name":"stdout","time":524.789302387,"data":"(8, 143, 45), refined, from its log: λ_eff 48.137, E_gap 4.079, error_2 19.95 mHa, error_1 9.72 mHa\n"}
+,{"stream_name":"stdout","time":524.789339207,"data":"(8, 143, 45), refit, from its log: λ_eff 47.267, E_gap 3.918, error_2 19.98 mHa, error_1 9.52 mHa\n"}
+,{"stream_name":"stdout","time":542.195917812,"data":"shipped (8, 143, 45) table: λ_eff 47.267, error_2 19.98 mHa, error_1 9.52 mHa, D(w) 5.42\n"}
+,{"stream_name":"stdout","time":542.651356513,"data":"C = 40, locked patterns, its one pass, from its log: λ_eff 47.240, error_2 19.98 mHa, error_1 10.60 mHa\n"}
+,{"stream_name":"stdout","time":543.062553179,"data":"C = 41, its one pass, from its log: λ_eff 47.158, error_2 19.98 mHa, error_1 12.90 mHa\n"}
+,{"stream_name":"stdout","time":543.485404085,"data":"C = 42, its one pass, from its log: λ_eff 47.081, error_2 19.98 mHa, error_1 13.91 mHa\n"}
+,{"stream_name":"stdout","time":543.886943714,"data":"C = 43, first pass, from its log: λ_eff 47.272, error_2 19.56 mHa, error_1 10.21 mHa\n"}
+,{"stream_name":"stdout","time":544.071446044,"data":"C = 43, second pass, from its log: λ_eff 47.118, error_2 19.98 mHa, error_1 13.29 mHa\n"}
+,{"stream_name":"stdout","time":2527.200934693,"data":"final, (8, 143, 45): PASS in 1983 s: 15,967 Toffolis (9,226 in the angle circuits), 427 qubits, λ_eff 47.267, error_1 9.52 mHa, error_2 19.98 mHa\n"}
+,{"stream_name":"stdout","time":2527.200990115,"data":"       cost 3.223e+08 = 10.413x the reference\n"}
+,{"stream_name":"stdout","time":2527.200994992,"data":"\n"}
+,{"stream_name":"stdout","time":2527.200998388,"data":"recorded          Toffolis  qubits   λ_eff  error_1  error_2    score\n"}
+,{"stream_name":"stdout","time":2527.201001931,"data":"plain, C = 46       17,425     428  47.288     5.71    18.41   9.515x\n"}
+,{"stream_name":"stdout","time":2527.201005128,"data":"coded, C = 46       16,801     428  47.163    13.18    19.98   9.894x\n"}
+,{"stream_name":"stdout","time":2527.201008534,"data":"coded, C = 44       16,622     428  47.074    13.39    19.98  10.020x\n"}
+,{"stream_name":"stdout","time":2527.201011623,"data":"coded, C = 43       16,532     428  47.118    13.29    19.98  10.065x\n"}
+,{"stream_name":"stdout","time":2527.201014635,"data":"coded, C = 42       16,464     428  47.081    13.91    19.98  10.115x\n"}
+,{"stream_name":"stdout","time":2527.201017535,"data":"coded, C = 41       16,356     428  47.158    12.90    19.98  10.165x\n"}
+,{"stream_name":"stdout","time":2527.201021062,"data":"coded, C = 40       16,269     428  47.240    10.60    19.98  10.201x\n"}
+,{"stream_name":"stdout","time":2527.201025956,"data":"open, C = 40        16,237     428  47.106    11.82    19.98  10.251x\n"}
+,{"stream_name":"stderr","time":2533.104163489,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2533.104203684,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2533.350161143,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2533.350199103,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2534.398091715,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2534.510413947,"data":"[NbConvertApp] Writing 88155 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2537.880414563,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2538.725130172,"data":"[NbConvertApp] Writing 497510 bytes to __results__.html\n"}
+]

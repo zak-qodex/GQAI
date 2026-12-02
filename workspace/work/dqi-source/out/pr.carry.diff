@@ -1,0 +1,35 @@
+--- q18-original
++++ q18-hybrid6-guard893
+@@ -1,6 +1,11 @@
+ def external_node_chain(b, words, gi, reverse=False, token=None, normalizer=None):
+     if not reverse or gi not in SELECT:
+-        return forward_original(b, words, gi, reverse, token, normalizer)
++        result = forward_original(b, words, gi, reverse, token, normalizer)
++        if not reverse and gi >= _carry_start and gi in SELECT:
++            _carry_manager.push(b, result, gi)
++        elif not reverse and gi == 6 and _explicit_observer is not None:
++            _explicit_observer(b, result['pole'], gi)
++        return result
+     gn = ref.groups[gi]
+     N = combine(words[gn['word']:gn['word']+2])
+     L = combine(words[gn['word']+2:gn['word']+4])
+@@ -12,7 +17,8 @@
+         params.append((q, c))
+         c ^= inv(q)
+     assert c == 0
+-    pole = token['pole']
++    bank = None if gi < _carry_start else token['carry_bank']
++    pole = token['pole'] if bank is None else bank.take(gi)
+     R = b.alloc_qubits(24)
+     b.cx(N, R)
+     D = b.alloc_qubits(24)
+@@ -33,6 +39,9 @@
+     with b.mark('companion_fused_chart'):
+         original = finish_fused(b,D,F,token['norm'],norm,N,L,R,heads[0],gn['c'])
+     b.cswap(pole, N, D)
++    if bank is not None:
++        next_pole = _previous_pole(b, pole, combine(words[4*(gi-1):4*(gi-1)+2])) if gi > _carry_start else None
++        bank.advance(gi, next_pole)
+     fm = b.alloc_bits(1)
+     b.hmr(pole, fm[0])
+     b.free(pole)

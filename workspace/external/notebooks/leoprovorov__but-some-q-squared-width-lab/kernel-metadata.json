@@ -1,0 +1,27 @@
+{
+  "id": "leoprovorov/but-some-q-squared-width-lab",
+  "id_no": 140446137,
+  "title": "\ud83d\udf01 But Some Q Squared | Width Lab",
+  "code_file": "but-some-q-squared-width-lab.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "physics",
+    "optimization"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "somejoint/quantum-circuits-24-18-local-gm-892-qubit-dqi",
+    "busyaprime/lb-23-91003-exact-dqi-rewrites-at-892-qubits"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

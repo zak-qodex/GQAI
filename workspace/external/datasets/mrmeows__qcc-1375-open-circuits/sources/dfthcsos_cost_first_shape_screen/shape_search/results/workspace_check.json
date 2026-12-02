@@ -1,0 +1,27 @@
+{
+  "status": "CONTRACT_PREFLIGHT_ONLY",
+  "shared_temporary_formula": "max(outer_temp,inner_temp,angle_temp)",
+  "scratch_lifetime": "All non-selection/non-word qubits begin and end each ANGLE call in zero",
+  "borrow_304": {
+    "angle_width": 347,
+    "global_Q_if_cap_were_ignored": 423,
+    "angles_within_cap": false
+  },
+  "current": {
+    "Q": 423,
+    "angle_width": 128,
+    "address": 11,
+    "targets": 32,
+    "max_legal_scratch": 85,
+    "actual_scratch": 85,
+    "additional_scratch_without_changing_layout": 0
+  },
+  "pair_sharing": {
+    "already_joint_word_count": 4,
+    "forward_calls": 19,
+    "reverse_calls": 19,
+    "actual_lookup_T": 10412,
+    "new_saving_established": 0,
+    "reason": "Four words already share one oracle; workspace is reset at each call and 128 total ANGLE qubits remain mandatory"
+  }
+}

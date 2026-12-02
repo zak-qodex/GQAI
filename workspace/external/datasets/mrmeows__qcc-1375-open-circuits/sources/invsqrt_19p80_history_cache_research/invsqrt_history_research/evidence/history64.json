@@ -1,0 +1,3217 @@
+{
+  "status": "EXACT_FULL_DOMAIN_HISTORY_PHASE_PASS",
+  "probes": 1333,
+  "proposed": 7,
+  "accepted": 7,
+  "Q": 64,
+  "static_toffolis": 1440,
+  "fine": 41,
+  "mean_saving": 7,
+  "source_sha256": "a0bfeaf07676c5a8fd407a89b3aa95b9d3268b2487c5f8716e494cbf15d165d4",
+  "sha256": "a5c447ef6fd3e2fd61a7b5302ea21c1762d4bdd7bc628d8c7b3991a216bad253",
+  "records": [
+    {
+      "start": 0,
+      "stop": 17576,
+      "gate": 17575,
+      "op": "CCX",
+      "controls": [
+        23,
+        0
+      ],
+      "targets": [
+        20
+      ],
+      "terms": [
+        24,
+        28,
+        32,
+        36,
+        40
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "events": [
+        {
+          "line": 49,
+          "wire": 24,
+          "measurement": false
+        },
+        {
+          "line": 50,
+          "wire": 25,
+          "measurement": false
+        },
+        {
+          "line": 51,
+          "wire": 26,
+          "measurement": false
+        },
+        {
+          "line": 52,
+          "wire": 27,
+          "measurement": false
+        },
+        {
+          "line": 53,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 54,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 55,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 56,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 57,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 58,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 59,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 60,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 61,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 63,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 65,
+          "wire": 38,
+          "measurement": false
+        },
+        {
+          "line": 66,
+          "wire": 39,
+          "measurement": false
+        },
+        {
+          "line": 67,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 68,
+          "wire": 41,
+          "measurement": false
+        },
+        {
+          "line": 108,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 110,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 113,
+          "wire": 41,
+          "measurement": true
+        },
+        {
+          "line": 115,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 117,
+          "wire": 39,
+          "measurement": true
+        },
+        {
+          "line": 119,
+          "wire": 38,
+          "measurement": true
+        },
+        {
+          "line": 121,
+          "wire": 37,
+          "measurement": true
+        },
+        {
+          "line": 123,
+          "wire": 36,
+          "measurement": true
+        },
+        {
+          "line": 125,
+          "wire": 35,
+          "measurement": true
+        },
+        {
+          "line": 127,
+          "wire": 34,
+          "measurement": true
+        },
+        {
+          "line": 129,
+          "wire": 33,
+          "measurement": true
+        },
+        {
+          "line": 131,
+          "wire": 32,
+          "measurement": true
+        },
+        {
+          "line": 133,
+          "wire": 31,
+          "measurement": true
+        },
+        {
+          "line": 135,
+          "wire": 30,
+          "measurement": true
+        },
+        {
+          "line": 137,
+          "wire": 29,
+          "measurement": true
+        },
+        {
+          "line": 139,
+          "wire": 28,
+          "measurement": true
+        },
+        {
+          "line": 141,
+          "wire": 27,
+          "measurement": true
+        },
+        {
+          "line": 143,
+          "wire": 26,
+          "measurement": true
+        },
+        {
+          "line": 145,
+          "wire": 24,
+          "measurement": true
+        },
+        {
+          "line": 167,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 168,
+          "wire": 1,
+          "measurement": false
+        },
+        {
+          "line": 169,
+          "wire": 2,
+          "measurement": false
+        },
+        {
+          "line": 171,
+          "wire": 6,
+          "measurement": false
+        },
+        {
+          "line": 173,
+          "wire": 7,
+          "measurement": false
+        },
+        {
+          "line": 174,
+          "wire": 8,
+          "measurement": false
+        },
+        {
+          "line": 175,
+          "wire": 9,
+          "measurement": false
+        },
+        {
+          "line": 176,
+          "wire": 10,
+          "measurement": false
+        },
+        {
+          "line": 177,
+          "wire": 11,
+          "measurement": false
+        },
+        {
+          "line": 178,
+          "wire": 12,
+          "measurement": false
+        },
+        {
+          "line": 179,
+          "wire": 13,
+          "measurement": false
+        },
+        {
+          "line": 181,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 182,
+          "wire": 1,
+          "measurement": false
+        },
+        {
+          "line": 183,
+          "wire": 2,
+          "measurement": false
+        },
+        {
+          "line": 185,
+          "wire": 7,
+          "measurement": false
+        },
+        {
+          "line": 187,
+          "wire": 8,
+          "measurement": false
+        },
+        {
+          "line": 188,
+          "wire": 9,
+          "measurement": false
+        },
+        {
+          "line": 189,
+          "wire": 10,
+          "measurement": false
+        },
+        {
+          "line": 190,
+          "wire": 11,
+          "measurement": false
+        },
+        {
+          "line": 191,
+          "wire": 12,
+          "measurement": false
+        },
+        {
+          "line": 192,
+          "wire": 13,
+          "measurement": false
+        },
+        {
+          "line": 195,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 196,
+          "wire": 1,
+          "measurement": false
+        },
+        {
+          "line": 197,
+          "wire": 2,
+          "measurement": false
+        },
+        {
+          "line": 198,
+          "wire": 3,
+          "measurement": false
+        },
+        {
+          "line": 200,
+          "wire": 9,
+          "measurement": false
+        },
+        {
+          "line": 202,
+          "wire": 10,
+          "measurement": false
+        },
+        {
+          "line": 203,
+          "wire": 11,
+          "measurement": false
+        },
+        {
+          "line": 204,
+          "wire": 12,
+          "measurement": false
+        },
+        {
+          "line": 205,
+          "wire": 13,
+          "measurement": false
+        },
+        {
+          "line": 206,
+          "wire": 14,
+          "measurement": false
+        },
+        {
+          "line": 209,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 210,
+          "wire": 1,
+          "measurement": false
+        },
+        {
+          "line": 211,
+          "wire": 2,
+          "measurement": false
+        },
+        {
+          "line": 212,
+          "wire": 3,
+          "measurement": false
+        },
+        {
+          "line": 213,
+          "wire": 4,
+          "measurement": false
+        },
+        {
+          "line": 214,
+          "wire": 5,
+          "measurement": false
+        },
+        {
+          "line": 217,
+          "wire": 22,
+          "measurement": true
+        },
+        {
+          "line": 220,
+          "wire": 14,
+          "measurement": false
+        },
+        {
+          "line": 221,
+          "wire": 15,
+          "measurement": false
+        },
+        {
+          "line": 222,
+          "wire": 16,
+          "measurement": false
+        },
+        {
+          "line": 225,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 226,
+          "wire": 1,
+          "measurement": false
+        },
+        {
+          "line": 227,
+          "wire": 2,
+          "measurement": false
+        },
+        {
+          "line": 228,
+          "wire": 3,
+          "measurement": false
+        },
+        {
+          "line": 229,
+          "wire": 4,
+          "measurement": false
+        },
+        {
+          "line": 230,
+          "wire": 5,
+          "measurement": false
+        },
+        {
+          "line": 231,
+          "wire": 6,
+          "measurement": false
+        },
+        {
+          "line": 232,
+          "wire": 7,
+          "measurement": false
+        },
+        {
+          "line": 233,
+          "wire": 8,
+          "measurement": false
+        },
+        {
+          "line": 234,
+          "wire": 9,
+          "measurement": false
+        },
+        {
+          "line": 239,
+          "wire": 16,
+          "measurement": false
+        },
+        {
+          "line": 240,
+          "wire": 17,
+          "measurement": false
+        },
+        {
+          "line": 243,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 252,
+          "wire": 25,
+          "measurement": true
+        },
+        {
+          "line": 257,
+          "wire": 42,
+          "measurement": true
+        },
+        {
+          "line": 258,
+          "wire": 43,
+          "measurement": true
+        },
+        {
+          "line": 259,
+          "wire": 44,
+          "measurement": true
+        },
+        {
+          "line": 260,
+          "wire": 45,
+          "measurement": true
+        },
+        {
+          "line": 267,
+          "wire": 22,
+          "measurement": false
+        },
+        {
+          "line": 280,
+          "wire": 24,
+          "measurement": false
+        },
+        {
+          "line": 297,
+          "wire": 25,
+          "measurement": false
+        },
+        {
+          "line": 322,
+          "wire": 26,
+          "measurement": false
+        },
+        {
+          "line": 348,
+          "wire": 27,
+          "measurement": false
+        },
+        {
+          "line": 368,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 388,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 414,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 445,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 476,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 503,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 536,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 584,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 636,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 681,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 721,
+          "wire": 38,
+          "measurement": false
+        },
+        {
+          "line": 773,
+          "wire": 39,
+          "measurement": false
+        },
+        {
+          "line": 827,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 876,
+          "wire": 41,
+          "measurement": false
+        },
+        {
+          "line": 931,
+          "wire": 42,
+          "measurement": false
+        },
+        {
+          "line": 989,
+          "wire": 43,
+          "measurement": false
+        },
+        {
+          "line": 1051,
+          "wire": 44,
+          "measurement": false
+        },
+        {
+          "line": 1111,
+          "wire": 45,
+          "measurement": false
+        },
+        {
+          "line": 1167,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 1228,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 1293,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 1351,
+          "wire": 49,
+          "measurement": false
+        },
+        {
+          "line": 1409,
+          "wire": 50,
+          "measurement": false
+        },
+        {
+          "line": 1474,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 1546,
+          "wire": 52,
+          "measurement": false
+        },
+        {
+          "line": 1616,
+          "wire": 53,
+          "measurement": false
+        },
+        {
+          "line": 1696,
+          "wire": 54,
+          "measurement": false
+        },
+        {
+          "line": 1793,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 1891,
+          "wire": 56,
+          "measurement": false
+        },
+        {
+          "line": 1974,
+          "wire": 57,
+          "measurement": false
+        },
+        {
+          "line": 2054,
+          "wire": 58,
+          "measurement": false
+        },
+        {
+          "line": 2133,
+          "wire": 58,
+          "measurement": false
+        },
+        {
+          "line": 2200,
+          "wire": 58,
+          "measurement": false
+        },
+        {
+          "line": 2270,
+          "wire": 58,
+          "measurement": false
+        },
+        {
+          "line": 2377,
+          "wire": 59,
+          "measurement": false
+        },
+        {
+          "line": 2459,
+          "wire": 59,
+          "measurement": false
+        },
+        {
+          "line": 2528,
+          "wire": 59,
+          "measurement": false
+        },
+        {
+          "line": 2594,
+          "wire": 59,
+          "measurement": false
+        },
+        {
+          "line": 2707,
+          "wire": 60,
+          "measurement": false
+        },
+        {
+          "line": 2803,
+          "wire": 60,
+          "measurement": false
+        },
+        {
+          "line": 2879,
+          "wire": 60,
+          "measurement": false
+        },
+        {
+          "line": 2960,
+          "wire": 60,
+          "measurement": false
+        },
+        {
+          "line": 3075,
+          "wire": 61,
+          "measurement": false
+        },
+        {
+          "line": 3153,
+          "wire": 61,
+          "measurement": false
+        },
+        {
+          "line": 3231,
+          "wire": 61,
+          "measurement": false
+        },
+        {
+          "line": 3303,
+          "wire": 61,
+          "measurement": false
+        },
+        {
+          "line": 3398,
+          "wire": 62,
+          "measurement": false
+        },
+        {
+          "line": 3487,
+          "wire": 62,
+          "measurement": false
+        },
+        {
+          "line": 3581,
+          "wire": 62,
+          "measurement": false
+        },
+        {
+          "line": 3663,
+          "wire": 62,
+          "measurement": false
+        },
+        {
+          "line": 3720,
+          "wire": 57,
+          "measurement": true
+        },
+        {
+          "line": 3832,
+          "wire": 57,
+          "measurement": false
+        },
+        {
+          "line": 3929,
+          "wire": 57,
+          "measurement": false
+        },
+        {
+          "line": 4025,
+          "wire": 57,
+          "measurement": false
+        },
+        {
+          "line": 4110,
+          "wire": 57,
+          "measurement": false
+        },
+        {
+          "line": 4172,
+          "wire": 56,
+          "measurement": true
+        },
+        {
+          "line": 4313,
+          "wire": 56,
+          "measurement": false
+        },
+        {
+          "line": 4399,
+          "wire": 56,
+          "measurement": false
+        },
+        {
+          "line": 4485,
+          "wire": 56,
+          "measurement": false
+        },
+        {
+          "line": 4565,
+          "wire": 56,
+          "measurement": false
+        },
+        {
+          "line": 4630,
+          "wire": 55,
+          "measurement": true
+        },
+        {
+          "line": 4782,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 4885,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 4970,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 5050,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 5118,
+          "wire": 54,
+          "measurement": true
+        },
+        {
+          "line": 5260,
+          "wire": 54,
+          "measurement": false
+        },
+        {
+          "line": 5352,
+          "wire": 54,
+          "measurement": false
+        },
+        {
+          "line": 5441,
+          "wire": 54,
+          "measurement": false
+        },
+        {
+          "line": 5519,
+          "wire": 54,
+          "measurement": false
+        },
+        {
+          "line": 5578,
+          "wire": 53,
+          "measurement": true
+        },
+        {
+          "line": 5689,
+          "wire": 53,
+          "measurement": false
+        },
+        {
+          "line": 5776,
+          "wire": 53,
+          "measurement": false
+        },
+        {
+          "line": 5867,
+          "wire": 53,
+          "measurement": false
+        },
+        {
+          "line": 5966,
+          "wire": 53,
+          "measurement": false
+        },
+        {
+          "line": 6035,
+          "wire": 52,
+          "measurement": true
+        },
+        {
+          "line": 6159,
+          "wire": 52,
+          "measurement": false
+        },
+        {
+          "line": 6242,
+          "wire": 52,
+          "measurement": false
+        },
+        {
+          "line": 6318,
+          "wire": 52,
+          "measurement": false
+        },
+        {
+          "line": 6404,
+          "wire": 52,
+          "measurement": false
+        },
+        {
+          "line": 6478,
+          "wire": 51,
+          "measurement": true
+        },
+        {
+          "line": 6590,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 6682,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 6765,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 6845,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 6919,
+          "wire": 50,
+          "measurement": true
+        },
+        {
+          "line": 7025,
+          "wire": 50,
+          "measurement": false
+        },
+        {
+          "line": 7104,
+          "wire": 50,
+          "measurement": false
+        },
+        {
+          "line": 7182,
+          "wire": 50,
+          "measurement": false
+        },
+        {
+          "line": 7270,
+          "wire": 50,
+          "measurement": false
+        },
+        {
+          "line": 7343,
+          "wire": 49,
+          "measurement": true
+        },
+        {
+          "line": 7444,
+          "wire": 49,
+          "measurement": false
+        },
+        {
+          "line": 7541,
+          "wire": 49,
+          "measurement": false
+        },
+        {
+          "line": 7628,
+          "wire": 49,
+          "measurement": false
+        },
+        {
+          "line": 7700,
+          "wire": 49,
+          "measurement": false
+        },
+        {
+          "line": 7757,
+          "wire": 48,
+          "measurement": true
+        },
+        {
+          "line": 7863,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 7946,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 8022,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 8094,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 8157,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 8262,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 8342,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 8428,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 8516,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 8581,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 8683,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 8778,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 8865,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 8941,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 9004,
+          "wire": 45,
+          "measurement": true
+        },
+        {
+          "line": 9115,
+          "wire": 45,
+          "measurement": false
+        },
+        {
+          "line": 9210,
+          "wire": 45,
+          "measurement": false
+        },
+        {
+          "line": 9292,
+          "wire": 45,
+          "measurement": false
+        },
+        {
+          "line": 9371,
+          "wire": 45,
+          "measurement": false
+        },
+        {
+          "line": 9432,
+          "wire": 44,
+          "measurement": true
+        },
+        {
+          "line": 9541,
+          "wire": 44,
+          "measurement": false
+        },
+        {
+          "line": 9629,
+          "wire": 44,
+          "measurement": false
+        },
+        {
+          "line": 9709,
+          "wire": 44,
+          "measurement": false
+        },
+        {
+          "line": 9779,
+          "wire": 44,
+          "measurement": false
+        },
+        {
+          "line": 9835,
+          "wire": 43,
+          "measurement": true
+        },
+        {
+          "line": 9942,
+          "wire": 43,
+          "measurement": false
+        },
+        {
+          "line": 10038,
+          "wire": 43,
+          "measurement": false
+        },
+        {
+          "line": 10117,
+          "wire": 43,
+          "measurement": false
+        },
+        {
+          "line": 10190,
+          "wire": 43,
+          "measurement": false
+        },
+        {
+          "line": 10259,
+          "wire": 42,
+          "measurement": true
+        },
+        {
+          "line": 10353,
+          "wire": 42,
+          "measurement": false
+        },
+        {
+          "line": 10430,
+          "wire": 42,
+          "measurement": false
+        },
+        {
+          "line": 10517,
+          "wire": 42,
+          "measurement": false
+        },
+        {
+          "line": 10606,
+          "wire": 42,
+          "measurement": false
+        },
+        {
+          "line": 10687,
+          "wire": 42,
+          "measurement": false
+        },
+        {
+          "line": 10756,
+          "wire": 41,
+          "measurement": true
+        },
+        {
+          "line": 10856,
+          "wire": 41,
+          "measurement": false
+        },
+        {
+          "line": 10955,
+          "wire": 41,
+          "measurement": false
+        },
+        {
+          "line": 11055,
+          "wire": 41,
+          "measurement": false
+        },
+        {
+          "line": 11136,
+          "wire": 41,
+          "measurement": false
+        },
+        {
+          "line": 11198,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 11285,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 11369,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 11444,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 11509,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 11560,
+          "wire": 39,
+          "measurement": true
+        },
+        {
+          "line": 11678,
+          "wire": 39,
+          "measurement": false
+        },
+        {
+          "line": 11776,
+          "wire": 39,
+          "measurement": false
+        },
+        {
+          "line": 11863,
+          "wire": 39,
+          "measurement": false
+        },
+        {
+          "line": 11949,
+          "wire": 39,
+          "measurement": false
+        },
+        {
+          "line": 12010,
+          "wire": 38,
+          "measurement": true
+        },
+        {
+          "line": 12104,
+          "wire": 38,
+          "measurement": false
+        },
+        {
+          "line": 12200,
+          "wire": 38,
+          "measurement": false
+        },
+        {
+          "line": 12289,
+          "wire": 38,
+          "measurement": false
+        },
+        {
+          "line": 12379,
+          "wire": 38,
+          "measurement": false
+        },
+        {
+          "line": 12447,
+          "wire": 37,
+          "measurement": true
+        },
+        {
+          "line": 12524,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 12596,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 12672,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 12744,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 12809,
+          "wire": 37,
+          "measurement": false
+        },
+        {
+          "line": 12869,
+          "wire": 36,
+          "measurement": true
+        },
+        {
+          "line": 12958,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 13038,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 13113,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 13193,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 13276,
+          "wire": 36,
+          "measurement": false
+        },
+        {
+          "line": 13334,
+          "wire": 35,
+          "measurement": true
+        },
+        {
+          "line": 13437,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 13527,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 13611,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 13686,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 13761,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 13826,
+          "wire": 34,
+          "measurement": true
+        },
+        {
+          "line": 13910,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 13989,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 14067,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 14153,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 14241,
+          "wire": 34,
+          "measurement": false
+        },
+        {
+          "line": 14306,
+          "wire": 33,
+          "measurement": true
+        },
+        {
+          "line": 14374,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 14463,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 14549,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 14623,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 14697,
+          "wire": 33,
+          "measurement": false
+        },
+        {
+          "line": 14765,
+          "wire": 32,
+          "measurement": true
+        },
+        {
+          "line": 14839,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 14932,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 15024,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 15101,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 15176,
+          "wire": 32,
+          "measurement": false
+        },
+        {
+          "line": 15239,
+          "wire": 31,
+          "measurement": true
+        },
+        {
+          "line": 15323,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 15428,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 15526,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 15620,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 15702,
+          "wire": 31,
+          "measurement": false
+        },
+        {
+          "line": 15764,
+          "wire": 30,
+          "measurement": true
+        },
+        {
+          "line": 15844,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 15937,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 16026,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 16107,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 16175,
+          "wire": 30,
+          "measurement": false
+        },
+        {
+          "line": 16229,
+          "wire": 29,
+          "measurement": true
+        },
+        {
+          "line": 16300,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 16397,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 16491,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 16573,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 16639,
+          "wire": 29,
+          "measurement": false
+        },
+        {
+          "line": 16694,
+          "wire": 28,
+          "measurement": true
+        },
+        {
+          "line": 16755,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 16848,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 16943,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 17030,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 17112,
+          "wire": 28,
+          "measurement": false
+        },
+        {
+          "line": 17174,
+          "wire": 27,
+          "measurement": true
+        },
+        {
+          "line": 17196,
+          "wire": 26,
+          "measurement": true
+        },
+        {
+          "line": 17226,
+          "wire": 25,
+          "measurement": true
+        },
+        {
+          "line": 17246,
+          "wire": 24,
+          "measurement": true
+        },
+        {
+          "line": 17260,
+          "wire": 22,
+          "measurement": true
+        },
+        {
+          "line": 17570,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 17572,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 17573,
+          "wire": 20,
+          "measurement": true
+        },
+        {
+          "line": 17574,
+          "wire": 21,
+          "measurement": true
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    },
+    {
+      "start": 18631,
+      "stop": 19530,
+      "gate": 19529,
+      "op": "CCX",
+      "controls": [
+        40,
+        18
+      ],
+      "targets": [
+        46
+      ],
+      "terms": [
+        81
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "events": [
+        {
+          "line": 18648,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 18708,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 18789,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 18861,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 18931,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 19036,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 19128,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 19222,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 19305,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 19378,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 19433,
+          "wire": 17,
+          "measurement": false
+        },
+        {
+          "line": 19443,
+          "wire": 17,
+          "measurement": false
+        },
+        {
+          "line": 19451,
+          "wire": 17,
+          "measurement": false
+        },
+        {
+          "line": 19462,
+          "wire": 18,
+          "measurement": true
+        },
+        {
+          "line": 19467,
+          "wire": 18,
+          "measurement": false
+        },
+        {
+          "line": 19487,
+          "wire": 19,
+          "measurement": false
+        },
+        {
+          "line": 19502,
+          "wire": 19,
+          "measurement": false
+        },
+        {
+          "line": 19515,
+          "wire": 35,
+          "measurement": true
+        },
+        {
+          "line": 19526,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 19527,
+          "wire": 35,
+          "measurement": false
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    },
+    {
+      "start": 19530,
+      "stop": 19567,
+      "gate": 19566,
+      "op": "CCX",
+      "controls": [
+        40,
+        59
+      ],
+      "targets": [
+        18
+      ],
+      "terms": [
+        67
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "events": [
+        {
+          "line": 19532,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 19534,
+          "wire": 35,
+          "measurement": true
+        },
+        {
+          "line": 19543,
+          "wire": 14,
+          "measurement": true
+        },
+        {
+          "line": 19554,
+          "wire": 18,
+          "measurement": false
+        },
+        {
+          "line": 19557,
+          "wire": 14,
+          "measurement": false
+        },
+        {
+          "line": 19559,
+          "wire": 35,
+          "measurement": false
+        },
+        {
+          "line": 19562,
+          "wire": 14,
+          "measurement": true
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    },
+    {
+      "start": 24224,
+      "stop": 24481,
+      "gate": 24480,
+      "op": "CSWAP",
+      "controls": [
+        0,
+        62,
+        58
+      ],
+      "targets": [
+        62,
+        58
+      ],
+      "terms": [
+        97
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "events": [
+        {
+          "line": 24225,
+          "wire": 23,
+          "measurement": false
+        },
+        {
+          "line": 24240,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24244,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24248,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 24252,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 24257,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24262,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24267,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24273,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24277,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24279,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 24280,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 24281,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 24283,
+          "wire": 51,
+          "measurement": true
+        },
+        {
+          "line": 24286,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24290,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24295,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24299,
+          "wire": 48,
+          "measurement": true
+        },
+        {
+          "line": 24312,
+          "wire": 23,
+          "measurement": true
+        },
+        {
+          "line": 24316,
+          "wire": 23,
+          "measurement": false
+        },
+        {
+          "line": 24331,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24335,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24339,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 24343,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 24348,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24353,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24358,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24364,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24366,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24367,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 24368,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 24369,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 24371,
+          "wire": 51,
+          "measurement": true
+        },
+        {
+          "line": 24374,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24377,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24381,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24385,
+          "wire": 48,
+          "measurement": true
+        },
+        {
+          "line": 24398,
+          "wire": 23,
+          "measurement": true
+        },
+        {
+          "line": 24402,
+          "wire": 23,
+          "measurement": false
+        },
+        {
+          "line": 24407,
+          "wire": 62,
+          "measurement": false
+        },
+        {
+          "line": 24420,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24424,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24428,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 24432,
+          "wire": 48,
+          "measurement": false
+        },
+        {
+          "line": 24437,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24442,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24447,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24451,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24452,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24453,
+          "wire": 47,
+          "measurement": false
+        },
+        {
+          "line": 24454,
+          "wire": 51,
+          "measurement": false
+        },
+        {
+          "line": 24455,
+          "wire": 55,
+          "measurement": false
+        },
+        {
+          "line": 24457,
+          "wire": 51,
+          "measurement": true
+        },
+        {
+          "line": 24460,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24463,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24466,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24469,
+          "wire": 48,
+          "measurement": true
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    },
+    {
+      "start": 24524,
+      "stop": 24534,
+      "gate": 24533,
+      "op": "CCX",
+      "controls": [
+        46,
+        17
+      ],
+      "targets": [
+        0
+      ],
+      "terms": [
+        66
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "events": [
+        {
+          "line": 24524,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24527,
+          "wire": 61,
+          "measurement": false
+        },
+        {
+          "line": 24530,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 24531,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 24532,
+          "wire": 35,
+          "measurement": false
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    },
+    {
+      "start": 24593,
+      "stop": 24840,
+      "gate": 24839,
+      "op": "CCX",
+      "controls": [
+        21,
+        36
+      ],
+      "targets": [
+        40
+      ],
+      "terms": [
+        95,
+        135
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "events": [
+        {
+          "line": 24595,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24597,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24598,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24600,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24603,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24605,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24606,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24608,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24611,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24613,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24614,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24616,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24620,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24623,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24624,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24626,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24629,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24632,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24634,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24635,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24637,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24640,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24643,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24645,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24646,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24648,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24651,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24654,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24656,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24657,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24659,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24663,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24666,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24667,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24668,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24670,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24673,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24676,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24678,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24679,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24681,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24684,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24687,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24689,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24690,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24692,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24695,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24698,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24700,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24701,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24703,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24707,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24712,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24715,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24716,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24718,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24721,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24725,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24728,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24729,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24731,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24734,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24738,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24741,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24742,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24744,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24747,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24751,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24754,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24755,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24757,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24761,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24765,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24767,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24768,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24770,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24773,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24776,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24778,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24779,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24781,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24784,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24787,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24789,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24790,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24792,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24795,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24798,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24800,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24801,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24803,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24805,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24808,
+          "wire": 48,
+          "measurement": true
+        },
+        {
+          "line": 24811,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24812,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24814,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24815,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24817,
+          "wire": 51,
+          "measurement": true
+        },
+        {
+          "line": 24819,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24820,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24822,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24823,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24825,
+          "wire": 47,
+          "measurement": true
+        },
+        {
+          "line": 24827,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24828,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24830,
+          "wire": 40,
+          "measurement": true
+        },
+        {
+          "line": 24831,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24833,
+          "wire": 46,
+          "measurement": true
+        },
+        {
+          "line": 24835,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24836,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 24838,
+          "wire": 40,
+          "measurement": true
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    },
+    {
+      "start": 25793,
+      "stop": 25803,
+      "gate": 25802,
+      "op": "CCX",
+      "controls": [
+        46,
+        17
+      ],
+      "targets": [
+        0
+      ],
+      "terms": [
+        66
+      ],
+      "wires": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "events": [
+        {
+          "line": 25793,
+          "wire": 40,
+          "measurement": false
+        },
+        {
+          "line": 25796,
+          "wire": 61,
+          "measurement": false
+        },
+        {
+          "line": 25799,
+          "wire": 46,
+          "measurement": false
+        },
+        {
+          "line": 25800,
+          "wire": 0,
+          "measurement": false
+        },
+        {
+          "line": 25801,
+          "wire": 35,
+          "measurement": false
+        }
+      ],
+      "depth": 0,
+      "extra_if": false,
+      "expected_saving": 1,
+      "full_legal_inputs": 3133452,
+      "phase_identity": true
+    }
+  ],
+  "proof_seconds": 2.3006055799999103
+}

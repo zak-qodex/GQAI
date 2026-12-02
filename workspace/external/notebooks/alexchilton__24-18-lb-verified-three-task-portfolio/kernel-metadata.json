@@ -1,0 +1,42 @@
+{
+  "id": "alexchilton/24-18-lb-verified-three-task-portfolio",
+  "id_no": 140386665,
+  "title": "24.18 LB: Verified Three-Task Portfolio",
+  "code_file": "24-18-lb-verified-three-task-portfolio.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mrmeows/qcc-1375-open-circuits",
+    "alexchilton/qcc-schur-dqi-rebuild",
+    "alexchilton/qcc-llm-gauge",
+    "alexchilton/uncompute-dqi-port",
+    "ahmedberatozer/vqcc-v8-components"
+  ],
+  "kernel_sources": [
+    "mrmeows/21-0-circuits-let-s-all-reach-the-plateau",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "manwithacat/vqcc-quantum-voodoo",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "leotang09/vqcc-t7421-submission",
+    "isabe11am00re/qcc-v49-submission",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "matousakura/best-of-public-portfolio-vqcc-24-0x-class",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "syed3000/vqcc-24-43-portfolio",
+    "heliosli/the-dataset-is-public-now-enjoy",
+    "manwithacat/the-real-150k-was-the-friends-we-made"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

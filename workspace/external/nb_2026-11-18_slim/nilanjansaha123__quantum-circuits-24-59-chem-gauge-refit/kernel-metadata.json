@@ -1,0 +1,35 @@
+{
+  "id": "nilanjansaha123/quantum-circuits-24-59-chem-gauge-refit",
+  "id_no": 142768105,
+  "title": "Quantum Circuits | 24.59+ Chem Gauge & Refit",
+  "code_file": "quantum-circuits-24-59-chem-gauge-refit.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "somejoint/qcc-ladder-parts"
+  ],
+  "kernel_sources": [
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "isabe11am00re/qcc-v65wqq-submission",
+    "kirilltym/quantum-circuits-four-loaders-eight-toffolis",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "alexchilton/24-94-lb-verified-three-task-portfolio",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit",
+    "evgendvorkin/google-quantum-ai-deep-eda-with-analogies",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "prvsiyan/verifier-guided-quantum-circuit-optimization"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "machine_shape": "NvidiaTeslaT4"
+}

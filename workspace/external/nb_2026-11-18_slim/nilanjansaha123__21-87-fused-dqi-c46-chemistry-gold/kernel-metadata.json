@@ -1,0 +1,43 @@
+{
+  "id": "nilanjansaha123/21-87-fused-dqi-c46-chemistry-gold",
+  "id_no": 141185310,
+  "title": "\ud83d\ude80 21.87+ Fused DQI & C46 Chemistry [Gold]",
+  "code_file": "21-87-fused-dqi-c46-chemistry-gold.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "busyaprime/33-qcc-v8-members",
+    "avazaku/gauge-prox-numerical-checkpoints",
+    "heliosli/qcc-circuits-live",
+    "somejoint/qcc-our-chemistry-b143-c60-xor2",
+    "dmitriigluzdov/vqcc-femoco-public-factorization",
+    "manwithacat/vqcc-apache-public-circuits"
+  ],
+  "kernel_sources": [
+    "saddamaditya/narrowed-877q-dqi-and-progressive-r10-chemistry",
+    "busyaprime/lb-25-33133-grimoire-33-every-gate-a-pixel",
+    "dungluongtuan/22-34-lb-reproducible-best-of-public-portfolio",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit",
+    "evgendvorkin/google-quantum-ai-deep-eda-with-analogies",
+    "alexchilton/24-94-lb-verified-three-task-portfolio",
+    "deleted/141365149",
+    "leoprovorov/the-unbearable-lightness-of-quantum-circuits",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "avazaku/gauge-prox-sign-copy-qrom",
+    "prvsiyan/verifier-guided-quantum-circuit-optimization",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "heliosli/quantum-ai-v1",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,60 @@
+FIVE-PRODUCT DECODER ON THE SELECTED BALANCED CIRCUIT
+
+Final bytes
+-----------
+round7_root/balanced63_decoder5_clean.kmb
+SHA256: 23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471
+KMX SHA256: 76db8e8c1526bdb8def9ceaa7023d535bb97dfe5d5d3f9d73cfc7991c0adf494
+Actual Q=63, static Toffolis=1481, T=1, fine rotations=44.
+The official full verifier report is supplied separately by root.
+
+What changes
+------------
+The accepted balanced decoder and unpark used six Toffoli-like products.
+The new component obtains b1 and h=b2 XOR b3 directly from the packed word:
+
+    b1 = F*q0, h = F*q1.
+
+When F=1, the original normalized bits m0 and m1 are both zero; when F=0,
+both exponent flags are zero. Thus these products recover the flags exactly.
+The two input marker bits are then cleared immediately.
+
+Compute G=b1 OR h, then use CX G,F and CSWAP G,q2,F. For G=0, F already
+equals b0 and q2 retains its original payload. For G=1, q2 contains b0 and
+the old F XOR G is zero, so the swap places b0 in F and clears the marker.
+The old F is never measured or independently reconstructed.
+
+Erase G with one random HMR. Its phase correction is only Z/CZ because
+G=b1 XOR h XOR(b1*h). Reuse that zero slot for b2=h*NOT(q3), recover b3 by
+h XOR=b2, and clear the remaining marker. A final Clifford SWAP aligns the
+outputs with the unchanged circuit.
+
+Product count: two direct flag extractions, one G construction, one controlled
+swap, and one b2 extraction = five. Exactly one unconditional Toffoli is saved.
+
+Physical interface and proof
+----------------------------
+On the selected balanced30 source, the input/output frame is F=q22, b0=q20,
+b1=q21, h=q60. The three workspace slots are proved zero at entry. The new
+decoder replaces instructions [17541,17574) and contains 23 operations instead
+of 33. Both the prefix before this interval and the suffix beginning with the
+first Z_POW remain byte-identical.
+
+balanced_decoder5_physical.py checks every physical output and every
+independent residual measurement-phase coefficient over all 3,133,452 legal
+inputs. The old b326/b327 obligations remain equal. The one new G outcome has
+zero phase after repair; removed outcome slots are dead before any subsequent
+read. Both local and global live peaks remain 63. No input-dependent outcome
+is used for classical branching, and no numerical approximation changes.
+
+The root exact cleanup found zero additional changes, so its output KMX/KMB
+is byte-identical to the emitted adapter output. The raw component and all
+balanced30 runtime files remain unchanged.
+
+Replay and files
+----------------
+The append-only two-stage replay, dependencies and hashes are frozen in
+DECODER5_ADDON.json. New code is balanced_decoder5_physical.py and the phase
+agent's balanced_decoder5.py. No earlier QROM or normalization synthesis is
+repeated. Evidence is balanced63_decoder5.proof.json and the phase agent's
+balanced_native_decoder5.proof.json.

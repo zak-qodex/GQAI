@@ -1,0 +1,21 @@
+{
+  "id": "cosmorin/1-1-quantum-circuits-japanese",
+  "id_no": 140791496,
+  "title": "\u306a\u305c1\u4f4d\u306f1\u4f4d\u306a\u306e\u304b \u2015 \u91cf\u5b50\u56de\u8def\uff08Quantum Circuits\uff09\u70b9\u5dee\u5206\u6790\uff08Japanese\uff09",
+  "code_file": "1-1-quantum-circuits-japanese.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

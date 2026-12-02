@@ -1,0 +1,1 @@
+Optional GPU experiment: attach the competition and michaelrustad/vqcc-dfthc-r10-merged-groups, then run `python research_code/run_recipe.py`. Requires CUDA PyTorch, NumPy and SciPy. Normal notebook Run All is CPU only. Training trajectories may vary; the exact selected coefficients are embedded separately. The raw R10 factor SHA-256 is checked by the driver.

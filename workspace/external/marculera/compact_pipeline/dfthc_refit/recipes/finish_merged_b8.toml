@@ -1,0 +1,35 @@
+# Finish a continuous merged fit at 8 bits: round -> refine -> refit -> build with our product-cache
+# circuits (tensorqrom.py) and verify. No training: pass the fit with `--start FIT.npz` (a
+# shrink.py checkpoint: U, W, H2_I) or set `start` here.
+#
+#     python notebooks/dfthc-refit/run.py recipes/finish_merged_b8.toml --start runs/r10/colab/9x143x46.npz
+#
+# The rounding is the hybrid schedule used on the (9,176,84) fit on 2026-10-28: float64 L-BFGS
+# refits while the first 10% of the angles freeze, then Adam stages; angles unclipped (quantize.py
+# fix of 2026-10-27). Rounding has cost 6-8 mHa on merged shapes, so the fit should be <= ~12.5 mHa.
+
+# start = "runs/r10/colab/9x143x46.npz"
+
+[round]
+brot = 8
+x64 = true
+lbfgs_until = 0.10
+lbfgs_iters = 6000
+stage_steps = 3000
+final_steps = 8000
+kappa = 5e-5
+free = "0.9995,0.999,0.9975,0.995,0.99,0.98,0.965,0.95,0.925,0.9,0.86,0.82,0.77,0.72,0.66,0.6,0.54,0.48,0.42,0.36,0.3,0.25,0.2,0.16,0.12,0.09,0.065,0.045,0.03,0.02,0.012,0.006,0.0"
+
+# Offsets, the orthogonal C-gauge and one-body rows (onebody.refresh at brot <= 9).
+[refine]
+margin = 0.0005
+rounds = 6
+
+# Spend what is left of the 20 mHa budget on lambda_eff.
+[refit]
+target = 19.98
+margin = 0.0005
+
+[build]
+qrom = "tensor"
+shots = 64

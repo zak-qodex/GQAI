@@ -1,0 +1,67 @@
+{
+  "status": "FROZEN_EXACT_COMPONENT_REPLAY_AND_OFFICIAL_SMOKE_PASS",
+  "command": "venv/bin/python -u round7_arithmetic/joint_overlap_tail_extended.py --input round7_root/overlap63_joint17_clean.kmx --canonical build/joint.logical.kmx --certificate round7_arithmetic/overlap_tail16.certificate.json --old-total 63 --output BUILD/overlap63_joint16",
+  "hashes": {
+    "round7_arithmetic/joint_overlap_tail_extended.py": "5b074d6855061ee1566531eb27905e8b160d0dfbe3dd286e6fe844a27cf02e42",
+    "round7_arithmetic/overlap_tail16.certificate.json": "2fba2e521e31563ec2086ae8577d9057862cc7efb5b7cdde2195fa39aa993c54",
+    "round7_arithmetic/overlap63_joint16.kmx": "46226a165212e7cb2a2214a1107fbd44670361b76dd46ce6a9b1662c035062aa",
+    "round7_arithmetic/overlap63_joint16.kmb": "bab1fc615d1db747fb32967dd69abc9c5fdb932dec34d9242f1465bae8b32d80",
+    "round7_arithmetic/overlap63_joint16.proof.json": "f6223c529597344d2d29f1443598ae681bbab20f42412f444cb4cc41f0d129bf",
+    "round7_arithmetic/overlap63_joint16_smoke.json": "d3b169fc32229870558623a69f619ee9b0f53ad7d5161bcd138839218fe5ca6b",
+    "round7_arithmetic/overlap_tail_frames.py": "4c8e76ab5913889d2e5b77be434550d1d08b0c4c782da65bc883cfcaced2c536",
+    "round7_arithmetic/overlap_tail_two_frames.json": "1ea4cd013d8b5c916e016c13963eb5886950514f7ab061af1f0b900a453dff43",
+    "round7_root/overlap63_joint17_clean.kmx": "3eb6ffc9d7d8596263c43d5b9189aa8e2267fb3fbe905e3b687db737f36324cb",
+    "build/joint.logical.kmx": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844"
+  },
+  "output_text_sha256": "46226a165212e7cb2a2214a1107fbd44670361b76dd46ce6a9b1662c035062aa",
+  "output_kmb_sha256": "bab1fc615d1db747fb32967dd69abc9c5fdb932dec34d9242f1465bae8b32d80",
+  "resources": {
+    "Q": 63,
+    "static_toffolis": 1488,
+    "T": 1,
+    "fine_rotations": 44
+  },
+  "change": {
+    "remaining_helper": 79,
+    "retired_helpers": [
+      78,
+      80
+    ],
+    "synthesis_frame": [
+      "seed71",
+      "address16 XOR seed71"
+    ],
+    "emission_frame": [
+      "address16",
+      "seed71"
+    ],
+    "tail_toffolis_before": 17,
+    "tail_toffolis_after": 16,
+    "no_new_measurements": true
+  },
+  "runtime_note": "Same transitive runtime closure as OVERLAP_TAIL17_ADDON.json. The new extended emitter accepts the fixed certificate; no search occurs during replay.",
+  "exact_proof": {
+    "legal_inputs": 3133452,
+    "all_endpoint_wires_equal_under_output_permutation": true,
+    "all_independent_measurement_phase_coefficients_equal": true,
+    "helper_outcome_dead_before_next_overwrite": true
+  },
+  "smoke": {
+    "status": "PASS",
+    "score": 108432.00344881325,
+    "toffoli_equivalent": 1721.1429118859246,
+    "toffoli_count": 1402.0564880371094,
+    "max_toffoli_count": 1488,
+    "t_count": 1.0,
+    "rotation_count": 44.0,
+    "rotation_eps": 1.8534217822524296e-13,
+    "num_qubits": 63,
+    "reaction_depth": 784,
+    "num_ops": 41329,
+    "verified_shots": 65536,
+    "worst_error_over_tolerance": 0.9996626562985852,
+    "worst_x": 60,
+    "circuit_sha256": "bab1fc615d1db747fb32967dd69abc9c5fdb932dec34d9242f1465bae8b32d80"
+  },
+  "full_default_verifier": "Root-owned; not claimed in this addon"
+}

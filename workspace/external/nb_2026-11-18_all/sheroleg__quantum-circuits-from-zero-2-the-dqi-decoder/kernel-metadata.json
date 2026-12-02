@@ -1,0 +1,29 @@
+{
+  "id": "sheroleg/quantum-circuits-from-zero-2-the-dqi-decoder",
+  "id_no": 144981497,
+  "title": "\u269b\ufe0f Quantum Circuits from Zero 2: the DQI Decoder",
+  "code_file": "quantum-circuits-from-zero-2-the-dqi-decoder.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "beginner",
+    "physics",
+    "optimization"
+  ],
+  "dataset_sources": [
+    "sheroleg/qcc-dqi-cutoff17-decoder-c60beda8"
+  ],
+  "kernel_sources": [
+    "atakanaldemir/quantum-circuits-iso-gap-dqi-h5"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

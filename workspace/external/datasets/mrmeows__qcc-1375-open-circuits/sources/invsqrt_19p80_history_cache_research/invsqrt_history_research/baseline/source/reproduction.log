@@ -1,0 +1,300 @@
+POOL_DECODE 1 T 4 total 39 basis 44 seeds 35
+POOL_DECODE 2 T 4 total 43 basis 45 seeds 35
+POOL_DECODE 3 T 4 total 47 basis 46 seeds 35
+POOL_DECODE 4 T 4 total 51 basis 47 seeds 35
+POOL_DECODE 5 T 4 total 55 basis 48 seeds 35
+POOL_DECODE 6 T 4 total 59 basis 48 seeds 34
+POOL_DECODE 7 T 4 total 63 basis 48 seeds 33
+POOL_DECODE 8 T 4 total 67 basis 48 seeds 32
+POOL_DECODE 9 T 4 total 71 basis 48 seeds 31
+POOL_DECODE 10 T 4 total 75 basis 48 seeds 30
+POOL_DECODE 11 T 4 total 79 basis 48 seeds 29
+POOL_DECODE 12 T 4 total 83 basis 48 seeds 28
+POOL_DECODE 13 T 4 total 87 basis 48 seeds 27
+POOL_DECODE 14 T 4 total 91 basis 48 seeds 26
+POOL_DECODE 15 T 4 total 95 basis 48 seeds 25
+POOL_DECODE 16 T 4 total 99 basis 48 seeds 24
+POOL_DECODE 17 T 4 total 103 basis 48 seeds 23
+POOL_DECODE 18 T 4 total 107 basis 48 seeds 22
+POOL_DECODE 19 T 4 total 111 basis 48 seeds 21
+POOL_DECODE 20 T 4 total 115 basis 48 seeds 20
+POOL_DECODE 21 T 5 total 120 basis 48 seeds 19
+POOL_DECODE 22 T 4 total 124 basis 48 seeds 18
+POOL_DECODE 23 T 4 total 128 basis 48 seeds 17
+POOL_DECODE 24 T 4 total 132 basis 48 seeds 16
+POOL_DECODE 25 T 4 total 136 basis 48 seeds 15
+POOL_DECODE 26 T 5 total 141 basis 48 seeds 14
+POOL_DECODE 27 T 5 total 146 basis 48 seeds 13
+POOL_DECODE 28 T 5 total 151 basis 48 seeds 12
+POOL_DECODE 29 T 5 total 156 basis 48 seeds 11
+POOL_DECODE 30 T 5 total 161 basis 48 seeds 10
+POOL_DECODE 31 T 5 total 166 basis 48 seeds 9
+POOL_DECODE 32 T 5 total 171 basis 48 seeds 8
+POOL_DECODE 33 T 5 total 176 basis 48 seeds 7
+POOL_DECODE 34 T 5 total 181 basis 48 seeds 6
+POOL_DECODE 35 T 5 total 186 basis 48 seeds 5
+POOL_DECODE 1 T 4 total 39 basis 44 seeds 35
+POOL_DECODE 2 T 4 total 43 basis 45 seeds 35
+POOL_DECODE 3 T 4 total 47 basis 46 seeds 35
+POOL_DECODE 4 T 4 total 51 basis 47 seeds 35
+POOL_DECODE 5 T 4 total 55 basis 48 seeds 35
+POOL_DECODE 6 T 4 total 59 basis 48 seeds 34
+POOL_DECODE 7 T 4 total 63 basis 48 seeds 33
+POOL_DECODE 8 T 4 total 67 basis 48 seeds 32
+POOL_DECODE 9 T 4 total 71 basis 48 seeds 31
+POOL_DECODE 10 T 4 total 75 basis 48 seeds 30
+POOL_DECODE 11 T 4 total 79 basis 48 seeds 29
+POOL_DECODE 12 T 4 total 83 basis 48 seeds 28
+POOL_DECODE 13 T 4 total 87 basis 48 seeds 27
+POOL_DECODE 14 T 4 total 91 basis 48 seeds 26
+POOL_DECODE 15 T 4 total 95 basis 48 seeds 25
+POOL_DECODE 16 T 4 total 99 basis 48 seeds 24
+POOL_DECODE 17 T 4 total 103 basis 48 seeds 23
+POOL_DECODE 18 T 4 total 107 basis 48 seeds 22
+POOL_DECODE 19 T 4 total 111 basis 48 seeds 21
+POOL_DECODE 20 T 4 total 115 basis 48 seeds 20
+POOL_DECODE 21 T 5 total 120 basis 48 seeds 19
+POOL_DECODE 22 T 4 total 124 basis 48 seeds 18
+POOL_DECODE 23 T 4 total 128 basis 48 seeds 17
+POOL_DECODE 24 T 4 total 132 basis 48 seeds 16
+POOL_DECODE 25 T 4 total 136 basis 48 seeds 15
+POOL_DECODE 26 T 5 total 141 basis 48 seeds 14
+POOL_DECODE 27 T 5 total 146 basis 48 seeds 13
+POOL_DECODE 28 T 5 total 151 basis 48 seeds 12
+POOL_DECODE 29 T 5 total 156 basis 48 seeds 11
+POOL_DECODE 30 T 5 total 161 basis 48 seeds 10
+POOL_DECODE 31 T 5 total 166 basis 48 seeds 9
+POOL_DECODE 32 T 5 total 171 basis 48 seeds 8
+POOL_DECODE 33 T 5 total 176 basis 48 seeds 7
+POOL_DECODE 34 T 5 total 181 basis 48 seeds 6
+POOL_DECODE 35 T 5 total 186 basis 48 seeds 5
+RESULT {"toffolis": 186, "lookup_peak_function_wires": 48, "boundary": {"status": "PASS", "full_domain_inputs": 3133452, "all_endpoint_wires_equal": true, "lookup_initial_nonaddress_wires_zero": true, "table_addresses": 256, "old_random_measurements": 35, "new_random_measurements": 40, "all_measurement_phase_coefficients_zero": true, "no_old_classical_lookup_result_read_by_suffix": true, "domain_reduction": "Both blocks touch only the eight address wires and wires initially zero. They preserve every address wire and agree on all256 address states; independent full-domain endpoint simulation also agrees."}, "status": "EXACT_FULL_DOMAIN_BLOCK_PASS", "start": 246, "stop": 17534, "replacement_stop": 17552, "Q": 63, "static_toffolis": 1479, "T": 1, "fine_rotations": 44, "old_lookup_toffolis": 188, "new_lookup_toffolis": 186, "unchanged_prefix_and_suffix": true, "unchanged_rotations": true, "source_sha256": "76db8e8c1526bdb8def9ceaa7023d535bb97dfe5d5d3f9d73cfc7991c0adf494", "certificate_sha256": "869e9d0683f98692e610d881053219e5648b9cb8427614d57dea1fcb26fdc624", "text_sha256": "2117e1082dc387bb8828e896d474b8e5efa0d8455f97e40935335c1c3247e32d", "circuit_sha256": "b5e68c7f089dca68b7ebd353a665b19cb48983729a98288e79adedbf7e9c0dbb"}
+LOCAL_PROOF 512 512 {'and_nodes': 8, 'pivots': {'7': 0, '6': 1, '5': 2, '4': 3}, 'output_basis': [1, 2, 6, 10], 'retained_before_frame': [61, 60, 59, 55], 'measurement_count': 4, 'workspace': 8}
+{
+  "status": "EXACT_BLOCK_PASS",
+  "source_kmx_sha256": "2117e1082dc387bb8828e896d474b8e5efa0d8455f97e40935335c1c3247e32d",
+  "certificate_sha256": "6e087d852c27ce2131c8d7ee8be950fbff43ecce30c6a6e79f99ce442a447fbb",
+  "circuit_sha256": "30b3cf3c9c4caa02b15c96425650f4632a8cbd5976cc1fcbce387d3c5a5a8db7",
+  "old_interval": [
+    18053,
+    18194
+  ],
+  "new_interval": [
+    18053,
+    18241
+  ],
+  "old_block_toffolis": 12,
+  "new_block_toffolis": 8,
+  "qubits": 63,
+  "static_toffolis": 1475,
+  "old_cases": 512,
+  "new_cases": 512,
+  "full_legal_input_boundary_match": 3133452,
+  "all_wires_matched": 63,
+  "fine_angles_preserved": true,
+  "random_outcomes_independent": "Each HMR erases a Boolean node with its parents retained and exact Clifford phase repair.",
+  "synthesis": {
+    "and_nodes": 8,
+    "pivots": {
+      "7": 0,
+      "6": 1,
+      "5": 2,
+      "4": 3
+    },
+    "output_basis": [
+      1,
+      2,
+      6,
+      10
+    ],
+    "retained_before_frame": [
+      61,
+      60,
+      59,
+      55
+    ],
+    "measurement_count": 4,
+    "workspace": 8
+  },
+  "network": {
+    "status": "sat",
+    "elapsed_seconds": 123.11918685899991,
+    "and_nodes": 8,
+    "targets": [
+      72,
+      63,
+      71,
+      68
+    ],
+    "truth": [
+      "0x32a2e357",
+      "0xfe191fc3",
+      "0xe6be0cd",
+      "0xc32f122b"
+    ],
+    "source": "gate/curvature_table.json; coarse address x<<3",
+    "seed": 91,
+    "network": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      [
+        [
+          0,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          6,
+          7
+        ]
+      ],
+      [
+        [
+          2,
+          3,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          11
+        ],
+        [
+          0,
+          6,
+          7,
+          8,
+          10
+        ]
+      ]
+    ],
+    "outputs": [
+      {
+        "linear": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "constant": true
+      },
+      {
+        "linear": [
+          0,
+          1,
+          2,
+          8,
+          10,
+          11
+        ],
+        "constant": true
+      },
+      {
+        "linear": [
+          0,
+          1,
+          5,
+          7,
+          9,
+          11
+        ],
+        "constant": true
+      },
+      {
+        "linear": [
+          0,
+          1,
+          3,
+          7,
+          9,
+          10,
+          11
+        ],
+        "constant": true
+      }
+    ],
+    "verified_all_32": true
+  }
+}
+BYTE_IDENTICAL_REPRODUCTION_PASS 30b3cf3c9c4caa02b15c96425650f4632a8cbd5976cc1fcbce387d3c5a5a8db7

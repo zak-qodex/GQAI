@@ -1,0 +1,413 @@
+{
+  "status": "BYTE_IDENTICAL_EXACT_LOOKUP_REBUILD_NOT_A_CHEMISTRY_SCORE",
+  "num_circuits": 19,
+  "T_per_pass": 5224,
+  "max_circuit_Q": 128,
+  "source_npz_sha256": "0d74e281b4d510ee4567bf8e5a476bd64f1d351e3f269f44173b6965f90bd9c6",
+  "NPZ_byte_identical": true,
+  "all_circuit_bytes_identical": true,
+  "all_saved_byte_proofs_passed": true,
+  "native_targets_per_address": 1,
+  "full_chemistry_verify_run": false,
+  "components": [
+    {
+      "batch": 0,
+      "T": 274,
+      "Q": 128,
+      "sha256": "595d3d0ff7cd4f5b60944e37132830cde073a7f4955625ae07da72e72b1c74f6",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 1,
+      "T": 275,
+      "Q": 128,
+      "sha256": "eeddb8bd7227f80b5e35b40aa63b4eabf1426dc6896205d8235c8aa67d203634",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 2,
+      "T": 275,
+      "Q": 128,
+      "sha256": "0620829abdeddaf583dc1ae23d3a198e140f540ee052a44aa9be860b8bf7bda1",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 3,
+      "T": 275,
+      "Q": 128,
+      "sha256": "b9be1d2fe89cfbc8ad2aa5a39b2caf3d24cceb9cda89937bb0d095eb6a0be4d3",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 4,
+      "T": 275,
+      "Q": 128,
+      "sha256": "848c687f72a6f5e96cb07092f0bcd41a2a58277a2e1fa0e165a21b80fa29ae94",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 5,
+      "T": 275,
+      "Q": 128,
+      "sha256": "6e8f7c7bfe84c359e4d309f38261298a24f1e52ce6ee27ffa2549f248381a1d7",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 6,
+      "T": 275,
+      "Q": 128,
+      "sha256": "c288f50a9fe5ff18485cddd94e76ece54e3b46eb604748950c25d74d59e0cc89",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 7,
+      "T": 275,
+      "Q": 128,
+      "sha256": "377f627dfef7c44cd40d8c4b8435eb4e7d31e6318ffb9945f3d26d272db54f33",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 8,
+      "T": 275,
+      "Q": 128,
+      "sha256": "a87d63e102110bb865e4b38996fc5484f74f3344eefffe8cf80d21ea50802704",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 9,
+      "T": 275,
+      "Q": 128,
+      "sha256": "504f00445b04485066acae7f1920ee46baf3201272ba4cd5a868f9a384d116c8",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 10,
+      "T": 275,
+      "Q": 128,
+      "sha256": "7973d29fa2bf795d38fc11f89c0a89869afbf925c6f1d8d48e6ac326a2d1f211",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 11,
+      "T": 275,
+      "Q": 128,
+      "sha256": "ca4ef3bb6c4f7c3847d7f25e1010330b9a37140a467554f566a9bac6f4e24e89",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 12,
+      "T": 275,
+      "Q": 128,
+      "sha256": "80c3362a2d5b3718e7717e7d0e9c3aa2064df88d42161084a938b0a69f439d10",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 13,
+      "T": 275,
+      "Q": 128,
+      "sha256": "899b028e4eb98db21874ccfc8a95571837c916962ff2ea4a61e9d31ef876a48f",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 14,
+      "T": 275,
+      "Q": 128,
+      "sha256": "64202f242641933dea38fdd367d7d2be99fceb5a30f3ebdbe0810ed8005ce59f",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 15,
+      "T": 275,
+      "Q": 128,
+      "sha256": "0a04d430ad118e8a604d94528daa89151a3143eb21b9b4b1d5636a97af5f666d",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 16,
+      "T": 275,
+      "Q": 128,
+      "sha256": "0ed2f2518fd43ff99b6d9fc937ff903a9c361e8c9dfc72e34007ee48018127bb",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 17,
+      "T": 275,
+      "Q": 128,
+      "sha256": "f90b8c5ceb8fa41671fe6bbc1aed1b84234b58f7ae7b4bd801927874dc603c0c",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    },
+    {
+      "batch": 18,
+      "T": 275,
+      "Q": 128,
+      "sha256": "4707667c903b838a61f527af792d0de2022582f1d19ec33a09634f3ec45e85f5",
+      "byte_identical": true,
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 275,
+        "Q": 128
+      },
+      "native_targets_per_address": 1
+    }
+  ]
+}

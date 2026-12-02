@@ -1,0 +1,1624 @@
+{
+  "peak": 63,
+  "regions": [
+    {
+      "start": 3343,
+      "stop": 3706,
+      "first_ops": [
+        "R q56",
+        "CX q24 q14",
+        "CX q25 q14"
+      ],
+      "last_ops": [
+        "CX q40 q56",
+        "HMR q57 b492",
+        "X q14",
+        "CX q17 q14"
+      ]
+    },
+    {
+      "start": 3771,
+      "stop": 4158,
+      "first_ops": [
+        "R q57",
+        "CX q17 q14",
+        "CX q20 q14"
+      ],
+      "last_ops": [
+        "CX q56 q57",
+        "HMR q61 b492",
+        "X q15",
+        "CX q16 q15"
+      ]
+    },
+    {
+      "start": 4257,
+      "stop": 4616,
+      "first_ops": [
+        "R q61",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q57 q61",
+        "HMR q55 b492",
+        "X q14",
+        "CX q15 q14"
+      ]
+    },
+    {
+      "start": 4711,
+      "stop": 5104,
+      "first_ops": [
+        "R q55",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q57 q55",
+        "HMR q54 b492",
+        "X q14",
+        "CX q15 q14"
+      ]
+    },
+    {
+      "start": 5201,
+      "stop": 5564,
+      "first_ops": [
+        "R q54",
+        "CX q17 q14",
+        "CX q20 q14"
+      ],
+      "last_ops": [
+        "CX q56 q54",
+        "HMR q53 b492",
+        "CX q20 q15",
+        "CX q23 q15"
+      ]
+    },
+    {
+      "start": 5625,
+      "stop": 6021,
+      "first_ops": [
+        "R q53",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q54 q53",
+        "HMR q52 b492",
+        "CX q18 q17",
+        "CX q23 q17"
+      ]
+    },
+    {
+      "start": 6098,
+      "stop": 6464,
+      "first_ops": [
+        "R q52",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q53 q52",
+        "HMR q60 b492",
+        "X q16",
+        "CX q17 q16"
+      ]
+    },
+    {
+      "start": 6529,
+      "stop": 6905,
+      "first_ops": [
+        "R q60",
+        "CX q15 q14",
+        "CX q16 q14"
+      ],
+      "last_ops": [
+        "CX q52 q60",
+        "HMR q50 b492",
+        "X q14",
+        "CX q18 q14"
+      ]
+    },
+    {
+      "start": 6968,
+      "stop": 7329,
+      "first_ops": [
+        "R q50",
+        "CX q16 q14",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q52 q50",
+        "HMR q49 b492",
+        "CX q17 q15",
+        "CX q19 q15"
+      ]
+    },
+    {
+      "start": 7380,
+      "stop": 7743,
+      "first_ops": [
+        "R q49",
+        "CX q16 q14",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q50 q49",
+        "HMR q59 b492",
+        "X q16",
+        "CX q17 q16"
+      ]
+    },
+    {
+      "start": 7806,
+      "stop": 8143,
+      "first_ops": [
+        "R q59",
+        "CX q15 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q49 q59",
+        "HMR q47 b492",
+        "X q14",
+        "CX q16 q14"
+      ]
+    },
+    {
+      "start": 8208,
+      "stop": 8567,
+      "first_ops": [
+        "R q47",
+        "CX q15 q14",
+        "CX q16 q14"
+      ],
+      "last_ops": [
+        "CX q49 q47",
+        "HMR q46 b492",
+        "CX q20 q14",
+        "CX q23 q14"
+      ]
+    },
+    {
+      "start": 8622,
+      "stop": 8990,
+      "first_ops": [
+        "R q46",
+        "CX q18 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q59 q46",
+        "HMR q45 b492",
+        "X q14",
+        "CX q18 q14"
+      ]
+    },
+    {
+      "start": 9045,
+      "stop": 9418,
+      "first_ops": [
+        "R q45",
+        "CX q17 q14",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q46 q45",
+        "HMR q44 b492",
+        "X q14",
+        "CX q16 q14"
+      ]
+    },
+    {
+      "start": 9481,
+      "stop": 9821,
+      "first_ops": [
+        "R q44",
+        "CX q15 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q45 q44",
+        "HMR q43 b492",
+        "CX q16 q15",
+        "CX q17 q15"
+      ]
+    },
+    {
+      "start": 9880,
+      "stop": 10245,
+      "first_ops": [
+        "R q43",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q46 q43",
+        "HMR q42 b492",
+        "CX q16 q14",
+        "CX q18 q14"
+      ]
+    },
+    {
+      "start": 10300,
+      "stop": 10742,
+      "first_ops": [
+        "R q42",
+        "CX q15 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q44 q42",
+        "HMR q41 b492",
+        "X q14",
+        "CX q15 q14"
+      ]
+    },
+    {
+      "start": 10795,
+      "stop": 11184,
+      "first_ops": [
+        "R q41",
+        "CX q17 q14",
+        "CX q20 q14"
+      ],
+      "last_ops": [
+        "CX q42 q41",
+        "HMR q48 b492",
+        "X q14",
+        "CX q15 q14"
+      ]
+    },
+    {
+      "start": 11227,
+      "stop": 11546,
+      "first_ops": [
+        "R q48",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q41 q48",
+        "HMR q39 b492",
+        "CX q18 q15",
+        "CX q19 q15"
+      ]
+    },
+    {
+      "start": 11609,
+      "stop": 11996,
+      "first_ops": [
+        "R q39",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q41 q39",
+        "HMR q38 b492",
+        "CX q19 q18",
+        "CX q20 q18"
+      ]
+    },
+    {
+      "start": 12035,
+      "stop": 12452,
+      "first_ops": [
+        "R q38",
+        "CX q17 q14",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q39 q38",
+        "HMR q37 b492",
+        "X q16",
+        "CX q19 q16"
+      ]
+    },
+    {
+      "start": 12491,
+      "stop": 12931,
+      "first_ops": [
+        "R q37",
+        "CX q15 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q38 q37",
+        "HMR q36 b492",
+        "X q14",
+        "CX q16 q14"
+      ]
+    },
+    {
+      "start": 12980,
+      "stop": 13413,
+      "first_ops": [
+        "R q36",
+        "CX q15 q14",
+        "CX q20 q14"
+      ],
+      "last_ops": [
+        "CX q38 q36",
+        "HMR q35 b492",
+        "X q15",
+        "CX q16 q15"
+      ]
+    },
+    {
+      "start": 13466,
+      "stop": 13880,
+      "first_ops": [
+        "R q35",
+        "CX q16 q14",
+        "CX q25 q14"
+      ],
+      "last_ops": [
+        "CX q39 q35",
+        "HMR q34 b492",
+        "X q16",
+        "CX q17 q16"
+      ]
+    },
+    {
+      "start": 13921,
+      "stop": 14373,
+      "first_ops": [
+        "R q34",
+        "CX q17 q14",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q35 q34",
+        "HMR q33 b492",
+        "CX q18 q15",
+        "CX q26 q15"
+      ]
+    },
+    {
+      "start": 14396,
+      "stop": 14824,
+      "first_ops": [
+        "R q33",
+        "CX q16 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q38 q33",
+        "HMR q32 b492",
+        "X q17",
+        "CX q18 q17"
+      ]
+    },
+    {
+      "start": 14853,
+      "stop": 15282,
+      "first_ops": [
+        "R q32",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q36 q32",
+        "HMR q31 b492",
+        "CX q17 q15",
+        "CX q19 q15"
+      ]
+    },
+    {
+      "start": 15313,
+      "stop": 15744,
+      "first_ops": [
+        "R q31",
+        "CX q16 q14",
+        "CX q17 q14"
+      ],
+      "last_ops": [
+        "CX q32 q31",
+        "HMR q30 b492",
+        "X q14",
+        "CX q16 q14"
+      ]
+    },
+    {
+      "start": 15773,
+      "stop": 16185,
+      "first_ops": [
+        "R q30",
+        "CX q15 q14",
+        "CX q16 q14"
+      ],
+      "last_ops": [
+        "CX q31 q30",
+        "HMR q29 b492",
+        "CX q17 q16",
+        "CX q19 q16"
+      ]
+    },
+    {
+      "start": 16206,
+      "stop": 16637,
+      "first_ops": [
+        "R q29",
+        "CX q17 q14",
+        "CX q19 q14"
+      ],
+      "last_ops": [
+        "CX q31 q29",
+        "HMR q28 b492",
+        "CX q16 q15",
+        "CX q18 q15"
+      ]
+    },
+    {
+      "start": 16654,
+      "stop": 17114,
+      "first_ops": [
+        "R q28",
+        "CX q16 q14",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q31 q28",
+        "HMR q27 b492",
+        "X q16",
+        "CX q18 q16"
+      ]
+    },
+    {
+      "start": 17215,
+      "stop": 17497,
+      "first_ops": [
+        "SWAP q56 q27",
+        "SWAP q57 q28",
+        "SWAP q61 q29"
+      ],
+      "last_ops": [
+        "CX q56 q41",
+        "HMR q48 b492",
+        "HMR q59 b492",
+        "HMR q60 b492"
+      ]
+    },
+    {
+      "start": 17595,
+      "stop": 17647,
+      "first_ops": [
+        "CX q61 q62",
+        "CCX q22 q55 q62",
+        "CX q61 q55"
+      ],
+      "last_ops": [
+        "Z_POW q62 0.25",
+        "HMR q62 b403",
+        "Z_POW q0 0.5",
+        "Z_POW q2 0.5"
+      ]
+    },
+    {
+      "start": 17758,
+      "stop": 17824,
+      "first_ops": [
+        "CCX q61 q22 q62",
+        "CZ q62 q46 if b388",
+        "CZ q62 q46 if b389"
+      ],
+      "last_ops": [
+        "Z q62 if b402",
+        "HMR q62 b407",
+        "CZ q61 q22 if b407",
+        "HMR q61 b408"
+      ]
+    },
+    {
+      "start": 18203,
+      "stop": 18235,
+      "first_ops": [
+        "CCX q46 q17 q62",
+        "CX q61 q17",
+        "CX q59 q17"
+      ],
+      "last_ops": [
+        "CX q48 q62",
+        "HMR q55 b330",
+        "PUSH_CONDITION if b330",
+        "CX q18 q17"
+      ]
+    },
+    {
+      "start": 18263,
+      "stop": 19078,
+      "first_ops": [
+        "CCX q14 q19 q55",
+        "CX q56 q19",
+        "CX q51 q19"
+      ],
+      "last_ops": [
+        "CX q18 q17",
+        "HMR q18 b335",
+        "CX q35 q17",
+        "CX q35 q19"
+      ]
+    },
+    {
+      "start": 19082,
+      "stop": 19131,
+      "first_ops": [
+        "CCX q59 q19 q18",
+        "CX q21 q19",
+        "CX q48 q19"
+      ],
+      "last_ops": [
+        "CX q51 q19",
+        "HMR q35 b337",
+        "CX q14 q46",
+        "CX q14 q55"
+      ]
+    },
+    {
+      "start": 19142,
+      "stop": 19150,
+      "first_ops": [
+        "CCX q48 q55 q35",
+        "CX q48 q55",
+        "CCX q46 q18 q48"
+      ],
+      "last_ops": [
+        "CX q35 q17",
+        "HMR q35 b276",
+        "CX q14 q46",
+        "CX q14 q55"
+      ]
+    },
+    {
+      "start": 19174,
+      "stop": 19178,
+      "first_ops": [
+        "CCX q14 q17 q35",
+        "CX q14 q17",
+        "CX q18 q14"
+      ],
+      "last_ops": [
+        "CX q18 q14",
+        "HMR q14 b0",
+        "CZ q48 q55 if b0",
+        "CX q18 q48"
+      ]
+    },
+    {
+      "start": 19184,
+      "stop": 19193,
+      "first_ops": [
+        "CCX q35 q59 q14",
+        "CX q47 q36",
+        "CX q18 q19"
+      ],
+      "last_ops": [
+        "CX q14 q61",
+        "HMR q14 b0",
+        "CZ q35 q59 if b0",
+        "CX q35 q59"
+      ]
+    },
+    {
+      "start": 19223,
+      "stop": 19228,
+      "first_ops": [
+        "CCX q48 q17 q35",
+        "CX q15 q35",
+        "CX q15 q48"
+      ],
+      "last_ops": [
+        "CX q48 q17",
+        "HMR q48 b12",
+        "CX q14 q15",
+        "HMR q15 b0"
+      ]
+    },
+    {
+      "start": 22280,
+      "stop": 22284,
+      "first_ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18"
+      ],
+      "last_ops": [
+        "CX q62 q18",
+        "HMR q62 b0",
+        "CZ q61 q17 if b0",
+        "CX q61 q17"
+      ]
+    },
+    {
+      "start": 22476,
+      "stop": 22480,
+      "first_ops": [
+        "CCX q60 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18"
+      ],
+      "last_ops": [
+        "CX q62 q18",
+        "HMR q62 b0",
+        "CZ q60 q17 if b0",
+        "CX q60 q17"
+      ]
+    },
+    {
+      "start": 22637,
+      "stop": 22643,
+      "first_ops": [
+        "CCX q51 q44 q62",
+        "CX q61 q62",
+        "CX q61 q51"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q61 b0",
+        "CZ q39 q54 if b0",
+        "CX q60 q39"
+      ]
+    },
+    {
+      "start": 22667,
+      "stop": 22671,
+      "first_ops": [
+        "CCX q60 q17 q61",
+        "CCX q61 q18 q35",
+        "CX q61 q18"
+      ],
+      "last_ops": [
+        "CX q61 q18",
+        "HMR q61 b0",
+        "CZ q60 q17 if b0",
+        "CX q60 q17"
+      ]
+    },
+    {
+      "start": 22843,
+      "stop": 22848,
+      "first_ops": [
+        "X q62",
+        "CX q10 q62",
+        "CZ q61 q62 if b415"
+      ],
+      "last_ops": [
+        "CX q61 q62",
+        "HMR q61 b0",
+        "CZ q60 q16 if b0",
+        "CX q60 q16"
+      ]
+    },
+    {
+      "start": 23012,
+      "stop": 23016,
+      "first_ops": [
+        "CCX q59 q16 q61",
+        "CZ q61 q62 if b415",
+        "CX q61 q62"
+      ],
+      "last_ops": [
+        "CX q61 q62",
+        "HMR q61 b0",
+        "CZ q59 q16 if b0",
+        "CX q59 q16"
+      ]
+    },
+    {
+      "start": 23152,
+      "stop": 23158,
+      "first_ops": [
+        "CCX q19 q43 q61",
+        "CX q60 q61",
+        "CX q60 q19"
+      ],
+      "last_ops": [
+        "CX q59 q60",
+        "HMR q60 b0",
+        "CZ q51 q57 if b0",
+        "CX q59 q51"
+      ]
+    },
+    {
+      "start": 23173,
+      "stop": 23177,
+      "first_ops": [
+        "CCX q59 q16 q60",
+        "CZ q60 q62 if b415",
+        "CX q60 q62"
+      ],
+      "last_ops": [
+        "CX q60 q62",
+        "HMR q60 b0",
+        "CZ q59 q16 if b0",
+        "CX q59 q16"
+      ]
+    },
+    {
+      "start": 23320,
+      "stop": 23325,
+      "first_ops": [
+        "X q61",
+        "CX q7 q61",
+        "CZ q60 q61 if b416"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q60 b0",
+        "CZ q48 q43 if b0",
+        "CX q48 q43"
+      ]
+    },
+    {
+      "start": 23458,
+      "stop": 23462,
+      "first_ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b416",
+        "CX q60 q61"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q60 b0",
+        "CZ q48 q43 if b0",
+        "CX q48 q43"
+      ]
+    },
+    {
+      "start": 23586,
+      "stop": 23590,
+      "first_ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b416",
+        "CX q60 q61"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q60 b0",
+        "CZ q48 q43 if b0",
+        "CX q48 q43"
+      ]
+    },
+    {
+      "start": 23688,
+      "stop": 23694,
+      "first_ops": [
+        "X q60",
+        "CX q4 q60",
+        "CCX q59 q25 q60"
+      ],
+      "last_ops": [
+        "CX q55 q59",
+        "HMR q59 b341",
+        "CZ q19 q42 if b341",
+        "CX q55 q19"
+      ]
+    },
+    {
+      "start": 23787,
+      "stop": 23791,
+      "first_ops": [
+        "CCX q55 q42 q59",
+        "CCX q59 q25 q60",
+        "CX q59 q25"
+      ],
+      "last_ops": [
+        "CX q59 q25",
+        "HMR q59 b341",
+        "CZ q55 q42 if b341",
+        "CX q55 q42"
+      ]
+    },
+    {
+      "start": 23895,
+      "stop": 23899,
+      "first_ops": [
+        "CCX q48 q42 q59",
+        "CCX q59 q25 q60",
+        "CX q59 q25"
+      ],
+      "last_ops": [
+        "CX q59 q25",
+        "HMR q59 b341",
+        "CZ q48 q42 if b341",
+        "CX q48 q42"
+      ]
+    },
+    {
+      "start": 23983,
+      "stop": 23987,
+      "first_ops": [
+        "CCX q48 q42 q59",
+        "CCX q59 q25 q60",
+        "CX q59 q25"
+      ],
+      "last_ops": [
+        "CX q59 q25",
+        "HMR q59 b341",
+        "CZ q48 q42 if b341",
+        "CX q48 q42"
+      ]
+    },
+    {
+      "start": 24069,
+      "stop": 24073,
+      "first_ops": [
+        "CCX q48 q42 q59",
+        "CCX q59 q25 q60",
+        "CX q59 q25"
+      ],
+      "last_ops": [
+        "CX q59 q25",
+        "HMR q59 b341",
+        "CZ q48 q42 if b341",
+        "CX q48 q42"
+      ]
+    },
+    {
+      "start": 24114,
+      "stop": 24119,
+      "first_ops": [
+        "CCX q60 q26 q59",
+        "CX q55 q59",
+        "CX q55 q60"
+      ],
+      "last_ops": [
+        "CX q60 q26",
+        "HMR q55 b341",
+        "CZ q42 q25 if b341",
+        "CX q42 q25"
+      ]
+    },
+    {
+      "start": 24124,
+      "stop": 24132,
+      "first_ops": [
+        "CCX q40 q43 q55",
+        "CX q61 q54",
+        "CX q61 q55"
+      ],
+      "last_ops": [
+        "CCX q44 q61 q48",
+        "HMR q40 b457",
+        "PUSH_CONDITION if b457",
+        "NEG"
+      ]
+    },
+    {
+      "start": 24139,
+      "stop": 24159,
+      "first_ops": [
+        "CCX q48 q16 q40",
+        "CX q62 q21",
+        "CX q62 q40"
+      ],
+      "last_ops": [
+        "CX q40 q21",
+        "HMR q40 b341",
+        "CZ q48 q16 if b341",
+        "X q40"
+      ]
+    },
+    {
+      "start": 24160,
+      "stop": 24172,
+      "first_ops": [
+        "X q40",
+        "CX q4 q40",
+        "CX q60 q40"
+      ],
+      "last_ops": [
+        "CX q55 q54",
+        "HMR q55 b341",
+        "CZ q40 q43 if b341",
+        "CCX q57 q59 q55"
+      ]
+    },
+    {
+      "start": 24173,
+      "stop": 24178,
+      "first_ops": [
+        "CCX q57 q59 q55",
+        "CZ q55 q43 if b341",
+        "CX q40 q43"
+      ],
+      "last_ops": [
+        "CX q55 q43",
+        "HMR q55 b472",
+        "CZ q57 q59 if b472",
+        "CX q40 q59"
+      ]
+    },
+    {
+      "start": 25352,
+      "stop": 25358,
+      "first_ops": [
+        "CCX q60 q26 q59",
+        "CX q55 q59",
+        "Z q59 if b436"
+      ],
+      "last_ops": [
+        "CX q60 q26",
+        "HMR q55 b341",
+        "CZ q42 q25 if b341",
+        "CX q42 q25"
+      ]
+    },
+    {
+      "start": 25363,
+      "stop": 25371,
+      "first_ops": [
+        "CCX q40 q43 q55",
+        "CX q61 q54",
+        "CX q61 q55"
+      ],
+      "last_ops": [
+        "CCX q44 q61 q48",
+        "HMR q40 b458",
+        "PUSH_CONDITION if b458",
+        "NEG"
+      ]
+    },
+    {
+      "start": 25378,
+      "stop": 25398,
+      "first_ops": [
+        "CCX q48 q16 q40",
+        "CX q62 q21",
+        "CX q62 q40"
+      ],
+      "last_ops": [
+        "CX q40 q21",
+        "HMR q40 b341",
+        "CZ q48 q16 if b341",
+        "X q40"
+      ]
+    },
+    {
+      "start": 25399,
+      "stop": 25411,
+      "first_ops": [
+        "X q40",
+        "CX q4 q40",
+        "CX q60 q40"
+      ],
+      "last_ops": [
+        "CX q55 q54",
+        "HMR q55 b341",
+        "CZ q40 q43 if b341",
+        "CCX q57 q59 q55"
+      ]
+    },
+    {
+      "start": 25412,
+      "stop": 25417,
+      "first_ops": [
+        "CCX q57 q59 q55",
+        "CZ q55 q43 if b341",
+        "CX q40 q43"
+      ],
+      "last_ops": [
+        "CX q55 q43",
+        "HMR q55 b473",
+        "CZ q57 q59 if b473",
+        "CX q40 q59"
+      ]
+    },
+    {
+      "start": 25531,
+      "stop": 25535,
+      "first_ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25"
+      ],
+      "last_ops": [
+        "CX q60 q25",
+        "HMR q60 b341",
+        "CZ q59 q42 if b341",
+        "CX q59 q42"
+      ]
+    },
+    {
+      "start": 25681,
+      "stop": 25685,
+      "first_ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25"
+      ],
+      "last_ops": [
+        "CX q60 q25",
+        "HMR q60 b341",
+        "CZ q59 q42 if b341",
+        "CX q59 q42"
+      ]
+    },
+    {
+      "start": 25822,
+      "stop": 25826,
+      "first_ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25"
+      ],
+      "last_ops": [
+        "CX q60 q25",
+        "HMR q60 b341",
+        "CZ q59 q42 if b341",
+        "CX q59 q42"
+      ]
+    },
+    {
+      "start": 25979,
+      "stop": 25983,
+      "first_ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25"
+      ],
+      "last_ops": [
+        "CX q60 q25",
+        "HMR q60 b341",
+        "CZ q59 q42 if b341",
+        "CX q59 q42"
+      ]
+    },
+    {
+      "start": 26118,
+      "stop": 26124,
+      "first_ops": [
+        "CCX q19 q42 q60",
+        "CX q59 q60",
+        "CZ q60 q25 if b414"
+      ],
+      "last_ops": [
+        "CX q59 q60",
+        "HMR q60 b341",
+        "CZ q19 q42 if b341",
+        "CX q59 q19"
+      ]
+    },
+    {
+      "start": 26311,
+      "stop": 26315,
+      "first_ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b417",
+        "CX q60 q61"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q60 b0",
+        "CZ q48 q43 if b0",
+        "CX q48 q43"
+      ]
+    },
+    {
+      "start": 26545,
+      "stop": 26549,
+      "first_ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b417",
+        "CX q60 q61"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q60 b0",
+        "CZ q48 q43 if b0",
+        "CX q48 q43"
+      ]
+    },
+    {
+      "start": 26778,
+      "stop": 26785,
+      "first_ops": [
+        "CCX q19 q57 q61",
+        "CX q60 q61",
+        "Z q7 if b308"
+      ],
+      "last_ops": [
+        "CX q60 q61",
+        "HMR q61 b0",
+        "CZ q19 q57 if b0",
+        "CX q60 q19"
+      ]
+    },
+    {
+      "start": 27037,
+      "stop": 27041,
+      "first_ops": [
+        "CCX q60 q16 q61",
+        "CZ q61 q62 if b418",
+        "CX q61 q62"
+      ],
+      "last_ops": [
+        "CX q61 q62",
+        "HMR q61 b0",
+        "CZ q60 q16 if b0",
+        "CX q60 q16"
+      ]
+    },
+    {
+      "start": 27335,
+      "stop": 27339,
+      "first_ops": [
+        "CCX q60 q16 q61",
+        "CZ q61 q62 if b418",
+        "CX q61 q62"
+      ],
+      "last_ops": [
+        "CX q61 q62",
+        "HMR q61 b0",
+        "CZ q60 q16 if b0",
+        "CX q60 q16"
+      ]
+    },
+    {
+      "start": 27623,
+      "stop": 27636,
+      "first_ops": [
+        "CCX q51 q54 q62",
+        "CX q61 q62",
+        "CX q62 q19"
+      ],
+      "last_ops": [
+        "CX q61 q62",
+        "HMR q62 b0",
+        "CZ q51 q54 if b0",
+        "CX q61 q51"
+      ]
+    },
+    {
+      "start": 27930,
+      "stop": 27934,
+      "first_ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18"
+      ],
+      "last_ops": [
+        "CX q62 q18",
+        "HMR q62 b0",
+        "CZ q61 q17 if b0",
+        "CX q61 q17"
+      ]
+    },
+    {
+      "start": 28282,
+      "stop": 28286,
+      "first_ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18"
+      ],
+      "last_ops": [
+        "CX q62 q18",
+        "HMR q62 b0",
+        "CZ q61 q17 if b0",
+        "CX q61 q17"
+      ]
+    },
+    {
+      "start": 28625,
+      "stop": 28629,
+      "first_ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18"
+      ],
+      "last_ops": [
+        "CX q62 q18",
+        "HMR q62 b0",
+        "CZ q61 q17 if b0",
+        "CX q61 q17"
+      ]
+    },
+    {
+      "start": 29413,
+      "stop": 30596,
+      "first_ops": [
+        "CCX q23 q25 q62",
+        "CX q40 q25",
+        "CX q36 q25"
+      ],
+      "last_ops": [
+        "CX q40 q55",
+        "HMR q14 b339",
+        "PUSH_CONDITION if b339",
+        "CX q16 q24"
+      ]
+    },
+    {
+      "start": 30840,
+      "stop": 31435,
+      "first_ops": [
+        "CCX q61 q62 q40",
+        "CX q57 q62",
+        "CX q49 q62"
+      ],
+      "last_ops": [
+        "Z q48 if b337",
+        "HMR q36 b339",
+        "PUSH_CONDITION if b339",
+        "CX q26 q24"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "start": 3343,
+      "stop": 17114,
+      "intervals": 31,
+      "ops": [
+        "R q56",
+        "CX q24 q14",
+        "CX q25 q14",
+        "CX q26 q14"
+      ],
+      "T": 136
+    },
+    {
+      "start": 17215,
+      "stop": 17647,
+      "intervals": 2,
+      "ops": [
+        "SWAP q56 q27",
+        "SWAP q57 q28",
+        "SWAP q61 q29",
+        "SWAP q55 q30"
+      ],
+      "T": 60
+    },
+    {
+      "start": 17758,
+      "stop": 17824,
+      "intervals": 1,
+      "ops": [
+        "CCX q61 q22 q62",
+        "CZ q62 q46 if b388",
+        "CZ q62 q46 if b389",
+        "CZ q62 q47 if b389"
+      ],
+      "T": 1
+    },
+    {
+      "start": 18203,
+      "stop": 19228,
+      "intervals": 7,
+      "ops": [
+        "CCX q46 q17 q62",
+        "CX q61 q17",
+        "CX q59 q17",
+        "CX q21 q17"
+      ],
+      "T": 32
+    },
+    {
+      "start": 22280,
+      "stop": 22284,
+      "intervals": 1,
+      "ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18",
+        "HMR q62 b0"
+      ],
+      "T": 2
+    },
+    {
+      "start": 22476,
+      "stop": 22480,
+      "intervals": 1,
+      "ops": [
+        "CCX q60 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18",
+        "HMR q62 b0"
+      ],
+      "T": 2
+    },
+    {
+      "start": 22637,
+      "stop": 22671,
+      "intervals": 2,
+      "ops": [
+        "CCX q51 q44 q62",
+        "CX q61 q62",
+        "CX q61 q51",
+        "CX q51 q44"
+      ],
+      "T": 6
+    },
+    {
+      "start": 22843,
+      "stop": 22848,
+      "intervals": 1,
+      "ops": [
+        "X q62",
+        "CX q10 q62",
+        "CZ q61 q62 if b415",
+        "CX q61 q62"
+      ],
+      "T": 0
+    },
+    {
+      "start": 23012,
+      "stop": 23016,
+      "intervals": 1,
+      "ops": [
+        "CCX q59 q16 q61",
+        "CZ q61 q62 if b415",
+        "CX q61 q62",
+        "HMR q61 b0"
+      ],
+      "T": 1
+    },
+    {
+      "start": 23152,
+      "stop": 23177,
+      "intervals": 2,
+      "ops": [
+        "CCX q19 q43 q61",
+        "CX q60 q61",
+        "CX q60 q19",
+        "CX q19 q43"
+      ],
+      "T": 4
+    },
+    {
+      "start": 23320,
+      "stop": 23325,
+      "intervals": 1,
+      "ops": [
+        "X q61",
+        "CX q7 q61",
+        "CZ q60 q61 if b416",
+        "CX q60 q61"
+      ],
+      "T": 0
+    },
+    {
+      "start": 23458,
+      "stop": 23462,
+      "intervals": 1,
+      "ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b416",
+        "CX q60 q61",
+        "HMR q60 b0"
+      ],
+      "T": 1
+    },
+    {
+      "start": 23586,
+      "stop": 23791,
+      "intervals": 3,
+      "ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b416",
+        "CX q60 q61",
+        "HMR q60 b0"
+      ],
+      "T": 21
+    },
+    {
+      "start": 23895,
+      "stop": 24178,
+      "intervals": 8,
+      "ops": [
+        "CCX q48 q42 q59",
+        "CCX q59 q25 q60",
+        "CX q59 q25",
+        "HMR q59 b341"
+      ],
+      "T": 47
+    },
+    {
+      "start": 25352,
+      "stop": 25417,
+      "intervals": 5,
+      "ops": [
+        "CCX q60 q26 q59",
+        "CX q55 q59",
+        "Z q59 if b436",
+        "CX q55 q60"
+      ],
+      "T": 19
+    },
+    {
+      "start": 25531,
+      "stop": 25535,
+      "intervals": 1,
+      "ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25",
+        "HMR q60 b341"
+      ],
+      "T": 1
+    },
+    {
+      "start": 25681,
+      "stop": 25685,
+      "intervals": 1,
+      "ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25",
+        "HMR q60 b341"
+      ],
+      "T": 1
+    },
+    {
+      "start": 25822,
+      "stop": 25826,
+      "intervals": 1,
+      "ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25",
+        "HMR q60 b341"
+      ],
+      "T": 1
+    },
+    {
+      "start": 25979,
+      "stop": 25983,
+      "intervals": 1,
+      "ops": [
+        "CCX q59 q42 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25",
+        "HMR q60 b341"
+      ],
+      "T": 1
+    },
+    {
+      "start": 26118,
+      "stop": 26124,
+      "intervals": 1,
+      "ops": [
+        "CCX q19 q42 q60",
+        "CX q59 q60",
+        "CZ q60 q25 if b414",
+        "CX q60 q25"
+      ],
+      "T": 1
+    },
+    {
+      "start": 26311,
+      "stop": 26315,
+      "intervals": 1,
+      "ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b417",
+        "CX q60 q61",
+        "HMR q60 b0"
+      ],
+      "T": 1
+    },
+    {
+      "start": 26545,
+      "stop": 26549,
+      "intervals": 1,
+      "ops": [
+        "CCX q48 q43 q60",
+        "CZ q60 q61 if b417",
+        "CX q60 q61",
+        "HMR q60 b0"
+      ],
+      "T": 1
+    },
+    {
+      "start": 26778,
+      "stop": 26785,
+      "intervals": 1,
+      "ops": [
+        "CCX q19 q57 q61",
+        "CX q60 q61",
+        "Z q7 if b308",
+        "CZ q61 q43 if b308"
+      ],
+      "T": 1
+    },
+    {
+      "start": 27037,
+      "stop": 27041,
+      "intervals": 1,
+      "ops": [
+        "CCX q60 q16 q61",
+        "CZ q61 q62 if b418",
+        "CX q61 q62",
+        "HMR q61 b0"
+      ],
+      "T": 1
+    },
+    {
+      "start": 27335,
+      "stop": 27339,
+      "intervals": 1,
+      "ops": [
+        "CCX q60 q16 q61",
+        "CZ q61 q62 if b418",
+        "CX q61 q62",
+        "HMR q61 b0"
+      ],
+      "T": 1
+    },
+    {
+      "start": 27623,
+      "stop": 27636,
+      "intervals": 1,
+      "ops": [
+        "CCX q51 q54 q62",
+        "CX q61 q62",
+        "CX q62 q19",
+        "CX q62 q44"
+      ],
+      "T": 3
+    },
+    {
+      "start": 27930,
+      "stop": 27934,
+      "intervals": 1,
+      "ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18",
+        "HMR q62 b0"
+      ],
+      "T": 2
+    },
+    {
+      "start": 28282,
+      "stop": 28286,
+      "intervals": 1,
+      "ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18",
+        "HMR q62 b0"
+      ],
+      "T": 2
+    },
+    {
+      "start": 28625,
+      "stop": 28629,
+      "intervals": 1,
+      "ops": [
+        "CCX q61 q17 q62",
+        "CCX q62 q18 q35",
+        "CX q62 q18",
+        "HMR q62 b0"
+      ],
+      "T": 2
+    },
+    {
+      "start": 29413,
+      "stop": 30596,
+      "intervals": 1,
+      "ops": [
+        "CCX q23 q25 q62",
+        "CX q40 q25",
+        "CX q36 q25",
+        "CX q54 q25"
+      ],
+      "T": 32
+    },
+    {
+      "start": 30840,
+      "stop": 31435,
+      "intervals": 1,
+      "ops": [
+        "CCX q61 q62 q40",
+        "CX q57 q62",
+        "CX q49 q62",
+        "CX q46 q62"
+      ],
+      "T": 13
+    }
+  ]
+}

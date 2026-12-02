@@ -1,0 +1,562 @@
+{
+  "selected_kmb_sha256": "23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471",
+  "selected_kmx_sha256": "76db8e8c1526bdb8def9ceaa7023d535bb97dfe5d5d3f9d73cfc7991c0adf494",
+  "stages": [
+    {
+      "name": "01_regroup",
+      "script": "round6_arithmetic/regroup_low_outer.py",
+      "args": [
+        "{root}/round5_phase/l6_exact.logical.kmx",
+        "{work}/regroup",
+        "--virtual-top",
+        "--borrow-bias",
+        "--swap-rows",
+        "f0"
+      ],
+      "output": "{work}/regroup.logical.kmx",
+      "sha256": "e87051f2bcb2e35f1e1511c1681fcea6573bd5509efc13106e568762d128361c"
+    },
+    {
+      "name": "02_joint",
+      "script": "round6_arithmetic/refine_l6_joint.py",
+      "args": [
+        "--input",
+        "{work}/regroup.logical.kmx",
+        "--certificate",
+        "{root}/round6_arithmetic/l6_regroup5_f0_joint.certificate.json",
+        "--output",
+        "{work}/joint"
+      ],
+      "output": "{work}/joint.logical.kmx",
+      "sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844"
+    },
+    {
+      "name": "03_park44",
+      "script": "round7_arithmetic/park_outer_top.py",
+      "args": [
+        "{work}/joint.logical.kmx",
+        "{work}/park44",
+        "--whole-merge"
+      ],
+      "output": "{work}/park44.logical.kmx",
+      "sha256": "4ca0ae463790db9092385bddd463ec436b67c73c8d577392d20a86bda0211dc6"
+    },
+    {
+      "name": "04_park42",
+      "script": "round7_arithmetic/park_second_top.py",
+      "args": [
+        "{work}/park44.logical.kmx",
+        "{work}/park42",
+        "--whole-merge"
+      ],
+      "output": "{work}/park42.logical.kmx",
+      "sha256": "1e818d2b4aabaa3775338a1f6fbecab5324c3119d1cd9c2d1f5a2aa6eb18b79c"
+    },
+    {
+      "name": "05_prefix189",
+      "script": "round7_memory/coded_initial_lookup.py",
+      "args": [
+        "--input",
+        "{work}/joint.logical.kmx",
+        "--component",
+        "{root}/round7_memory/l7_coded9.certificate.json",
+        "--pool",
+        "40",
+        "--certificate",
+        "{root}/round7_memory/l7_initial_pool40.certificate.json.gz",
+        "--output",
+        "{work}/prefix189"
+      ],
+      "output": "{work}/prefix189.logical.kmx",
+      "sha256": "e815ed5653e93df870e00f05307879c981758c6f7cfd4cbb83628f8f968896b0"
+    },
+    {
+      "name": "06_compose",
+      "script": "round7_arithmetic/compose_initial_l7.py",
+      "args": [
+        "--input",
+        "{work}/park42.logical.kmx",
+        "--prefix",
+        "{work}/prefix189.logical.kmx",
+        "--prefix-certificate",
+        "{work}/prefix189.certificate.json.gz",
+        "--stage-certificate",
+        "{root}/round7_arithmetic/staged_address.certificate.json",
+        "--canonical",
+        "{work}/joint.logical.kmx",
+        "--output",
+        "{work}/composed"
+      ],
+      "output": "{work}/composed.logical.kmx",
+      "sha256": "3ed58ba52287d51dcdef89f9acffeed78f217a54c9b44a72f62316521d8c08e0"
+    },
+    {
+      "name": "07_allocate",
+      "script": "round5_memory/build_l6_borrowed.py",
+      "args": [
+        "--input",
+        "{work}/composed.logical.kmx",
+        "--output",
+        "{work}/allocated",
+        "--cap",
+        "64"
+      ],
+      "output": "{work}/allocated.raw.kmx.gz",
+      "sha256": "bbf283ec8be5892e957e5935a3d0c9edf4d520c38b286d0c9291f128815d7e69",
+      "compressed": true
+    },
+    {
+      "name": "08_sparse",
+      "script": "round7_arithmetic/park_sparse_carry.py",
+      "args": [
+        "{work}/allocated.raw.kmx.gz",
+        "{work}/sparse"
+      ],
+      "output": "{work}/sparse.raw.kmx.gz",
+      "sha256": "19f04c6af655e7529e9795af72df9c8055fae992fe7f1a33bb1c8b29d445c747",
+      "compressed": true
+    },
+    {
+      "name": "09_retime",
+      "script": "round6_root/retime_erasure.py",
+      "args": [
+        "{work}/sparse.raw.kmx.gz",
+        "{work}/retimed",
+        "--min-live",
+        "65"
+      ],
+      "output": "{work}/retimed.kmx",
+      "sha256": "c6bf9c45c33f30b8054da8c598c45573c9635652e84c37a3b09854e9f4883c4e"
+    },
+    {
+      "name": "10_commute",
+      "script": "round7_root/commute_phase_erasure.py",
+      "args": [
+        "{work}/retimed.kmx",
+        "{work}/commuted"
+      ],
+      "output": "{work}/commuted.kmx",
+      "sha256": "aeb9fde7fa11a4420e56cfb8f8744d568420a4b993c22323a28f12dcdac11685"
+    },
+    {
+      "name": "11_phasecarry",
+      "script": "round7_root/erase_phase_carry.py",
+      "args": [
+        "{work}/commuted.kmx",
+        "{work}/phasecarry",
+        "--cap",
+        "64"
+      ],
+      "output": "{work}/phasecarry.kmx",
+      "sha256": "4ebcec61995fdaf464e18dc733ae36f029b9d24de1cf7c9d198158c5969c6208"
+    },
+    {
+      "name": "12_finalize",
+      "script": "round5_root/finalize_compact.py",
+      "args": [
+        "{work}/phasecarry.kmx",
+        "{work}/finalized"
+      ],
+      "output": "{work}/finalized.kmb",
+      "sha256": "95d9887a58d10b324335b0dd7ebe3962754f45a37b2d15342874809baaf00db4"
+    },
+    {
+      "name": "13_defer",
+      "script": "round6_root/defer_phase.py",
+      "args": [
+        "{work}/finalized.kmx",
+        "{work}/deferred",
+        "--quadratic-stride",
+        "8"
+      ],
+      "output": "{work}/deferred.kmb",
+      "sha256": "e27fa96b163bc73c4f03b95f329e18b978d384c5a7e974dd9781e9823310ff05"
+    },
+    {
+      "name": "14_cleanup",
+      "script": "gate/exact_opt.py",
+      "args": [
+        "{work}/deferred.kmx",
+        "{work}/clean.kmx",
+        "--simplify-zero",
+        "--decompose-swaps"
+      ],
+      "output": "{work}/clean.kmb",
+      "sha256": "bbc6f12f006c869e7e8d38b69095a7d6006885e20a47e35329ab6c81275c99a8"
+    },
+    {
+      "name": "15_cache",
+      "script": "round7_root/replay_cache.py",
+      "args": [
+        "--input",
+        "{work}/clean.kmx",
+        "--output",
+        "{work}/cached",
+        "--certificate",
+        "{root}/certificates/cache64.json"
+      ],
+      "output": "{work}/cached.kmb",
+      "sha256": "1bd5891dec80f5bbc16b3c68c3ec8cd282457005971ec7442d31b540444b6d46"
+    },
+    {
+      "name": "16_conjugate",
+      "script": "round7_root/conjugate_product.py",
+      "args": [
+        "{work}/cached.kmx",
+        "{work}/conjugated"
+      ],
+      "output": "{work}/conjugated.kmb",
+      "sha256": "7d0dd75e80c6582780f435602f5299daeaebd415285e41cd3fd9c273fed4a632"
+    },
+    {
+      "name": "17_cross_cache",
+      "script": "round7_phase/cross_context_cache.py",
+      "args": [
+        "--input",
+        "{work}/conjugated.kmx",
+        "--certificate",
+        "{root}/round7_phase/cross_cached64_quad.proof.json",
+        "--output",
+        "{work}/crosscached"
+      ],
+      "output": "{work}/crosscached.kmb",
+      "sha256": "3a262e22e194c79d2fbed0388afb8abfd5c71237492b7cc6fb689f085142e6b9"
+    },
+    {
+      "name": "18_lookup188",
+      "script": "round7_memory/apply_refined_l7_lookup.py",
+      "args": [
+        "--input",
+        "{work}/crosscached.kmx",
+        "--certificate",
+        "{root}/round7_memory/l7_initial188_pool40.certificate.json.gz",
+        "--output",
+        "{work}/lookup188"
+      ],
+      "output": "{work}/lookup188.kmb",
+      "sha256": "3dbb44697126d844d0825bb19f6e441e2c9ee28c66b953ae4b37638276cbc60e"
+    },
+    {
+      "name": "19_final_cleanup",
+      "script": "gate/exact_opt.py",
+      "args": [
+        "{work}/lookup188.kmx",
+        "{work}/selected.kmx",
+        "--simplify-zero",
+        "--decompose-swaps"
+      ],
+      "output": "{work}/selected.kmb",
+      "sha256": "ef036cb059b0adeeede1884c8c925b315232302aa2b3b031db3048535544eb9e"
+    },
+    {
+      "name": "20_phase_product_cache",
+      "script": "round7_root/cache_phase_products.py",
+      "args": [
+        "--input",
+        "{work}/selected.kmx",
+        "--output",
+        "{work}/phasecached",
+        "--cap",
+        "64",
+        "--certificate",
+        "{root}/round7_root/phasecached64.proof.json"
+      ],
+      "output": "{work}/phasecached.kmb",
+      "sha256": "a1125745ed0a00530c40fa7ebb5a4b7442f0651ebddb486e47fe76d0b1f620cf"
+    },
+    {
+      "name": "21_joint_late46",
+      "script": "round7_memory/merge_l7_late.py",
+      "args": [
+        "--input",
+        "{work}/phasecached.kmx",
+        "--certificate",
+        "{root}/round7_memory/native64_jointlate_refined.certificate.json",
+        "--output",
+        "{work}/jointlate"
+      ],
+      "output": "{work}/jointlate.kmb",
+      "sha256": "c96658ce4a8a807b9133e6e4c048d2d5ac28984f14f1d9389827904438997259"
+    },
+    {
+      "name": "22_final_cleanup",
+      "script": "gate/exact_opt.py",
+      "args": [
+        "{work}/jointlate.kmx",
+        "{work}/selected_final.kmx",
+        "--simplify-zero",
+        "--decompose-swaps"
+      ],
+      "output": "{work}/selected_final.kmb",
+      "sha256": "abe8b0a2db7e6a7032ff6c9959bc09d9763207cdf06d1199d7a98f2512b39a44"
+    },
+    {
+      "name": "23_park_overlap9",
+      "script": "round7_arithmetic/park_overlap71_physical.py",
+      "args": [
+        "--input",
+        "{work}/selected_final.kmx",
+        "--canonical",
+        "{work}/joint.logical.kmx",
+        "--certificate",
+        "{root}/round7_root/overlap71_refined.certificate.json",
+        "--output",
+        "{work}/overlap71_rank9"
+      ],
+      "output": "{work}/overlap71_rank9.kmx",
+      "sha256": "a2f1270a735f8ab208cc0a323a8eb692a4dc1723b6a287868fed0ab98eec6070"
+    },
+    {
+      "name": "24_balanced_normalization",
+      "script": "round7_arithmetic/integrate_balanced.py",
+      "args": [
+        "--input",
+        "{work}/overlap71_rank9.kmx",
+        "--output",
+        "{work}/balanced_native"
+      ],
+      "output": "{work}/balanced_native.kmb",
+      "sha256": "85053d56c736ed1ef47dc6fdb4a3def2c6dbf44c14d528b8e5dfcba2f1d90af2"
+    },
+    {
+      "name": "25_balanced_native_zero",
+      "script": "round7_memory/retire_zero_lifetimes.py",
+      "args": [
+        "--input",
+        "{work}/balanced_native.kmx",
+        "--output",
+        "{work}/balanced_native_zero",
+        "--cap",
+        "63"
+      ],
+      "output": "{work}/balanced_native_zero.kmx",
+      "sha256": "f855ef97efd51fa173bcd4d8d3f97228d4d9147560c0a708d0212ff7baca9d62"
+    },
+    {
+      "name": "26_balanced_native_alias",
+      "script": "round7_arithmetic/close_overlap63.py",
+      "args": [
+        "--input",
+        "{work}/balanced_native_zero.kmx",
+        "--output",
+        "{work}/balanced_native_alias"
+      ],
+      "output": "{work}/balanced_native_alias.kmb",
+      "sha256": "ea4b34116eeed1dec4a37c17c86101cb8d78469ac18fda215f0a489885a886d6"
+    },
+    {
+      "name": "27_balanced_native_tail",
+      "script": "round7_arithmetic/port_short_tail.py",
+      "args": [
+        "--input",
+        "{work}/balanced_native_alias.kmx",
+        "--output",
+        "{work}/balanced_native_tail"
+      ],
+      "output": "{work}/balanced_native_tail.kmb",
+      "sha256": "ae4f4150ceac2249c2c1bb7eb4b2b4588d466d276e49828b20e14a1703b08c0a"
+    },
+    {
+      "name": "28_balanced_native_carries",
+      "script": "round7_root/close_carry.py",
+      "args": [
+        "{work}/balanced_native_tail.kmx",
+        "{work}/balanced_native_carries",
+        "--cap",
+        "63"
+      ],
+      "output": "{work}/balanced_native_carries.kmb",
+      "sha256": "940b037c4176c0686019266ce7c93bf1ab89b223192032e5971ae088b0804464"
+    },
+    {
+      "name": "29_balanced63_joint16",
+      "script": "round7_arithmetic/joint_overlap_tail_extended.py",
+      "args": [
+        "--input",
+        "{work}/balanced_native_carries.kmx",
+        "--canonical",
+        "{work}/joint.logical.kmx",
+        "--certificate",
+        "{root}/round7_arithmetic/overlap_tail16.certificate.json",
+        "--old-total",
+        "64",
+        "--output",
+        "{work}/balanced63_joint16"
+      ],
+      "output": "{work}/balanced63_joint16.kmb",
+      "sha256": "874dd2e5c441dc93e814254eb45433375fce1ad4af35e5cf37ac4cd0e2cb9a11"
+    },
+    {
+      "name": "30_final_cleanup",
+      "script": "gate/exact_opt.py",
+      "args": [
+        "{work}/balanced63_joint16.kmx",
+        "{work}/selected_balanced.kmx",
+        "--simplify-zero",
+        "--decompose-swaps"
+      ],
+      "output": "{work}/selected_balanced.kmb",
+      "sha256": "6cc13199244541497d811db88c1069941088e3e69897f62d873738e910cfa6d6"
+    },
+    {
+      "name": "31_balanced_decoder5",
+      "script": "round7_arithmetic/balanced_decoder5_physical.py",
+      "args": [
+        "--input",
+        "{work}/selected_balanced.kmx",
+        "--output",
+        "{work}/balanced_decoder5"
+      ],
+      "output": "{work}/balanced_decoder5.kmb",
+      "sha256": "23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471"
+    },
+    {
+      "name": "32_final_cleanup",
+      "script": "gate/exact_opt.py",
+      "args": [
+        "{work}/balanced_decoder5.kmx",
+        "{work}/selected_decoder5.kmx",
+        "--simplify-zero",
+        "--decompose-swaps"
+      ],
+      "output": "{work}/selected_decoder5.kmb",
+      "sha256": "23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471"
+    }
+  ],
+  "frozen_inputs": {
+    "round5_phase/l6_exact.logical.kmx": "a98ed6cfbddda86aa6f560605d965339e404170bca3d51f02839286956a31eb5",
+    "round6_arithmetic/l6_regroup5_f0_joint.certificate.json": "83d4ea87518e9aa286ff9899348337bd16353d05c9a925c56ad16e39a7c8632c",
+    "round7_arithmetic/staged_address.certificate.json": "edb2fc2c7d9ef01b2515dfe57023f5605620846747e36edd7fa881c766ae7669",
+    "round7_memory/l7_coded9.certificate.json": "c67c0cffb501b341b7396cc3b4cf2201ec0349d778b5ff84a69a54b65c2f3677",
+    "round7_memory/l7_initial_pool40.certificate.json.gz": "f63269589f1fdac033d4e1f3e7c7c0ff5e5976459098e39b70a8d30e04b84199",
+    "round7_memory/l7_initial188_pool40.certificate.json.gz": "957a153cef3a48872191a811e821842b7a65e20b963a833a338b2566e0d898b1",
+    "certificates/cache64.json": "82377c29902e93d98fac3e7bc5caaeaf191eb6944e24c3bd983b9b3ff70d20c6",
+    "round7_phase/cross_cached64_quad.proof.json": "0a5c45d9ddd8cf29361cd55a4f4f01088c3a2eaa7969abf80230e6a0546e5373",
+    "gate/dirty_complement.py": "51823b08087d5f5847b838f0369b0f1532d602155eb5634e0d510e6e5c49f620",
+    "gate/exact_opt.py": "a92136af517dd2397f79e292f4a5b8fb0864e8ac1e351cf98f7b24da62da8af7",
+    "official/kickmix/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "official/kickmix/kickmix.so": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+    "qrom/dirty_leaf.py": "4ec7245c09d35ef609251a0e89df4443b32a19a8d3b8c040bef491b25bfc5564",
+    "qubit/cache_products_general.py": "490ea6ebcb0e8751fb06e0153219c287c9a840cb9c424d6359982f64da62ee47",
+    "qubit/implicit_curvature.py": "dfbde978ebd736166466ee030ecbd6499077183badd5eac69097a19b5b3293c4",
+    "qubit/implicit_highword.py": "3cdc1d9d4923636d5750285b8804317846ac121d899410cd910b483d2c4d2fe4",
+    "qubit/optimize_memory.py": "d9f68c987a6f9b07a2c33cc5caf08d92eef01f9308a30ecae0a1b65ea6d8ef9a",
+    "radical_norm/borrow_allocator.py": "bba2723b2d6e947166d77b87a5028de1db367de136998041f88f510554600eac",
+    "radical_phase/address_probe.py": "a7ff8e7715d186a599583ec2f23b4a439cf4d8f8d44655de85fa88ff1abfdd98",
+    "radical_phase/address_quadratic.py": "105abf3fa2535521e4579bcc243a836cf45bac83e6f3aec8f8924a9b8f016fe4",
+    "round3_arithmetic/anf_qrom.py": "a6f32a15b5c9e5c7cd5524d0b28c0d927ea0c42b8550bb4ede10f07cf0177843",
+    "round4_root/address_joint.py": "244056a31613640e13ab352791d851594171e4c5db1c7ced326ec449a761fc27",
+    "round5_memory/quadratic_phase.py": "522529fafc21220f511bd9075c3051c4f3f2ad23b1ec6e635bf7755ffbbce420",
+    "round6_memory/bootstrap_lookup.py": "65e2d0660c1ba5fcdd462a89d005aadfdf512af5189cad2b8a22cedbad6dd1ff",
+    "round6_memory/coded_lword_park.py": "4e0e5f5a8a6dd945ea69572cfd34b9ef401a895908952435997e93bca097e676",
+    "round6_memory/parity_bootstrap_lookup.py": "0a96f26f557b328d2a725dca0811c4ff695373bab0d0ff34ac20d77f0b7d877d",
+    "round6_memory/pool_lookup.py": "bc662cf479d6147636d055b2dac24a3ce44563ef570d45ac13d052000561885d",
+    "round6_memory/subspace_bootstrap_lookup.py": "1e1ba68aef4853921e42f6e727a088af46048acbbf5b5a2b80478fb465c7d5d2",
+    "round6_root/phase_cone.py": "054cb6d9aea6ab7426ebc2e7cda64318332d715588d8a63adc121b4fd25e42d6",
+    "round7_memory/coded_initial_lookup.py": "3bd5e2fdd9d309f6152c7433d60434c9e16c2b7b5d54e10521451bb6475282ea",
+    "round7_memory/l8_span_probe.py": "a0cedb8d4eab3f94d99be1de8ce375d209c92e0e83387416bc09069e2260f94a",
+    "round7_memory/merge_l7_late.py": "fe4c8992d59bb6df06a986be924f7dc5344057b1b3d8ae63ecc6bf1fcc4f9eb2",
+    "round7_memory/merged_all_release.py": "0b0e06728d83e4b7d102c71fbcb56d8a4ec6b5017da3948d6d11feab48063938",
+    "round7_memory/native64_jointlate_refined.certificate.json": "813d12ecc3018753c60143013cbb1e4b19192b8d4a3bf0d44f9aae5a646ab63b",
+    "round7_memory/replace_coded_front.py": "2a6044107170e804f2440709b9466aa553b6fc16565d3281929224ac98812625",
+    "round7_memory/share_l8_late.py": "4f5ec7ba6a181a698034928d392c1fa204c2b0ca7995144773b30b2048b8e102",
+    "round7_memory/share_l9_late.py": "366bc6ca315728fa26d3457b6ccacc476fd0a00a26a33b09bbf59db47dc571df",
+    "round7_phase/cross_context_cache.py": "508e17609c906b55598d8284c71203e95787c82a0e3730412fb07a703bdd9047",
+    "round7_root/cache_phase_products.py": "317975b089df61ad1782a8677f22ab6bfdd5f6a873055a7e67ee94de0b68bb39",
+    "round7_root/phasecached64.proof.json": "34474924d5e6e2f915c11690c68ee22ca8f29c6715b4329c302608beddd25445",
+    "round6_arithmetic/refine_l6_joint.py": "b6aa3abc8b0afd344d86822dc1d7819c81d26b94c6bfa718e7442c4f044110d9",
+    "round7_phase/balanced_phase_audit.py": "bdd9786785a948d3b142e8f3696082c3352a75687f4aa4bceacd63111aef6467",
+    "round5_arithmetic/delay_lword_inner.py": "64d89a139c0448280c7980bbfe181cabc5e8c463a7ff5f76c79ad25d54861ca7",
+    "round6_arithmetic/refine_l6_extensions.py": "18f5ea170c18346162a29d54b2dfb9a840ebdb5bc93786d72a82264c9fe5e456",
+    "round7_arithmetic/integrate_balanced.py": "ef3604f4e8893b3d3c14151c419f65013ffc28e6aed4e2e225eb3fb80646e5ac",
+    "round7_arithmetic/park_overlap71_physical.py": "2c8dc65b2e753e833ef293433df7663761db55b0c6e3fb57aeac3db6e8977aaa",
+    "round7_memory/selected63_zero_retired.proof.json": "6f0150e54992b8f96f07f46ef6f10ad6aace85587f23b0cc87eb5dd1f4702c54",
+    "radical_linear/phase_lword_delay.py": "f68ca142ebb8dc8e77848e61125b4b1ab2a9d66fbf2b2f794d37f4c78965a028",
+    "radical_phase/address_park.py": "a81fcd4b86c8af968dfa15a9d29ee7e5d3ff8bcd74569cb0ae540dffadb3561d",
+    "round6_memory/remap_pool_lookup.py": "ccbaae8f6d73c9c5b4c7926e972fc6dca4fefe4cdab5e3a565076296acb8c8f9",
+    "radical_newton/highword_parity_products.py": "42d3728db68668b1b7841e97bc45d65ccba34c878c9846b776ad12467867bef9",
+    "round7_root/overlap71_refined.certificate.json": "a541fb3733105f527cf83c97dabbb27f0931dca8e2634a73d65fd412c24369a9",
+    "round7_arithmetic/park_overlap71.py": "03df2278149733f03a113650ba7632a0e651799b018621df3fc64b3a38d7808a",
+    "radical_linear/parked_input_allocator.py": "0c120473247ad4e8cad0b2f485bb576e01429c34ce10b60d8ae2d81b308e4100",
+    "radical_newton/phase_fused.py": "a444e784d745f128a78d570bb8cac6edf28024006a271d1f968773bc289b8b6a",
+    "round7_arithmetic/park_outer_top.py": "af9035a59943237cb56c3df767c525e697fe83ffd48edfde113dda849e609beb",
+    "round6_arithmetic/adaptive_omitted.py": "9fa862e37d7139332424f77cfc325d8e2cd14ae55ef9e16ed7d06782de47a85a",
+    "round4_root/shared51_late20.build.json": "68d79016e4c303a35777f540b531bfa21842dde2a2fe8365995fece4c4c08047",
+    "round7_arithmetic/apply_pool39_exact.py": "0b098c02bdd37ae1fc415a019c9afe22a9f3069a414b24cd191c9faf24f36bdf",
+    "radical_newton/carry_save.py": "2dbb85d630bb33989788b4a76e2452a87f58a46be300c71768b55f71123e6e5a",
+    "radical_newton/signed_digit_helpers.py": "0066a6b611159b39641f4d38b1eb0e14da67eb13c4c13cc0177b6b27c72ce385",
+    "round6_arithmetic/refine_adaptive_decoders.py": "8c0f6309b6d1ccc26726414b3d27381a22989d3176c7376bc6e03ad42b84bd74",
+    "round7_arithmetic/joint_overlap_tail_extended.py": "5b074d6855061ee1566531eb27905e8b160d0dfbe3dd286e6fe844a27cf02e42",
+    "round7_arithmetic/OVERLAP63_ADDON.json": "00ec2aec7f72151d17e0ade8aa5de8bddcd4d31dca32c0611f0b585d7a19e737",
+    "radical_newton/deferred_lookup.py": "2efc5714bbc0582ffc4a4e54097edbafdfa37303a028fa66fb2377a011ef00f5",
+    "round6_arithmetic/adaptive_family_base.py": "62047c931cf7a6a2454456a78a694bf23946f3ad68f5436c6c43976c587fcdf2",
+    "qubit/curvature_arbitrary_product.py": "81eea68544c28aba0a9c9c3058a81a19a9c1f8ba771b00e05356f74dd7c185b2",
+    "round7_arithmetic/stage_address_multi.py": "e5dd14f6ccc3ccdf9229e2970d8ce9e1fab0b54bb2379806e5782f4bf5af2b15",
+    "round7_arithmetic/audit_norm_ge2.py": "fca59ceda8e478cc2a328300808d3a2c4bb637f86ce8176e5b5bcc3f7e853f08",
+    "radical_linear/phase_lword_park.py": "efc2ac1120d08e187940153121981ee186012cd575a11f08d1fafd429a2d3205",
+    "round7_phase/balanced_native_independent.proof.json": "1f807ec85de64383989575cb76387186661fdf5879105b5a9b425e039ad14987",
+    "round7_arithmetic/address_inplace.py": "44f526aa6ccbdc2a30ddca351d718c20b99c461b3e85bdea6ee18f9a417b0499",
+    "round7_memory/native64_zero_retired.proof.json": "e793079dd860e117ef9edff336f6411fd24f96ac8cb934e873b1b5b0a2e0f317",
+    "round7_phase/tagged_normalization.py": "6bd1596657f33ada1c3a8d415b06cdc1f7e7b8a71ea7880423dba31e4b8af962",
+    "round7_arithmetic/stage_address.py": "766536203b184411fdf27aa465a0df9f31e86c5f864134f9e85020c675a931a7",
+    "round7_arithmetic/park_sparse_pair63.py": "20aeacd913e63137efd778684f9499c35f9d08ce901824f1ca29188fbbf5e1c9",
+    "round7_arithmetic/norm_ge2.proof.json": "caebff405800e88cfa957a507f09bb6768912a048b4a8b71e554bf67ccb64548",
+    "round7_arithmetic/address_inplace_physical.py": "4e3203a1d632b92c04456416d93b478e03e159328b9a3b9dc91833762364bf74",
+    "round7_memory/apply_refined_l7_lookup.py": "f76129517d1a6a40b4a2a8ec57732d23fa2ee5d6361940be2fbfbdf15c527e74",
+    "round7_arithmetic/balanced_native.proof.json": "a54c40a279ae9ad633359c5b703a3581d34e13c0e21af3157e4b447ccb30e021",
+    "round7_memory/retire_zero_lifetimes.py": "5908739da927536b8140f7ee87752226ad24699edc8e108a63c21389380e2ba6",
+    "round5_phase/l6_exact.py": "13fc62c3bb477f0364f12b270ec63d3ca9fd2c8ba76b77b802e6b91d4a8c576d",
+    "round7_arithmetic/overlap_tail16.certificate.json": "2fba2e521e31563ec2086ae8577d9057862cc7efb5b7cdde2195fa39aa993c54",
+    "round7_arithmetic/OVERLAP_TAIL16_ADDON.json": "db33db8277239cb6a6b557ed3f800250f812015486e3265c02c285aae2323847",
+    "round7_arithmetic/close_overlap63.py": "10df36a5cc9e07d95caf108c730b26cab360f87902287677b21618af2006dd44",
+    "qubit/tables.json": "499b75c963da4f1f652ee36fb4c6c57d9cda49f3e99c654f03a94a83e8e2b40c",
+    "round7_phase/balanced_norm23.proof.json": "2dfbee800c2635781d3f9a0fb4758235e1bd3303183a37a2837debed4c225fdc",
+    "round7_root/native64_overlap71_rank9.proof.json": "165770ef521891c836ea87be5bd3c99198b338def1faca40fa722a8666e50780",
+    "round7_phase/balanced_normalization.py": "6b8ad87cd80dfc5e7556775795de43950399bb67fa139aecb7bb9f7c8f0a67c2",
+    "round7_memory/l7_initial_pool39.certificate.json.gz": "d2ddebc418b4c9cdb40f2636a971d6038aec763050ad74a8d48f5a8fbe8caa11",
+    "round7_phase/pool39_long.certificate.json": "ec686f15dba9e263fa935f01bf9f1e3999060022347df691b4b42b70347a3cee",
+    "round7_phase/pool39_leaf.certificate.json": "4a7ac13d4b853ab0726bca863eb1bf9dcc8b779390fbed3d69e52535a1bdfc76",
+    "round7_phase/pool39_carry.proof.json": "01f4abffb8a32a292c199cb695ab618600376f369e019a4eea4edef76d73623b",
+    "round7_arithmetic/l7_pool39_park44_42_cap63.raw.kmx.gz": "74dedd90275beb9fdc90af5542ce888895ce37d1f3596dfcf69672fde0b59e01",
+    "radical_norm/carry_trade.py": "ee4b60730c18076dc8fc20db76a4d037b6ef26bb78087cf25ceff08a6591eb57",
+    "round5_arithmetic/inplace_alias_decoder.py": "d11019ed53ec77e64aab05079465b9f5ba55c3bc9aebb98ab259e7c8f962bfef",
+    "round7_arithmetic/balanced_native_alias.proof.json": "c90e38266499552cb96810a0b47c8e6f36867954e61a2fe32d6de7ed3aba3a63",
+    "round7_arithmetic/balanced_native_tail.proof.json": "b02cf5b5b6952bff613ceb10b2c132dbe3e93d463761256c23e1c5f02baa928f",
+    "round7_arithmetic/balanced_native_zero.proof.json": "69903d131756bb99511e971cf770117587c7c261a496d67eba9a60c4e24753d8",
+    "round7_arithmetic/overlap63_closed.kmx": "bab22ebebaf88727b555beaf065a4e908177a4c17343ab3dc85d8cdc47f652e4",
+    "round7_arithmetic/port_short_tail.py": "66a86554af95c0b79c753fdf607c87103cb5a0843133b8b31b62a341c7d2d330",
+    "round7_phase/pool39_alias_fit.py": "5ed4a28391b680869ca5a5d401c922e5f43e866cb4c37be9b1da1717d1f7f445",
+    "round7_phase/short_tail_exact.py": "e309a42036ff6aded1e6e3a5627a558433d9f61fbbeb8b65a7630e416ddc6433",
+    "round7_root/close_carry.py": "5cae0b151385bc14f133c58b09682f7979f1e1a04290e2f7d035051e65d60a0d",
+    "round7_arithmetic/balanced63_joint16.proof.json": "c8a1e943b0cb7663baf4474d1146224974957198cbfe4688d748c62d79eb8fec",
+    "round7_arithmetic/balanced_native_carries.proof.json": "7b5021842f9e264c920d9833776c8efae1dabad70c1cd27c426f93d9a656ceac",
+    "round7_arithmetic/BALANCED_ADDON.json": "0e3fe182ed0223e4d39f42c66c31ab0d3e92f736e277209ed9b1a1c9d70d5b29",
+    "round7_arithmetic/BALANCED_RESULTS.txt": "b28c1f9b7c18cb0eb37440d6657e27795cd3927de0a56944fd8b50ed2845f7a0",
+    "round7_arithmetic/balanced_marker_affine.proof.json": "ec1073e5a66a44dae096caab3af3eb14c5c7103ca077f39c650f912773294f7f",
+    "round7_root/balanced63_joint16_clean.kmx.changes.json": "5db0eff3e184167461c2d72e631d6d253d03bad3c38c25551e58325ace6a545a",
+    "round7_phase/balanced_decoder5.py": "96fab32b51f6169987acb325313d18b145797cad768471469e788e13fae3b9f8",
+    "round7_phase/balanced_native_decoder5.proof.json": "27fd75ea3d9f51deda2c651dd2f30775ac9145758dcc0d5f8f209261e2bd8e68",
+    "round7_arithmetic/balanced63_decoder5.proof.json": "37ef66f2562c5889ba4fd7c5d269b427a8bd2fe44cec214cd134723e5173dcda",
+    "round7_arithmetic/balanced_decoder5_physical.py": "a1badfea3074c625044bb5a4a8982fc328b8af4f85c6baa46282894dfa60dfae",
+    "round7_root/balanced63_decoder5_clean.kmx.changes.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "round7_arithmetic/DECODER5_RESULTS.txt": "93c4ea2f8fd69bcd774e9da38777d4ffca48df6fcd2aab8f0137b6f2e51be847",
+    "round7_arithmetic/DECODER5_ADDON.json": "e7a9642ce493477db7d5ba313420cef6817f656b2534f16fc5d29bcedcf4e06e"
+  },
+  "verification": {
+    "command": "PYTHONPATH=official/kickmix python3.13 official/invsqrt/verify_submission_invsqrt.py invsqrt.kmb --max-workers 8",
+    "shots_per_x": 64,
+    "max_x": 3133452,
+    "verified_shots_required": 200540928
+  },
+  "selected_output": "{work}/selected_decoder5.kmb",
+  "upstream_package": {
+    "filename": "invsqrt_verified_10805633_balanced63.zip",
+    "sha256": "58d01f618d1367f37c168c280e960b3fd21f7339fe4326c64b8fe281ccc447a7",
+    "stages": 30
+  },
+  "construction_stages": 32,
+  "status": "FULL_DEFAULT_PASS_BYTE_IDENTICAL_REPRODUCTION",
+  "latest_completed_addon_snapshot": "provenance/balanced_addon_6_63fe584141f2.json",
+  "completed_suffix_manifest": "round7_arithmetic/BALANCED_ADDON.json",
+  "official_report": "official_full_verify.json"
+}

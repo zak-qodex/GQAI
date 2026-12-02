@@ -1,0 +1,6 @@
+start e2 20.0000 mHa  shape 9x143x39 brot 8
+loaded continuous point e2 16.7511 mHa
+stage  0 frozen 0.3000  e2 127.1063 ->  26.8344 mHa  D 9.97 (490s)
+stage  1 frozen 0.5000  e2  39.0643 ->  27.9515 mHa  D 8.56 (902s)
+stage  2 frozen 0.6500  e2  28.7277 ->  27.6675 mHa  D 7.55 (1304s)
+stage  3 frozen 0.7500  e2  27.7807 ->  27.5099 mHa  D 6.92 (1711s)

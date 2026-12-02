@@ -1,0 +1,5 @@
+live e2 (fastobj) 19.99999981985411
+reference: nothing fixed, refit 400: e2 18.1457 (65s)
+tau 0.05: words with free bits 0.363, free-bit frac 0.109; e2 R 18.2155 F 19.7788 mHa; price 59.40 mHa^2 (195s)
+tau 0.1: words with free bits 0.530, free-bit frac 0.183; e2 R 18.2771 F 25.8934 mHa; price 336.42 mHa^2 (319s)
+tau 0.2: words with free bits 0.657, free-bit frac 0.274; e2 R 18.4011 F 44.0462 mHa; price 1601.47 mHa^2 (432s)

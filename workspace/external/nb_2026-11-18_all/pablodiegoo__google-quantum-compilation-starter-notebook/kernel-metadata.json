@@ -1,0 +1,31 @@
+{
+  "id": "pablodiegoo/google-quantum-compilation-starter-notebook",
+  "id_no": 141601815,
+  "title": "Google Quantum Compilation Starter Notebook",
+  "code_file": "google-quantum-compilation-starter-notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "feature engineering",
+    "data visualization",
+    "reinforcement learning",
+    "beginner"
+  ],
+  "dataset_sources": [
+    "marculera/dfthc-c44-build",
+    "junmiaotiao/qcc-frontier-20261118w",
+    "grantprater/vqcc-dqi-61c8348d-merged-closings",
+    "balramsrinivasan/vqcc-public-work-1118"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

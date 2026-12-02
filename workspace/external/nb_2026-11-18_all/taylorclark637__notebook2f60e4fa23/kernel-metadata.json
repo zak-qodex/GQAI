@@ -1,0 +1,32 @@
+{
+  "id": "taylorclark637/notebook2f60e4fa23",
+  "id_no": 145032683,
+  "title": "notebook2f60e4fa23",
+  "code_file": "notebook2f60e4fa23.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "physics",
+    "computer science",
+    "mathematics"
+  ],
+  "dataset_sources": [
+    "",
+    "",
+    "taylorclark637/dfthcsos-generator",
+    "taylorclark637/dqi-reference-decoder-source",
+    "taylorclark637/invsqrt-logshift-candidates",
+    "taylorclark637/invsqrt-logshift-fy028-c4"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

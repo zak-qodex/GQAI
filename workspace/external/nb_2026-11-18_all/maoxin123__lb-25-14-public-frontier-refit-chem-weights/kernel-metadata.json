@@ -1,0 +1,24 @@
+{
+  "id": "maoxin123/lb-25-14-public-frontier-refit-chem-weights",
+  "id_no": 143355295,
+  "title": "LB 25.14 | Public frontier + refit chem weights",
+  "code_file": "lb-25-14-public-frontier-refit-chem-weights.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "isabe11am00re/qcc-v84337cb049akt21-circuits",
+    "syed3000/vqcc-own-circuit-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

@@ -1,0 +1,36 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/dbg.kmb",
+ "sha256": null,
+ "guard": 892,
+ "patches": [
+  "work/dqi-source/patches/prefix2.py",
+  "work/dqi-source/patches/prefix2rev.py",
+  "work/dqi-source/patches/carry6.py",
+  "work/dqi-source/patches/normcopy.py"
+ ],
+ "changed_files": [
+  "blocks/dqi/pro-q18-900/source/exp/new/a01/companion.py",
+  "blocks/dqi/pro-q18-900/source/exp/r-main/narrow240/frozen_chart.py",
+  "portable_builder/transform.py"
+ ],
+ "Q": 892,
+ "ops": 63056131,
+ "static_toffoli": 480414,
+ "bank": 6,
+ "seconds": 141.82338625303237,
+ "peak_rss_mib": 3366.55078125,
+ "alloc_hist_top": {
+  "887": 66,
+  "888": 1404,
+  "889": 181,
+  "890": 223,
+  "891": 11,
+  "892": 55
+ },
+ "stage_max_alloc": {},
+ "fn_counts": [],
+ "fn_max_alloc": [],
+ "live_at_peak": [],
+ "mark_sites": [],
+ "peak_sites": []
+}

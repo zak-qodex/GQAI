@@ -1,0 +1,170 @@
+{
+  "status": "BYTE_IDENTICAL",
+  "stages": [
+    {
+      "stage": "01_regroup",
+      "sha256": "e87051f2bcb2e35f1e1511c1681fcea6573bd5509efc13106e568762d128361c",
+      "seconds": 4.248249502999897
+    },
+    {
+      "stage": "02_joint",
+      "sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844",
+      "seconds": 0.9835158829991997
+    },
+    {
+      "stage": "03_park44",
+      "sha256": "4ca0ae463790db9092385bddd463ec436b67c73c8d577392d20a86bda0211dc6",
+      "seconds": 1.1745723090007232
+    },
+    {
+      "stage": "04_park42",
+      "sha256": "1e818d2b4aabaa3775338a1f6fbecab5324c3119d1cd9c2d1f5a2aa6eb18b79c",
+      "seconds": 1.5669111299994256
+    },
+    {
+      "stage": "05_prefix189",
+      "sha256": "e815ed5653e93df870e00f05307879c981758c6f7cfd4cbb83628f8f968896b0",
+      "seconds": 2.1626497929992183
+    },
+    {
+      "stage": "06_compose",
+      "sha256": "3ed58ba52287d51dcdef89f9acffeed78f217a54c9b44a72f62316521d8c08e0",
+      "seconds": 3.507819678001397
+    },
+    {
+      "stage": "07_allocate",
+      "sha256": "bbf283ec8be5892e957e5935a3d0c9edf4d520c38b286d0c9291f128815d7e69",
+      "seconds": 14.196101788000306
+    },
+    {
+      "stage": "08_sparse",
+      "sha256": "19f04c6af655e7529e9795af72df9c8055fae992fe7f1a33bb1c8b29d445c747",
+      "seconds": 3.092784902999483
+    },
+    {
+      "stage": "09_retime",
+      "sha256": "c6bf9c45c33f30b8054da8c598c45573c9635652e84c37a3b09854e9f4883c4e",
+      "seconds": 2.2495941939996555
+    },
+    {
+      "stage": "10_commute",
+      "sha256": "aeb9fde7fa11a4420e56cfb8f8744d568420a4b993c22323a28f12dcdac11685",
+      "seconds": 0.41692315799991775
+    },
+    {
+      "stage": "11_phasecarry",
+      "sha256": "4ebcec61995fdaf464e18dc733ae36f029b9d24de1cf7c9d198158c5969c6208",
+      "seconds": 0.39562487399962265
+    },
+    {
+      "stage": "12_finalize",
+      "sha256": "95d9887a58d10b324335b0dd7ebe3962754f45a37b2d15342874809baaf00db4",
+      "seconds": 34.60443110699998
+    },
+    {
+      "stage": "13_defer",
+      "sha256": "e27fa96b163bc73c4f03b95f329e18b978d384c5a7e974dd9781e9823310ff05",
+      "seconds": 27.842711221999707
+    },
+    {
+      "stage": "14_cleanup",
+      "sha256": "bbc6f12f006c869e7e8d38b69095a7d6006885e20a47e35329ab6c81275c99a8",
+      "seconds": 2.6781688350001787
+    },
+    {
+      "stage": "15_cache",
+      "sha256": "1bd5891dec80f5bbc16b3c68c3ec8cd282457005971ec7442d31b540444b6d46",
+      "seconds": 4.634835799000939
+    },
+    {
+      "stage": "16_conjugate",
+      "sha256": "7d0dd75e80c6582780f435602f5299daeaebd415285e41cd3fd9c273fed4a632",
+      "seconds": 0.3406177699998807
+    },
+    {
+      "stage": "17_cross_cache",
+      "sha256": "3a262e22e194c79d2fbed0388afb8abfd5c71237492b7cc6fb689f085142e6b9",
+      "seconds": 2.0112812720017246
+    },
+    {
+      "stage": "18_lookup188",
+      "sha256": "3dbb44697126d844d0825bb19f6e441e2c9ee28c66b953ae4b37638276cbc60e",
+      "seconds": 2.640021606999653
+    },
+    {
+      "stage": "19_final_cleanup",
+      "sha256": "ef036cb059b0adeeede1884c8c925b315232302aa2b3b031db3048535544eb9e",
+      "seconds": 2.473595004001254
+    },
+    {
+      "stage": "20_phase_product_cache",
+      "sha256": "a1125745ed0a00530c40fa7ebb5a4b7442f0651ebddb486e47fe76d0b1f620cf",
+      "seconds": 2.3045134720014175
+    },
+    {
+      "stage": "21_joint_late46",
+      "sha256": "c96658ce4a8a807b9133e6e4c048d2d5ac28984f14f1d9389827904438997259",
+      "seconds": 2.5912886369987973
+    },
+    {
+      "stage": "22_final_cleanup",
+      "sha256": "abe8b0a2db7e6a7032ff6c9959bc09d9763207cdf06d1199d7a98f2512b39a44",
+      "seconds": 2.571378693999577
+    },
+    {
+      "stage": "23_park_overlap9",
+      "sha256": "a2f1270a735f8ab208cc0a323a8eb692a4dc1723b6a287868fed0ab98eec6070",
+      "seconds": 8.121360586001174
+    },
+    {
+      "stage": "24_balanced_normalization",
+      "sha256": "85053d56c736ed1ef47dc6fdb4a3def2c6dbf44c14d528b8e5dfcba2f1d90af2",
+      "seconds": 2.978512873998625
+    },
+    {
+      "stage": "25_balanced_native_zero",
+      "sha256": "f855ef97efd51fa173bcd4d8d3f97228d4d9147560c0a708d0212ff7baca9d62",
+      "seconds": 4.144232431999626
+    },
+    {
+      "stage": "26_balanced_native_alias",
+      "sha256": "ea4b34116eeed1dec4a37c17c86101cb8d78469ac18fda215f0a489885a886d6",
+      "seconds": 22.48393771100018
+    },
+    {
+      "stage": "27_balanced_native_tail",
+      "sha256": "ae4f4150ceac2249c2c1bb7eb4b2b4588d466d276e49828b20e14a1703b08c0a",
+      "seconds": 7.6401068510003824
+    },
+    {
+      "stage": "28_balanced_native_carries",
+      "sha256": "940b037c4176c0686019266ce7c93bf1ab89b223192032e5971ae088b0804464",
+      "seconds": 17.96767344
+    },
+    {
+      "stage": "29_balanced63_joint16",
+      "sha256": "874dd2e5c441dc93e814254eb45433375fce1ad4af35e5cf37ac4cd0e2cb9a11",
+      "seconds": 17.875961878000453
+    },
+    {
+      "stage": "30_final_cleanup",
+      "sha256": "6cc13199244541497d811db88c1069941088e3e69897f62d873738e910cfa6d6",
+      "seconds": 8.479601495999304
+    }
+  ],
+  "reused_prefix_stages": 22,
+  "freshly_reproduced_stages": 8,
+  "verified_prefix_reuse": {
+    "status": "VERIFIED_PREFIX_REUSED",
+    "stages": 22,
+    "source_archive": "invsqrt_verified_10887548_joint46.zip",
+    "source_archive_sha256": "f757905d5b1d32747e798afce86b3c2aa16a8723bdf0dece65ca4e80664027ba",
+    "archive_manifest_all_files_verified": true,
+    "selected_boundary_kmb_sha256": "abe8b0a2db7e6a7032ff6c9959bc09d9763207cdf06d1199d7a98f2512b39a44",
+    "selected_boundary_kmx_sha256": "75e73c76f6814c8c003449e5c86d1e1cffea1a4d6ef3be800f5e461cfd1cf39e",
+    "canonical_stage02_sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844",
+    "previous_reproduction_sha256": "dff76e329439567f352b2ef8feb37227957cdc4df20dde9988ac18d51f874da2"
+  },
+  "kmb_sha256": "6cc13199244541497d811db88c1069941088e3e69897f62d873738e910cfa6d6",
+  "kmx_sha256": "3e819ba1c67e981468942facd7b52ed0e1245965cfbfac21d669546618121fc0"
+}

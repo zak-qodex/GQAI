@@ -1,0 +1,182 @@
+<svg viewBox="-100 -140 1200.0 340.0" style="display: block; margin: auto;" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="-94.1704" width="0" height="94.1704" stroke="black" fill="blue" />
+<rect x="0" y="0" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="0" y="7" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >mask_projection</text>
+<rect x="0" y="-94.1704" width="0" height="94.1704" stroke="black" fill="blue" />
+<rect x="0" y="0" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="0" y="7" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >initial</text>
+<rect x="0" y="-97.9821" width="3.42812" height="97.9821" stroke="black" fill="blue" />
+<rect x="0" y="10" width="3.42812" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="1.71406" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse24 norm (x37)</text>
+<rect x="3.42812" y="-99.1031" width="1.22433" height="99.1031" stroke="black" fill="blue" />
+<rect x="3.42812" y="20" width="1.22433" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="4.04028" y="27" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 norm (x37)</text>
+<rect x="4.65245" y="-99.6637" width="1.46919" height="99.6637" stroke="black" fill="blue" />
+<rect x="4.65245" y="20" width="1.46919" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="5.38704" y="27" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 scalar (x37)</text>
+<rect x="6.12164" y="-99.3274" width="2.04055" height="99.3274" stroke="black" fill="blue" />
+<rect x="6.12164" y="20" width="2.04055" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="7.14191" y="27" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 products (x37)</text>
+<rect x="3.42812" y="-99.3274" width="4.73407" height="99.3274" stroke="black" fill="blue" />
+<rect x="3.42812" y="10" width="4.73407" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="5.79515" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse24 scalar (x37)</text>
+<rect x="8.16218" y="-98.991" width="5.71353" height="98.991" stroke="black" fill="blue" />
+<rect x="8.16218" y="10" width="5.71353" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="11.0189" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse24 products (x37)</text>
+<rect x="13.8757" y="-96.9731" width="4.36787" height="96.9731" stroke="black" fill="blue" />
+<rect x="13.8757" y="10" width="4.36787" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="16.0597" y="17" font-size="0.545984" dominant-baseline="bottom" text-anchor="middle" fill="black" >multiply v (x20)</text>
+<rect x="18.2436" y="-100" width="13.5757" height="100" stroke="black" fill="blue" />
+<rect x="18.2436" y="10" width="13.5757" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="25.0314" y="17" font-size="0.646462" dominant-baseline="bottom" text-anchor="middle" fill="black" >owned_deferred_forward_normalization (x12)</text>
+<rect x="31.8193" y="-98.7668" width="0.0661799" height="98.7668" stroke="black" fill="blue" />
+<rect x="31.8193" y="10" width="0.0661799" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="31.8524" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 norm (x2)</text>
+<rect x="31.8855" y="-98.991" width="0.0750039" height="98.991" stroke="black" fill="blue" />
+<rect x="31.8855" y="10" width="0.0750039" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="31.923" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 scalar (x2)</text>
+<rect x="31.9605" y="-98.5426" width="0.1103" height="98.5426" stroke="black" fill="blue" />
+<rect x="31.9605" y="10" width="0.1103" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="32.0156" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 products (x2)</text>
+<rect x="0" y="-99.6637" width="136.452" height="99.6637" stroke="black" fill="blue" />
+<rect x="0" y="0" width="136.452" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="68.2259" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >extract</text>
+<rect x="136.452" y="-98.6547" width="0.0661799" height="98.6547" stroke="black" fill="blue" />
+<rect x="136.452" y="10" width="0.0661799" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="136.485" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 norm (x2)</text>
+<rect x="136.518" y="-99.6637" width="0.0794159" height="99.6637" stroke="black" fill="blue" />
+<rect x="136.518" y="10" width="0.0794159" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="136.558" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 scalar (x2)</text>
+<rect x="136.597" y="-99.3274" width="0.1103" height="99.3274" stroke="black" fill="blue" />
+<rect x="136.597" y="10" width="0.1103" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="136.653" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 products (x2)</text>
+<rect x="136.452" y="-100" width="70.3801" height="100" stroke="black" fill="blue" />
+<rect x="136.452" y="0" width="70.3801" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="171.642" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >synthesis</text>
+<rect x="206.832" y="-98.8789" width="0.889016" height="98.8789" stroke="black" fill="blue" />
+<rect x="206.832" y="10" width="0.889016" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="207.276" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >head_pivot (x62)</text>
+<rect x="207.721" y="-98.6547" width="6.64446" height="98.6547" stroke="black" fill="blue" />
+<rect x="207.721" y="10" width="6.64446" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="211.043" y="17" font-size="0.699417" dominant-baseline="bottom" text-anchor="middle" fill="black" >aligned_route (x26)</text>
+<rect x="214.365" y="-99.5516" width="1.29713" height="99.5516" stroke="black" fill="blue" />
+<rect x="214.365" y="10" width="1.29713" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="215.014" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >full_head_product_stream (x4)</text>
+<rect x="206.832" y="-100" width="131.232" height="100" stroke="black" fill="blue" />
+<rect x="206.832" y="0" width="131.232" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="272.448" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >convert</text>
+<rect x="338.064" y="-98.6547" width="0" height="98.6547" stroke="black" fill="blue" />
+<rect x="338.064" y="10" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="338.064" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >gf_iadd (x8050)</text>
+<rect x="338.064" y="-99.8879" width="97.6705" height="99.8879" stroke="black" fill="blue" />
+<rect x="338.064" y="0" width="97.6705" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="386.9" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >scan</text>
+<rect x="435.735" y="-98.5426" width="0.688271" height="98.5426" stroke="black" fill="blue" />
+<rect x="435.735" y="10" width="0.688271" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="436.079" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >head_pivot (x50)</text>
+<rect x="436.423" y="-97.4215" width="6.67093" height="97.4215" stroke="black" fill="blue" />
+<rect x="436.423" y="10" width="6.67093" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="439.759" y="17" font-size="0.702203" dominant-baseline="bottom" text-anchor="middle" fill="black" >aligned_route (x24)</text>
+<rect x="443.094" y="-97.6457" width="1.29713" height="97.6457" stroke="black" fill="blue" />
+<rect x="443.094" y="10" width="1.29713" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="443.743" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >full_head_product_stream (x4)</text>
+<rect x="435.735" y="-100" width="167.887" height="100" stroke="black" fill="blue" />
+<rect x="435.735" y="0" width="167.887" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="519.679" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >unconvert</text>
+<rect x="603.622" y="-95.5157" width="0" height="95.5157" stroke="black" fill="blue" />
+<rect x="603.622" y="20" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="603.622" y="27" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >gf_iadd (x35)</text>
+<rect x="603.622" y="-99.8879" width="120.772" height="99.8879" stroke="black" fill="blue" />
+<rect x="603.622" y="10" width="120.772" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="664.008" y="17" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >direct_fused_sweep</text>
+<rect x="724.394" y="-98.5426" width="0.0992698" height="98.5426" stroke="black" fill="blue" />
+<rect x="724.394" y="30" width="0.0992698" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="724.444" y="37" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 norm (x3)</text>
+<rect x="724.493" y="-99.6637" width="0.116918" height="99.6637" stroke="black" fill="blue" />
+<rect x="724.493" y="30" width="0.116918" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="724.552" y="37" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 scalar (x3)</text>
+<rect x="724.61" y="-99.3274" width="0.16545" height="99.3274" stroke="black" fill="blue" />
+<rect x="724.61" y="30" width="0.16545" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="724.693" y="37" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 products (x3)</text>
+<rect x="724.394" y="-100" width="2.48395" height="100" stroke="black" fill="blue" />
+<rect x="724.394" y="20" width="2.48395" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="725.636" y="27" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >old_tail_inverse</text>
+<rect x="726.878" y="-95.7399" width="6.11502" height="95.7399" stroke="black" fill="blue" />
+<rect x="726.878" y="20" width="6.11502" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="729.935" y="27" font-size="0.940772" dominant-baseline="bottom" text-anchor="middle" fill="black" >prefix_return</text>
+<rect x="732.993" y="-98.4305" width="0" height="98.4305" stroke="black" fill="blue" />
+<rect x="732.993" y="20" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="732.993" y="27" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >head_and_tail_routing</text>
+<rect x="724.394" y="-96.4126" width="8.59897" height="96.4126" stroke="black" fill="blue" />
+<rect x="724.394" y="10" width="8.59897" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="728.693" y="17" font-size="1.22842" dominant-baseline="bottom" text-anchor="middle" fill="black" >live_tail_join</text>
+<rect x="732.993" y="-98.4305" width="0" height="98.4305" stroke="black" fill="blue" />
+<rect x="732.993" y="10" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="732.993" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >old_head_characters</text>
+<rect x="603.622" y="-97.5336" width="129.371" height="97.5336" stroke="black" fill="blue" />
+<rect x="603.622" y="0" width="129.371" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="668.308" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >padded_unsynthesis</text>
+<rect x="732.993" y="-98.6547" width="0.0330899" height="98.6547" stroke="black" fill="blue" />
+<rect x="732.993" y="10" width="0.0330899" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="733.009" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 norm</text>
+<rect x="733.026" y="-99.3274" width="0.0375019" height="99.3274" stroke="black" fill="blue" />
+<rect x="733.026" y="10" width="0.0375019" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="733.045" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 scalar</text>
+<rect x="733.063" y="-98.8789" width="0.0551499" height="98.8789" stroke="black" fill="blue" />
+<rect x="733.063" y="10" width="0.0551499" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="733.091" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >inverse12 products</text>
+<rect x="733.119" y="-100" width="0" height="100" stroke="black" fill="blue" />
+<rect x="733.119" y="30" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="733.119" y="37" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >gf_iadd (x120)</text>
+<rect x="733.119" y="-100" width="7.72981" height="100" stroke="black" fill="blue" />
+<rect x="733.119" y="20" width="7.72981" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="736.984" y="27" font-size="0.672157" dominant-baseline="bottom" text-anchor="middle" fill="black" >first_half_source (x12)</text>
+<rect x="733.119" y="-100" width="10.4167" height="100" stroke="black" fill="blue" />
+<rect x="733.119" y="10" width="10.4167" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="738.327" y="17" font-size="0.833337" dominant-baseline="bottom" text-anchor="middle" fill="black" >companion_normalize (x12)</text>
+<rect x="743.535" y="-100" width="35.8298" height="100" stroke="black" fill="blue" />
+<rect x="743.535" y="20" width="35.8298" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="761.45" y="27" font-size="2.3116" dominant-baseline="bottom" text-anchor="middle" fill="black" >fused_old_numerator_gauge (x12)</text>
+<rect x="779.365" y="-100" width="16.1611" height="100" stroke="black" fill="blue" />
+<rect x="779.365" y="20" width="16.1611" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="787.446" y="27" font-size="1.01007" dominant-baseline="bottom" text-anchor="middle" fill="black" >two_payload_direct_product (x12)</text>
+<rect x="743.535" y="-99.7758" width="52.2556" height="99.7758" stroke="black" fill="blue" />
+<rect x="743.535" y="10" width="52.2556" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="769.663" y="17" font-size="3.87079" dominant-baseline="bottom" text-anchor="middle" fill="black" >companion_fused_chart (x12)</text>
+<rect x="795.791" y="-97.1973" width="49.7937" height="97.1973" stroke="black" fill="blue" />
+<rect x="795.791" y="10" width="49.7937" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="820.688" y="17" font-size="4.5267" dominant-baseline="bottom" text-anchor="middle" fill="black" >companion_return (x12)</text>
+<rect x="845.585" y="-97.5336" width="1.85304" height="97.5336" stroke="black" fill="blue" />
+<rect x="845.585" y="10" width="1.85304" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="846.511" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse norm (x20)</text>
+<rect x="847.438" y="-98.991" width="1.45596" height="98.991" stroke="black" fill="blue" />
+<rect x="847.438" y="10" width="1.45596" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="848.166" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse start inverse with flag (x20)</text>
+<rect x="848.894" y="-99.6637" width="4.36787" height="99.6637" stroke="black" fill="blue" />
+<rect x="848.894" y="10" width="4.36787" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="851.078" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse multiply v (x20)</text>
+<rect x="853.262" y="-99.6637" width="1.3236" height="99.6637" stroke="black" fill="blue" />
+<rect x="853.262" y="10" width="1.3236" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="853.923" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse finish inverse (x20)</text>
+<rect x="854.585" y="-99.6637" width="3.70607" height="99.6637" stroke="black" fill="blue" />
+<rect x="854.585" y="10" width="3.70607" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="856.438" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse scale v (x20)</text>
+<rect x="858.291" y="-99.6637" width="3.70607" height="99.6637" stroke="black" fill="blue" />
+<rect x="858.291" y="10" width="3.70607" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="860.144" y="17" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse scale u (x20)</text>
+<rect x="861.997" y="-99.6637" width="11.1182" height="99.6637" stroke="black" fill="blue" />
+<rect x="861.997" y="10" width="11.1182" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="867.556" y="17" font-size="0.654013" dominant-baseline="bottom" text-anchor="middle" fill="black" >reverse cached phase inverse (x20)</text>
+<rect x="732.993" y="-100" width="267.007" height="100" stroke="black" fill="blue" />
+<rect x="732.993" y="0" width="267.007" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="866.496" y="7" font-size="5" dominant-baseline="bottom" text-anchor="middle" fill="black" >unextract</text>
+<rect x="1000" y="-95.7399" width="0" height="95.7399" stroke="black" fill="blue" />
+<rect x="1000" y="0" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="1000" y="7" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >uninitial</text>
+<rect x="1000" y="-95.7399" width="0" height="95.7399" stroke="black" fill="blue" />
+<rect x="1000" y="0" width="0" height="10" stroke="black" fill="red" opacity="0.8" />
+<text x="1000" y="7" font-size="0.5" dominant-baseline="bottom" text-anchor="middle" fill="black" >restore_masks</text>
+<rect x="0" y="-0" width="1000" height="0" stroke="black" fill="blue" />
+<text x="500" y="-100" font-size="10" dominant-baseline="bottom" text-anchor="middle" fill="black" >892 qubits, 453310 CCZ states (=CCX + CCZ + CSWAP + Z_POW[level=3]/2 + 4 Z_POW[level>=4])</text>
+<path d=" M500,-11.2108 l50,0 M500,-22.4215 l50,0 M500,-33.6323 l50,0 M500,-44.843 l50,0 M500,-56.0538 l50,0 M500,-67.2646 l50,0 M500,-78.4753 l50,0 M500,-89.6861 l50,0" fill="none" stroke="green" />
+</svg>

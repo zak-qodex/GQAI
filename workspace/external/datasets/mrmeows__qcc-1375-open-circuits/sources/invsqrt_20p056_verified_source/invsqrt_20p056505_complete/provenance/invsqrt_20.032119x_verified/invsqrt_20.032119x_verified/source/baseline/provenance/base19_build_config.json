@@ -1,0 +1,41 @@
+{
+  "selected_kmb_sha256": "ef036cb059b0adeeede1884c8c925b315232302aa2b3b031db3048535544eb9e",
+  "selected_kmx_sha256": "065227b9e9ae30b15b9b3c77ff9f4b30782501ba0c4a459d8d9d4e7eefea7a23",
+  "stages": {
+    "01_regroup": "e87051f2bcb2e35f1e1511c1681fcea6573bd5509efc13106e568762d128361c",
+    "02_joint": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844",
+    "03_park44": "4ca0ae463790db9092385bddd463ec436b67c73c8d577392d20a86bda0211dc6",
+    "04_park42": "1e818d2b4aabaa3775338a1f6fbecab5324c3119d1cd9c2d1f5a2aa6eb18b79c",
+    "05_prefix189": "e815ed5653e93df870e00f05307879c981758c6f7cfd4cbb83628f8f968896b0",
+    "06_compose": "3ed58ba52287d51dcdef89f9acffeed78f217a54c9b44a72f62316521d8c08e0",
+    "07_allocate": "bbf283ec8be5892e957e5935a3d0c9edf4d520c38b286d0c9291f128815d7e69",
+    "08_sparse": "19f04c6af655e7529e9795af72df9c8055fae992fe7f1a33bb1c8b29d445c747",
+    "09_retime": "c6bf9c45c33f30b8054da8c598c45573c9635652e84c37a3b09854e9f4883c4e",
+    "10_commute": "aeb9fde7fa11a4420e56cfb8f8744d568420a4b993c22323a28f12dcdac11685",
+    "11_phasecarry": "4ebcec61995fdaf464e18dc733ae36f029b9d24de1cf7c9d198158c5969c6208",
+    "12_finalize": "95d9887a58d10b324335b0dd7ebe3962754f45a37b2d15342874809baaf00db4",
+    "13_defer": "e27fa96b163bc73c4f03b95f329e18b978d384c5a7e974dd9781e9823310ff05",
+    "14_cleanup": "bbc6f12f006c869e7e8d38b69095a7d6006885e20a47e35329ab6c81275c99a8",
+    "15_cache": "1bd5891dec80f5bbc16b3c68c3ec8cd282457005971ec7442d31b540444b6d46",
+    "16_conjugate": "7d0dd75e80c6582780f435602f5299daeaebd415285e41cd3fd9c273fed4a632",
+    "17_cross_cache": "3a262e22e194c79d2fbed0388afb8abfd5c71237492b7cc6fb689f085142e6b9",
+    "18_lookup188": "3dbb44697126d844d0825bb19f6e441e2c9ee28c66b953ae4b37638276cbc60e",
+    "19_final_cleanup": "ef036cb059b0adeeede1884c8c925b315232302aa2b3b031db3048535544eb9e"
+  },
+  "frozen_inputs": {
+    "round5_phase/l6_exact.logical.kmx": "a98ed6cfbddda86aa6f560605d965339e404170bca3d51f02839286956a31eb5",
+    "round6_arithmetic/l6_regroup5_f0_joint.certificate.json": "83d4ea87518e9aa286ff9899348337bd16353d05c9a925c56ad16e39a7c8632c",
+    "round7_arithmetic/staged_address.certificate.json": "edb2fc2c7d9ef01b2515dfe57023f5605620846747e36edd7fa881c766ae7669",
+    "round7_memory/l7_coded9.certificate.json": "c67c0cffb501b341b7396cc3b4cf2201ec0349d778b5ff84a69a54b65c2f3677",
+    "round7_memory/l7_initial_pool40.certificate.json.gz": "f63269589f1fdac033d4e1f3e7c7c0ff5e5976459098e39b70a8d30e04b84199",
+    "round7_memory/l7_initial188_pool40.certificate.json.gz": "957a153cef3a48872191a811e821842b7a65e20b963a833a338b2566e0d898b1",
+    "certificates/cache64.json": "82377c29902e93d98fac3e7bc5caaeaf191eb6944e24c3bd983b9b3ff70d20c6",
+    "round7_phase/cross_cached64_quad.proof.json": "0a5c45d9ddd8cf29361cd55a4f4f01088c3a2eaa7969abf80230e6a0546e5373"
+  },
+  "verification": {
+    "command": "PYTHONPATH=official/kickmix python3.13 official/invsqrt/verify_submission_invsqrt.py invsqrt.kmb --max-workers 8",
+    "shots_per_x": 64,
+    "max_x": 3133452,
+    "verified_shots_required": 200540928
+  }
+}

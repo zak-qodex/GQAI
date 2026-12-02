@@ -1,0 +1,748 @@
+FACTOR {'high_phase_index': 8, 'target_popcount': 34, 'target_max_input': 63, 'left': [36], 'right': [24, 25], 'linear': [16, 20, 21, 23, 24, 28, 35, 38, 39, 45, 46, 48, 54, 56, 58], 'literal_count': 18}
+FACTOR {'high_phase_index': 9, 'target_popcount': 21, 'target_max_input': 62, 'left': [20, 45], 'right': [18, 19, 21, 26, 27, 29, 31, 33], 'linear': [16, 24, 25, 27, 28, 30, 35, 36, 37, 39, 42, 43, 48, 51, 54], 'literal_count': 25}
+FACTOR {'high_phase_index': 10, 'target_popcount': 8, 'target_max_input': 60, 'left': [20, 40], 'right': [16, 21, 23, 24, 26, 29, 32, 33, 38], 'linear': [16, 20, 21, 24, 30, 31, 34, 36, 40, 44, 45, 47, 48, 49, 51, 52, 53, 58, 59], 'literal_count': 30}
+FACTOR {'high_phase_index': 11, 'target_popcount': 3, 'target_max_input': 37, 'left': [20, 23], 'right': [17, 19, 24, 25, 28, 30, 31, 33, 36], 'linear': [-1, 19, 20, 25, 28, 33, 34, 44, 54, 55], 'literal_count': 21}
+{
+  "status": "EXACT_FULL_DOMAIN_CORRECTION_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "77302e018eff451da70fc521f28630c27881ea83741a958618c81a9ea0f90bc5",
+  "sha256": "202457e7b4cbc7615b4865284d62071a86d75fb72b4a45690e18f26bd65680ec",
+  "Q": 63,
+  "static_toffolis": 1483,
+  "T": 1,
+  "fine": 41,
+  "corrections": [
+    {
+      "high_phase_index": 8,
+      "target_popcount": 34,
+      "target_max_input": 63,
+      "left": [
+        36
+      ],
+      "right": [
+        24,
+        25
+      ],
+      "linear": [
+        16,
+        20,
+        21,
+        23,
+        24,
+        28,
+        35,
+        38,
+        39,
+        45,
+        46,
+        48,
+        54,
+        56,
+        58
+      ],
+      "literal_count": 18
+    },
+    {
+      "high_phase_index": 9,
+      "target_popcount": 21,
+      "target_max_input": 62,
+      "left": [
+        20,
+        45
+      ],
+      "right": [
+        18,
+        19,
+        21,
+        26,
+        27,
+        29,
+        31,
+        33
+      ],
+      "linear": [
+        16,
+        24,
+        25,
+        27,
+        28,
+        30,
+        35,
+        36,
+        37,
+        39,
+        42,
+        43,
+        48,
+        51,
+        54
+      ],
+      "literal_count": 25
+    },
+    {
+      "high_phase_index": 10,
+      "target_popcount": 8,
+      "target_max_input": 60,
+      "left": [
+        20,
+        40
+      ],
+      "right": [
+        16,
+        21,
+        23,
+        24,
+        26,
+        29,
+        32,
+        33,
+        38
+      ],
+      "linear": [
+        16,
+        20,
+        21,
+        24,
+        30,
+        31,
+        34,
+        36,
+        40,
+        44,
+        45,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53,
+        58,
+        59
+      ],
+      "literal_count": 30
+    },
+    {
+      "high_phase_index": 11,
+      "target_popcount": 3,
+      "target_max_input": 37,
+      "left": [
+        20,
+        23
+      ],
+      "right": [
+        17,
+        19,
+        24,
+        25,
+        28,
+        30,
+        31,
+        33,
+        36
+      ],
+      "linear": [
+        -1,
+        19,
+        20,
+        25,
+        28,
+        33,
+        34,
+        44,
+        54,
+        55
+      ],
+      "literal_count": 21
+    }
+  ],
+  "all_high_block_quantum_endpoints_equal": true,
+  "all_high_block_independent_measurement_phases_equal": true,
+  "official_full_verifier": false
+}
+{
+  "status": "EXACT_FULL_DOMAIN_TAIL_REPLACEMENT_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "ebe720e6f2fa2caba4c518fee87967bafc0a5b11a21b785a9443c405e108a2c8",
+  "sha256": "187077bf0deea23c48ca1213828d8a86486d463a961cf3c9a45010ed8a61d9d8",
+  "interval": [
+    24782,
+    25668
+  ],
+  "old_tail_toffolis": 6,
+  "new_tail_toffolis": 3,
+  "new_measurements": [
+    610,
+    611,
+    612
+  ],
+  "new_phase_fixups": [
+    [
+      25510,
+      "b610"
+    ],
+    [
+      25589,
+      "b611"
+    ],
+    [
+      25589,
+      "b612"
+    ]
+  ],
+  "removed_old_clifford_repairs": 8,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_phase_coefficients_equal": true,
+  "Q": 63,
+  "static_toffolis": 1480,
+  "T": 1,
+  "fine": 41,
+  "official_full_verifier": false
+}
+{
+  "status": "EXACT_ALL_DOMAIN_AND_ALL_INDEPENDENT_PHASES_PASS",
+  "all_legal_inputs": 3133452,
+  "source_sha256": "ce8d23f4c14bab5497a50d8336ef9d1c8dd6c6a575d497a9fa8a5c64fe1d47d1",
+  "start": 31873,
+  "end": 32386,
+  "old_block_toffolis": 57,
+  "new_block_toffolis": 53,
+  "parity_caches": [
+    {
+      "node": 24,
+      "terms": [
+        8,
+        9
+      ]
+    },
+    {
+      "node": 34,
+      "terms": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        26,
+        34
+      ]
+    },
+    {
+      "node": 38,
+      "terms": [
+        0,
+        4,
+        9,
+        11,
+        18,
+        27,
+        30,
+        35,
+        40,
+        44
+      ]
+    },
+    {
+      "node": 40,
+      "terms": [
+        6,
+        9,
+        10,
+        12,
+        16,
+        18,
+        19,
+        23,
+        28,
+        29,
+        31,
+        32,
+        35,
+        36,
+        38,
+        41,
+        42,
+        45,
+        46,
+        48
+      ]
+    }
+  ],
+  "cache_qubits": 4,
+  "peak_live_before_recolor": 63,
+  "Q": 63,
+  "static_toffolis": 1476,
+  "T": 1,
+  "fine": 41,
+  "kmx_sha256": "9b152317e412616461214590a69c03f3cfb7887920f7a0f6abf0efed4efd6c9b",
+  "kmb_sha256": "7e2eafab88c786fa53ef38e6ebf92f5325d58bab60916e46b5cce26ae0d75698",
+  "official_pass": false
+}
+partial3_cached9 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1471
+partial3_cached11 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1469
+partial3_cached_next ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1467
+partial3_cached_pass4 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1465
+partial3_cached_pass5 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1464
+partial3_cached_pass6 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1463
+partial3_cached_pass7 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1462
+partial3_cached_pass8 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1461
+partial3_cached_pass9 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1460
+partial3_cached_pass10 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1459
+partial3_cached_pass11 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1458
+partial3_cached_pass12 ALL_DOMAIN_ENDPOINT_AND_INDEPENDENT_HMR_PHASE_PASS 1457
+PROVED 0 saving -1
+PROVED 1 saving 3
+PROVED 2 saving 3
+PROVED 3 saving 3
+PROVED 4 saving 10
+PROVED 5 saving 3
+PROVED 6 saving 3
+PROVED 7 saving 3
+PROVED 8 saving 9
+PROVED 9 saving 3
+PROVED 10 saving 3
+PROVED 11 saving 3
+PROVED 12 saving 7
+PROVED 13 saving 3
+PROVED 14 saving 3
+PROVED 15 saving 3
+PROVED 16 saving 5
+PROVED 17 saving 3
+PROVED 18 saving 3
+PROVED 19 saving 3
+PROVED 20 saving 3
+PROVED 21 saving 3
+PROVED 22 saving 3
+PROVED 23 saving 3
+PROVED 24 saving -6
+PROVED 25 saving 3
+PROVED 26 saving 3
+PROVED 27 saving 3
+PROVED 28 saving 0
+PROVED 29 saving 3
+PROVED 30 saving 3
+PROVED 31 saving 3
+DONE {'status': 'EXACT_ALL_DOMAIN_ALL_RANDOM_NORM_BRANCHES_AND_HMR_PHASES_PASS', 'official_verifier': False, 'source': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_cached_pass12.kmx', 'source_sha256': '84cde375a34686d887a1a2968cba2be7df2f509516510a42b5e7aea7c2ea35cc', 'candidate_kmx_sha256': 'a0bfeaf07676c5a8fd407a89b3aa95b9d3268b2487c5f8716e494cbf15d165d4', 'candidate_kmb_sha256': '8233989943672908a385bcc7c45b5808ad2ecc28ea7bc9f6f8d91a149ff5d780', 'full_legal_inputs': 3133452, 'norm_outcome_assignments': 32, 'all_other_HMR_outcomes': 'independent symbolic variables', 'Q': 63, 'static_toffolis': 1447, 'T': 1, 'fine_rotations': 41, 'exact_expected_toffoli_saving': 3.09375, 'source_interval': [41437, 42037], 'fixed_cache_slots': [32, 33, 34], 'conditional_lifetime_warning': 'Do not run a linear HMR lifetime recolorer after this physical edit.', 'all_new_helper_and_cache_HMR_fixups_Clifford': True, 'normalization_measurement_basis_is_adaptive': True, 'seconds': 2.555289827999786}
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source_sha256": "84cde375a34686d887a1a2968cba2be7df2f509516510a42b5e7aea7c2ea35cc",
+  "source_interval": [
+    32079,
+    32700
+  ],
+  "original_product_gates": [
+    32079,
+    32362
+  ],
+  "additional_qubits": 0,
+  "additional_HMR": 0,
+  "combined_control_affine_parity": [
+    -1,
+    15,
+    16,
+    19,
+    35,
+    41,
+    44,
+    46,
+    58,
+    60
+  ],
+  "combined_control_other_wire": 40,
+  "all_previous_history_caches_preserved": true,
+  "Clifford_only_cache_fixups": true,
+  "final_function_mapping": {
+    "47": 46,
+    "48": 47,
+    "17": 35,
+    "26": 54,
+    "62": 61
+  },
+  "factor_cache_repair": [
+    [
+      62
+    ],
+    [
+      47
+    ],
+    [
+      62,
+      48
+    ],
+    [
+      62,
+      17
+    ],
+    [
+      62,
+      26
+    ],
+    [
+      47,
+      48
+    ],
+    [
+      47,
+      26
+    ]
+  ],
+  "unconditional_Toffoli_saving": 1,
+  "source_path": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_cached_pass12.kmx",
+  "kmx_sha256": "7587be4ef697cd861d85e4c17176a625395c3069dea8421613483bb81680d505",
+  "kmb_sha256": "ef5cc1928322e947649f9c1933e8100e0811815295c923e61692f5224bbd208f",
+  "Q": 63,
+  "static_toffolis": 1456,
+  "T": 1,
+  "fine": 41,
+  "existing_normalization_tail_bytes_preserved": true,
+  "seconds": 3.0307350749999387
+}
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source_sha256": "a0bfeaf07676c5a8fd407a89b3aa95b9d3268b2487c5f8716e494cbf15d165d4",
+  "source_interval": [
+    32079,
+    32700
+  ],
+  "original_product_gates": [
+    32079,
+    32362
+  ],
+  "additional_qubits": 0,
+  "additional_HMR": 0,
+  "combined_control_affine_parity": [
+    -1,
+    15,
+    16,
+    19,
+    35,
+    41,
+    44,
+    46,
+    58,
+    60
+  ],
+  "combined_control_other_wire": 40,
+  "all_previous_history_caches_preserved": true,
+  "Clifford_only_cache_fixups": true,
+  "final_function_mapping": {
+    "47": 46,
+    "48": 47,
+    "17": 35,
+    "26": 54,
+    "62": 61
+  },
+  "factor_cache_repair": [
+    [
+      62
+    ],
+    [
+      47
+    ],
+    [
+      62,
+      48
+    ],
+    [
+      62,
+      17
+    ],
+    [
+      62,
+      26
+    ],
+    [
+      47,
+      48
+    ],
+    [
+      47,
+      26
+    ]
+  ],
+  "unconditional_Toffoli_saving": 1,
+  "source_path": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_cached_normstream.kmx",
+  "kmx_sha256": "72cec12ceb675d8627934336525b4c1785b4c97d29dfc6d646d118204b2f91b0",
+  "kmb_sha256": "f56662238da5f368594a15533a80c67cd3de0cdf5e23503c290710f30ddcbb33",
+  "Q": 63,
+  "static_toffolis": 1446,
+  "T": 1,
+  "fine": 41,
+  "existing_normalization_tail_bytes_preserved": true,
+  "seconds": 3.0579175850002684
+}
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "canonical_product_lines": [
+    31738,
+    31835
+  ],
+  "source_product_lines": [
+    32175,
+    32342
+  ],
+  "source_interval": [
+    32175,
+    32717
+  ],
+  "existing_normalization_tail_bytes_preserved": true,
+  "unconditional_Toffoli_saving": 1,
+  "additional_qubits": 0,
+  "additional_HMR": 1,
+  "cache_moves": [
+    {
+      "line": 32175,
+      "to": 62,
+      "parked_value_parity": []
+    },
+    {
+      "line": 32272,
+      "from": 62,
+      "to": 49,
+      "parked_value_parity": [
+        19
+      ]
+    },
+    {
+      "line": 32301,
+      "from": 49,
+      "to": 26,
+      "parked_value_parity": []
+    },
+    {
+      "line": 32329,
+      "from": 26,
+      "to": 35,
+      "parked_value_parity": [
+        36,
+        54
+      ]
+    }
+  ],
+  "cache_erasure_quadratic_terms": [
+    [
+      15
+    ],
+    [
+      20
+    ],
+    [
+      25
+    ],
+    [
+      26
+    ],
+    [
+      15,
+      39
+    ]
+  ],
+  "all_added_cache_HMR_fixups_Clifford": true,
+  "source_path": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_cached_curvature52_normstream.kmx",
+  "source_sha256": "72cec12ceb675d8627934336525b4c1785b4c97d29dfc6d646d118204b2f91b0",
+  "kmx_sha256": "bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8",
+  "kmb_sha256": "9c1acad031a20b7cc90c09962707d7d4be13a760c674ebf00c4f73c7724c937d",
+  "Q": 63,
+  "static_toffolis": 1445,
+  "T": 1,
+  "fine": 41,
+  "seconds": 4.099103213000035
+}
+{'status': 'EXACT_ALL_LEGAL_PHYSICAL_ADDRESS_FRONTIER_AUDIT', 'official_verifier': False, 'source': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_cached_curvature51_normstream.kmx', 'source_sha256': 'bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8', 'source_interval': [18340, 19650], 'all_legal_inputs': 3133452, 'address_only_frontier_checked_all_legal': True, 'preserve_inputs': [22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 41, 42, 43, 44, 45, 49, 50, 52, 53, 54, 57, 58, 60, 61, 62], 'clean_pool': [20, 21, 36, 46, 47, 48, 51, 55, 59], 'untouched_nonzero_wires': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 23, 56], 'source_static_toffoli': 48, 'source_hmr': 24}
+{'status': 'EXACT_DETERMINISTIC_FRONTIER_REPLAY_PASS', 'all_256_addresses': True, 'all_independent_measurement_phases_zero': True, 'random_X_measurements': 17, 'Toffolis': 38, 'byte_for_byte_equal': True, 'sha256': '85a0174df11d41c1f85c94f496ec2f2d879057eb5d89ad8d1b84a38fc38f157f', 'search_required': False}
+{'status': 'EXACT_FRONTIER_COMPOSED_GLOBAL_PHASE_AUDIT_PENDING', 'official_verifier': False, 'source': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_cached_curvature51_normstream.kmx', 'source_sha256': 'bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8', 'component': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/frozen_front', 'component_proof': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/frozen_front.json', 'all_legal_input_interface_audit': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/front_interface.json', 'source_interval': [18340, 19650], 'replacement_interval': [18340, 23058], 'old_static_toffolis': 1445, 'new_static_toffolis': 1435, 'Toffoli_delta': -10, 'Q': 63, 'T': 1, 'rotations': 41, 'all_fine_angles_unchanged': True, 'old_incoming_random_outcomes': [], 'output_sha256': 'be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b', 'limitation': 'New component is fully phase-clean on256address states; external uses of its old random outcomes were only Clifford phases and removed. Whole-circuit phase-ledger proof and unchanged official verification remain to be run.'}
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_GLOBAL_INDEPENDENT_HMR_PHASE_AND_ANGLE_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source_sha256": "bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8",
+  "candidate_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+  "old_prefix_end": 41011,
+  "new_prefix_end": 44328,
+  "byte_identical_suffix_lines": 1070,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_HMR_phase_coefficients_equal": true,
+  "every_angular_phase_control_function_and_angle_equal": true,
+  "angular_phase_sites": 48,
+  "all_later_adaptive_normalization_bytes_unchanged": true,
+  "seconds": 9.474710549000065
+}
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "all_address_patterns": 256,
+  "source": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_front38_phase_clean.kmx",
+  "source_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+  "interface": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/retained_derivative_phase_interface.json",
+  "graph": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/retained_seed7_cleanup.json",
+  "graph_sha256": "df33b9aa6ef39a103c42270ba31448b635fc6a52d6affdaf0ac1722f6d9c1747",
+  "source_interval": [
+    37362,
+    44788
+  ],
+  "new_interval": [
+    37362,
+    46152
+  ],
+  "retained_derivative_seeds": 10,
+  "old_seed_measurements_replaced": 10,
+  "old_phase_functions": 58,
+  "new_AND_helpers": 7,
+  "ground_plus_seeds_quadratic_rank": 256,
+  "helpers_and_ground_quadratic_rank": 226,
+  "seed_retirement": [
+    {
+      "seed": 0,
+      "wire": 45,
+      "Clifford_terms": 131
+    },
+    {
+      "seed": 1,
+      "wire": 27,
+      "Clifford_terms": 125
+    },
+    {
+      "seed": 2,
+      "wire": 28,
+      "Clifford_terms": 132
+    },
+    {
+      "seed": 3,
+      "wire": 29,
+      "Clifford_terms": 126
+    },
+    {
+      "seed": 4,
+      "wire": 50,
+      "Clifford_terms": 110
+    },
+    {
+      "seed": 5,
+      "wire": 30,
+      "Clifford_terms": 142
+    },
+    {
+      "seed": 6,
+      "wire": 31,
+      "Clifford_terms": 137
+    },
+    {
+      "seed": 8,
+      "wire": 33,
+      "Clifford_terms": 121
+    },
+    {
+      "seed": 7,
+      "wire": 32,
+      "Clifford_terms": 129
+    },
+    {
+      "seed": 9,
+      "wire": 34,
+      "Clifford_terms": 115
+    }
+  ],
+  "all_new_HMR_fixups_Clifford": true,
+  "Q": 63,
+  "static_toffolis": 1431,
+  "T": 1,
+  "fine_rotations": 41,
+  "saved_unconditional_Toffoli": 4,
+  "kmx_sha256": "24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6",
+  "kmb_sha256": "d64a9f9a9ec3115feb884d1edd8ae5233fcbf3850c6d78d418b248b018794a18",
+  "seconds": 4.673565286000212
+}
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_GLOBAL_INDEPENDENT_HMR_PHASE_AND_ANGLE_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source_sha256": "bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8",
+  "candidate_sha256": "24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6",
+  "old_prefix_end": 41471,
+  "new_prefix_end": 46152,
+  "byte_identical_suffix_lines": 610,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_HMR_phase_coefficients_equal": true,
+  "every_angular_phase_control_function_and_angle_equal": true,
+  "angular_phase_sites": 48,
+  "all_later_adaptive_normalization_bytes_unchanged": true,
+  "seconds": 9.75821162200009
+}
+PROVED 0 old 1 new 1 saving 0
+PROVED 1 old 15 new 9 saving 6
+PROVED 2 old 14 new 8 saving 6
+PROVED 3 old 15 new 10 saving 5
+PROVED 4 old 7 new 7 saving 0
+PROVED 5 old 15 new 10 saving 5
+PROVED 6 old 12 new 10 saving 2
+PROVED 7 old 15 new 11 saving 4
+PROVED 8 old 4 new 4 saving 0
+PROVED 9 old 15 new 10 saving 5
+PROVED 10 old 14 new 10 saving 4
+PROVED 11 old 15 new 11 saving 4
+PROVED 12 old 10 new 10 saving 0
+PROVED 13 old 15 new 11 saving 4
+PROVED 14 old 12 new 12 saving 0
+PROVED 15 old 15 new 12 saving 3
+PROVED 16 old 8 new 8 saving 0
+PROVED 17 old 15 new 10 saving 5
+PROVED 18 old 14 new 10 saving 4
+PROVED 19 old 15 new 11 saving 4
+PROVED 20 old 14 new 14 saving 0
+PROVED 21 old 15 new 11 saving 4
+PROVED 22 old 12 new 12 saving 0
+PROVED 23 old 15 new 12 saving 3
+PROVED 24 old 11 new 11 saving 0
+PROVED 25 old 15 new 11 saving 4
+PROVED 26 old 14 new 12 saving 2
+PROVED 27 old 15 new 12 saving 3
+PROVED 28 old 17 new 17 saving 0
+PROVED 29 old 15 new 12 saving 3
+PROVED 30 old 12 new 14 saving -2
+PROVED 31 old 15 new 13 saving 2
+RESULT {'status': 'EXACT_ALL_LEGAL_ALL_NORM_BRANCHES_AND_ALL_OTHER_HMR_PHASES_PASS', 'official_verifier': False, 'source': '/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_front38_retained_phase7.kmx', 'source_sha256': '24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6', 'source_interval': [46232, 46732], 'replacement_interval': [46232, 46594], 'all_legal_inputs': 3133452, 'independent_norm_outcome_assignments': 32, 'all_other_HMR_outcomes': 'independent symbolic variables', 'all_new_helper_HMR_repairs_Clifford': True, 'only_original_independent_norm_outcomes_select_nonlinear_phase_corrections': True, 'Q': 63, 'static_toffolis': 1417, 'T': 1, 'rotations': 41, 'all_fine_angles_unchanged': True, 'exact_expected_Toffoli_saving': 2.5, 'kmx_sha256': '7c6cc340796268ce698cdac3671e6f9be3e007727e72913999f200bff3c9b1a0', 'kmb_sha256': 'e6122d2ac7ec6c5b198e39a543f728cd0070465fd997765f58a7d364c1a77145', 'seconds': 1.833058157999858}
+{
+  "status": "ALL_LEGAL_DIRECT_PHASE_FEATURE_AND_INTEGER_ERROR_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source": "/mnt/data/plateau_break/archive_replay_clean/build/upstream_replay/invsqrt_20.032119x_verified/compiler/partial3_front38_phase7_graynorm.kmx",
+  "source_sha256": "7c6cc340796268ce698cdac3671e6f9be3e007727e72913999f200bff3c9b1a0",
+  "feature": "F15 XOR (Y1 AND (e1 XOR e2))",
+  "physical_guard": 52,
+  "physical_exponent_bits": [
+    56,
+    14
+  ],
+  "physical_streamed_phase_bit": 40,
+  "source_fine_rotation_line": 28007,
+  "measurement_outcome": "b350",
+  "all_source_phase_controls_match_exact_model": true,
+  "changed_control_matches_exact_model": true,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_HMR_phase_coefficients_equal": true,
+  "new_measurement_fixup": "Clifford CZ only",
+  "Q": 63,
+  "static_toffolis": 1418,
+  "T": 1,
+  "fine_rotations": 41,
+  "min_margin_units64": 58597850,
+  "worst_error_over_tolerance": 0.9993237694056958,
+  "worst_x": 161,
+  "estimated_synthesis_C": 294.840823888896,
+  "estimated_C_change": -0.6719636028479954,
+  "kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+  "kmb_sha256": "3ed5f7fb321dec6a174c2e736dbe64b436b798f3021f02cacaa7961f636e090f",
+  "seconds": 11.504149890000008
+}
+{
+  "status": "BYTE_FOR_BYTE_REPRODUCTION_PASS",
+  "kmb_sha256": "3ed5f7fb321dec6a174c2e736dbe64b436b798f3021f02cacaa7961f636e090f",
+  "kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+  "component_inputs": 3133452
+}

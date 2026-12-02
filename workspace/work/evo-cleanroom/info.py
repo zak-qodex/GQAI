@@ -1,0 +1,5 @@
+import sys; sys.path.insert(0,'.')
+import importlib; mod=importlib.import_module(sys.argv[1])
+cfg=mod.Cfg(); tabs,w=mod.build_tables(cfg)
+print('w1,wy',mod.register_widths(cfg,tabs)); lo,hi,whi=mod.layout(cfg,tabs); print('whi',whi)
+print('rrows',cfg.rrows(),[cfg.sh2(i) for i in cfg.rrows()]); print('sh1',[cfg.sh1(i) for i in cfg.yrows()])

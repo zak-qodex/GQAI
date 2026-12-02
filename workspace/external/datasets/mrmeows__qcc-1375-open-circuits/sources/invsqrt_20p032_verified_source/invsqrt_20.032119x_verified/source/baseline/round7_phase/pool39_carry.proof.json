@@ -1,0 +1,29 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "source_sha256": "0371487da997749b9952fdd3bca4a4b3d937ad01187589d53f0dde808aa55aa1",
+  "source": "/workspace/scratch/3643313ad9c4/invsqrt_work/round7_arithmetic/l7_pool39_park44_42_cap63.raw.kmx.gz",
+  "start": 19344,
+  "stop": 19349,
+  "old_gates": [
+    "R q35",
+    "CCX q19 q47 q35",
+    "CX q35 q49",
+    "HMR q35 b0",
+    "CZ q19 q47 if b0"
+  ],
+  "new_gates": [
+    "CCX q19 q47 q49"
+  ],
+  "full_domain_inputs": 3133452,
+  "all_wires_equal": true,
+  "removed_HMR_function_equals_immediate_CZ_function": true,
+  "removed_random_bit_dead_before_next_write": true,
+  "next_classical_use": {
+    "index": 19381,
+    "text": "HMR q14 b0"
+  },
+  "extra_toffolis": 0,
+  "old_local_peak": 64,
+  "new_local_peak": 63,
+  "output_sha256": "14cda1bff07543313f807476a2c2df5dba89df7781c60d9eaa652ecb7ca3f264"
+}

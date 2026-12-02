@@ -1,0 +1,49 @@
+{
+  "hits": [
+    {
+      "line": 27939,
+      "old": [
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q18"
+      ],
+      "new": [
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q35"
+      ],
+      "all_32_inputs_equivalent": true
+    },
+    {
+      "line": 29213,
+      "old": [
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q18"
+      ],
+      "new": [
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q35"
+      ],
+      "all_32_inputs_equivalent": true
+    }
+  ],
+  "qubits": 63,
+  "Toffoli": 1416,
+  "T": 1,
+  "rotations": 41,
+  "sha256": "0766a111a76f241aa57fbbed466436d743be13436943ddb0628c291ca07d67d6"
+}

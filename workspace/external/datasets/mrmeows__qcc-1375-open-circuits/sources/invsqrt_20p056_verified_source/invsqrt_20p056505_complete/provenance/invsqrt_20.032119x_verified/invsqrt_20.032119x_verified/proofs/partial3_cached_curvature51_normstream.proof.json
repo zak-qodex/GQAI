@@ -1,0 +1,79 @@
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "canonical_product_lines": [
+    31738,
+    31835
+  ],
+  "source_product_lines": [
+    32175,
+    32342
+  ],
+  "source_interval": [
+    32175,
+    32717
+  ],
+  "existing_normalization_tail_bytes_preserved": true,
+  "unconditional_Toffoli_saving": 1,
+  "additional_qubits": 0,
+  "additional_HMR": 1,
+  "cache_moves": [
+    {
+      "line": 32175,
+      "to": 62,
+      "parked_value_parity": []
+    },
+    {
+      "line": 32272,
+      "from": 62,
+      "to": 49,
+      "parked_value_parity": [
+        19
+      ]
+    },
+    {
+      "line": 32301,
+      "from": 49,
+      "to": 26,
+      "parked_value_parity": []
+    },
+    {
+      "line": 32329,
+      "from": 26,
+      "to": 35,
+      "parked_value_parity": [
+        36,
+        54
+      ]
+    }
+  ],
+  "cache_erasure_quadratic_terms": [
+    [
+      15
+    ],
+    [
+      20
+    ],
+    [
+      25
+    ],
+    [
+      26
+    ],
+    [
+      15,
+      39
+    ]
+  ],
+  "all_added_cache_HMR_fixups_Clifford": true,
+  "source_path": "/workspace/scratch/250710674cb0/phase_round10/partial3_cached_curvature52_normstream.kmx",
+  "source_sha256": "72cec12ceb675d8627934336525b4c1785b4c97d29dfc6d646d118204b2f91b0",
+  "kmx_sha256": "bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8",
+  "kmb_sha256": "9c1acad031a20b7cc90c09962707d7d4be13a760c674ebf00c4f73c7724c937d",
+  "Q": 63,
+  "static_toffolis": 1445,
+  "T": 1,
+  "fine": 41,
+  "seconds": 6.071073326998885
+}

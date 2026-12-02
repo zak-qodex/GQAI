@@ -1,0 +1,14 @@
+{
+  "status": "EXACT_FULL_DOMAIN_HISTORY_PHASE_PASS",
+  "probes": 37,
+  "proposed": 0,
+  "accepted": 0,
+  "Q": 63,
+  "static_toffolis": 1447,
+  "fine": 41,
+  "mean_saving": 0,
+  "source_sha256": "a0bfeaf07676c5a8fd407a89b3aa95b9d3268b2487c5f8716e494cbf15d165d4",
+  "sha256": "8233989943672908a385bcc7c45b5808ad2ecc28ea7bc9f6f8d91a149ff5d780",
+  "records": [],
+  "proof_seconds": 0.10362004199998864
+}

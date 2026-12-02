@@ -1,0 +1,6 @@
+PREFIX_REUSED 30 stages; archive manifest, inherited hashes and copied boundary files verified.
+RUN 31_balanced_decoder5
+MATCH 31_balanced_decoder5 23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471
+RUN 32_final_cleanup
+MATCH 32_final_cleanup 23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471
+BYTE_IDENTICAL 23cb5292a6be11112d4edd47d2bd9c6a1bc6e9a60c7c102efacdd3855f853471

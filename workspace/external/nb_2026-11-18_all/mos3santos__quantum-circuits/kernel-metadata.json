@@ -1,0 +1,25 @@
+{
+  "id": "mos3santos/quantum-circuits",
+  "id_no": 141973428,
+  "title": "Quantum Circuits ",
+  "code_file": "quantum-circuits.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "ahmedberatozer/vqcc-v17-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen2.5-coder/Transformers/3b-instruct/1"
+  ],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

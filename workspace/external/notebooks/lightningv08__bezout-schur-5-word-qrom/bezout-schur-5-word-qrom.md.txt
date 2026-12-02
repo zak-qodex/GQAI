@@ -1,0 +1,235 @@
+# ---- [markdown]
+# Bezout-Schur + 5-Word QROM
+
+**26 October 2026 · source-built chemistry · CPU reproduction**
+
+**Use spare lookup qubits to load five angles at once.** The chemistry family shrinks from **19 circuits to 15**. Each circuit uses 123 qubits, below the 128-qubit cap. The complete chemistry cost falls from **432.325 million to 426.974 million: 1.24% lower**, with **identical factorization, angle words and physical errors**.
+
+The portfolio combines mrmeows's 63-qubit inverse square root, Ahmed Berat Özer's new Bézout–Schur decoder, and his R4/B255/C128 factorization recompiled here at J=5. The decoder and factors are credited public components. The new contribution here is the wider lookup schedule, its kernel-relation budget, exact source rebuild and controlled full-cost comparison.
+
+**Fixed-salt full-verifier projection: 19.599953.** The previous archive received **19.24359** on the public leaderboard. The observed score for this notebook is shown in Kaggle's Best Score badge; the fixed-salt projection is a separate measurement.
+
+**Run All** reconstructs the chemistry circuits from source and saved algebraic plans, runs correctness checks and writes one `submission.zip`. No GPU or compilation search is needed for this path. The earlier C59 compression study remains in the notebook history and is discussed below.
+# ---- [markdown]
+## 1. Rebuild and verify
+
+Attach the competition, [Ahmed's v8 components, version 1](https://www.kaggle.com/datasets/ahmedberatozer/vqcc-v8-components/versions/1), and [Alex Chilton's output, version 37](https://www.kaggle.com/code/alexchilton/toffolis-go-18-3-schur-dqi-at-883-qubits), which supplies the unchanged 63-qubit invsqrt binary. All input and generated-file hashes are checked.
+
+The compiler uses saved seeds and low-monomial permutations to regenerate exact GF(2) decomposition certificates. It checks the tensor reconstruction and emits the gates with the credited CircuitBuilder compiler. Saved plans avoid repeating the offline search. Full receipts are reused only for identical bytes, reference/verifier/native fingerprints, runtime and development salt; chemistry and independent invsqrt/DQI probes are checked afresh. Set `FORCE_FULL = True` in the second code cell to repeat every full simulation.
+# ---- [code] (79963 chars)
+import os
+os.environ.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+import gc,hashlib,json,lzma,math,shutil,sys,time,zipfile
+from pathlib import Path
+import numpy as np
+INPUT=Path('/kaggle/input');WORK=Path('/kaggle/working')
+COMP=next(p.parents[2] for p in INPUT.rglob('verify_submission_invsqrt.py'))
+sys.path[:0]=[str(COMP/'kickmix'),str(COMP/'verifiers')]
+import kickmix as km
+from invsqrt import verify_submission_invsqrt as IV
+from dqi import verify_submission_dqi as DV
+from dfthcsos.verify import verify as verify_chemistry
+FINAL=Path('/tmp/wide-qrom-selected');FINAL.mkdir(exist_ok=True)
+(FINAL/'dfthcsos').mkdir(exist_ok=True)
+WORKERS=min(4,os.cpu_count() or 1)
+# Retained from the earlier release, not selected by a failure count.
+SALT='lightningv08-v13-fixed-20261026'
+REFERENCE={'invsqrt':2076774.233715282,'dqi':24439473914136.668,'dfthcsos':3355599588.3155365}
+PIN=json.loads(r'''{"members":{"dfthcsos/angle_k_0.kmb":"b631c3cafd2edc600edeed997f28c1b1b8a71234189bcc7d6a3afdf4a47408db","dfthcsos/angle_k_1.kmb":"974dc12398186f359e79d38d733720c5231686d7f591dcb1ac1b5d20be27f47e","dfthcsos/angle_k_10.kmb":"ac3cdb0d8d742d9629d3d5e3d5acb843012a084557587fe2c0ad9b9058da06d5","dfthcsos/angle_k_11.kmb":"9b103b5aadfc52e1b481894dff426dbf7443b5a3530db2c1e325ef6a39ba63e2","dfthcsos/angle_k_12.kmb":"d872682a1672429fdbbb44f56dbac9f4a0e951231817926d5470ff36f64aac3d","dfthcsos/angle_k_13.kmb":"42044bcb48d80947ef2900aea4eb2eaa8593f1b809d37bada48f1ab169b44ae3","dfthcsos/angle_k_14.kmb":"f3bb8ce79e39ecddad5bb1ff57e6818158c4cba1133b54f0009f1133b8585d49","dfthcsos/angle_k_2.kmb":"e25d78895511c50babe940b21314ede6ad79794d38a9da53efaefbdc802864ac","dfthcsos/angle_k_3.kmb":"ac59a43cf75a516937ad12900916c292add65558902df77b18d0600cc45a7ecb","dfthcsos/angle_k_4.kmb":"64d9dfc71e0fb4c5c55e4a01ba9063c579d17d2602551a0899253f8edd1dc136","dfthcsos/angle_k_5.kmb":"6c4b1e3a59e46a604528f80912f4ccfd9ce689c0f39cd548521d0663d9d1821a","dfthcsos/angle_k_6.kmb":"9932019836bbe8217a8fd34d1b54bbaccf9591d1c83f56c2a0cb20e2e14a2c7d","dfthcsos/angle_k_7.kmb":"7f1444666cf99cac8533089c862edfeb60db5e41daedf693c03af0d0be4b4392","dfthcsos/angle_k_8.kmb":"d748449d2c77cf858bdd90d69054bc3a3ac1d81ad2501c21d85e5b04a824e66b","dfthcsos/angle_k_9.kmb":"039ec2a8c81ff647a83832dc76a687947a80f81202361b9af2f1c6cef1e29268","dfthcsos/submission.npz":"a5eabd76c2b2869e39511a53130cd909034dec6f26fa3db61354a9d12ffe6413","dqi.kmb":"569863ae0fafd5f94fe91b498ec67ed0a4d96b826ced31cb0ff57c7fe6c063cb","invsqrt.kmb":"9ac50386192a544f353ab0f46604e5e072981b8bfc8521e8551c689a9445e3b9"},"dqi_xz_sha256":"e09106a0dd08b9f1b8f355947a3b208775a1d4b9c38cb39784a8a37038acb311","invsqrt_source_archive":"d4e76cb5ccadf4688115e4a60ccc987cf2babc95046a1b3bc60ed0a05ae10fd6"}''')
+PLANS=json.loads(r'''[{"k":0,"T":297.0,"Q":123,"target":450,"paired":225,"relations":75,"rel_base":4,"extra":15,"seed":7,"permutation":[9,14,1,3,8,10,0,13,11,6,7,4,12,2,5]},{"k":1,"T":297.0,"Q":123,"target":450,"paired":225,"relations":75,"rel_base":
+...[truncated]...
+words.shape==(1096,75) and len(PLANS)==15
+t0=time.monotonic();BUILD=[]
+for plan in PLANS:
+    k=plan['k'];delta=E.core.delta_batch(words,5,k)
+    result,certificate=E.plan_general(delta,plan['rel_base'],plan['extra'],plan['seed'],plan['permutation'])
+    assert result is not None,('Certificate regeneration failed',k)
+    ac,terms=result
+    circuit,_,resources=build_hmr(delta,8,4,ac,terms)
+    assert circuit.num_qubits==123 and resources['toffoli_count']==297
+    path=FINAL/f'dfthcsos/angle_k_{k}.kmb';circuit.to_file(path,format='kmb')
+    assert sha(path)==PIN['members'][f'dfthcsos/angle_k_{k}.kmb'],('Compiled bytes differ',k,sha(path))
+    BUILD.append({'k':k,'Toffolis':297,'Qubits':123,'paired products':certificate['paired'],'kernel relations':certificate['relations']})
+    del circuit
+MEMBERS={p.relative_to(FINAL).as_posix():sha(p) for p in sorted(FINAL.rglob('*')) if p.is_file()}
+assert MEMBERS==PIN['members'] and len(MEMBERS)==18
+def environment_fingerprint():
+    files=[]
+    for root in [COMP/'kickmix',COMP/'verifiers']:
+        files.extend(p for p in root.rglob('*') if p.is_file() and p.suffix in {'.py','.so','.npz','.fcidump'})
+    assert any(p.suffix=='.so' for p in files)
+    return {p.relative_to(COMP).as_posix():sha(p) for p in sorted(set(files))}
+ENVIRONMENT=environment_fingerprint()
+RUNTIME={'python':sys.version.split()[0],'numpy':np.__version__,'kickmix':km.__version__}
+REPORT_DIR=WORK/'reports';REPORT_DIR.mkdir(exist_ok=True)
+def save_report(name,data):(REPORT_DIR/(name+'.json')).write_text(json.dumps(data,indent=2,default=str))
+RESULTS={};PLAN={'invsqrt':'mrmeows 63Q, Alex Chilton v37 byte-pinned output','dqi':'Ahmed v8 Bezout-Schur splice, dataset v1','dfthcsos':'Ahmed v8 R4/B255/C128 factor, recompiled here at J5 from credited exact compiler'}
+save_report('build',{'rows':BUILD,'seconds':time.monotonic()-t0,'members':MEMBERS})
+print(f'15 exact J5 circuits rebuilt from source in {time.monotonic()-t0:.2f}s; all 18 member hashes PASS.',flush=True)
+
+# ---- [code] (11082 chars)
+import pandas as pd,matplotlib.pyplot as plt
+from IPython.display import display,FileLink
+FORCE_FULL=False
+RECEIPT=json.loads(r'''{"reports":{"invsqrt":{"status":"PASS","score":108560.36455801228,"toffoli_equivalent":1723.1803898097187,"toffoli_count":1404.0939659609035,"max_toffoli_count":1490,"t_count":1.0,"rotation_count":44.0,"rotation_eps":1.8534217822524296e-13,"num_qubits":63,"reaction_depth":785,"num_ops":41252,"verified_shots":200540928,"worst_error_over_tolerance":0.9996626562985852,"worst_x":60,"circuit_sha256":"9ac50386192a544f353ab0f46604e5e072981b8bfc8521e8551c689a9445e3b9","wall_seconds":636.2630051360001},"dfthcsos":{"status":"PASS","score":426973779.3811362,"lambda_eff":47.48231835381439,"toffoli_count":20961.0,"num_qubits":429,"brot":8,"batch_size":5,"num_circuits":15,"reaction_depth":165,"num_ops":628250,"verified_shots":70144,"submission_sha256":"807534d81230861716d26f8f7643a4cb6a028a3f7856a44fab9442aaea17c37b","resources":{"brot":8,"keep_bits":10,"angles_toffoli_per_pass":4455.0,"angles_toffoli":8910.0,"angles_qubits":123,"angles_selection_qubits":11,"angles_persistent_qubits":40,"angles_temporary_qubits":72,"outer_state_prep_toffoli":378,"inner_state_prep_toffoli":9423,"givens_rotations_toffoli":2250,"outer_state_prep_persistent_qubits":42,"outer_state_prep_temporary_qubits":96,"outer_state_prep_qubits":138,"inner_state_prep_persistent_qubits":43,"inner_state_prep_temporary_qubits":304,"inner_state_prep_qubits":347,"heuristic_persistent_qubits":85,"heuristic_temporary_qubits":304,"heuristic_toffoli":12051,"heuristic_qubits":389,"persistent_qubits":125,"temporary_qubits":304,"toffoli":20961.0,"qubits":429,"angles_within_cap":true},"metrics":{"error_1":0.01891123452850644,"error_2":0.019997185000744346,"Lambda":289.8906208892117,"E_SOS":-22144.188444797765,"E_gap":3.9150947977650503,"lambda_eff":47.48231835381439,"gap_in_domain":true},"wall_seconds":28.394002893999982},"dqi":{"status":"PASS","score":487993123590.66656,"m":4095,"n":70,"degree":12,"r":2016,"verified_shots":102400,"value_errors":3,"phase_errors":0,"empirical_error_rate":2.9296875e-05,"effective_error_rate":0.000983909102617945,"log2_delta":-128.0,"repetition_factor":1.2055843238398525,"mean_error_weight":31.046737331746634,"toffoli_count":519152.2049902344,"max_toffoli_count":519157,"reaction_depth":10267,"num_ops":88933502,"shot_operation_counts":{"NEG":307173,"BIT_INVERT":250219315354,"BIT_STORE0":190260220212,"BIT_STORE1":674041161,"X":15968870400,"Z":13925754884,"R":7733678591,"HMR":46804886279,"CX":7084735234186,"CZ":116934385715,"SWAP":169239484878,"CSWAP":1262796800,"CCX":51898388991,"POP_CONDITION":271558348800,"PUSH_CONDITION":271558348800},"num_qubits":883,"num_bits":169120,"circuit_sha256":"569863ae0fafd5f94fe91b498ec67ed0a4d96b826ced31cb0ff57c7fe6c063cb","wall_seconds":426.736635654}},"members":{"dfthcsos/angle_k_0.kmb":"b631c3cafd2edc600edeed997f28c1b1b8a71234189bcc7d6a3afdf4a47408db","dfthcsos/angle_k_1.kmb":"974dc12398186f359e79d38d733720c5231686d7
+...[truncated]...
+.monotonic()-start;MODES[task]='Fresh full official run'
+    assert r['status']=='PASS' and r['verified_shots']==EXPECTED_SHOTS[task]
+    RESULTS[task]=r;save_report('full_'+task,r);gc.collect()
+spec=IV.ProblemSpecInvSqrt.for_n_p(10)
+c=km.Circuit.from_file(str(FINAL/'invsqrt.kmb'),format='kmb')
+xreg,scratch=IV.validate_registers(c,spec)
+rng=np.random.default_rng(20261026);sim=km.Simulator(batch_size=256,seed=20261026,debug_print=False)
+for batch in range(64):
+    values=rng.integers(1,spec.max_x+1,256,dtype=np.uint64)
+    if batch==0:values[:7]=[1,2,3,4,32,spec.max_x-1,spec.max_x]
+    sim.clear_for_shot();sim.write_across_shots(xreg,IV.to_bits(values,spec.width));sim.do(c)
+    assert np.array_equal(IV.from_bits(sim.read_across_shots(xreg)),values)
+    assert not sim.read_across_shots(scratch).any()
+    phase=np.array([IV.half_turns_to_units(sim.read_shot_phase(i)) for i in range(256)],dtype=np.uint64)
+    target,tol=IV.reference_values(spec,values)
+    assert (np.abs((phase-target).view(np.int64)).view(np.uint64)<=tol).all()
+del c,sim;gc.collect()
+c=km.Circuit.from_file(str(FINAL/'dqi.kmb'),format='kmb')
+fresh_dqi=DV.verify(c,DV.ProblemSpecDQI.benchmark_instance(num_shots=4096),salt=SALT+'-fresh',max_workers=1)
+assert fresh_dqi['status']=='PASS';save_report('fresh_dqi',fresh_dqi);del c;gc.collect()
+FULL_RECEIPT={**RECEIPT,'reports':RESULTS,'members':MEMBERS,'environment':ENVIRONMENT,'runtime':RUNTIME,'verification_modes':MODES}
+(WORK/'full_verification.json').write_text(json.dumps(FULL_RECEIPT,indent=2))
+display(pd.DataFrame([{'Task':k,'Status':v['status'],'Full shots':v['verified_shots'],'Evidence':MODES[k]} for k,v in RESULTS.items()]).style.hide(axis='index').format({'Full shots':'{:,.0f}'}))
+plt.rcParams.update({'figure.dpi':140,'font.size':11,'axes.spines.top':False,'axes.spines.right':False,'axes.titleweight':'bold','text.color':'#16324b','axes.labelcolor':'#16324b','figure.facecolor':'white'})
+COLORS={'invsqrt':'#27869c','dqi':'#7260a8','dfthcsos':'#be7d3c'}
+
+# ---- [markdown]
+## 2. Complete cost, not gate count alone
+
+The competition combines the three reference-to-cost ratios geometrically:
+
+$$S=\left(\prod_t C_{t,\mathrm{ref}}/C_t\right)^{1/3}.$$
+
+The table uses full official verifier results. DQI includes its sampled failure penalty. The earlier C59 release used the same fixed salt, but the changed DQI circuit hash gives a different simulation seed; its cost comparison therefore includes sampling variation.
+# ---- [code] (1388 chars)
+OLD={'invsqrt':108560.36455801228,'dqi':511874506651.3508,'dfthcsos':433601590.02861047}
+table=pd.DataFrame([{'Task':k,'Qubits':r['num_qubits'],'Mean Toffolis':r['toffoli_count'],'Cost':r['score'],'Reference / cost':REFERENCE[k]/r['score'],'Full shots':r['verified_shots']} for k,r in RESULTS.items()])
+projection=math.prod(REFERENCE[k]/RESULTS[k]['score'] for k in REFERENCE)**(1/3)
+display(table.style.hide(axis='index').format({'Cost':'{:,.3f}','Mean Toffolis':'{:,.1f}','Reference / cost':'{:.3f}x','Full shots':'{:,.0f}'}))
+fig,ax=plt.subplots(figsize=(8.5,3.8),layout='constrained');keys=['invsqrt','dqi','dfthcsos'];x=np.arange(3)
+ax.bar(x-.18,[REFERENCE[k]/OLD[k] for k in keys],.35,color='#d7e0e8',label='Previous C59 portfolio')
+bars=ax.bar(x+.18,[REFERENCE[k]/RESULTS[k]['score'] for k in keys],.35,color=[COLORS[k] for k in keys],label='Selected portfolio')
+for b in bars:ax.text(b.get_x()+b.get_width()/2,b.get_height()+.5,f'{b.get_height():.2f}x',ha='center')
+ax.set(xticks=x,xticklabels=['Inverse square root','Bezout-Schur DQI','Chemistry'],ylabel='Reference / measured cost',title='The selected portfolio: full verifier measurements');ax.legend(frameon=False);ax.grid(axis='y',alpha=.15)
+fig.savefig(WORK/'portfolio_gains.png',bbox_inches='tight');plt.show();table.to_csv(WORK/'verified_costs.csv',index=False)
+print(f'Fixed-salt portfolio projection: {projection:.6f}')
+
+# ---- [markdown]
+## 3. The new idea: spend the free memory on a fifth word
+
+After Ahmed's B=255 pruning, the lookup cache needs 72 temporary qubits. The address uses 11 qubits and each angle word uses 8 output qubits. In this cache layout,
+
+$$Q_{\mathrm{ANGLE}}(J)=11+8J+72.$$
+
+Thus J=4 needs 115 qubits, **J=5 fits at 123**, and J=6 would need 131 and violate the cap. Five also divides the 75 angle columns exactly: 15 batches cover every angle without a padded last word. This comparison concerns this cache layout, not a proof that every possible J=6 compiler is impossible.
+
+Wider lookups make each circuit a little more expensive, while reducing the number of circuits. They also increase the persistent output register. The correct decision uses **the whole chemistry cost** $\lambda_{\mathrm{eff}}T_{\mathrm{total}}Q_{\mathrm{total}}$.
+# ---- [code] (2179 chars)
+BASELINE=RECEIPT['baseline_chemistry'];new=RESULTS['dfthcsos']
+for key in ['error_1','error_2','Lambda','E_gap','lambda_eff']:assert abs(new['metrics'][key]-BASELINE['metrics'][key])<1e-9
+ab=pd.DataFrame([{'Schedule':'Public J4 baseline','Words / batch':4,'ANGLE circuits':19,'Peak ANGLE qubits':115,'Whole qubits':BASELINE['num_qubits'],'Whole Toffolis':BASELINE['toffoli_count'],'Cost':BASELINE['score']},
+ {'Schedule':'Source-built J5','Words / batch':5,'ANGLE circuits':15,'Peak ANGLE qubits':123,'Whole qubits':new['num_qubits'],'Whole Toffolis':new['toffoli_count'],'Cost':new['score']}])
+display(ab.style.hide(axis='index').format({'Cost':'{:,.3f}','Whole Toffolis':'{:,.0f}'}))
+q=new['num_qubits']/BASELINE['num_qubits'];t=new['toffoli_count']/BASELINE['toffoli_count'];ratio=new['score']/BASELINE['score']
+fig,(ax,bx)=plt.subplots(1,2,figsize=(10.1,3.7),layout='constrained')
+ax.bar(['J4 baseline','J5 wider lookup'],ab['Cost']/1e6,color=['#aebdca','#27869c']);ax.set(ylabel='Whole chemistry cost (millions)',title='Same physics, cheaper compilation');ax.set_ylim(0,470)
+for i,v in enumerate(ab['Cost']/1e6):ax.text(i,v+4,f'{v:.3f}',ha='center')
+grid=np.linspace(.98,1.05,200);bx.plot(grid,1/grid,color='#586474',label='Equal cost at fixed normalization');bx.fill_between(grid,.93,1/grid,alpha=.08,color='#27869c');bx.scatter([q],[t],s=80,color='#27869c',zorder=4)
+bx.annotate(f'+{100*(q-1):.2f}% qubits\n{100*(t-1):.2f}% Toffolis',(q,t),xytext=(.985,.945),arrowprops={'arrowstyle':'->','color':'#586474'})
+bx.set(xlabel='Whole qubit ratio: J5 / J4',ylabel='Whole Toffoli ratio: J5 / J4',title='More qubits can still lower cost',ylim=(.93,1.025));bx.legend(frameon=False,fontsize=9);bx.grid(alpha=.15)
+fig.savefig(WORK/'qrom_cost_tradeoff.png',bbox_inches='tight');plt.show();ab.to_csv(WORK/'qrom_comparison.csv',index=False)
+print(f'Cost ratio Q*T: {q:.6f} * {t:.6f} = {ratio:.6f}; chemistry reduction {100*(1-ratio):.4f}%')
+print(f'Isolated portfolio gain: {100*(ratio**(-1/3)-1):.4f}%')
+display(pd.DataFrame([{'J':4,'ANGLE qubits':115,'Fits 128':True},{'J':5,'ANGLE qubits':123,'Fits 128':True},{'J':6,'ANGLE qubits':131,'Fits 128':False}]).style.hide(axis='index'))
+
+# ---- [markdown]
+### Why the algebraic relation budget changes
+
+The lookup emitter uses exact paired products over GF(2). One redundant sign bit leaves 7 independent Boolean functions per angle word. With 15 nonconstant low-address monomials, J4 has $15\cdot28=420$ mixed coordinates. Its 60 selected kernel relations leave 360 coordinates, represented by 180 paired products. The cache adds 72 Toffolis, giving **252 per circuit**.
+
+J5 has $15\cdot35=525$ mixed coordinates. Retuning to **five relations per three-vertex block**, 75 independent relations overall, leaves 450 coordinates: **225 paired products + 72 cache Toffolis = 297 per circuit**. The exact tensor reconstruction is checked before emission.
+
+Although 297 is larger than 252, $15\cdot297=4455$ is smaller than $19\cdot252=4788$. Counting forward and inverse ANGLE passes saves **666 Toffolis** in the complete block. Extra persistent output storage costs eight whole-system qubits. Both effects are included above. The factorization, integer words, normalization and Hamiltonian errors remain unchanged.
+# ---- [markdown]
+## 4. DQI: the public Bézout-Schur splice
+
+Ahmed's v8 replaces the Schur amplitude-conversion middle block and its inverse with mrmeows's round17 central Bézout transform. Coefficient reversal, word swaps and CNOT basis changes adapt the representations without Toffolis. The classical mask projection also skips 70 scan points. The full decoder remains at 883 qubits and falls from roughly 536,798 to 519,152 mean Toffolis.
+
+The supplied binary is reused unchanged and credited below. Rare failures still affect the repetition penalty. This curve is a **sensitivity scenario** using the official confidence-bound functions, not a leaderboard confidence interval. No salt is chosen from its result.
+# ---- [code] (1407 chars)
+d=RESULTS['dqi']
+failures=np.arange(0,21)
+scenario=[]
+for count in failures:
+    eps=DV.clopper_pearson_upper_bound(int(count),102400,log2_delta=-128)
+    rep=DV.repetition_overhead(eps)
+    cost=rep*d['num_qubits']**2*d['toffoli_count']
+    score=(REFERENCE['dqi']/cost*REFERENCE['invsqrt']/RESULTS['invsqrt']['score']*REFERENCE['dfthcsos']/RESULTS['dfthcsos']['score'])**(1/3)
+    scenario.append({'Failed shots':int(count),'Error upper bound':eps,'Repetition':rep,'Portfolio projection':score})
+risk=pd.DataFrame(scenario)
+observed=int(d['value_errors']+d['phase_errors'])
+fig,ax=plt.subplots(figsize=(8.1,3.5),layout='constrained')
+ax.plot(risk['Failed shots'],risk['Portfolio projection'],color='#217f9c',lw=2,marker='o',markersize=3)
+if observed<=20:
+    rr=risk.iloc[observed];ax.scatter([observed],[rr['Portfolio projection']],s=70,color='#bb7831',zorder=4,label=f'Full-check observation: {observed} failures');ax.legend(frameon=False)
+ax.set(xlabel='Hypothetical failed shots out of 102,400',ylabel='Projected portfolio score',title='DQI failure sensitivity · all other costs held fixed')
+ax.grid(alpha=.15);fig.savefig(WORK/'dqi_failure_sensitivity.png',bbox_inches='tight');plt.show()
+display(risk.iloc[[0,1,2,5,10,20]].style.hide(axis='index').format({'Error upper bound':'{:.6f}','Repetition':'{:.5f}','Portfolio projection':'{:.6f}'}))
+risk.to_csv(WORK/'dqi_failure_scenarios.csv',index=False)
+# ---- [markdown]
+## 5. What the other experiments taught us
+
+The previous release developed offset-preserving ensemble coalescence, followed by a protected GPU refit. Its R10/C59 chemistry passed full verification and cost 433.602 million, 0.447% below its public C60 baseline. That archive received **19.24359** on the leaderboard. [Version 13 contains the derivation and research recipe](https://www.kaggle.com/code/lightningv08/schur-dqi-c59-circuit-cost-lab?scriptVersionId=362605535).
+
+Applying the same merge to the new R4/C128 factorization, then refitting to C127, passed native physical accuracy but raised effective normalization to about 48.489. It lost on complete cost and is excluded. An earlier ordinary physical SVD also lost because its column orientation inflated the L1 normalization. These checks are useful: fewer factors or fewer qubits alone do not establish an improvement.
+
+The selected update keeps Ahmed's newer coefficients unchanged and improves their exact lookup compilation. The fixed development salt is retained from the earlier release. Compiler search used exact algebra and native correctness checks; it did not select a favourable sampled DQI outcome.
+# ---- [markdown]
+## 6. Package the verified files
+
+The official metric reader checks the archive contract. Every archived member is rehashed after compression and the ZIP CRC is checked. Outputs include full reports, exact compiler sources, search plans and the controlled comparison. Run All never submits automatically.
+# ---- [code] (7496 chars)
+_ = (WORK/"metric_preflight.py").write_text("\"\"\"Official Kaggle metric v10 readers, unchanged except formatting.\nSource: https://www.kaggle.com/code/metric/google-quantum-ai-metric\nAdapter preflight_directory only checks the file contract; task verification is separate.\n\"\"\"\nimport json\nimport math\nimport pathlib\nimport random\nimport stat\nimport sys\nimport time\nimport tokenize\nimport zipfile\nimport zlib\nfrom collections.abc import Callable, Mapping\nfrom typing import Any\nimport numpy as np\nimport pandas as pd\nALLOWED_INSTRUCTIONS = {'X', 'CX', 'CCX', 'Z', 'CZ', 'CCZ', 'Z_POW', 'NEG', 'SWAP', 'CSWAP', 'R', 'HMR', 'BIT_INVERT', 'BIT_STORE0', 'BIT_STORE1', 'PUSH_CONDITION', 'POP_CONDITION', 'INFO_TAG', 'DEBUG_PRINT'}\nMAX_QUBIT_OR_BIT_ID = 2 ** 30 // 1536\nMAX_NPZ_BYTES = 2 ** 26\n\nclass ParticipantVisibleError(Exception):\n    pass\n\ndef read_circuit(path: pathlib.Path, max_registers: int) -> Any:\n    \"\"\"Return a submitted .kmx or .kmb circuit as a kickmix.Circuit; raise ValueError unless it is fit to verify.\n\n    kickmix validates a file as it parses it, within limits that keep parsing cheap, but simulating\n    takes memory that grows with the largest qubit and bit ids, which kickmix allows up to ~5e8,\n    so those are capped at MAX_QUBIT_OR_BIT_ID. kickmix also allows a million registers, at\n    ~110 bytes each even if empty, so a circuit may have at most `max_registers`, the most its\n    benchmark needs. Every register must be named: the dfthcsos verifier crashes on an unnamed one.\n    \"\"\"\n    import kickmix\n    circuit = kickmix.Circuit.from_file(path, format=path.suffix.removeprefix('.'))\n    unsupported = set(circuit.operation_statistics()) - ALLOWED_INSTRUCTIONS\n    if unsupported:\n        raise ValueError(f'unsupported instructions {sorted(unsupported)}')\n    largest_id = max(circuit.num_qubits, circuit.num_bits) - 1\n    if largest_id >= MAX_QUBIT_OR_BIT_ID:\n        raise ValueError(f'qubit or bit id {largest_id} is above the limit of {MAX_QUBIT_OR_BIT_ID - 1}')\n    if circuit.num_registers > max_registers:\n        raise ValueError(f'{circuit.num_registers} registers, above the limit of {max_registers} for this benchmark')\n    if not all((isinstance(name, str) for name in circuit.register_data)):\n        raise ValueError('every register needs a name, given by its REGISTER line')\n    return circuit\n\ndef read_npz(path: pathlib.Path, spec: Mapping[str, tuple[str, tuple[int | str, ...]]]) -> dict[str, np.ndarray]:\n    \"\"\"Return the arrays `spec` names from an .npz; raise ValueError unless each is a plain number array as specified.\n\n    `spec` maps each key to the numpy dtype kinds it may have, such as 'f' for floats, and its shape,\n    in which a string names a dimension of any positive size that must agree wherever it recurs.\n\n    Each array's header is a Python literal of its dtype and shape, which np.load trusts: a few KB\n    of deflated zeros can claim a terabyte-sized array, a
+...[truncated]...
+ths) != 1:\n        raise ParticipantVisibleError(f'The submission must contain exactly one {description}, found {len(paths)}.')\n    return paths[0]\n\n\ndef preflight_directory(directory):\n    root = pathlib.Path(directory).resolve()\n    inv_path = find_one(root, 'invsqrt.km[xb]', 'inverse circuit')\n    dqi_path = find_one(root, 'dqi.km[xb]', 'DQI circuit')\n    chemistry = find_one(root, 'dfthcsos', 'chemistry directory', is_dir=True)\n    inv = read_circuit(inv_path, 1)\n    inv_qubits = inv.num_qubits\n    del inv\n    decoder = read_circuit(dqi_path, 4095 + 70)\n    decoder_qubits = decoder.num_qubits\n    del decoder\n    angles = sorted(chemistry.glob('angle_k_*.km[xb]'))\n    if not angles or {p.stem for p in angles} != {f'angle_k_{i}' for i in range(len(angles))}:\n        raise ValueError('Angle circuits must have consecutive numbering with no duplicate formats')\n    angle_widths = []\n    for path in angles:\n        circuit = read_circuit(path, 128)\n        if circuit.num_qubits > 128:\n            raise ValueError('ANGLE circuit exceeds the 128-qubit cap')\n        angle_widths.append(circuit.num_qubits)\n        del circuit\n    specification = {\n        'U': ('f', ('R', 'B', 76)), 'W': ('f', ('R', 'B', 'C')),\n        'H2_I': ('f', ('R', 'C')), 'H1_I': ('f', ()),\n        'Hsym_lower': ('f', (2926,)), 'tree_edges': ('iu', (75, 2))\n    }\n    npz_path = find_one(chemistry, 'submission.npz', 'factorization')\n    arrays = read_npz(npz_path, specification)\n    paths = [inv_path, dqi_path, *sorted(angles, key=lambda p: int(p.stem.rsplit('_', 1)[1])), npz_path]\n    return {'status': 'PASS', 'scope': 'Official file readers and archive layout; separate task PASS required',\n            'invsqrt_qubits': inv_qubits, 'dqi_qubits': decoder_qubits,\n            'angle_qubits': angle_widths, 'factorization_shape': list(arrays['W'].shape),\n            'archive_members': [str(p.relative_to(root)).replace('\\\\', '/') for p in paths]}\n",encoding="utf-8")
+# ---- [code] (1706 chars)
+from metric_preflight import preflight_directory
+contract=preflight_directory(FINAL)
+assert contract['status']=='PASS' and set(contract['archive_members'])==set(MEMBERS)
+assert len(contract['angle_qubits'])==15 and max(contract['angle_qubits'])==123
+archive=WORK/'submission.zip'
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for name in sorted(MEMBERS):
+        info=zipfile.ZipInfo(name,date_time=(1980,1,1,0,0,0));info.create_system=3
+        info.external_attr=0o600<<16;info.compress_type=zipfile.ZIP_DEFLATED
+        with z.open(info,'w') as target,(FINAL/name).open('rb') as source:shutil.copyfileobj(source,target,8<<20)
+with zipfile.ZipFile(archive) as z:
+    assert len(z.namelist())==len(set(z.namelist()))==18 and z.testzip() is None
+    assert {n:hashlib.file_digest(z.open(n),'sha256').hexdigest() for n in z.namelist()}==MEMBERS
+manifest={'members':MEMBERS,'archive_sha256':sha(archive),'archive_bytes':archive.stat().st_size,'contract':contract,
+ 'projection':projection,'full_environment_match':CACHE_VALID,'verification_modes':MODES,'fixed_development_salt':SALT,
+ 'previous_observed_score':19.24359,'current_version_observed_score':None,'build':BUILD}
+(WORK/'release_manifest.json').write_text(json.dumps(manifest,indent=2))
+table.to_csv(WORK/'verified_costs.csv',index=False)
+(WORK/'LICENSE').write_text(COMPILER_SOURCE['LICENSE'])
+(WORK/'NOTICE').write_text(COMPILER_SOURCE['NOTICE']+'\n'+(DATA/'DQI_NOTICE.md').read_text())
+print(f'submission.zip: {archive.stat().st_size/2**20:.2f} MiB | 18 verified members')
+print('SHA-256:',manifest['archive_sha256']);print(f'Fixed-salt full-check projection: {projection:.6f}')
+display(FileLink(str(archive)))
+
+# ---- [markdown]
+## Sources and credit
+
+- [Ahmed Berat Özer — DF-THC Group Compression, v8](https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression), [v8 components](https://www.kaggle.com/datasets/ahmedberatozer/vqcc-v8-components): the Bézout–Schur splice, R4/B255/C128 factorization, pruning/quantization/offset optimization, and generalized kernel-relation compiler. The DQI binary and factorization are unchanged here.
+- [mrmeows — open circuits and research notes](https://www.kaggle.com/code/mrmeows/15-75-circuits-let-s-all-reach-the-plateau): the 63-qubit inverse square root, round17 Bézout transform, paired-product lookup algebra, kernel tools, native checker and HMR emitter. Compiler sources are Apache 2.0.
+- [Alex Chilton — Schur at 883 qubits](https://www.kaggle.com/code/alexchilton/toffolis-go-18-3-schur-dqi-at-883-qubits): the narrower reverse synthesis and the pinned invsqrt source output. The continued-fraction Schur design originates with **jday96314**. The DQI source notice is preserved verbatim; its upstream repository does not state a source-code licence.
+- Earlier foundations credited upstream include Dmitrii Gluzdov, SomeJoint / Agniv Banerjee, manwithacat, Phuc Thai, Kozykorpesh, Artem1410, Rudra Bhaskar, Marsyas, Sumit Chongder, marculera, Michael Rustad and other contributors named in the source headers and DQI notice.
+- [Google Quantum AI competition data and verifiers](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/data) define the register contracts, accuracy constraints and cost; they are unchanged.
+
+New here: use the freed lookup workspace for five words, retune the relation budget, regenerate the exact certificates and compare full costs under unchanged physics. Earlier C59 experiments remain available in history. The compiler sources, plans, licence and attribution notices are exported with the result.

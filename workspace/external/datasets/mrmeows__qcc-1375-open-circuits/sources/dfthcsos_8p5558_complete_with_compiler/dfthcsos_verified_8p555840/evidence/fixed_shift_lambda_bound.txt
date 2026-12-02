@@ -1,0 +1,67 @@
+# Independent fixed-shift normalization-bound audit
+
+**Confirmed:** under the pinned mathematical definitions, every accepted chemistry state satisfies
+
+\[
+\lambda_{\rm eff} > 46.78617959252637.
+\]
+
+The inequality is independent of R/B/C, angle precision, tree, gauge, and either accuracy residual. It excludes the proposed 43.65 under these fixed shifts. It is an analytic limit, not an achieved score or a claim that the bound can be attained.
+
+## Conventions checked
+
+The NPZ's `W` stores the real weights \(w_{bc}\). Its `H2_I` stores \(o_c+\sum_b w_{bc}\); the native offset is \(o_c=\texttt{H2_I}_c-\sum_b w_{bc}\). This is `verify.py:151–168`. The loaded shift is fixed: `load_inputs` replaces submitted `H1_I` and `Hsym_lower` before deriving \(S,\beta\), at `verify.py:200–229`.
+
+Write \(L_1=\sum_j|e_j|\), \(\tau=\sum_j e_j\), \(a_c=\sum_b|w_{bc}|\), \(s_c=\sum_b w_{bc}\), and \(g=E_{\rm gap}\). The official formulas at `scoreinfra/dfthc_math.py:346–363` give
+
+\[
+\Lambda=L_1+\tfrac14\sum_c(a_c+|o_c+s_c|)^2,\qquad
+g=k+L_1-\tau+\tfrac12\sum_c o_c^2,
+\]
+
+where \(k=E_{\rm upper}-E_{\rm core}+\eta\beta\). Therefore
+
+\[
+2\Lambda-g=(L_1+\tau)-k+\tfrac12\sum_c\left[(a_c+|o_c+s_c|)^2-o_c^2\right]\ge-k.
+\]
+
+Every bracket is nonnegative: \(a_c\ge|s_c|\), and the triangle inequality gives \(a_c+|o_c+s_c|\ge|o_c|\). Also \(L_1+\tau=2\sum_j\max(e_j,0)\ge0\). The proof does not need the additional identity \(\mathrm{tr}X_c=s_c\).
+
+## Independently extracted constants
+
+| Quantity | Pinned value |
+|---|---:|
+| Upper energy | -22140.27335 |
+| Core energy | -21021.2140122 |
+| Electrons | 113 |
+| Stored H1_I | 1.4956111907958984 |
+| Trace of S after official float32 conversion | -6.9189876122400165 |
+| beta | 4.955104996915907 |
+| k | -559.13247314850377733819186687469482421875 |
+| Strict gap floor | 3.914898 |
+
+`scoreinfra/reference.py:52–56` fixes the particle number and upper energy. The hash-pinned FCIDUMP's scalar-core record is its final line, 4,285,132. The official shift conversion includes the required float32 rounding. `verify.py:363–370` rejects equality at the gap floor, so the bound is strict:
+
+\[
+\lambda_{\rm eff}^2=g(2\Lambda-g)\ge g(-k)>3.914898\times559.1324731485038.
+\]
+
+Achieving 43.65 under this inequality would require \(g\le 3.407640570885\), below the official strict floor.
+
+## Scope and possible loopholes
+
+No physical or algorithmic loophole was found under unchanged `dfthcsos.verify`. Different factorizations, offsets, finite-bit words, nonorthogonal decoded one-body rows, and row permutations still obey the same formulas. The two accuracy gates are not needed for this bound. The one-body normalization is the sum of absolute ideal eigenvalues, including when the finite-bit prefix is nonorthogonal (`dfthc_math.py:346–357`). Changing submitted shift fields also cannot change the bound because the official loader replaces them.
+
+The verifier returns binary64 numbers and checks its effective normalization against a 100-digit Decimal calculation with relative tolerance `1e-6` (`dfthc_math.py:234–277,365–373`). This audit establishes the exact mathematical inequality, not an interval certificate over every pathological floating-point bit pattern. The approximately 7.18% difference from 43.65 is far beyond ordinary rounding and that consistency tolerance. A low value obtained only through numerical corruption would not supply a valid physical-factorization counterexample.
+
+The saved spectral extension is unnecessary here. Its zero negative spectral mass and subtraction of a 1.52 error allowance produce the weaker 46.72254226713409 bound. Taking the maximum with the simple exact bound restores 46.78617959252637. No spectral computation was repeated for this audit.
+
+## Reproduce
+
+From `chem_project`:
+
+```sh
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 work/continuation_gauge/audit_universal_bound.py --out /absolute/path/to/new_audit
+```
+
+`report.json` records exact source lines, official file hashes, the reproducer hash, and 100-digit values. No chemistry verifier run or submission score is claimed.

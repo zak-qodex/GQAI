@@ -1,0 +1,163 @@
+# ---- [markdown]
+# Quantum AI — v22: the strongest public components of 2 November, with our changes and a new rounding technique
+
+This version collects, for each of the three tasks, the cheapest circuit we could verify with the unmodified
+official verifiers at their full default shot counts, and adds our own improvements where we have them. Every file is
+located by its SHA-256 and checked again after the copy; the verifiers then run inside this notebook.
+
+| Task | Circuit | Qubits | Ratio (reference / cost) |
+|---|---|---:|---:|
+| invsqrt | Ehan Mallick's 62-qubit circuit (two AND merges) | 62 | 20.650 |
+| dqi | yoyobar's update of busyaprime's rewrites of SomeJoint's 892-qubit decoder | 892 | 64.76 |
+| dfthcsos | Lera's (9, 143, 40) table, Lera's and Dmitrii Gluzdov's circuits, heliosli's weights, plus ours | 428 | 10.268 |
+
+Geometric mean in our local run: **23.947**. The DQI ratio moves slightly with the verifier's seed (rare decoder
+failures enter through the repetition factor R), so the leaderboard number can differ by a few tenths of a percent.
+
+# ---- [code] (1576 chars)
+import hashlib, json, math, os, pathlib, sys
+os.environ.update(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1')
+import pandas as pd
+from IPython.display import display
+
+INPUT = pathlib.Path(os.environ.get('QCT_INPUT', '/kaggle/input'))
+WORK = pathlib.Path(os.environ.get('QCT_WORK', '/kaggle/working'))
+SUB = pathlib.Path(os.environ.get('QCT_SUB', '/tmp/v22_submission'))
+SLUG = 'google-verifiable-quantum-circuit-compilation'
+COMP = next(p for p in [INPUT / 'competitions' / SLUG, INPUT / SLUG] if (p / 'kickmix').exists())
+DATA = next(INPUT.rglob('vqcc_v7.py')).parent
+ROOTS = [p for p in INPUT.iterdir() if p.name not in (SLUG, 'competitions')]   # everything but the competition data
+import lzma, shutil
+XZ = pathlib.Path(os.environ.get('QCT_XZ', '/tmp/v22_xz'))
+for i, p in enumerate(sorted(q for r in ROOTS for q in r.rglob('*.kmb.xz') if q.is_file())):   # xz-packed circuits: unpack once
+    dst = XZ / str(i) / p.name[:-3]
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    with lzma.open(p) as f, open(dst, 'wb') as g:
+        shutil.copyfileobj(f, g, 1 << 22)
+    print('unpacked', p.name, '->', dst, dst.stat().st_size // 2**20, 'MiB')
+if XZ.exists():
+    ROOTS.append(XZ)
+WORK.mkdir(parents=True, exist_ok=True)
+SUB.mkdir(parents=True, exist_ok=True)
+WORKERS = int(os.environ.get('QCT_WORKERS', os.cpu_count() or 4))
+REFERENCE = {'invsqrt': 2076774.233715282, 'dqi': 24439474177519.598, 'dfthcsos': 3355599588.3155365}
+print('competition data:', COMP, '| v7 folder:', DATA, '| other inputs:', [p.name for p in ROOTS], '| workers:', WORKERS)
+
+# ---- [code] (3447 chars)
+sys.path.insert(0, str(DATA))
+import vqcc_v7 as V
+V.PINS = {   # output file -> SHA-256; the notebook pins every file itself
+    'dfthcsos/angle_k_0.kmb': '8b698f14b339bd282e0332a1f105b41d60bfa5218d107c775db2532fbd88f774',
+    'dfthcsos/angle_k_1.kmb': '0d16c5108e48e40931d87f1e3ee12d4486e932b341989ce909a47b032e5a7745',
+    'dfthcsos/angle_k_10.kmb': 'e2668bf5666ca1e49541bef7a255b2100a8a513188fadef3a8dd4e892cfe2094',
+    'dfthcsos/angle_k_11.kmb': '5f69f385cb2040e7124e11e1cedb7cea0e0ffa6ad13abe81b2a337744cb9c2ac',
+    'dfthcsos/angle_k_12.kmb': 'f86995a0ea1990a11a43f1812f47e00a77658f71cc544d44bd5003e616111272',
+    'dfthcsos/angle_k_13.kmb': '4390c8114e191b0c74ccd8b6302e5e0ded4e8cb412a3f146eea9887551658876',
+    'dfthcsos/angle_k_14.kmb': '9e596deb120f20d1c92c350456ce9847314ba943a4d196e7942bac518a229f6c',
+    'dfthcsos/angle_k_2.kmb': 'b7b73491d3aeb59c70d023704df9f2ad69eb96c9d1f9e9920d33d60bd7852d11',
+    'dfthcsos/angle_k_3.kmb': 'c2437ad406d3772e961e7229580fba7b68c036b97ce36b4067c865e3af729f00',
+    'dfthcsos/angle_k_4.kmb': '0df35ae1cb26d3bc09f022b2a397a8b07e5c322283d2c8cf0a53a4bb11b9dd47',
+    'dfthcsos/angle_k_5.kmb': 'a9a649997bf0696a659c8cbf9e778f92bee2816b6212febc898ed51450ae42c3',
+    'dfthcsos/angle_k_6.kmb': '715673382c491b796865dbba235687eafebd16c745872d20f7ae1808f88a62ae',
+    'dfthcsos/angle_k_7.kmb': '31e004f932d42750e1dda98abdf3e0097941cb1b1bbd353ed692e52098119cfb',
+    'dfthcsos/angle_k_8.kmb': '046ac97b8c6ac9e1895a1da5dc89ea5df55bf487b1822d2ba11697c948145ff9',
+    'dfthcsos/angle_k_9.kmb': '10c37a55ab902357cf60c5cf529de0eec9e9497a03f0b2ad7a9888d26d9c1e63',
+    'dfthcsos/submission.npz': '3bff6fad2fe7484d55507fbd8bd8308c208132609d73dc65d0b040421b5fa99c',
+    'dqi.kmb': '148bc9bcc77d5de13df6da6b33a487cc8c7c1f52e1b24a11bae03705b24b05ec',
+    'invsqrt.kmb': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47',
+}
+ORIGIN = V.build(SUB, ROOTS)
+for out, src in ORIGIN.items():
+    print(f'{out:28s} <- {src}')
+import subprocess, time
+VER = COMP / 'verifiers'
+ENV = dict(os.environ, PYTHONPATH=os.pathsep.join([str(COMP / 'kickmix'), str(VER)]))
+COMMANDS = {   # the official verifiers, unmodified, at their default shot counts
+    'invsqrt': [VER / 'invsqrt' / 'verify_submission_invsqrt.py', SUB / 'invsqrt.kmb', '--max-workers', str(WORKERS)],
+    'dqi': [VER / 'dqi' / 'verify_submission_dqi.py', SUB / 'dqi.kmb'],
+    'dfthcsos': [VER / 'dfthcsos' / 'verify.py', SUB / 'dfthcsos'],
+}
+RESULTS = {}
+for task, cmd in COMMANDS.items():
+    t0 = time.time()
+    run = subprocess.run([sys.executable, '-u'] + [str(c) for c in cmd] + ['--salt', 'notebook-verification'],
+                         capture_output=True, text=True, env=ENV)
+    RESULTS[task] = json.loads(run.stdout[run.stdout.index('{'):]) if '{' in run.stdout else {'status': 'NO_OUTPUT', 'stderr': run.stderr[-2000:]}
+    print(f"{task}: {RESULTS[task].get('status')} cost {RESULTS[task].get('score')} ({time.time() - t0:.0f} s)")
+assert all(r.get('status') == 'PASS' for r in RESULTS.values()), {k: r.get('status') for k, r in RESULTS.items()}
+(WORK / 'verification.json').write_text(json.dumps(RESULTS, indent=1, default=str))
+import zipfile
+with zipfile.ZipFile(WORK / 'submission.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+    for p in sorted(SUB.rglob('*')):
+        if p.is_file():
+            z.write(p, p.relative_to(SUB).as_posix())
+print('submission.zip written,', (WORK / 'submission.zip').stat().st_size // 2**20, 'MiB')
+
+# ---- [markdown]
+## Results of this run
+
+All values below come from the official verifiers in this run (salt `notebook-verification`).
+
+# ---- [code] (625 chars)
+r = RESULTS
+rows = [('Inverse square root', 'invsqrt'), ('DQI decoder', 'dqi'), ('FeMoCo lookups', 'dfthcsos')]
+table = pd.DataFrame([{'Task': name, 'Qubits': r[k].get('num_qubits'), 'Toffoli (mean)': f"{r[k].get('toffoli_count', 0):,.0f}",
+                       'Cost': f"{r[k]['score']:.5g}", 'Reference cost': f'{REFERENCE[k]:.5g}',
+                       'Reference / cost': f"{REFERENCE[k] / r[k]['score']:.3f}"} for name, k in rows])
+score = math.prod(REFERENCE[k] / r[k]['score'] for k in REFERENCE) ** (1 / 3)
+display(table.style.hide(axis='index'))
+print(f'Score (geometric mean of reference / cost): {score:.4f}')
+
+# ---- [markdown]
+## DQI: the 892-qubit decoder
+
+The decoder is yoyobar's newer update ([2 November output](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits): lead-product reuse, tensor and product caching) of Akmal Xodarev's (busyaprime) rewrites ([LB 23.91003 | Exact DQI Rewrites at 892 Qubits](https://www.kaggle.com/code/busyaprime/lb-23-91003-exact-dqi-rewrites-at-892-qubits)) of SomeJoint's 892-qubit decoder ([SomeJoint, 23.85 Local GM](https://www.kaggle.com/code/somejoint/quantum-circuits-23-85-local-gm-892-qubit-dqi)), as Alex Chilton's [v77 portfolio](https://www.kaggle.com/code/alexchilton/23-94-lb-verified-three-task-portfolio) ships it (byte-identical in heliosli's and yoyobar's later outputs of 2 November). busyaprime's two exact rewrites measure out 24 flag-clearing blocks (twelve with manwithacat's two-wire clean ladder, [Hedge Wizardry HW-07](https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook)) and keep repeated AND products on provably idle wires, placed by an exact linear program; yoyobar's updates rewrite, among others, the same twelve-input and six-input flag chains. 892 qubits and 398,137 Toffolis a shot, against 399,970 for busyaprime's file in our v20. yoyobar notes that the decoder keeps approximate rare branches (one value error in one of three local 102,400-shot runs); this exact file has no error at either salt.
+
+This run: 0 value and 0 phase errors in 102,400 shots, 892 qubits, mean 398,137 Toffolis, ratio 64.762. With the verifier's default salt, which the public leaderboard uses, the same file also has 0 + 0 errors (ratio 64.762). Our history-cache pass finds no idle wire left in this file (yoyobar's latest update used the two we had found in its previous file), so the file is used byte for byte.
+
+# ---- [markdown]
+## FeMoCo chemistry
+
+The words and thirteen of the fifteen angle circuits (k = 1 to 13) are Lera's (marculera) second (9, 143, 40) factorization from [DF-THC 10x](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian?scriptVersionId=364385620). The circuits for k = 0 and k = 14 are Dmitrii Gluzdov's (version 44 of [Quantum Circuit Compilation from Source](https://www.kaggle.com/code/dmitriigluzdov/quantum-circuit-compilation-from-source), 334 Toffolis each instead of 335), as assembled in manwithacat's [The Real $150K Was the Friends We Made](https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made). The table weights W and H2_I are heliosli's newest refit (λ_eff 47.035602, as Alex Chilton's v77 ships it), continued from our v19 to v21 refinements ([portfolio](https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy); heliosli thanks Atakan Aldemir's [gap-3 notebook](https://www.kaggle.com/code/atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler) for pointing to Lera's tables).
+
+**Our change: λ_eff 47.035602 → 47.035246 with a wider safety margin.** The exact two-column Jacobi gauge, then our native augmented-Lagrangian polish, then a stepped error₁ continuation (floors 15, 17, 19 and 19.99 mHa, Jacobi between the steps; after manwithacat's HW-04) and a final free ALM. Only iterates at error₂ ≤ 19.999999 mHa and E_gap ≥ 3.9148983 are eligible: error₂ ends 1.0e-8 Ha below the limit (the input weights sit 2.2e-10 Ha below it) and E_gap 3.1e-7 above its floor.
+
+Official verifier: λ_eff 47.035246, error₁ 14.37610 mHa, error₂ 19.99999 mHa, E_gap 3.9148983, T 16,233 (9,492 in the two passes of the angle circuits), Q 428, ratio 10.26843.
+
+# ---- [markdown]
+## Inverse square root
+
+Unchanged since our v17: Ehan Mallick's circuit from [invsqrt 20.65: two 3-to-2 AND merges on y6225](https://www.kaggle.com/code/ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225). Its line: Akmal Xodarev (busyaprime)'s 63-qubit circuit on mrmeows' hybrid line; yoyobar's 62-qubit rework and four cone rewrites; our one-Toffoli history cache from v15; Ehan's two 3-to-2 AND merges. Our scans of this file for further merges, shared ANDs, domain-only reductions and caches found nothing that fits in 62 qubits.
+
+This run: mean 1,325.48 Toffolis, 62 qubits, cost 100,568.51, ratio 20.6503.
+
+# ---- [markdown]
+## Our research note: antithetic twins for low-bit angle rounding
+
+The chemistry block encoding loads the 75 Givens angles of every factor vector as 8-bit words (brot 8). Seven bits would remove the qubit cliff that forces B ≥ 129 and is worth about +14% in the chemistry ratio at B = 127 (measured on real 7-bit lookup circuits), but the rounding noise is too large: with marculera's own float64 open-gauge staged rounding, her continuous (9, 143, 46) table reaches error₂ 18.5 mHa with only 1% of the angles frozen, on track for ~25 mHa against the 20 mHa limit.
+
+**Idea.** Give the heaviest vectors of every group a second copy, each copy carrying half the weights, and round each pair antithetically: when an angle freezes, copy A takes its rounded value q_A and copy B the mirrored lattice point round(t_A + t_B − q_A). The pair's projectors then cancel the first-order rounding error, ½(u_A u_Aᵀ + u_B u_Bᵀ) = u uᵀ + O(step²). We added this pair freeze to marculera's Apache-2.0 rounder (about fifteen lines: the partner of every frozen angle is frozen in the same stage at the mirrored point).
+
+**Measured** on the same continuous table with the same float64 schedule, 16 twins per group (144 extra rows):
+
+| Rounding | error₂ after rounding | Squared penalty above the 11.69 mHa fit |
+|---|---:|---:|
+| 8 bits, plain | 18.72 mHa | 213.8 mHa² |
+| 8 bits, antithetic twins | **15.55 mHa** | **105.0 mHa² (−51%)** |
+| 7 bits, plain | stopped at 18.51 mHa (1.0% frozen), heading for ~25 | 206 at that stage |
+| 7 bits, antithetic twins | stopped at 18.96 mHa (3.7% frozen), heading for ~23 | 8-bit quality up to 1% frozen, then the untwinned vectors dominate |
+
+**Why it is not in this submission.** In the official cost model every twin is a full row: 16 per group push B from 143 to 159, which adds a tenth inner state-preparation block and 10% more lookup rows. Spending the error room on fewer columns or more coded bits does not pay that back on the tables we have, and keeping today's 143 rows as 127 real vectors plus 16 twins needs a 127-vector table that we could only fit to 15.16 mHa (400k Adam steps from a pruned C46). We share it because it is a cheap, general way to buy rounding accuracy with rows; a different table or row price may make it pay.
+
+**Also measured today:** the one-body rows are no obstacle to 7 bits (marculera's progressive one-body rounding gives error₁ 16.9 mHa at 7 bits on this table's h1′, 6.9 at 8 bits); dropping a column at fixed words has an error₂ floor of 21.45 mHa (C39); caches that hop between idle wires fit 1 of the 2,089 exact recomputations left in busyaprime's DQI; and the constant-seed invsqrt model buys one rotation, not fifteen, because the 62-qubit circuit already phases a 26-bit output.
+
+# ---- [markdown]
+## Sources and credits
+
+- **Portfolio:** Alex Chilton's [23.94 LB: Verified Three-Task Portfolio](https://www.kaggle.com/code/alexchilton/23-94-lb-verified-three-task-portfolio) (v77) and heliosli's [The dataset is public now. Enjoy!](https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy) are the starting point for all three tasks; our changes are described in each section.
+- **invsqrt:** Ehan Mallick ([two 3-to-2 AND merges](https://www.kaggle.com/code/ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225)), yoyobar (62-qubit rework and cone rewrites, made with GPT-6 Astra per its author), heliosli, Akmal Xodarev (busyaprime), mrmeows / team selenium, and the lineage they credit (Phuc Thai / DePie, Dmitrii Gluzdov, marsyas). Ours: the one-Toffoli history cache.
+- **dqi:** yoyobar ([the newer update](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits): lead-product reuse, tensor and product caching, with GPT-6 Astra per its author); Akmal Xodarev (busyaprime: [the two exact rewrites](https://www.kaggle.com/code/busyaprime/lb-23-91003-exact-dqi-rewrites-at-892-qubits)); manwithacat ([HW-07](https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook), the two-wire clean ladder at twelve of the sites); SomeJoint / Agniv Banerjee ([892-qubit decoder](https://www.kaggle.com/code/somejoint/quantum-circuits-23-85-local-gm-892-qubit-dqi)) and the work they credit: GPT-6 Astra Pro, Claude, Ali Haydar Özdağ (ahoirg, carried pole flags), yoyobar's one-carry history and the earlier decoder line (Alex Chilton, jday96314 (QuantumAI; no licence stated), mrmeows, manwithacat, Dmitrii Gluzdov, ViberTeam, Phuc Thai / DePie); busyaprime credits Ahmed Berat Özer for the idea of product caching on this line; heliosli (portfolio).
+- **dfthcsos:** Lera / marculera ([DF-THC 10x](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian?scriptVersionId=364385620): the (9, 143, 40) factorization, its words and thirteen angle circuits) and the sources credited there: Ahmed Berat Özer, somejoint, mrmeows, heliosli, lightningv08, kozykappa, Kozykorpesh and Sumit Chongder, Artem1410 (anazemcev), haideptry via phucthaiv02, Michael Rustad, k256net and Dmitrii Gluzdov; Dmitrii Gluzdov (the circuits for k = 0 and 14); manwithacat (their assembly); heliosli (the W, H2_I refit); Atakan Aldemir (the pointer to Lera's tables). Ours: the change described above.
+
+Organizers: task definitions, verifiers and kickmix
+([competition](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)).

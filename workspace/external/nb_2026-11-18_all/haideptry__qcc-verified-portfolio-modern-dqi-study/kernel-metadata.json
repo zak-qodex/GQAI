@@ -1,0 +1,26 @@
+{
+  "id": "haideptry/qcc-verified-portfolio-modern-dqi-study",
+  "id_no": 140743822,
+  "title": "QCC | Verified Portfolio + Modern DQI Study",
+  "code_file": "qcc-verified-portfolio-modern-dqi-study.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "phucthaiv02/qcc-best-circuits",
+    "phucthaiv02/qcc-best-invsqrt-circuit"
+  ],
+  "kernel_sources": [
+    "manwithacat/the-real-150k-was-the-friends-we-made"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

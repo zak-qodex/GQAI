@@ -1,0 +1,117 @@
+# ---- [markdown]
+# Public portfolio · invsqrt 62Q · DQI 892Q · Chemistry 428Q
+
+V20 combines Heliosli's latest public Chemistry weights (`6a5`) with our DQI update (`e01`) and the retained public invsqrt circuit.
+
+| Task | Qubits | Recorded local cost | Reference/cost | Improvement over current public baseline |
+|---|---:|---:|---:|---:|
+| Invsqrt |62|100,568.49919|20.65035×|0%|
+| DQI · one paid gate saved |892|377,369,500,307.27|64.76269×|0.000254403%*|
+| Chemistry · latest Heliosli weights |428|317,572,833.2245152|10.56639×|0% — same public weights|
+
+*DQI improvement uses the separate same-seed comparison: 377,370,393,084.72 → 377,369,433,041.88. The cost column uses the Notebook-salt sample. The gate change is **CSWAP −2, CCX +1, CCZ unchanged: net one fewer Toffoli-equivalent gate**, at the same 892 qubits. No new rare-branch omission is introduced.
+
+The conditional three-task score estimate is **about 24.17647**. Our v18 scored **24.17643**; v19 ran without a competition submission. V20 has not been scored yet.
+
+The exact new DQI passed two complete 102,400-shot local verifier runs with zero value/phase errors. Chemistry passed two 87,232-shot salts; its error₂ margin is about 2.20e−10 Ha. Invsqrt retains its historical exact-byte evidence. These finite samples do not guarantee a future score. Details are in `verification-summary.json`.
+
+# ---- [code]
+from pathlib import Path
+import os
+from IPython.display import Image, display
+
+roots = [Path(os.environ["QCC_DATASET_DIR"])] if "QCC_DATASET_DIR" in os.environ else [
+    Path("/kaggle/input/qcc-local-sota-20261031"),
+    Path("/kaggle/input/datasets/yoyobar/qcc-local-sota-20261031"),
+]
+DATASET = next((p for p in roots if (p / "portfolio-manifest.json").is_file()), None)
+if DATASET is None:
+    raise FileNotFoundError("Attach the public yoyobar/qcc-local-sota-20261031 dataset.")
+display(Image(filename=str(DATASET / "submission-meme.png"), width=680))
+
+# ---- [markdown]
+## Short timeline
+
+- **Invsqrt:** mrmeows / team selenium → busyaprime 63Q → yoyobar and GPT-6 Astra's 62Q rework and cone rewrites → Ahmed Berat Özer's phase correction → Ehan Mallick's two AND merges. The public 62Q circuit remains selected.
+- **DQI:** public decoder lineage → SomeJoint 892Q → Busya PRIME and other public improvements → our lead/cache composition and small cache updates → public `3f7` → v20's `e01`, saving one additional paid gate. Our earlier F3 888Q work removed 56 static CCX on a different circuit and remains part of the research history.
+- **Chemistry:** Lera's C40 factorization/words → public weights by Heliosli, Ahmed Berat Özer, sigmaborov, SomeJoint and others, with manwithacat's loaders → public `1a983` at 317,573,293.41 → our local coefficient refinement `2094` at 317,573,264.64 → newer Heliosli `6a5` at **317,572,833.22**, selected unchanged in v20. Our prior refinement and tools remain recorded research.
+- **Observed LB:** v8 23.17116 → v10 23.26622 → v11 23.83433 → v12 23.87361 → v13 23.94667 → v14 23.94680 → v15 23.94687 → v16 23.94701 → v17 24.17131 → v18 **24.17643**. V19 was not submitted; v20's **24.17647** is still a conditional estimate.
+
+Relative to v18's older public Chemistry, the selected upstream weights reduce cost by 955.2421 (0.000300794%). Relative to the latest Heliosli portfolio, the additional improvement in this release comes only from our DQI change.
+
+# ---- [markdown]
+## Sources, credit and license
+
+This release preserves the component lineage and source notices in the dataset's `CREDITS.md`, `LICENSE_SCOPE.md`, `UPSTREAM-HEDGE-HW13-CREDITS.md` and `UPSTREAM-C40-NEW-LOADERS-CREDITS.md`.
+
+- **Invsqrt:** Ehan Mallick's 62-qubit circuit is retained byte for byte from [Alex Chilton's three-task portfolio](https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio), which credits [Ehan Mallick](https://www.kaggle.com/code/ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225) and builds on [yoyobar's 62-qubit circuit](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits). The earlier public lineage includes busyaprime, mrmeows / team selenium, Ahmed Berat Özer and [manwithacat](https://www.kaggle.com/code/manwithacat/vqcc-quantum-voodoo), as well as Phuc Thai (DePie), Dmitrii Gluzdov and marsyas. The original 62Q and cone work is credited to yoyobar with GPT-6 Astra.
+- **DQI:** This release updates the public `3f7` circuit to `e01b8f31…707e4`; the claim is limited to its observed gate delta (CCX +1, CSWAP −2, CCZ 0, net one fewer paid Toffoli-equivalent gate) and fixed 892-qubit count. It does not claim knowledge of an upstream author's private method. The decoder lineage includes [SomeJoint's 892-qubit decoder](https://www.kaggle.com/code/somejoint/quantum-circuits-24-15-local-gm-892-qubit-dqi), [Busya PRIME's exact rewrites](https://www.kaggle.com/code/busyaprime/lb-23-91003-exact-dqi-rewrites-at-892-qubits), Ali Haydar Özdağ, manwithacat, Heliosli and other public contributors. The source notebook credits GPT-6 Astra Pro and Claude, and traces earlier work through Alex Chilton, jday96314's QuantumAI decoder, mrmeows, Dmitrii Gluzdov, ViberTeam and Phuc Thai (DePie). No new rare-branch omission is introduced by this release.
+- **Chemistry weights:** v20 imports Heliosli's [latest public C40 weights](https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy), NPZ `6a5ec5dc…730eb15`, on Lera's (9, 143, 40) factorization. Public lineage includes [Ahmed Berat Özer](https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression), sigmaborov, yoyobar, manwithacat and SomeJoint. This release selects the published weight file as-is and does not claim to reproduce or know Heliosli's private optimizer. The earlier local `2094` scale-and-gauge microstep remains in the research history but is not in the selected portfolio.
+- **Chemistry loaders:** [manwithacat's Hedge Wizardry loaders](https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook) use [Lera's C40 table and emitter](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian). Related kernel-relation compiler ideas are credited to lightningv08 (Vladislav Lavrentev), Ahmed Berat Özer and mrmeows; extended-relation ideas to matousakura. The HW-13 author credits assistance from Claude (Anthropic).
+- **Portfolio cross-checks:** [Alex Chilton](https://www.kaggle.com/code/alexchilton/24-17-lb-verified-three-task-portfolio) and [The Real $150K](https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made).
+- **Organizers:** Google Quantum AI / Qualtran for the tasks, verifiers and SDK.
+
+### License
+
+Original notebook code and prose by yoyobar are licensed under [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), included in the dataset. Third-party circuits, source materials and datasets retain their own terms; importing them does not relicense them. The DQI source lineage includes an earlier repository without an explicit source license, and this notebook does not relicense it. The supplied image is not relicensed by this notice. The dataset metadata lists its license separately as Other; this is distinct from the notebook's Apache-2.0 license.
+
+# ---- [markdown]
+## Submission file
+
+The next cell packages the 18 pinned dataset files and checks each member's SHA-256 before and after writing `/kaggle/working/submission.zip`. It does not submit the entry or rerun scientific verification.
+
+# ---- [code]
+# Copyright 2026 yoyobar
+# SPDX-License-Identifier: Apache-2.0
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
+import hashlib, json, os, shutil
+
+manifest_path = DATASET / "portfolio-manifest.json"
+with manifest_path.open("rb") as f:
+    if hashlib.file_digest(f, "sha256").hexdigest() != "dcac2181f809523eff2c070b4747d5ccfd0dbd0d647b8112b152e0d198bc48f3":
+        raise ValueError("Unexpected portfolio manifest identity")
+manifest = json.loads(manifest_path.read_text())
+expected = {name: row["sha256"] for name, row in manifest["entries"].items()}
+names = {"invsqrt.kmb", "dqi.kmb", "dfthcsos/submission.npz"} | {f"dfthcsos/angle_k_{i}.kmb" for i in range(15)}
+if set(expected) != names:
+    raise ValueError("Unexpected manifest member set")
+
+source = DATASET / "submission"
+working = Path(os.environ.get("QCC_WORKING_DIR", "/kaggle/working"))
+working.mkdir(parents=True, exist_ok=True)
+temporary = working / "submission.tmp"
+archive_path = working / "submission.zip"
+try:
+    with ZipFile(temporary, "w", compression=ZIP_DEFLATED, compresslevel=6) as archive:
+        for name in sorted(names):
+            path = source / name
+            info = ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = ZIP_DEFLATED
+            info.create_system = 3
+            info.external_attr = 0o100644 << 16
+            info.file_size = path.stat().st_size
+            digest = hashlib.sha256()
+            with path.open("rb") as input_file, archive.open(info, "w", force_zip64=True) as output_file:
+                for chunk in iter(lambda: input_file.read(8 * 1024 * 1024), b""):
+                    digest.update(chunk)
+                    output_file.write(chunk)
+            if digest.hexdigest() != expected[name]:
+                raise ValueError(f"Unexpected circuit identity: {name}")
+    with ZipFile(temporary) as z:
+        if len(z.namelist()) != 18 or set(z.namelist()) != names:
+            raise ValueError("Unexpected submission ZIP members")
+        for name in sorted(names):
+            with z.open(name) as f:
+                if hashlib.file_digest(f, "sha256").hexdigest() != expected[name]:
+                    raise ValueError(f"Packaged identity changed: {name}")
+    temporary.replace(archive_path)
+except Exception:
+    temporary.unlink(missing_ok=True)
+    raise
+with archive_path.open("rb") as f:
+    output_sha = hashlib.file_digest(f, "sha256").hexdigest()
+(working / "submission-provenance.json").write_text(json.dumps({"submission_sha256": output_sha, "files": expected}, indent=2))
+print("Ready:", archive_path)
+print("18 circuit identities verified. ZIP SHA-256:", output_sha)
+print("Packaging only; no verifier or competition submission was run by this cell.")

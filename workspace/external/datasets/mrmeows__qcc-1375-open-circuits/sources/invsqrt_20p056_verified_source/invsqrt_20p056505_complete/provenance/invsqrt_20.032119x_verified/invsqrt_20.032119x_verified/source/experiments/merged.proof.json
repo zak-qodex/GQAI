@@ -1,0 +1,11 @@
+{
+  "passes": [],
+  "original_source_sha256": "78c7b496685e95b1c0dd1ca94f04c263101a2d6f68e683d1b88de33701812325",
+  "Q": 63,
+  "static_toffolis": 1480,
+  "T": 1,
+  "fine_rotations": 44,
+  "kmb_sha256": "844a6cc9271cb383f01319284f8cdb8fea17a5e14a91087ca407ad54efd98bd7",
+  "phase_changes": false,
+  "measurement_changes": false
+}

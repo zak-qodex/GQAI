@@ -1,0 +1,52 @@
+{
+  "source": "round7_root/sparse64_final.kmx",
+  "source_sha256": "7903708289053a5c36ad5ce8e9f87f6e6062b2feecfe38b91d7471b899929443",
+  "output_sha256": "1bd5891dec80f5bbc16b3c68c3ec8cd282457005971ec7442d31b540444b6d46",
+  "full_domain_inputs": 3133452,
+  "source_peak": 64,
+  "Q": 64,
+  "static_toffolis": 1492,
+  "T": 1,
+  "fine": 44,
+  "selected": [
+    {
+      "s": 25149,
+      "e": 25302,
+      "weight": 1,
+      "first": {
+        "line": 25149,
+        "controls": [
+          40,
+          22
+        ],
+        "target": 0,
+        "depth": 0,
+        "zero_target": false
+      },
+      "last": {
+        "line": 25302,
+        "controls": [
+          40,
+          22
+        ],
+        "target": 0,
+        "depth": 0,
+        "zero_target": false
+      },
+      "temp": 64
+    }
+  ],
+  "cache_count": 1,
+  "expected_mean_toffoli_savings": 1,
+  "certificates": [
+    {
+      "first": 25149,
+      "last": 25302,
+      "predicate_context": [],
+      "full_domain_inputs": 3133452,
+      "product_sha256": "77383b20e3c243658fc94632c16ecb6f528d0b88e6f2221fafa49248c25a17f0",
+      "phase_proof": "Fresh HMR measures the cached AND; its coefficient equals the final control product, exactly canceled by immediate CZ under the same predicate. The fresh classical outcome has no later reader."
+    }
+  ],
+  "seconds": 5.367722193000191
+}

@@ -1,0 +1,39 @@
+{
+  "status": "EXACT_FULL_DOMAIN_TAIL_REPLACEMENT_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "ebe720e6f2fa2caba4c518fee87967bafc0a5b11a21b785a9443c405e108a2c8",
+  "sha256": "187077bf0deea23c48ca1213828d8a86486d463a961cf3c9a45010ed8a61d9d8",
+  "interval": [
+    24782,
+    25668
+  ],
+  "old_tail_toffolis": 6,
+  "new_tail_toffolis": 3,
+  "new_measurements": [
+    610,
+    611,
+    612
+  ],
+  "new_phase_fixups": [
+    [
+      25510,
+      "b610"
+    ],
+    [
+      25589,
+      "b611"
+    ],
+    [
+      25589,
+      "b612"
+    ]
+  ],
+  "removed_old_clifford_repairs": 8,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_phase_coefficients_equal": true,
+  "Q": 63,
+  "static_toffolis": 1480,
+  "T": 1,
+  "fine": 41,
+  "official_full_verifier": false
+}

@@ -1,0 +1,87 @@
+{
+  "device": "mps",
+  "status": "PASS",
+  "checks": [
+    {
+      "array": "H1_I",
+      "shape": [],
+      "byte_identical": true,
+      "finite": true
+    },
+    {
+      "array": "H2_I",
+      "shape": [
+        9,
+        39
+      ],
+      "byte_identical": false,
+      "finite": true
+    },
+    {
+      "array": "Hsym_lower",
+      "shape": [
+        2926
+      ],
+      "byte_identical": true,
+      "finite": true
+    },
+    {
+      "array": "U",
+      "shape": [
+        9,
+        143,
+        76
+      ],
+      "byte_identical": true,
+      "finite": true
+    },
+    {
+      "array": "W",
+      "shape": [
+        9,
+        143,
+        39
+      ],
+      "byte_identical": false,
+      "finite": true
+    },
+    {
+      "array": "angle_words",
+      "shape": [
+        1363,
+        75
+      ],
+      "byte_identical": true,
+      "finite": null
+    },
+    {
+      "array": "brot",
+      "shape": [],
+      "byte_identical": true,
+      "finite": null
+    },
+    {
+      "array": "tree_edges",
+      "shape": [
+        75,
+        2
+      ],
+      "byte_identical": true,
+      "finite": null
+    }
+  ],
+  "changed": [
+    "H2_I",
+    "W"
+  ],
+  "added_metadata": [
+    "offset_W"
+  ],
+  "removed_metadata": [],
+  "metadata_scope": "offset_W is an added finite 9x39 array; original official read_factorization reads only FACTORIZATION_KEYS, not offset_W; preserve original archive bytes.",
+  "angle_words": 102225,
+  "encoded_domain_violations": 0,
+  "previous_sha256": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+  "selected_sha256": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036",
+  "scope": "Exact common array bytes compared on GPU, all arrays finite, word/address/rotation data unchanged. Accuracy and cost require a separate complete original native chemistry check, not performed by this MPS audit; that check is prepared but not yet run."
+}

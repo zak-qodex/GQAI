@@ -1,0 +1,34 @@
+{
+  "id": "rishabh2007/core-ml-on-insomnia-dataset-sklearn-stats",
+  "id_no": 143567547,
+  "title": "Core ML on insomnia dataset |  Sklearn | stats ",
+  "code_file": "core-ml-on-insomnia-dataset-sklearn-stats.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "sklearn",
+    "statistical analysis",
+    "multiclass classification"
+  ],
+  "dataset_sources": [
+    "parjunwoo/fooddatasert",
+    "lalit7881/indian-packaged-foods-nutritional-dataset-2026",
+    "iabhishekofficial/mobile-price-classification",
+    "samartalwar/sleep-debt-and-screen-time-late-night-phone-habits",
+    "mkhoirulmustaqim/student-depression-detection-dataset"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation",
+    "name-that-llm",
+    "playground-series-s6e10",
+    "playground-series-s6e11"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_GLOBAL_INDEPENDENT_HMR_PHASE_AND_ANGLE_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source_sha256": "bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8",
+  "candidate_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+  "old_prefix_end": 41011,
+  "new_prefix_end": 44328,
+  "byte_identical_suffix_lines": 1070,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_HMR_phase_coefficients_equal": true,
+  "every_angular_phase_control_function_and_angle_equal": true,
+  "angular_phase_sites": 48,
+  "all_later_adaptive_normalization_bytes_unchanged": true,
+  "seconds": 10.287160661999224
+}

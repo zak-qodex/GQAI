@@ -1,0 +1,75 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "full_domain_inputs": 3133452,
+  "interval": [
+    12938,
+    14901
+  ],
+  "identity": "q44=NOR(q7,q38)",
+  "records": [
+    {
+      "at": 12938,
+      "operation": "erase",
+      "parents": [
+        7,
+        38
+      ],
+      "bit": 343
+    },
+    {
+      "at": 13471,
+      "operation": "restore",
+      "parents": [
+        7,
+        38
+      ]
+    },
+    {
+      "at": 13554,
+      "operation": "erase",
+      "parents": [
+        7,
+        38
+      ],
+      "bit": 344
+    },
+    {
+      "at": 14143,
+      "operation": "restore",
+      "parents": [
+        7,
+        38
+      ]
+    },
+    {
+      "at": 14252,
+      "operation": "erase",
+      "parents": [
+        7,
+        38
+      ],
+      "bit": 345
+    },
+    {
+      "at": 14901,
+      "operation": "restore",
+      "parents": [
+        7,
+        38
+      ]
+    }
+  ],
+  "original_operations_with_identical_operands": 1963,
+  "exact_all_wire_endpoint": true,
+  "fresh_random_hmr": 3,
+  "all_fresh_measurement_phase_coefficients_zero": true,
+  "all_original_measurement_and_rotation_operands_unchanged": true,
+  "added_unconditional_toffolis": 3,
+  "whole_merge_lifetime": true,
+  "old_static_toffolis": 1506,
+  "new_static_toffolis": 1509,
+  "old_interval_peak": 72,
+  "new_interval_peak": 72,
+  "source_sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844",
+  "output_sha256": "4ca0ae463790db9092385bddd463ec436b67c73c8d577392d20a86bda0211dc6"
+}

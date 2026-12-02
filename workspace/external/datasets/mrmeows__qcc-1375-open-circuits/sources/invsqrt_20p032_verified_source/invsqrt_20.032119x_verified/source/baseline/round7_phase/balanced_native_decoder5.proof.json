@@ -1,0 +1,49 @@
+{
+  "status": "EXACT_FULL_DOMAIN_DECODER_REPLACEMENT",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "392d294e7b9552e16db59625836d632353d42597b81410be9c07255748c81053",
+  "original_native_sha256": "a2f1270a735f8ab208cc0a323a8eb692a4dc1723b6a287868fed0ab98eec6070",
+  "output_sha256": "74bf29e8d92f90b7ec848785941466f45141238a8beeceb6b859f976847af423",
+  "original_interval": [
+    17539,
+    17573
+  ],
+  "new_interval": [
+    17539,
+    17562
+  ],
+  "old_decoder_products": 6,
+  "new_decoder_products": 5,
+  "old_prefix_peak": 64,
+  "new_prefix_peak": 64,
+  "old_local_peak": 64,
+  "new_local_peak": 64,
+  "in_place_identity": "CX G,F; CSWAP G,q2,F converts F to b0 and removes b0*G marker",
+  "direct_flags": "b1=F*q0; h=F*q1; G=b1 OR h; b2=h*NOT(q3)",
+  "original_prefix_HMRs": 65,
+  "new_prefix_HMRs": 62,
+  "all_quantum_endpoint_functions_identical": true,
+  "all_independent_residual_HMR_coefficients_identical": true,
+  "changed_classical_slots_dead_before_overwrite": [
+    487,
+    488,
+    489,
+    490
+  ],
+  "residual_HMR_symbols": [
+    "source:17537/b326",
+    "source:17538/b327"
+  ],
+  "all_new_measurement_phases_zero": true,
+  "no_input_dependent_measurement_branches": true,
+  "suffix_byte_identical": true,
+  "old_static_toffolis": 1480,
+  "new_static_toffolis": 1479,
+  "unconditional_toffoli_saving": 1,
+  "T": 1,
+  "fine": 44,
+  "whole_submission": true,
+  "official_verifier": false,
+  "named_Q": 64,
+  "kmb_sha256": "84b43f63074f8541aa014c7e3ea617aacc549e3223cefeac03ecafe44978be90"
+}

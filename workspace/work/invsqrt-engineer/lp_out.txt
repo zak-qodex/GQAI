@@ -1,0 +1,39 @@
+bit counts [995341, 1464333, 1597952, 1550464, 1653293, 1587848, 1207970, 2386871, 861935, 215484, 53872, 13469, 3368, 841, 213, 1535051, 1437062, 1534103, 1558145, 1563852, 1566985, 1566209, 1566089, 1566646, 1566901, 1566734, 1566752, 1566679, 1566868, 1566818, 1567227, 1565855, 1563250, 1129688, 314061, 78594, 19683, 4977, 1294, 373, 114]
+it 0 n=2835 lp_t=1.2499e-10 true_min_margin=-1.4772e-08 max err/tol=249.64111
+it 1 n=3334 lp_t=1.9235e-10 true_min_margin=-1.7002e-08 max err/tol=492.05078
+it 2 n=3833 lp_t=2.2967e-10 true_min_margin=-1.3395e-08 max err/tol=247.24648
+it 3 n=4333 lp_t=2.4423e-10 true_min_margin=-7.9619e-08 max err/tol=2065.10115
+it 4 n=4832 lp_t=1.3964e-10 true_min_margin=-1.5577e-08 max err/tol=319.68471
+it 5 n=5328 lp_t=2.4964e-10 true_min_margin=-1.4299e-08 max err/tol=369.63317
+it 6 n=5825 lp_t=4.2625e-10 true_min_margin=-5.3964e-08 max err/tol=1131.03406
+it 7 n=6325 lp_t=3.2349e-10 true_min_margin=-2.4849e-08 max err/tol=460.82864
+it 8 n=6821 lp_t=1.5294e-10 true_min_margin=-1.9197e-08 max err/tol=446.10951
+it 9 n=7318 lp_t=2.1901e-10 true_min_margin=-2.3953e-08 max err/tol=474.85130
+it 10 n=7818 lp_t=2.9476e-10 true_min_margin=-2.5534e-08 max err/tol=645.46587
+it 11 n=8317 lp_t=3.2216e-10 true_min_margin=-1.1073e-08 max err/tol=304.05076
+it 12 n=8817 lp_t=2.0021e-10 true_min_margin=-3.3870e-08 max err/tol=827.54619
+it 13 n=9317 lp_t=2.4398e-10 true_min_margin=-1.4939e-08 max err/tol=257.12941
+it 14 n=9810 lp_t=1.3751e-10 true_min_margin=-1.1096e-07 max err/tol=1897.82988
+it 15 n=10310 lp_t=3.9999e-10 true_min_margin=-3.8244e-08 max err/tol=999.06240
+it 16 n=10810 lp_t=2.6318e-10 true_min_margin=-3.6496e-08 max err/tol=457.73815
+it 17 n=11306 lp_t=2.2133e-10 true_min_margin=-4.7261e-08 max err/tol=1224.98425
+it 18 n=11789 lp_t=3.0075e-10 true_min_margin=-2.3481e-08 max err/tol=548.53239
+it 19 n=12287 lp_t=5.9301e-10 true_min_margin=-3.1701e-08 max err/tol=763.63996
+it 20 n=12782 lp_t=4.2482e-10 true_min_margin=-5.7408e-08 max err/tol=1578.75360
+it 21 n=13279 lp_t=2.7781e-10 true_min_margin=-4.2066e-08 max err/tol=1063.69166
+it 22 n=13777 lp_t=2.3281e-10 true_min_margin=-1.0863e-07 max err/tol=2631.84375
+it 23 n=14276 lp_t=1.1557e-09 true_min_margin=-1.9813e-08 max err/tol=449.00631
+it 24 n=14770 lp_t=3.7640e-10 true_min_margin=-1.4164e-08 max err/tol=326.22556
+it 25 n=15263 lp_t=2.5522e-10 true_min_margin=-9.7919e-08 max err/tol=2532.47387
+it 26 n=15761 lp_t=6.8610e-10 true_min_margin=-5.3699e-08 max err/tol=721.15157
+it 27 n=16230 lp_t=2.9279e-10 true_min_margin=-2.0806e-08 max err/tol=505.52379
+it 28 n=16718 lp_t=4.3109e-10 true_min_margin=-9.9072e-08 max err/tol=2492.31165
+it 29 n=17214 lp_t=5.2751e-10 true_min_margin=-7.7360e-08 max err/tol=1428.14296
+Traceback (most recent call last):
+  File "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/invsqrt-engineer/lp.py", line 46, in <module>
+    print('rotations', nrot, 'Toffoli-eq of rotations at new margin', cost_rot(marg.min()))
+                                                                      ~~~~~~~~^^^^^^^^^^^^
+  File "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/invsqrt-engineer/lp.py", line 44, in cost_rot
+    return nrot * (0.56 * math.log2(1 / eps) + 5.3) / 4
+                          ~~~~~~~~~^^^^^^^^^
+ValueError: math domain error

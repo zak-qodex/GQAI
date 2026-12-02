@@ -1,0 +1,558 @@
+# ---- [markdown]
+# 🪶 The Unbearable Lightness of Quantum Circuits
+
+![I made the circuit lighter. Is it still alive?](attachment:cat-0.jpg)
+
+## A verifier-guided portfolio for three different workloads
+
+This competition is not one optimization problem repeated three times. It is
+three compiler problems with different notions of approximation, different
+resource bottlenecks, and different failure modes. The submission is therefore
+best understood as a **portfolio**: one independently verified circuit family
+per task, joined only at the final geometric mean.
+
+> **This version.** A fresh scan of the public notebooks on 2026-11-03 moved
+> the open frontier from about 22.8 to about 24.17. This notebook pins the
+> strongest complete portfolio by SHA-256, re-runs all three official
+> verifiers on it, and then tests two chemistry hypotheses that the
+> verifier can judge. A changed artifact is released only if the complete
+> official loss falls.
+
+---
+
+## 1. From an algorithm to a leaderboard number
+
+![Qualtran workflow](attachment:qualtran-workflow.png)
+
+The figure is the original workflow overview from Harrigan *et al.*,
+*Expressing and Analyzing Quantum Algorithms with Qualtran* (2024), Figure 1,
+licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its path —
+source, hierarchical representation, decomposition, verification and resource
+analysis — is also the right mental model for this competition.
+
+A shorter source program is not automatically a cheaper quantum circuit. The
+verifier measures the compiled artifact: peak qubits, non-Clifford work,
+approximation error and task-specific penalties. Every optimization therefore
+needs two kinds of evidence:
+
+1. **semantic evidence:** the verifier still accepts the circuit;
+2. **economic evidence:** the complete task loss is lower.
+
+Scientific source: [arXiv:2409.04643](https://arxiv.org/abs/2409.04643). The
+original vector figure was only rendered to PNG for Kaggle; it was not redrawn.
+
+---
+
+## 2. One leaderboard, three loss functions
+
+Let $L_i$ be the submitted loss and $L_i^{\mathrm{ref}}$ the competition
+reference. Each task contributes an improvement ratio
+
+$$r_i=\frac{L_i^{\mathrm{ref}}}{L_i},$$
+
+and the final score is
+
+$$S=(r_{\mathrm{invsqrt}}r_{\mathrm{DQI}}r_{\mathrm{chem}})^{1/3}.$$
+
+The logarithmic form exposes the portfolio structure:
+
+$$\log S=\frac{1}{3}\sum_i\log r_i.$$
+
+A 1% relative reduction in any task loss has the same first-order effect on
+$S$. Absolute magnitudes do not determine importance.
+
+The task losses price resources differently:
+
+$$L_{\mathrm{invsqrt}}=Q\left(N_{\mathrm{Toffoli}}+\frac{N_T}{4}\right),$$
+
+$$L_{\mathrm{DQI}}=R(\varepsilon)Q^2T,$$
+
+$$L_{\mathrm{chem}}=\lambda_{\mathrm{eff}}QT.$$
+
+$Q$ is peak width, $T$ is Toffoli-like work, $R(\varepsilon)$ penalizes DQI
+decoding errors, and $\lambda_{\mathrm{eff}}$ is the chemistry normalization.
+The same rewrite can therefore be valuable in one task and useless in another.
+
+---
+
+## 3. Three workload archetypes
+
+### Reciprocal square root — arithmetic under a worst-case contract
+
+The circuit approximates a nonlinear function over a large domain. Its
+verifier searches for the worst input, so average accuracy is irrelevant: one
+bad interval can invalidate the construction. The 62-qubit circuit used here
+is a chain of public refinements, each accepted only after the exhaustive
+verifier run; its worst error sits at 99.9% of the tolerance, so the
+construction has no accuracy left to trade.
+
+### DQI — reversible decoding with an error multiplier
+
+DQI is dominated by a large structured decoder. Width is squared, but the
+verifier also converts the number of observed errors into a repetition factor.
+With zero errors in 102,400 shots, the one-sided Clopper–Pearson bound at
+confidence $1-2^{-128}$ is fixed by the shot count alone, so the factor
+$R(\varepsilon)$ is already at its floor (computed below). The only remaining
+levers are the width $Q$ and the Toffoli work $T$.
+
+### DF–THC chemistry — factorization plus data loading
+
+The chemistry artifact combines a classical factorization with a family of
+ANGLE lookup circuits. Its loss multiplies three levers:
+
+$$\lambda_{\mathrm{eff}}\times Q\times T.$$
+
+Here $\lambda_{\mathrm{eff}}=\sqrt{E_{\mathrm{gap}}(2\Lambda-E_{\mathrm{gap}})}$,
+where $\Lambda$ is the LCU one-norm and $E_{\mathrm{gap}}$ the gap between the
+reference upper energy and the sum-of-squares lower bound. The factorization
+here has $(R,B,C)=(9,143,40)$ and 8-bit rotation words. Two accuracy
+constraints (both below 20 mHa) and a strict floor $E_{\mathrm{gap}}>3.914898$
+bound the continuous coefficients.
+
+---
+
+## 4. The fresh public scan
+
+Every candidate below was downloaded and its output audited, including notebooks
+without a score in the title. Ratios are against the competition references.
+
+| Candidate (output audited) | invsqrt | DQI | chemistry | local GM |
+|---|---:|---:|---:|---:|
+| heliosli release v59 | 20.650× | 64.762× | 10.560× | 24.1713 |
+| somejoint 24.15 | 20.650× | 64.762× | 10.534× | 24.1519 |
+| isabe11am00re v58x | 20.650× | 64.762× | 10.514× | 24.1366 |
+| alexchilton 23.99 | 20.650× | 64.762× | 10.330× | 23.9951 |
+| jtheyogi / dcvxzyk | 20.650× | 64.762× | 10.268× | 23.9470 |
+| busyaprime 23.91 | 20.650× | 64.466× | 10.268× | 23.9100 |
+
+The inverse-square-root member is the same 62-qubit file in every row. The
+rows differ in the DQI decoder (all within 0.5%) and, mostly, in the chemistry
+member, where the lowest loss belongs to the release pinned here. A component
+comparison found no member that beats the pinned one beyond verifier noise
+(the DQI rows differ by $5\cdot10^{-6}$ at the default salt), so the
+portfolio below is a single coherent public release rather than a mixture.
+
+---
+
+## 5. Hypotheses tested on the chemistry member
+
+The release was refined by several authors against the same two accuracy
+constraints, so the continuous coefficients are likely close to the boundary.
+Two directions remained that the verifier can price exactly.
+
+**H1 — orthogonal gauge.** For each group $\rho$ the coefficient matrix
+$A_\rho=[w_\rho;\,w_{B,\rho}]$ has one column per channel $c$. Rotating two
+columns by the same angle keeps $A_\rho A_\rho^{\top}$, hence
+$\sum_c X_c\otimes X_c$, $\sum_c W_cX_c$, $\sum_c W_c^2$, both reconstruction
+errors and $E_{\mathrm{gap}}$. It moves only the L1 term of
+$\Lambda$, $\tfrac14\sum_{\rho c}\bigl(\sum_{\text{rows}}|A_{\rho}[:,c]|\bigr)^2$.
+Each pairwise minimum is exact: between sign changes the objective is
+$a+b\cos2\theta+c\sin2\theta$.
+
+**H2 — native weights.** With the quantized vectors and $w$ fixed, the native
+one-body-absorption weights $W_n=w_B-\sum_bw$ ($9\times40$ numbers) leave
+$\varepsilon_2$ unchanged and enter only through $h_1'$, $\Lambda$ and
+$E_{\mathrm{gap}}$. Their effect on $\lambda_{\mathrm{eff}}$ can be evaluated in
+milliseconds, so a constrained search (SLSQP, $\varepsilon_1\le0.02-10^{-6}$,
+$E_{\mathrm{gap}}\ge3.914898+3\cdot10^{-7}$) can use the full one-body
+accuracy slack.
+
+Acceptance requires the official metric to show a relative reduction of
+$\lambda_{\mathrm{eff}}$ of at least $10^{-6}$, both accuracy limits to hold,
+and the complete chemistry verifier to return `PASS` with a lower loss.
+Otherwise the pinned members are released unchanged.
+
+# ---- [code] (54 chars)
+import os
+os.makedirs('/tmp/qcc_tools', exist_ok=True)
+# ---- [code] (4807 chars)
+%%writefile /tmp/qcc_tools/gauge_descent.py
+"""Exact pairwise orthogonal-gauge descent of the DFTHC coefficient channels.
+
+Setting. For each group rho the augmented coefficient matrix is
+A_rho = [w_rho ; w_B_rho] with shape (B + 1, C): the B rows of ``W`` and the
+row ``H2_I``. Rotating two channel columns (i, j) of A_rho by the same angle
+leaves A_rho A_rho^T unchanged, so sum_c X_c (x) X_c, sum_c W_c X_c and
+sum_c W_c^2 keep their values: both reconstruction errors and the SOS gap are
+untouched. Only the L1 term of the LCU one-norm moves:
+
+    Lambda_L1 = 1/4 * sum_{rho, c} ( sum_rows |A_rho[:, c]| )^2 .
+
+For a pair of columns (x, y) the rotated pair is (c x + s y, c y - s x). With
+the sign patterns fixed, the objective is A + B cos 2t + C sin 2t, so every
+piece between two sign changes has a closed-form minimum. The sign changes
+are the roots of x' = 0 and y' = 0 elements; the global minimum on
+[-radius, radius] is the best of all piece endpoints and interior stationary
+points.
+
+Usage: python tools/gauge_descent.py in.npz out.npz [--sweeps N] [--radius R]
+"""
+
+import argparse
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+
+
+def l1_objective(a):
+    return float(0.25 * np.square(np.abs(a).sum(axis=-2)).sum())
+
+
+def best_angle(x, y, radius):
+    """Return (theta, value) minimising |x'|_1^2 + |y'|_1^2 on [-radius, radius]."""
+    roots = np.concatenate([np.arctan2(-x, y), np.arctan2(y, x)])
+    roots = (roots + np.pi / 2) % np.pi - np.pi / 2
+    inside = roots[(roots > -radius) & (roots < radius)]
+    cuts = np.unique(np.r_[-radius, 0.0, inside, radius])
+    mids = (cuts[1:] + cuts[:-1]) / 2
+    c, s = np.cos(mids)[:, None], np.sin(mids)[:, None]
+    sx, sy = np.sign(c * x + s * y), np.sign(c * y - s * x)
+    p, q = sx @ x, sx @ y          # |x'|_1 = c p + s q
+    r, u = sy @ y, -(sy @ x)       # |y'|_1 = c r + s u
+    aa, bb, cc = p * p + r * r, q * q + u * u, p * q + r * u
+    # f = (aa + bb)/2 + (aa - bb)/2 cos 2t + cc sin 2t, minimum at 2t = atan2(-cc, -(aa - bb)/2)
+    stationary = 0.5 * np.arctan2(-cc, -(aa - bb) / 2)
+    candidates = [cuts]
+    for shift in (-np.pi, 0.0, np.pi):
+        pts = stationary + shift
+        keep = (pts > cuts[:-1]) & (pts < cuts[1:])
+        candidates.append(pts[keep])
+    theta = np.concatenate(candidates)
+    c, s = np.cos(theta)[:, None], np.sin(theta)[:, None]
+    values = np.square(np.abs(c * x + s * y).sum(1)) + np.square(np.abs(c * y - s * x).sum(1))
+    k = int(np.argmin(values))
+    return float(theta[k]), float(values[k])
+
+
+def descend(source, output, sweeps, radius, seed):
+    with np.load(source, allow_pickle=False) as z:
+        data = {k: np.array(z[k]) for k in z.files}
+    a0 = np.concatenate([data["W"], data["H2_I"][:, None, :]], axis=1)   # (R, B+1, C)
+    a = a0.copy()
+    groups, _, channels = a.shape
+    gram0 = a0 @ a0.transpose(0, 2, 1)
+    rng = np.random.default_rng(seed)
+    pairs = [(g, i, j) for g in range(groups) for i in range(channels) for j in range(i + 1, channels)]
+    history, t0 = [], time.time()
+    for sweep in range(sweeps):
+        accepted = 0
+        for index in rng.permutation(len(pairs)):
+            g, i, j = pairs[index]
+            x, y = a[g, :, i].copy(), a[g, :, j].copy()
+            before = np.abs(x).sum() ** 2 + np.abs(y).sum() ** 2
+            theta, value = best_angle(x, y, radius)
+            if value < before - 1e-13:
+                c, s = np.cos(theta), np.sin(theta)
+                a[g, :, i], a[g, :, j] = c * x + s * y, c * y - s * x
+                accepted += 1
+        record = dict(sweep=sweep, objective=l1_objective(a), accepted=accepted,
+                      seconds=round(time.time() - t0, 1))
+        history.append(record)
+        print(json.dumps(record), flush=True)
+        if accepted == 0:
+            break
+    defect = float(np.max(np.abs(a @ a.transpose(0, 2, 1) - gram0)))
+    assert defect < 1e-9, defect
+    data["W"], data["H2_I"] = a[:, :-1, :], a[:, -1, :]
+    if "offset_W" in data:
+        data["offset_W"] = data["H2_I"] - data["W"].sum(axis=1)
+    Path(output).parent.mkdir(parents=True, exist_ok=True)
+    np.savez(output, **data)
+    report = dict(before=l1_objective(a0), after=l1_objective(a), gram_defect=defect,
+                  seed=seed, radius=radius, history=history)
+    Path(output).with_suffix(".json").write_text(json.dumps(report, indent=2))
+    return report
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("source")
+    ap.add_argument("output")
+    ap.add_argument("--sweeps", type=int, default=5)
+    ap.add_argument("--radius", type=float, default=0.03)
+    ap.add_argument("--seed", type=int, default=20261103)
+    args = ap.parse_args()
+    print(json.dumps(descend(args.source, args.output, args.sweeps, args.radius, args.seed))[:400])
+
+# ---- [code] (5976 chars)
+%%writefile /tmp/qcc_tools/native_w_search.py
+"""Constrained search over the native one-body-absorption weights W (R x C).
+
+Fixed: angle words, tree, the coefficient tensor ``w`` (npz key ``W``). With
+``w`` and the decoded vectors fixed, X^(rho c), the two-body residual
+``error_2`` and the Gram tensor do not depend on the native weights
+``Wn = H2_I - sum_b w``. Wn enters only through
+
+    h1' = M0 - sum_rc Wn_rc X_rc        (eigenvalues l_j, error_1)
+    Lambda = sum_j |l_j| + 1/4 sum_rc (|w|_1 + |Wn + sum_b w|)^2
+    E_gap  = E_upper - (ecore - eta beta - (sum|l_j| - sum l_j) - 1/2 sum Wn^2)
+    lambda_eff = sqrt(E_gap (2 Lambda - E_gap)),
+
+so lambda_eff can be minimised over the 360 numbers Wn with milliseconds per
+evaluation, subject to error_1 <= 0.02 and E_gap > 3.914898. error_2 is
+unchanged by construction; the official verifier remains the final judge.
+
+Usage: python tools/native_w_search.py in.npz out.npz --verifiers <dir with dfthcsos>
+       [--stubs <dir with a kickmix stub>] [--iters N]
+"""
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+from scipy.optimize import linear_sum_assignment, minimize
+
+ERR1_LIMIT = 0.020
+GAP_FLOOR = 3.914898
+
+
+class Evaluator:
+    def __init__(self, factor, dfthcsos_verify, dfthc_math):
+        self.inputs = dfthcsos_verify.load_inputs(factor)
+        inp = self.inputs
+        words = np.asarray(factor["angle_words"])
+        brot = int(factor["brot"])
+        edges = np.asarray(factor["tree_edges"])
+        u_all = dfthc_math.reconstruct_u_vectors(words / (1 << (brot - 1)), edges)
+        u_all = u_all / np.linalg.norm(u_all, axis=1, keepdims=True)
+        one_body, u_b = dfthc_math.split_u_vectors(u_all, inp.w)
+        x = dfthc_math.reconstruct_x(u_b, inp.w)
+        self.x = np.tril(x) + np.swapaxes(np.tril(x, k=-1), -1, -2)
+        ref = inp.ref
+        self.eta = ref["electrons"]
+        self.ecore = ref["ecore"]
+        self.e_upper = inp.energy_upper
+        self.beta = inp.beta_1
+        h1_thc = ref["oei"] - 0.5 * np.einsum("prrq->pq", ref["tei"])
+        self.m0 = h1_thc - 0.5 * self.eta * inp.S + self.beta * np.eye(h1_thc.shape[0])
+        self.one_body = np.asarray(one_body, float)
+        self.w = inp.w
+        self.w_l1 = np.abs(inp.w).sum(axis=1)          # (R, C)
+        self.w_sum = inp.w.sum(axis=1)                 # (R, C)
+        self.native0 = inp.W.copy()
+        self._cache = {}
+
+    def metrics(self, z):
+        key = z.tobytes()
+        hit = self._cache.get(key)
+        if hit is not None:
+            return hit
+        z2 = z.reshape(self.native0.shape)
+        h1p = self.m0 - np.einsum("rc,rcpq->pq", z2, self.x, optimize=True)
+        ev, vec = np.linalg.eigh(h1p)
+        rows, cols = linear_sum_assignment(-np.abs(self.one_body @ vec))
+        matched = np.empty_like(ev)
+        matched[rows] = ev[cols]
+        recon = np.einsum("j,jp,jq->pq", matched, self.one_body, self.one_body, optimize=True)
+        err1 = float(np.linalg.norm(recon - h1p))
+        lam1 = float(np.abs(ev).sum())
+        lam2 = float(0.25 * np.square(self.w_l1 + np.abs(z2 + self.w_sum)).sum())
+        big = lam1 + lam2
+        e_sos = self.ecore - self.eta * self.beta - (lam1 - ev.sum()) - 0.5 * float(np.square(z2).sum())
+        gap = self.e_upper - e_sos
+        rad = gap * (2 * big - gap)
+        out = dict(err1=err1, Lambda=big, gap=gap,
+                   lam_eff=float(np.sqrt(rad)) if rad > 0 else float("inf"))
+        if len(self._cache) > 5000:
+            self._cache.clear()
+        self._cache[key] = out
+        return out
+
+
+def run(source, output, verifiers, stubs, iters, err1_margin, gap_margin):
+    if stubs:
+        sys.path.insert(0, str(stubs))
+    sys.path.insert(0, str(verifiers))
+    from dfthcsos import verify as dv
+    from dfthcsos.scoreinfra import dfthc_math as dm
+
+    with np.load(source, allow_pickle=False) as z:
+        factor = {k: np.array(z[k]) for k in z.files}
+    ev = Evaluator(factor, dv, dm)
+    z0 = ev.native0.ravel().copy()
+    m0 = ev.metrics(z0)
+    print("start", json.dumps(m0), flush=True)
+
+    scale = max(1e-3, float(np.abs(z0).mean()))
+    fun = lambda t: ev.metrics(t * scale)["lam_eff"]
+    cons = [
+        {"type": "ineq", "fun": lambda t: (ERR1_LIMIT - err1_margin) - ev.metrics(t * scale)["err1"]},
+        {"type": "ineq", "fun": lambda t: ev.metrics(t * scale)["gap"] - (GAP_FLOOR + gap_margin)},
+    ]
+    t0 = time.time()
+    res = minimize(fun, z0 / scale, method="SLSQP", constraints=cons,
+                   options=dict(maxiter=iters, ftol=1e-13, eps=1e-7, disp=False))
+    z1 = res.x * scale
+    m1 = ev.metrics(z1)
+    print("end", json.dumps(m1), "seconds", round(time.time() - t0, 1), "status", res.status,
+          res.message, flush=True)
+    ok = (m1["err1"] <= ERR1_LIMIT - err1_margin * 0.5 and m1["gap"] > GAP_FLOOR + gap_margin * 0.5
+          and m1["lam_eff"] < m0["lam_eff"])
+    out = dict(factor)
+    if ok:
+        out["H2_I"] = z1.reshape(ev.native0.shape) + ev.w_sum
+        if "offset_W" in out:
+            out["offset_W"] = z1.reshape(ev.native0.shape)
+    Path(output).parent.mkdir(parents=True, exist_ok=True)
+    np.savez(output, **out)
+    report = dict(start=m0, end=m1, accepted=bool(ok),
+                  rel_gain=(m0["lam_eff"] - m1["lam_eff"]) / m0["lam_eff"])
+    Path(output).with_suffix(".json").write_text(json.dumps(report, indent=2))
+    print(json.dumps(report))
+    return report
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("source")
+    ap.add_argument("output")
+    ap.add_argument("--verifiers", required=True)
+    ap.add_argument("--stubs")
+    ap.add_argument("--iters", type=int, default=60)
+    ap.add_argument("--err1-margin", type=float, default=1e-6)
+    ap.add_argument("--gap-margin", type=float, default=3e-7)
+    a = ap.parse_args()
+    run(a.source, a.output, Path(a.verifiers), Path(a.stubs) if a.stubs else None,
+        a.iters, a.err1_margin, a.gap_margin)
+
+# ---- [code] (12426 chars)
+import glob, hashlib, json, lzma, math, os, shutil, sys, time, zipfile
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from IPython.display import Markdown, display
+
+WORK, TMP = Path('/kaggle/working'), Path('/tmp/qcc_general')
+PORTFOLIO = 'v59_c40h13892y2'
+PINNED = {
+ "dfthcsos/angle_k_0.kmb": "ad09243d5c65de0eab39e6dfef1edd824d476f27fa11c1696807e462ff230dad",
+ "dfthcsos/angle_k_1.kmb": "4abb36cafe09fcca9ceba8746e818aea2fc028916e5be29e3ff8575216efac04",
+ "dfthcsos/angle_k_10.kmb": "11b9132005bdf93159fdffadc38a1530b23d1945dc6373c797ac1f8b9230450c",
+ "dfthcsos/angle_k_11.kmb": "1d8596996cc0543d78675bc10cd2efdb812e824a15809769de33e5dfaef6819d",
+ "dfthcsos/angle_k_12.kmb": "80b99984faab98c06fd079a9df43ca8a8053f6063bdfddd28220a59090d43172",
+ "dfthcsos/angle_k_13.kmb": "4e66ad42bb2211c2d730172b3633fed450a39c427f797cf94042cdc17cae1b40",
+ "dfthcsos/angle_k_14.kmb": "878f5cab5b6b49abcdde32bc86ecd991c4a468eb320d3afa1b52ffe862a601e1",
+ "dfthcsos/angle_k_2.kmb": "7a0ac79b741b7f43d9288e81b71ba0d066fa16607b91c3ab2d74677657e17ce8",
+ "dfthcsos/angle_k_3.kmb": "d2d17f768c23df3069aa9dc7730076ad3ccf8370ff7fe6b66a0bc1b1d3a55630",
+ "dfthcsos/angle_k_4.kmb": "64a224a4b70f1fbd0a2247aa783095f9cdcd69dc8f325acd5c40e662761b8f38",
+ "dfthcsos/angle_k_5.kmb": "27319fb2364cada1f7bf436ff55f1918a4d1fa2f69889ca0396b80f74696c26a",
+ "dfthcsos/angle_k_6.kmb": "39c900bf656cdb48e6e37e94be05e297528d48aa72d42d223290f065cdfd8a5e",
+ "dfthcsos/angle_k_7.kmb": "56fa3719aa47e279f4e1c88d908a2b5fef43c828705140ec2ef2b1a03caf0e0f",
+ "dfthcsos/angle_k_8.kmb": "1e410d91cfc359f873127f4aa6d5c2e8cac879cbb9ef7be75c640bb2dc500a1a",
+ "dfthcsos/angle_k_9.kmb": "e0f12d7a61bcff22286074396fe1bdbf9f04330e15e7c80a46483df69a7cf1ea",
+ "dfthcsos/submission.npz": "8932ac215d7d3cfae6982906a559c965287c01a65e62fd6020abc5a731ccc29a",
+ "dqi.kmb": "e3928244a1c18b48972349314711427e67e9cc53a023296f57524d2cb67c3adb",
+ "invsqrt.kmb": "bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47"
+}
+STORED = {
+ "dfthcsos/angle_k_0.kmb": "dfthcsos__angle_k_0.kmb",
+ "dfthcsos/angle_k_1.kmb": "dfthcsos__angle_k_1.kmb",
+ "dfthcsos/angle_k_10.kmb": "dfthcsos__angle_k_10.kmb",
+ "dfthcsos/angle_k_11.kmb": "dfthcsos__angle_k_11.kmb",
+ "dfthcsos/angle_k_12.kmb": "dfthcsos__angle_k_12.kmb",
+ "dfthcsos/angle_k_13.kmb": "dfthcsos__angle_k_13.kmb",
+ "dfthcsos/angle_k_14.kmb": "dfthcsos__angle_k_14.kmb",
+ "dfthcsos/angle_k_2.kmb": "dfthcsos__angle_k_2.kmb",
+ "dfthcsos/angle_k_3.kmb": "dfthcsos__angle_k_3.kmb",
+ "dfthcsos/angle_k_4.kmb": "dfthcsos__angle_k_4.kmb",
+ "dfthcsos/angle_k_5.kmb": "dfthcsos__angle_k_5.kmb",
+ "dfthcsos/angle_k_6.kmb": "dfthcsos__angle_k_6.kmb",
+ "dfthcsos/angle_k_7.kmb": "dfthcsos__angle_k_7.kmb",
+ "dfthcsos/angle_k_8.kmb": "dfthcsos__angle_k_8.kmb",
+ "dfthcsos/angle_k_9.kmb": "dfthcsos__angle_k_9.kmb",
+ "dfthcsos/submission.npz": "dfthcsos__submission.npz",
+ "dqi.kmb": "dqi.kmb.xz",
+ "invsqrt.kmb": "invsqrt.kmb"
+}
+REFERENCE = {"invsqrt": 2076774.233715282, "df
+...[truncated]...
+\lambda_{{\mathrm{{eff}}}}$:** {elasticity['E_gap']:.4f} to $E_{{gap}}$, {elasticity['Lambda']:.4f} to $\Lambda$
+- **Archive:** 18 members, safe paths, CRC and every member hash verified
+
+All three official verifiers returned `PASS` on the released members.
+`general_receipt.json` stores the numbers.
+"""))
+
+keys, labels = ['invsqrt', 'dqi', 'dfthcsos'], ['invsqrt', 'DQI', 'chemistry']
+colors = ['#0072B2', '#D55E00', '#009E73']
+fig, axes = plt.subplots(1, 3, figsize=(14, 4.2), constrained_layout=True)
+vals = [ratios[k] for k in keys]
+axes[0].bar(labels, vals, color=colors, hatch='')
+for i, v in enumerate(vals):
+    axes[0].text(i, v * 1.02, f'{v:.2f}×', ha='center')
+axes[0].set(ylabel='reference loss / submitted loss', title='Improvement ratio by task')
+logs = [math.log(v) / 3 for v in vals]
+axes[1].bar(labels, logs, color=colors, hatch='//')
+axes[1].set(ylabel=r'$\frac{1}{3}\log r_i$', title='Contribution to log-score')
+names = ['error_1', 'error_2', r'$E_{gap}$ − floor']
+sl = [slack['error_1'], slack['error_2'], slack['E_gap']]
+axes[2].barh(names, sl, color=['#56B4E9', '#E69F00', '#CC79A7'], hatch='..')
+axes[2].set_xscale('log')
+for i, v in enumerate(sl):
+    axes[2].text(v * 1.3, i, f'{v:.1e} Ha', va='center')
+axes[2].set(xlabel='remaining slack (Ha, log scale)', title='Chemistry constraints',
+            xlim=(min(sl) / 10, max(sl) * 80))
+plt.show()
+
+display(trials.style.format({'lambda_eff': '{:.9f}', 'error_1': '{:.9f}', 'error_2': '{:.12f}',
+                             'E_gap': '{:.9f}', 'rel_gain': '{:+.3e}'}).hide(axis='index'))
+display(pd.DataFrame([{'task': lab, 'status': reports[k]['status'], 'qubits': int(reports[k]['num_qubits']),
+                       'loss': costs[k], 'ratio': ratios[k]} for lab, k in zip(labels, keys)]
+                     ).style.format({'loss': '{:,.1f}', 'ratio': '{:.4f}×'}).hide(axis='index'))
+print(json.dumps({'decision': decision, 'geometric_mean': gm,
+                  'archive_sha256': receipt['archive_sha256']}, indent=2))
+
+# ---- [markdown]
+## 7. Reading the result
+
+The right-hand panel above is the diagnosis. Chemistry is pinned from two
+sides: $\varepsilon_2$ has about $10^{-10}$ Ha of slack and $E_{\mathrm{gap}}$
+about $10^{-6}$ Ha above its floor, while $\varepsilon_1$ keeps roughly 4.8 mHa.
+The elasticities of $\lambda_{\mathrm{eff}}$ with respect to $E_{\mathrm{gap}}$
+and $\Lambda$ are both close to $\tfrac12$, so the only lever that still matters
+is $\Lambda$ — and the L1 part of $\Lambda$ is a function of about 51,000
+continuous coefficients that several authors have already refined.
+
+### Evidence ledger
+
+**Established by the public frontier**
+
+- The 62-qubit inverse square root, the 892-qubit DQI decoder and the
+  $(9,143,40)$ chemistry release are independently reproducible and pass the
+  official verifiers.
+- The DQI repetition factor is at its Clopper–Pearson floor: no circuit with
+  zero observed errors can price lower on that axis.
+
+**Tested here (local pre-flight with the same official metric function)**
+
+- H1, exact pairwise gauge descent: the L1 objective moved from
+  270.2967591949 to 270.2967591617 (a change of $3\cdot10^{-8}$), far below the
+  acceptance threshold. The release is already gauge-optimal.
+- H2, native-weight search: the sensitivity of $\lambda_{\mathrm{eff}}$ is
+  almost parallel to that of $E_{\mathrm{gap}}$, which sits on its floor; the
+  constrained search found no feasible descent and, after 80 iterations, a
+  slightly worse point (relative change $-10^{-7}$).
+
+### Next experiments
+
+1. **Chemistry loader compression:** the ANGLE circuits spend about 9,000
+   Toffolis on table lookups. A better Boolean sharing of the 1,363 × 75
+   eight-bit word table lowers $T$ with $\lambda_{\mathrm{eff}}$ untouched.
+2. **DQI width:** every 1% of $Q$ is 2% of the DQI loss. A liveness analysis of
+   the 64-million-operation decoder is the largest unexplored lever.
+3. **Coefficient continuation:** a full augmented-Lagrangian pass over all
+   $w$ entries (not only the native weights) can still trade the 4.8 mHa of
+   $\varepsilon_1$ slack, with a published gain of order $10^{-4}$.
+
+### Sources
+
+Circuits: public release `heliosli/qcc-circuits-live` (Apache-2.0), assembled from
+the work credited in its `CREDITS.md`; competition verifiers and kickmix by the
+organizers. The gauge and native-weight searches are written for this notebook.

@@ -1,0 +1,540 @@
+{
+  "status": "PASS",
+  "scope": "Fresh saved-instruction symbolic audit and native checks; not itself the official verifier",
+  "circuits": [
+    {
+      "k": 0,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "568e590c62f4b09572f85767d0cd8dbf4d88236d342c5242497437064db419e6",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 1,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "1729c7aeb626d0b2f9426b3181eeaeddc34a484604a80eb6176094c62495b2fa",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 2,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "1a0c40c5fc2d783eff7e4db74a028d78184dda351fb9a8b2f41764baa9a6975a",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 3,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "2b05a9667b3112153779f78dd5488285c8bad15d67612fa6c39854515459e12a",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 4,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "c7dfcf1d6d0765d43bde1a7e08e700ac4af1844507c5d87f4af8bd00590288d9",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 5,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "7da6bac62f960683b760f5facc46fada1f9cb0b7867868ccc788ec0d22d086b2",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 6,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "e03e5ac3db61b646c63545b0196071a1b487cfca2f74c3a31cc23d66cfd70693",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 7,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "5d88ee464f8e37109c35fb1892d70cd21328258233dc64028ed54473ccc1ecdf",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 8,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "596bb5be13b1ee0c6ca1cf98d673a83e4207142d85672e604e52035cba487129",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 9,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "3326abb0cd525e7822088ef1608af44a81d4118d94669b3b0adf0c803b69daf6",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 10,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "00d2dfee968930baef3bf5913b3d8b3a05e4e858fd6813197c7a712a08e8893e",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 11,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "52d97f1e745a23d2b37bb9735a9948b3343e13652196268a9feca11772ef3512",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 12,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "681f6a8a54ade620951787df9223a670a978c88419393c427afcdb55f78a5df1",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 13,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "8c35d92e284fe2f3843fced1747c2dd0dadc8855d3ce4dd283b07edc66db1c67",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 14,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "8e472c51e3ec57f79cbc990baf1d8f37ef0777a9e89e589c4cc4a9d0b18ea06c",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 15,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "9ea5ad0435db45692a0c65213163023823b113e3f5ed9f1a6ffa6ac1573c5fec",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 16,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "b1895bd5a4ab5b83e2c9b05b1d8f76e864beb3cdbf9602cb25aef8dcacb777a6",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 17,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "3dc7bcef9c06c84ff5d0369bebf024044f6ec0d309c89a924da1d42875001fe1",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    },
+    {
+      "k": 18,
+      "status": "PASS",
+      "byte_identical": true,
+      "sha256": "0073b23a56e233745ac3c4b7a07d6bbd4d3d9d8774fc3f66ff3c68bb3dfc43c4",
+      "T": 274,
+      "Q": 128,
+      "high_cache_qubits": 78,
+      "peak_low_cache_qubits": 7,
+      "low_ANDs_computed": 11,
+      "stage_products": [
+        135,
+        50
+      ],
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1366,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 89,
+        "all_HMR_assignments": "2^89",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 274,
+        "Q": 128
+      }
+    }
+  ],
+  "native_targets_per_address": 8,
+  "native_forward_reverse_trajectories": 415264
+}

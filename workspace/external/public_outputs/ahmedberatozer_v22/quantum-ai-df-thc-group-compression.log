@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":10.830756788,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.830825138,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.830831004,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.830834459,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.758312438,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.758354008,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.758360142,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.758365122,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.306044256,"data":"unpacked dqi.kmb.xz -\u003e /tmp/v22_xz/0/dqi.kmb 555 MiB\n"}
+,{"stream_name":"stdout","time":17.306095182,"data":"competition data: /kaggle/input/competitions/google-verifiable-quantum-circuit-compilation | v7 folder: /kaggle/input/vqcc-v22-portfolio | other inputs: ['vqcc-v22-portfolio', 'v22_xz'] | workers: 4\n"}
+,{"stream_name":"stdout","time":23.226369595,"data":"dfthcsos/angle_k_0.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_0.kmb\n"}
+,{"stream_name":"stdout","time":23.226422599,"data":"dfthcsos/angle_k_1.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_1.kmb\n"}
+,{"stream_name":"stdout","time":23.226429272,"data":"dfthcsos/angle_k_10.kmb      \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_10.kmb\n"}
+,{"stream_name":"stdout","time":23.226434453,"data":"dfthcsos/angle_k_11.kmb      \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_11.kmb\n"}
+,{"stream_name":"stdout","time":23.22643949,"data":"dfthcsos/angle_k_12.kmb      \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_12.kmb\n"}
+,{"stream_name":"stdout","time":23.2264444,"data":"dfthcsos/angle_k_13.kmb      \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_13.kmb\n"}
+,{"stream_name":"stdout","time":23.226448342,"data":"dfthcsos/angle_k_14.kmb      \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_14.kmb\n"}
+,{"stream_name":"stdout","time":23.226451495,"data":"dfthcsos/angle_k_2.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_2.kmb\n"}
+,{"stream_name":"stdout","time":23.226454536,"data":"dfthcsos/angle_k_3.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_3.kmb\n"}
+,{"stream_name":"stdout","time":23.226457593,"data":"dfthcsos/angle_k_4.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_4.kmb\n"}
+,{"stream_name":"stdout","time":23.226460716,"data":"dfthcsos/angle_k_5.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_5.kmb\n"}
+,{"stream_name":"stdout","time":23.226463705,"data":"dfthcsos/angle_k_6.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_6.kmb\n"}
+,{"stream_name":"stdout","time":23.226466703,"data":"dfthcsos/angle_k_7.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_7.kmb\n"}
+,{"stream_name":"stdout","time":23.226469658,"data":"dfthcsos/angle_k_8.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_8.kmb\n"}
+,{"stream_name":"stdout","time":23.22647291,"data":"dfthcsos/angle_k_9.kmb       \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/angle_k_9.kmb\n"}
+,{"stream_name":"stdout","time":23.226475967,"data":"dfthcsos/submission.npz      \u003c- /kaggle/input/vqcc-v22-portfolio/dfthcsos/submission.npz\n"}
+,{"stream_name":"stdout","time":23.226510492,"data":"dqi.kmb                      \u003c- /tmp/v22_xz/0/dqi.kmb\n"}
+,{"stream_name":"stdout","time":23.226516292,"data":"invsqrt.kmb                  \u003c- /kaggle/input/vqcc-v22-portfolio/invsqrt.kmb\n"}
+,{"stream_name":"stdout","time":792.405659589,"data":"invsqrt: PASS cost 100568.51342962148 (769 s)\n"}
+,{"stream_name":"stdout","time":970.465646771,"data":"dqi: PASS cost 377371404814.63477 (178 s)\n"}
+,{"stream_name":"stdout","time":1002.096072682,"data":"dfthcsos: PASS cost 326787908.01329714 (32 s)\n"}
+,{"stream_name":"stdout","time":1015.159414897,"data":"submission.zip written, 30 MiB\n"}
+,{"stream_name":"stdout","time":1015.390634535,"data":"Score (geometric mean of reference / cost): 23.9470\n"}
+,{"stream_name":"stderr","time":1019.41977573,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1019.419820889,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1019.687655518,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1019.687694989,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1020.800370902,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1020.914478719,"data":"[NbConvertApp] Writing 27875 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1024.709274605,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1025.503207442,"data":"[NbConvertApp] Writing 323001 bytes to __results__.html\n"}
+]

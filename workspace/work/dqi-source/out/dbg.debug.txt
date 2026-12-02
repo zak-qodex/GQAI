@@ -1,0 +1,277 @@
+dqs batch live 840
+dqs skip? builder 124626319523088 gi 6 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 7 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 8 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 9 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 10 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 11 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 12 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 13 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 14 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 15 applied [124626319523088]
+dqs skip? builder 124626319523088 gi 16 applied [124626319523088]
+dqs trace revloop builder 124626319523088 gi 16
+dqs trace ('k', 31, False) builder 124626319523088 gi 16
+dqs trace ('k', 30, False) builder 124626319523088 gi 16
+dqs trace ('k', 29, False) builder 124626319523088 gi 16
+dqs trace ('k', 28, False) builder 124626319523088 gi 16
+dqs trace ('k', 27, False) builder 124626319523088 gi 16
+dqs trace ('k', 26, False) builder 124626319523088 gi 16
+dqs trace ('k', 25, False) builder 124626319523088 gi 16
+dqs trace ('k', 24, False) builder 124626319523088 gi 16
+dqs trace ('k', 23, False) builder 124626319523088 gi 16
+dqs trace ('k', 22, False) builder 124626319523088 gi 16
+dqs trace ('k', 21, False) builder 124626319523088 gi 16
+dqs trace ('k', 20, False) builder 124626319523088 gi 16
+dqs trace ('k', 19, False) builder 124626319523088 gi 16
+dqs trace ('k', 18, False) builder 124626319523088 gi 16
+dqs trace ('k', 17, False) builder 124626319523088 gi 16
+dqs trace ('k', 16, False) builder 124626319523088 gi 16
+dqs trace ('k', 15, False) builder 124626319523088 gi 16
+dqs trace ('k', 14, False) builder 124626319523088 gi 16
+dqs trace ('k', 13, False) builder 124626319523088 gi 16
+dqs trace ('k', 12, False) builder 124626319523088 gi 16
+dqs trace ('k', 11, False) builder 124626319523088 gi 16
+dqs trace ('k', 10, False) builder 124626319523088 gi 16
+dqs trace ('k', 9, False) builder 124626319523088 gi 16
+dqs trace ('k', 8, False) builder 124626319523088 gi 16
+dqs trace ('k', 7, False) builder 124626319523088 gi 16
+dqs trace ('k', 6, False) builder 124626319523088 gi 16
+dqs trace ('k', 5, False) builder 124626319523088 gi 16
+dqs trace ('k', 4, False) builder 124626319523088 gi 16
+dqs trace ('k', 3, False) builder 124626319523088 gi 16
+dqs trace ('k', 2, True) builder 124626319523088 gi 16
+dqs step_noL_rev q 1062 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 16
+dqs step_noL_rev q 1056 ops-before 
+dqs trace revloop builder 124626319523088 gi 15
+dqs trace ('k', 29, False) builder 124626319523088 gi 15
+dqs trace ('k', 28, False) builder 124626319523088 gi 15
+dqs trace ('k', 27, False) builder 124626319523088 gi 15
+dqs trace ('k', 26, False) builder 124626319523088 gi 15
+dqs trace ('k', 25, False) builder 124626319523088 gi 15
+dqs trace ('k', 24, False) builder 124626319523088 gi 15
+dqs trace ('k', 23, False) builder 124626319523088 gi 15
+dqs trace ('k', 22, False) builder 124626319523088 gi 15
+dqs trace ('k', 21, False) builder 124626319523088 gi 15
+dqs trace ('k', 20, False) builder 124626319523088 gi 15
+dqs trace ('k', 19, False) builder 124626319523088 gi 15
+dqs trace ('k', 18, False) builder 124626319523088 gi 15
+dqs trace ('k', 17, False) builder 124626319523088 gi 15
+dqs trace ('k', 16, False) builder 124626319523088 gi 15
+dqs trace ('k', 15, False) builder 124626319523088 gi 15
+dqs trace ('k', 14, False) builder 124626319523088 gi 15
+dqs trace ('k', 13, False) builder 124626319523088 gi 15
+dqs trace ('k', 12, False) builder 124626319523088 gi 15
+dqs trace ('k', 11, False) builder 124626319523088 gi 15
+dqs trace ('k', 10, False) builder 124626319523088 gi 15
+dqs trace ('k', 9, False) builder 124626319523088 gi 15
+dqs trace ('k', 8, False) builder 124626319523088 gi 15
+dqs trace ('k', 7, False) builder 124626319523088 gi 15
+dqs trace ('k', 6, False) builder 124626319523088 gi 15
+dqs trace ('k', 5, False) builder 124626319523088 gi 15
+dqs trace ('k', 4, False) builder 124626319523088 gi 15
+dqs trace ('k', 3, False) builder 124626319523088 gi 15
+dqs trace ('k', 2, True) builder 124626319523088 gi 15
+dqs step_noL_rev q 332 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 15
+dqs step_noL_rev q 330 ops-before 
+dqs trace revloop builder 124626319523088 gi 14
+dqs trace ('k', 27, False) builder 124626319523088 gi 14
+dqs trace ('k', 26, False) builder 124626319523088 gi 14
+dqs trace ('k', 25, False) builder 124626319523088 gi 14
+dqs trace ('k', 24, False) builder 124626319523088 gi 14
+dqs trace ('k', 23, False) builder 124626319523088 gi 14
+dqs trace ('k', 22, False) builder 124626319523088 gi 14
+dqs trace ('k', 21, False) builder 124626319523088 gi 14
+dqs trace ('k', 20, False) builder 124626319523088 gi 14
+dqs trace ('k', 19, False) builder 124626319523088 gi 14
+dqs trace ('k', 18, False) builder 124626319523088 gi 14
+dqs trace ('k', 17, False) builder 124626319523088 gi 14
+dqs trace ('k', 16, False) builder 124626319523088 gi 14
+dqs trace ('k', 15, False) builder 124626319523088 gi 14
+dqs trace ('k', 14, False) builder 124626319523088 gi 14
+dqs trace ('k', 13, False) builder 124626319523088 gi 14
+dqs trace ('k', 12, False) builder 124626319523088 gi 14
+dqs trace ('k', 11, False) builder 124626319523088 gi 14
+dqs trace ('k', 10, False) builder 124626319523088 gi 14
+dqs trace ('k', 9, False) builder 124626319523088 gi 14
+dqs trace ('k', 8, False) builder 124626319523088 gi 14
+dqs trace ('k', 7, False) builder 124626319523088 gi 14
+dqs trace ('k', 6, False) builder 124626319523088 gi 14
+dqs trace ('k', 5, False) builder 124626319523088 gi 14
+dqs trace ('k', 4, False) builder 124626319523088 gi 14
+dqs trace ('k', 3, False) builder 124626319523088 gi 14
+dqs trace ('k', 2, True) builder 124626319523088 gi 14
+dqs step_noL_rev q 330 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 14
+dqs step_noL_rev q 332 ops-before 
+dqs trace revloop builder 124626319523088 gi 13
+dqs trace ('k', 25, False) builder 124626319523088 gi 13
+dqs trace ('k', 24, False) builder 124626319523088 gi 13
+dqs trace ('k', 23, False) builder 124626319523088 gi 13
+dqs trace ('k', 22, False) builder 124626319523088 gi 13
+dqs trace ('k', 21, False) builder 124626319523088 gi 13
+dqs trace ('k', 20, False) builder 124626319523088 gi 13
+dqs trace ('k', 19, False) builder 124626319523088 gi 13
+dqs trace ('k', 18, False) builder 124626319523088 gi 13
+dqs trace ('k', 17, False) builder 124626319523088 gi 13
+dqs trace ('k', 16, False) builder 124626319523088 gi 13
+dqs trace ('k', 15, False) builder 124626319523088 gi 13
+dqs trace ('k', 14, False) builder 124626319523088 gi 13
+dqs trace ('k', 13, False) builder 124626319523088 gi 13
+dqs trace ('k', 12, False) builder 124626319523088 gi 13
+dqs trace ('k', 11, False) builder 124626319523088 gi 13
+dqs trace ('k', 10, False) builder 124626319523088 gi 13
+dqs trace ('k', 9, False) builder 124626319523088 gi 13
+dqs trace ('k', 8, False) builder 124626319523088 gi 13
+dqs trace ('k', 7, False) builder 124626319523088 gi 13
+dqs trace ('k', 6, False) builder 124626319523088 gi 13
+dqs trace ('k', 5, False) builder 124626319523088 gi 13
+dqs trace ('k', 4, False) builder 124626319523088 gi 13
+dqs trace ('k', 3, False) builder 124626319523088 gi 13
+dqs trace ('k', 2, True) builder 124626319523088 gi 13
+dqs step_noL_rev q 344 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 13
+dqs step_noL_rev q 350 ops-before 
+dqs trace revloop builder 124626319523088 gi 12
+dqs trace ('k', 23, False) builder 124626319523088 gi 12
+dqs trace ('k', 22, False) builder 124626319523088 gi 12
+dqs trace ('k', 21, False) builder 124626319523088 gi 12
+dqs trace ('k', 20, False) builder 124626319523088 gi 12
+dqs trace ('k', 19, False) builder 124626319523088 gi 12
+dqs trace ('k', 18, False) builder 124626319523088 gi 12
+dqs trace ('k', 17, False) builder 124626319523088 gi 12
+dqs trace ('k', 16, False) builder 124626319523088 gi 12
+dqs trace ('k', 15, False) builder 124626319523088 gi 12
+dqs trace ('k', 14, False) builder 124626319523088 gi 12
+dqs trace ('k', 13, False) builder 124626319523088 gi 12
+dqs trace ('k', 12, False) builder 124626319523088 gi 12
+dqs trace ('k', 11, False) builder 124626319523088 gi 12
+dqs trace ('k', 10, False) builder 124626319523088 gi 12
+dqs trace ('k', 9, False) builder 124626319523088 gi 12
+dqs trace ('k', 8, False) builder 124626319523088 gi 12
+dqs trace ('k', 7, False) builder 124626319523088 gi 12
+dqs trace ('k', 6, False) builder 124626319523088 gi 12
+dqs trace ('k', 5, False) builder 124626319523088 gi 12
+dqs trace ('k', 4, False) builder 124626319523088 gi 12
+dqs trace ('k', 3, False) builder 124626319523088 gi 12
+dqs trace ('k', 2, True) builder 124626319523088 gi 12
+dqs step_noL_rev q 350 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 12
+dqs step_noL_rev q 344 ops-before 
+dqs trace revloop builder 124626319523088 gi 11
+dqs trace ('k', 21, False) builder 124626319523088 gi 11
+dqs trace ('k', 20, False) builder 124626319523088 gi 11
+dqs trace ('k', 19, False) builder 124626319523088 gi 11
+dqs trace ('k', 18, False) builder 124626319523088 gi 11
+dqs trace ('k', 17, False) builder 124626319523088 gi 11
+dqs trace ('k', 16, False) builder 124626319523088 gi 11
+dqs trace ('k', 15, False) builder 124626319523088 gi 11
+dqs trace ('k', 14, False) builder 124626319523088 gi 11
+dqs trace ('k', 13, False) builder 124626319523088 gi 11
+dqs trace ('k', 12, False) builder 124626319523088 gi 11
+dqs trace ('k', 11, False) builder 124626319523088 gi 11
+dqs trace ('k', 10, False) builder 124626319523088 gi 11
+dqs trace ('k', 9, False) builder 124626319523088 gi 11
+dqs trace ('k', 8, False) builder 124626319523088 gi 11
+dqs trace ('k', 7, False) builder 124626319523088 gi 11
+dqs trace ('k', 6, False) builder 124626319523088 gi 11
+dqs trace ('k', 5, False) builder 124626319523088 gi 11
+dqs trace ('k', 4, False) builder 124626319523088 gi 11
+dqs trace ('k', 3, False) builder 124626319523088 gi 11
+dqs trace ('k', 2, True) builder 124626319523088 gi 11
+dqs step_noL_rev q 260 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 11
+dqs step_noL_rev q 258 ops-before 
+dqs trace revloop builder 124626319523088 gi 10
+dqs trace ('k', 19, False) builder 124626319523088 gi 10
+dqs trace ('k', 18, False) builder 124626319523088 gi 10
+dqs trace ('k', 17, False) builder 124626319523088 gi 10
+dqs trace ('k', 16, False) builder 124626319523088 gi 10
+dqs trace ('k', 15, False) builder 124626319523088 gi 10
+dqs trace ('k', 14, False) builder 124626319523088 gi 10
+dqs trace ('k', 13, False) builder 124626319523088 gi 10
+dqs trace ('k', 12, False) builder 124626319523088 gi 10
+dqs trace ('k', 11, False) builder 124626319523088 gi 10
+dqs trace ('k', 10, False) builder 124626319523088 gi 10
+dqs trace ('k', 9, False) builder 124626319523088 gi 10
+dqs trace ('k', 8, False) builder 124626319523088 gi 10
+dqs trace ('k', 7, False) builder 124626319523088 gi 10
+dqs trace ('k', 6, False) builder 124626319523088 gi 10
+dqs trace ('k', 5, False) builder 124626319523088 gi 10
+dqs trace ('k', 4, False) builder 124626319523088 gi 10
+dqs trace ('k', 3, False) builder 124626319523088 gi 10
+dqs trace ('k', 2, True) builder 124626319523088 gi 10
+dqs step_noL_rev q 258 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 10
+dqs step_noL_rev q 260 ops-before 
+dqs trace revloop builder 124626319523088 gi 9
+dqs trace ('k', 17, False) builder 124626319523088 gi 9
+dqs trace ('k', 16, False) builder 124626319523088 gi 9
+dqs trace ('k', 15, False) builder 124626319523088 gi 9
+dqs trace ('k', 14, False) builder 124626319523088 gi 9
+dqs trace ('k', 13, False) builder 124626319523088 gi 9
+dqs trace ('k', 12, False) builder 124626319523088 gi 9
+dqs trace ('k', 11, False) builder 124626319523088 gi 9
+dqs trace ('k', 10, False) builder 124626319523088 gi 9
+dqs trace ('k', 9, False) builder 124626319523088 gi 9
+dqs trace ('k', 8, False) builder 124626319523088 gi 9
+dqs trace ('k', 7, False) builder 124626319523088 gi 9
+dqs trace ('k', 6, False) builder 124626319523088 gi 9
+dqs trace ('k', 5, False) builder 124626319523088 gi 9
+dqs trace ('k', 4, False) builder 124626319523088 gi 9
+dqs trace ('k', 3, False) builder 124626319523088 gi 9
+dqs trace ('k', 2, True) builder 124626319523088 gi 9
+dqs step_noL_rev q 272 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 9
+dqs step_noL_rev q 278 ops-before 
+dqs trace revloop builder 124626319523088 gi 8
+dqs trace ('k', 15, False) builder 124626319523088 gi 8
+dqs trace ('k', 14, False) builder 124626319523088 gi 8
+dqs trace ('k', 13, False) builder 124626319523088 gi 8
+dqs trace ('k', 12, False) builder 124626319523088 gi 8
+dqs trace ('k', 11, False) builder 124626319523088 gi 8
+dqs trace ('k', 10, False) builder 124626319523088 gi 8
+dqs trace ('k', 9, False) builder 124626319523088 gi 8
+dqs trace ('k', 8, False) builder 124626319523088 gi 8
+dqs trace ('k', 7, False) builder 124626319523088 gi 8
+dqs trace ('k', 6, False) builder 124626319523088 gi 8
+dqs trace ('k', 5, False) builder 124626319523088 gi 8
+dqs trace ('k', 4, False) builder 124626319523088 gi 8
+dqs trace ('k', 3, False) builder 124626319523088 gi 8
+dqs trace ('k', 2, True) builder 124626319523088 gi 8
+dqs step_noL_rev q 278 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 8
+dqs step_noL_rev q 272 ops-before 
+dqs trace revloop builder 124626319523088 gi 7
+dqs trace ('k', 13, False) builder 124626319523088 gi 7
+dqs trace ('k', 12, False) builder 124626319523088 gi 7
+dqs trace ('k', 11, False) builder 124626319523088 gi 7
+dqs trace ('k', 10, False) builder 124626319523088 gi 7
+dqs trace ('k', 9, False) builder 124626319523088 gi 7
+dqs trace ('k', 8, False) builder 124626319523088 gi 7
+dqs trace ('k', 7, False) builder 124626319523088 gi 7
+dqs trace ('k', 6, False) builder 124626319523088 gi 7
+dqs trace ('k', 5, False) builder 124626319523088 gi 7
+dqs trace ('k', 4, False) builder 124626319523088 gi 7
+dqs trace ('k', 3, False) builder 124626319523088 gi 7
+dqs trace ('k', 2, True) builder 124626319523088 gi 7
+dqs step_noL_rev q 92 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 7
+dqs step_noL_rev q 90 ops-before 
+dqs trace revloop builder 124626319523088 gi 6
+dqs trace ('k', 11, False) builder 124626319523088 gi 6
+dqs trace ('k', 10, False) builder 124626319523088 gi 6
+dqs trace ('k', 9, False) builder 124626319523088 gi 6
+dqs trace ('k', 8, False) builder 124626319523088 gi 6
+dqs trace ('k', 7, False) builder 124626319523088 gi 6
+dqs trace ('k', 6, False) builder 124626319523088 gi 6
+dqs trace ('k', 5, False) builder 124626319523088 gi 6
+dqs trace ('k', 4, False) builder 124626319523088 gi 6
+dqs trace ('k', 3, False) builder 124626319523088 gi 6
+dqs trace ('k', 2, True) builder 124626319523088 gi 6
+dqs step_noL_rev q 90 ops-before 
+dqs trace ('k', 1, True) builder 124626319523088 gi 6
+dqs step_noL_rev q 92 ops-before 
+dqs unbatch [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] live 840

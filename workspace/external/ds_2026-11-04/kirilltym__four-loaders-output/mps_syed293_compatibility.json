@@ -1,0 +1,82 @@
+{
+  "device": "mps",
+  "fallback": false,
+  "status": "PASS",
+  "source_version": 365434474,
+  "dataset_version": 21650650,
+  "previous_sha256": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+  "new_factor_sha256": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+  "checks": [
+    {
+      "array": "H1_I",
+      "same_shape": true,
+      "byte_identical": true,
+      "finite": true
+    },
+    {
+      "array": "H2_I",
+      "same_shape": true,
+      "byte_identical": false,
+      "finite": true
+    },
+    {
+      "array": "Hsym_lower",
+      "same_shape": true,
+      "byte_identical": true,
+      "finite": true
+    },
+    {
+      "array": "U",
+      "same_shape": true,
+      "byte_identical": true,
+      "finite": true
+    },
+    {
+      "array": "W",
+      "same_shape": true,
+      "byte_identical": false,
+      "finite": true
+    },
+    {
+      "array": "angle_words",
+      "same_shape": true,
+      "byte_identical": true,
+      "finite": null
+    },
+    {
+      "array": "brot",
+      "same_shape": true,
+      "byte_identical": true,
+      "finite": null
+    },
+    {
+      "array": "tree_edges",
+      "same_shape": true,
+      "byte_identical": true,
+      "finite": null
+    }
+  ],
+  "changed": [
+    "H2_I",
+    "W"
+  ],
+  "added_metadata": [],
+  "removed_metadata": [],
+  "same_reachable_words": true,
+  "angle_words": 102225,
+  "bit7_eq_bit6_violations": 0,
+  "changed_loaders": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "scope": "Only exact common table bytes, finiteness and encoded word domain. New 293-AND loader gates need canonical exports, independent MPS formal-phase checks and unchanged original full native chemistry verification. Combining these loaders with Isabe65ec weights is a hypothesis until those checks."
+}

@@ -1,0 +1,91 @@
+﻿group  tof
+    0     440
+    1    1688
+    2    2936
+    3    4184
+    4    5432
+    5    6680
+    6    7768
+    7    8388
+    8    8938
+    9    9510
+   10   10082
+   11   10654
+   12   11226
+   13   11798
+   14   12370
+   15   12719
+   16   13245
+   17    5867
+total 143925
+   g 1 reverse cached phase inverse        504
+   g 1 reverse finish inverse               60
+   g 1 reverse multiply v                  198
+   g 1 reverse norm                         84
+   g 1 reverse scale u                     168
+   g 1 reverse scale v                     168
+   g 1 reverse start inverse with flag      66
+   g 2 reverse cached phase inverse       1008
+   g 2 reverse finish inverse              120
+   g 2 reverse multiply v                  396
+   g 2 reverse norm                        168
+   g 2 reverse scale u                     336
+   g 2 reverse scale v                     336
+   g 2 reverse start inverse with flag     132
+   g 3 reverse cached phase inverse       1512
+   g 3 reverse finish inverse              180
+   g 3 reverse multiply v                  594
+   g 3 reverse norm                        252
+   g 3 reverse scale u                     504
+   g 3 reverse scale v                     504
+   g 3 reverse start inverse with flag     198
+   g 4 reverse cached phase inverse       2016
+   g 4 reverse finish inverse              240
+   g 4 reverse multiply v                  792
+   g 4 reverse norm                        336
+   g 4 reverse scale u                     672
+   g 4 reverse scale v                     672
+   g 4 reverse start inverse with flag     264
+   g 5 reverse cached phase inverse       2520
+   g 5 reverse finish inverse              300
+   g 5 reverse multiply v                  990
+   g 5 reverse norm                        420
+   g 5 reverse scale u                     840
+   g 5 reverse scale v                     840
+   g 5 reverse start inverse with flag     330
+   g 6 companion_fused_chart              3656
+   g 6 companion_normalize                 574
+   g 6 companion_return                    990
+   g 7 companion_fused_chart              3658
+   g 7 companion_normalize                 574
+   g 7 companion_return                   1188
+   g 8 companion_fused_chart              3658
+   g 8 companion_normalize                 574
+   g 8 companion_return                   1386
+   g 9 companion_fused_chart              3658
+   g 9 companion_normalize                 574
+   g 9 companion_return                   1584
+   g10 companion_fused_chart              3658
+   g10 companion_normalize                 574
+   g10 companion_return                   1782
+   g11 companion_fused_chart              3658
+   g11 companion_normalize                 574
+   g11 companion_return                   1980
+   g12 companion_fused_chart              3658
+   g12 companion_normalize                 574
+   g12 companion_return                   2178
+   g13 companion_fused_chart              3658
+   g13 companion_normalize                 574
+   g13 companion_return                   2376
+   g14 companion_fused_chart              3658
+   g14 companion_normalize                 574
+   g14 companion_return                   2574
+   g15 companion_fused_chart              3658
+   g15 companion_normalize                 574
+   g15 companion_return                   2772
+   g16 companion_fused_chart              3658
+   g16 companion_normalize                 574
+   g16 companion_return                   2970
+   g17 inverse12 norm                       15
+   g17 inverse12 products                   25
+   g17 inverse12 scalar                     17

@@ -1,0 +1,23 @@
+{
+  "id": "vumaniacom/qcc-verified-portfolio-and-where-the-gap-to-32-is",
+  "id_no": 145570493,
+  "title": "QCC verified portfolio and where the gap to 32 is",
+  "code_file": "qcc-verified-portfolio-and-where-the-gap-to-32-is.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "vumaniacom/qcc-verified-portfolio-28145-entry"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

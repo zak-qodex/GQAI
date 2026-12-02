@@ -1,0 +1,23 @@
+{
+  "id": "magmacot/qcc-12-12890-verified-blend-and-offset-polish",
+  "id_no": 140903456,
+  "title": "QCC 12.12890 | Verified Blend and Offset Polish",
+  "code_file": "qcc-12-12890-verified-blend-and-offset-polish.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "magmacot/qcc-1212890-reproducible-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

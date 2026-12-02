@@ -1,0 +1,32 @@
+start: error_2 19.9801 mHa, E_gap 3.9181, lambda_eff 47.2668
+outer 0: 400 its, error_2 20.6071 mHa, E_gap 3.91480, Lambda 286.224, lambda_eff 47.1772, y 0.000 0.000 rho 1.0 (62 s)
+outer 1: 194 its, error_2 20.2746 mHa, E_gap 3.91491, Lambda 286.322, lambda_eff 47.1861, y 0.622 0.108 rho 2.0 (91 s)
+outer 2: 46 its, error_2 20.2384 mHa, E_gap 3.91492, Lambda 286.327, lambda_eff 47.1865, y 1.201 0.105 rho 4.0 (106 s)
+outer 3: 19 its, error_2 20.2235 mHa, E_gap 3.91503, Lambda 286.342, lambda_eff 47.1884, y 2.215 0.060 rho 8.0 (113 s)
+outer 4: 400 its, error_2 20.0941 mHa, E_gap 3.91490, Lambda 286.194, lambda_eff 47.1754, y 4.123 0.000 rho 16.0 (164 s)
+outer 5: 351 its, error_2 20.0486 mHa, E_gap 3.91491, Lambda 286.240, lambda_eff 47.1793, y 5.867 0.090 rho 32.0 (204 s)
+outer 6: 30 its, error_2 20.0427 mHa, E_gap 3.91495, Lambda 286.263, lambda_eff 47.1814, y 7.903 0.105 rho 64.0 (211 s)
+outer 7: 3 its, error_2 20.0427 mHa, E_gap 3.91491, Lambda 286.263, lambda_eff 47.1811, y 11.594 0.000 rho 128.0 (213 s)
+outer 8: 400 its, error_2 20.0051 mHa, E_gap 3.91491, Lambda 286.488, lambda_eff 47.1998, y 18.979 0.110 rho 200.0 (268 s)
+outer 9: 340 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 23.003 0.102 rho 200.0 (356 s)
+outer 10: 1 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 26.788 0.104 rho 200.0 (358 s)
+outer 11: 2 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 30.572 0.107 rho 200.0 (364 s)
+outer 12: 1 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 34.357 0.099 rho 200.0 (366 s)
+outer 13: 6 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 38.142 0.090 rho 200.0 (371 s)
+outer 14: 3 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 41.927 0.092 rho 200.0 (374 s)
+outer 15: 3 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 45.712 0.093 rho 200.0 (377 s)
+outer 16: 1 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 49.497 0.085 rho 200.0 (379 s)
+outer 17: 3 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 53.282 0.078 rho 200.0 (384 s)
+outer 18: 1 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 57.067 0.080 rho 200.0 (387 s)
+outer 19: 4 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 60.852 0.082 rho 200.0 (389 s)
+outer 20: 4 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 64.637 0.073 rho 200.0 (392 s)
+outer 21: 3 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 68.422 0.067 rho 200.0 (395 s)
+outer 22: 1 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 72.206 0.066 rho 200.0 (399 s)
+outer 23: 1 its, error_2 20.0039 mHa, E_gap 3.91491, Lambda 286.495, lambda_eff 47.2004, y 75.991 0.065 rho 200.0 (401 s)
+outer 24: 400 its, error_2 19.9893 mHa, E_gap 3.91491, Lambda 286.752, lambda_eff 47.2217, y 79.776 0.065 rho 200.0 (469 s)
+moves 0 {"error_1": 0.010352545468053332, "error_2": 0.01998933091769198, "Lambda": 286.7343701580282, "E_gap": 3.9149075952773273, "lambda_eff": 47.22023534077197}
+moves 1 {"error_1": 0.01069426538395076, "error_2": 0.019989330917693435, "Lambda": 286.7329599920882, "E_gap": 3.9149075660861854, "lambda_eff": 47.22011825257989}
+moves 2 {"error_1": 0.010459621515486125, "error_2": 0.019989330917693348, "Lambda": 286.73241696938686, "E_gap": 3.9149075657624053, "lambda_eff": 47.220073229900045}
+moves 3 {"error_1": 0.010409271659819906, "error_2": 0.019989330917693313, "Lambda": 286.7322175116619, "E_gap": 3.9149075657624053, "lambda_eff": 47.220056693316344}
+RESULT {"error_1": 0.010409271659819906, "error_2": 0.019989330917693313, "Lambda": 286.7322175116619, "E_gap": 3.9149075657624053, "lambda_eff": 47.220056693316344}
+saved work/dfthcsos-factorizer/r8/al2_845.npz

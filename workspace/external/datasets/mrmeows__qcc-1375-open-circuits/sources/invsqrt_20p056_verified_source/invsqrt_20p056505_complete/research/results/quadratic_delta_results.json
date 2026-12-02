@@ -1,0 +1,610 @@
+[
+  {
+    "k": 8,
+    "rotation": 3,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1172,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 4,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 4,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 5,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 5,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 5,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 6,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 6,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 6,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 6,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1174,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 7,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 7,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 7,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 7,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 7,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 8,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 8,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 8,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 8,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 8,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 8,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 9,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1177,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 1,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 10,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1176,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 1,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 11,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 1,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 12,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 1,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 13,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1236,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 1,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 14,
+    "affine_coordinates": 62,
+    "quadratic_dimension": 1235,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 1,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 2,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 3,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 4,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 5,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 6,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 7,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  },
+  {
+    "k": 8,
+    "rotation": 15,
+    "affine_coordinates": 61,
+    "quadratic_dimension": 1173,
+    "sample_count": 6139,
+    "sample_span_pass": false
+  }
+]

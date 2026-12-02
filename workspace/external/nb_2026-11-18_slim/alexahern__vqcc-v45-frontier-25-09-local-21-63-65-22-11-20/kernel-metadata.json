@@ -1,0 +1,24 @@
+{
+  "id": "alexahern/vqcc-v45-frontier-25-09-local-21-63-65-22-11-20",
+  "id_no": 143453593,
+  "title": "VQCC v45 frontier: 25.09 local 21.63/65.22/11.20",
+  "code_file": "vqcc-v45-frontier-25-09-local-21-63-65-22-11-20.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "",
+    "manwithacat/kickmix-engine-wheels"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

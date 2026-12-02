@@ -1,0 +1,1640 @@
+{
+  "status": "PASS",
+  "verification_mode": "Our completed original full exact-hash receipts; current run validates bytes/SDK serialization",
+  "source_pins": {
+    "syed": {
+      "path": "/kaggle/input/notebooks/syed3000/vqcc-own-circuit-portfolio-notebook/submission.zip",
+      "archive_sha256": "116e7f4796f175bdbe744136e57436227b16a59c8117dec3dc8bad9352e7e80c",
+      "version": 365469277,
+      "dataset_version_id": 21655186,
+      "archive": "116e7f4796f175bdbe744136e57436227b16a59c8117dec3dc8bad9352e7e80c",
+      "members": {
+        "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+        "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+        "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+        "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+        "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+        "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+        "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+        "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+        "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+        "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+        "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+        "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+        "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+        "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+        "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+        "dfthcsos/submission.npz": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+        "dqi.kmb": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+        "invsqrt.kmb": "6eea5d218bd058c3d5628abe9b97ae4e6d6ac63fbbbad7becc3feea9ab28529c"
+      }
+    },
+    "isabe": {
+      "path": "/kaggle/input/notebooks/isabe11am00re/qcc-v58x-submission/submission.zip",
+      "archive_sha256": "df8da9f17ebf25522fd3f4f9a0303b118fb92f33e3e1140d46e686b80e633c06",
+      "version": 365423520,
+      "dataset_version_id": 21649221,
+      "archive": "df8da9f17ebf25522fd3f4f9a0303b118fb92f33e3e1140d46e686b80e633c06",
+      "members": {
+        "dfthcsos/angle_k_0.kmb": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+        "dfthcsos/angle_k_1.kmb": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+        "dfthcsos/angle_k_2.kmb": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+        "dfthcsos/angle_k_3.kmb": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+        "dfthcsos/angle_k_4.kmb": "b7de6e8c2f4a74a25d355bc768203ae71a9bf00a1187af1ca09b756b1ca6acab",
+        "dfthcsos/angle_k_5.kmb": "661ad32d50912ca84f9f76bdb6ca3511dd4c533eb6e7f680ba20aedbce8e1c64",
+        "dfthcsos/angle_k_6.kmb": "d29e947a3a4d863891f547e10dc8b6dab0b9177fc31db98c57c79364b4018cd6",
+        "dfthcsos/angle_k_7.kmb": "eb2ac674d7741fb3093388823143407de40153dc46968c1d6dc70e6172ce062f",
+        "dfthcsos/angle_k_8.kmb": "e419d5b7a50e606b72445d3f83f0176acfe80d5ceb0a66db9e942e2a0eb28e89",
+        "dfthcsos/angle_k_9.kmb": "6b4f3853126350c035ab24835c49e0e455e82a6b804b9f17bdca1a740a7a1825",
+        "dfthcsos/angle_k_10.kmb": "35727ab5287c508e96ceddf5dec18e3828279cb27e0471ff8b3f6451d519a70d",
+        "dfthcsos/angle_k_11.kmb": "bcfb598def83ab5daef86b705e74fb6c93d76b0286a335ab6826ba75ed6e3edd",
+        "dfthcsos/angle_k_12.kmb": "9f4e4df1fc959098e2d6292d3032be2780a53a738f3ffd2efff3ec228f22b4d9",
+        "dfthcsos/angle_k_13.kmb": "4c7978bac3b94251b81a62c01447e56fb76bc9015e95e513ddd39646e2f62f4d",
+        "dfthcsos/angle_k_14.kmb": "7ccaab8c77d389a8ae95fc402116a32db1ce0d0d752df924740fef17af472427",
+        "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036",
+        "invsqrt.kmb": "3827b5f0a772a2b2496f7c068e21e27a6b04e86b889cbdbffb1dbef707b5ae5d",
+        "dqi.kmb": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374"
+      }
+    },
+    "somejoint": {
+      "path": "/kaggle/input/notebooks/somejoint/quantum-circuits-24-53-local-gm-window-merges/submission.zip",
+      "archive_sha256": "924c7779ba66e063c9d855edb7fa050dbf519a2872ef329cd1e55f34ab76bcaa",
+      "version": 365444796,
+      "dataset_version_id": 21651900,
+      "archive": "924c7779ba66e063c9d855edb7fa050dbf519a2872ef329cd1e55f34ab76bcaa",
+      "members": {
+        "dfthcsos/angle_k_0.kmb": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+        "dfthcsos/angle_k_1.kmb": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+        "dfthcsos/angle_k_10.kmb": "a91e3d39bef5ab1b004e0bc56bdd056c355ea2dc1e388a3526ce606607b6d25a",
+        "dfthcsos/angle_k_11.kmb": "b2eaf111c895fa940e296c4c67c3e94ff6051746a1af3449bff0b3218375c065",
+        "dfthcsos/angle_k_12.kmb": "9d7b03b5a9ca21f12ca79a38c3e838878aa5e22a2dc509fe221676b31007ac78",
+        "dfthcsos/angle_k_13.kmb": "cc8b021a815c4d149ad8a2fb9151c29ac78de34a157d643dfbe32c04d889bf17",
+        "dfthcsos/angle_k_14.kmb": "b76f05f9c37ade1683c54a6d8ea2c3742f0141410e41881c9f7b222c17629763",
+        "dfthcsos/angle_k_2.kmb": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+        "dfthcsos/angle_k_3.kmb": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+        "dfthcsos/angle_k_4.kmb": "48d833b9fd8f329fde5c91af5b7e73c5e411c0b4851d8564a2bd78a94502c879",
+        "dfthcsos/angle_k_5.kmb": "fe1c5888f34bb27f774ff81dba45f61c4885141669a30b5f2d162f70c236f3c7",
+        "dfthcsos/angle_k_6.kmb": "8edaf0b8c860f5f87443ac089d46f5cd635053488f08f6ff3695dc9a3ca6228c",
+        "dfthcsos/angle_k_7.kmb": "6723253f4ee6ddf7064aeb20fa5d0424a011a4ceba5c1c4c7403f0955e97f407",
+        "dfthcsos/angle_k_8.kmb": "46b64e6c2b6340fc2d5841d72062baf156143f5a79b939c4ef6d66b5c90c97a8",
+        "dfthcsos/angle_k_9.kmb": "e691f578764ec5c0079ff3c06c4f6f8ce99819add32fb274d04bb58c594a2b58",
+        "dfthcsos/submission.npz": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+        "dqi.kmb": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374",
+        "invsqrt.kmb": "15118bfa94a4084cd853c752100442ec41d8a80bae0f483af98a0cac2677e64c"
+      }
+    }
+  },
+  "selected_members": {
+    "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+    "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+    "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+    "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+    "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+    "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+    "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+    "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+    "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+    "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+    "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+    "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+    "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+    "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+    "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+    "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036",
+    "invsqrt.kmb": "abd508c76b9b6ec084c9b32e753c216f4387e86962b43cb8278ca211783d03a4",
+    "dqi.kmb": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374"
+  },
+  "full_reports": {
+    "invsqrt": {
+      "status": "PASS",
+      "score": 98123.16667089399,
+      "toffoli_equivalent": 1582.6317204982902,
+      "toffoli_count": 1284.1658758904316,
+      "max_toffoli_count": 1539,
+      "t_count": 14.500082875850659,
+      "rotation_count": 41,
+      "rotation_eps": 2.434041480874084e-13,
+      "num_qubits": 62,
+      "reaction_depth": 852,
+      "num_ops": 48246,
+      "verified_shots": 200540928,
+      "worst_error_over_tolerance": 0.9993237694056958,
+      "worst_x": 161,
+      "circuit_sha256": "abd508c76b9b6ec084c9b32e753c216f4387e86962b43cb8278ca211783d03a4",
+      "our_runtime_seconds": 671.618932049
+    },
+    "dfthcsos": {
+      "status": "PASS",
+      "score": 312444127.2287831,
+      "lambda_eff": 47.02155510839964,
+      "toffoli_count": 15525,
+      "num_qubits": 428,
+      "brot": 8,
+      "batch_size": 5,
+      "num_circuits": 15,
+      "reaction_depth": 275,
+      "num_ops": 662277,
+      "verified_shots": 87232,
+      "submission_sha256": "8c7ee60177bb7a9f0a72840dd2a3c95556a631605217c977cf841ec419d0627b",
+      "resources": {
+        "brot": 8,
+        "keep_bits": 10,
+        "angles_toffoli_per_pass": 4436,
+        "angles_toffoli": 8872,
+        "angles_qubits": 128,
+        "angles_selection_qubits": 11,
+        "angles_persistent_qubits": 40,
+        "angles_temporary_qubits": 77,
+        "outer_state_prep_toffoli": 317,
+        "inner_state_prep_toffoli": 4086,
+        "givens_rotations_toffoli": 2250,
+        "outer_state_prep_persistent_qubits": 40,
+        "outer_state_prep_temporary_qubits": 90,
+        "outer_state_prep_qubits": 130,
+        "inner_state_prep_persistent_qubits": 45,
+        "inner_state_prep_temporary_qubits": 303,
+        "inner_state_prep_qubits": 348,
+        "heuristic_persistent_qubits": 85,
+        "heuristic_temporary_qubits": 303,
+        "heuristic_toffoli": 6653,
+        "heuristic_qubits": 388,
+        "persistent_qubits": 125,
+        "temporary_qubits": 303,
+        "toffoli": 15525,
+        "qubits": 428,
+        "angles_within_cap": true
+      },
+      "metrics": {
+        "error_1": 0.010191103186424058,
+        "error_2": 0.01999999978000008,
+        "Lambda": 284.3434463273984,
+        "E_SOS": -22144.188251374268,
+        "E_gap": 3.9149013742680836,
+        "lambda_eff": 47.02155510839964,
+        "gap_in_domain": true
+      },
+      "our_runtime_seconds": 26.045151648
+    },
+    "dqi": {
+      "status": "PASS",
+      "score": 375375291048.96326,
+      "m": 4095,
+      "n": 70,
+      "degree": 12,
+      "r": 2016,
+      "verified_shots": 102400,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "empirical_error_rate": 0,
+      "effective_error_rate": 0.0008660587301657926,
+      "log2_delta": -128,
+      "repetition_factor": 1.1912604648115832,
+      "mean_error_weight": 31.046737331746634,
+      "toffoli_count": 396920.5139941406,
+      "max_toffoli_count": 397193,
+      "reaction_depth": 5866,
+      "num_ops": 58336050,
+      "shot_operation_counts": {
+        "NEG": 28359414,
+        "BIT_INVERT": 144267513438,
+        "BIT_STORE0": 11148492800,
+        "X": 25568261322,
+        "Z": 2280670328,
+        "R": 5698152320,
+        "HMR": 8107009920,
+        "CX": 5329647052188,
+        "CZ": 41598700817,
+        "SWAP": 162175590400,
+        "CSWAP": 1337753600,
+        "CCX": 39156123168,
+        "CCZ": 150783865,
+        "INFO_TAG": 1830502400,
+        "POP_CONDITION": 5734400,
+        "PUSH_CONDITION": 5734400
+      },
+      "num_qubits": 891,
+      "num_bits": 101622,
+      "circuit_sha256": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374",
+      "our_runtime_seconds": 122.98077767999996
+    }
+  },
+  "conditions": {
+    "invsqrt": {
+      "salt": "nov4-syed-decode-independent",
+      "seed_override": null,
+      "native_attempts": 1,
+      "original_spec": "ProblemSpecInvSqrt.for_n_p(10)",
+      "original_full_domain": "All3133452 inputs, default64 shots each, total200540928",
+      "original_spec_repr": "ProblemSpecInvSqrt(width=22, max_x=3133452, beta=Fraction(1, 1), precision_bits=24, shots_per_x=64, system_qubits=6540)",
+      "source_pins": {
+        "somejoint": {
+          "archive_sha256": "924c7779ba66e063c9d855edb7fa050dbf519a2872ef329cd1e55f34ab76bcaa",
+          "version": 365444796,
+          "members": {
+            "dfthcsos/angle_k_0.kmb": {
+              "sha256": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+              "size": 422928
+            },
+            "dfthcsos/angle_k_1.kmb": {
+              "sha256": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+              "size": 429281
+            },
+            "dfthcsos/angle_k_10.kmb": {
+              "sha256": "a91e3d39bef5ab1b004e0bc56bdd056c355ea2dc1e388a3526ce606607b6d25a",
+              "size": 391870
+            },
+            "dfthcsos/angle_k_11.kmb": {
+              "sha256": "b2eaf111c895fa940e296c4c67c3e94ff6051746a1af3449bff0b3218375c065",
+              "size": 392427
+            },
+            "dfthcsos/angle_k_12.kmb": {
+              "sha256": "9d7b03b5a9ca21f12ca79a38c3e838878aa5e22a2dc509fe221676b31007ac78",
+              "size": 392528
+            },
+            "dfthcsos/angle_k_13.kmb": {
+              "sha256": "cc8b021a815c4d149ad8a2fb9151c29ac78de34a157d643dfbe32c04d889bf17",
+              "size": 391778
+            },
+            "dfthcsos/angle_k_14.kmb": {
+              "sha256": "b76f05f9c37ade1683c54a6d8ea2c3742f0141410e41881c9f7b222c17629763",
+              "size": 390725
+            },
+            "dfthcsos/angle_k_2.kmb": {
+              "sha256": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+              "size": 423575
+            },
+            "dfthcsos/angle_k_3.kmb": {
+              "sha256": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+              "size": 423389
+            },
+            "dfthcsos/angle_k_4.kmb": {
+              "sha256": "48d833b9fd8f329fde5c91af5b7e73c5e411c0b4851d8564a2bd78a94502c879",
+              "size": 391728
+            },
+            "dfthcsos/angle_k_5.kmb": {
+              "sha256": "fe1c5888f34bb27f774ff81dba45f61c4885141669a30b5f2d162f70c236f3c7",
+              "size": 390861
+            },
+            "dfthcsos/angle_k_6.kmb": {
+              "sha256": "8edaf0b8c860f5f87443ac089d46f5cd635053488f08f6ff3695dc9a3ca6228c",
+              "size": 390702
+            },
+            "dfthcsos/angle_k_7.kmb": {
+              "sha256": "6723253f4ee6ddf7064aeb20fa5d0424a011a4ceba5c1c4c7403f0955e97f407",
+              "size": 390157
+            },
+            "dfthcsos/angle_k_8.kmb": {
+              "sha256": "46b64e6c2b6340fc2d5841d72062baf156143f5a79b939c4ef6d66b5c90c97a8",
+              "size": 390934
+            },
+            "dfthcsos/angle_k_9.kmb": {
+              "sha256": "e691f578764ec5c0079ff3c06c4f6f8ce99819add32fb274d04bb58c594a2b58",
+              "size": 390127
+            },
+            "dfthcsos/submission.npz": {
+              "sha256": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+              "size": 2019532
+            },
+            "dqi.kmb": {
+              "sha256": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374",
+              "size": 529710545
+            },
+            "invsqrt.kmb": {
+              "sha256": "15118bfa94a4084cd853c752100442ec41d8a80bae0f483af98a0cac2677e64c",
+              "size": 477668
+            }
+          },
+          "canonical_sha256": "03252c118d26593c85f45cf664356d0d7bb1c8b36282b3c42107a5a6afe5330f"
+        },
+        "syed": {
+          "archive_sha256": "116e7f4796f175bdbe744136e57436227b16a59c8117dec3dc8bad9352e7e80c",
+          "version": 365469277,
+          "members": {
+            "dfthcsos/angle_k_0.kmb": {
+              "sha256": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+              "size": 422345
+            },
+            "dfthcsos/angle_k_1.kmb": {
+              "sha256": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+              "size": 422317
+            },
+            "dfthcsos/angle_k_10.kmb": {
+              "sha256": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+              "size": 390112
+            },
+            "dfthcsos/angle_k_11.kmb": {
+              "sha256": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+              "size": 387411
+            },
+            "dfthcsos/angle_k_12.kmb": {
+              "sha256": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+              "size": 387890
+            },
+            "dfthcsos/angle_k_13.kmb": {
+              "sha256": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+              "size": 387032
+            },
+            "dfthcsos/angle_k_14.kmb": {
+              "sha256": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+              "size": 391415
+            },
+            "dfthcsos/angle_k_2.kmb": {
+              "sha256": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+              "size": 423379
+            },
+            "dfthcsos/angle_k_3.kmb": {
+              "sha256": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+              "size": 422311
+            },
+            "dfthcsos/angle_k_4.kmb": {
+              "sha256": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+              "size": 389637
+            },
+            "dfthcsos/angle_k_5.kmb": {
+              "sha256": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+              "size": 391227
+            },
+            "dfthcsos/angle_k_6.kmb": {
+              "sha256": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+              "size": 390141
+            },
+            "dfthcsos/angle_k_7.kmb": {
+              "sha256": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+              "size": 386959
+            },
+            "dfthcsos/angle_k_8.kmb": {
+              "sha256": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+              "size": 390085
+            },
+            "dfthcsos/angle_k_9.kmb": {
+              "sha256": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+              "size": 386641
+            },
+            "dfthcsos/submission.npz": {
+              "sha256": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+              "size": 2019532
+            },
+            "dqi.kmb": {
+              "sha256": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+              "size": 529710482
+            },
+            "invsqrt.kmb": {
+              "sha256": "6eea5d218bd058c3d5628abe9b97ae4e6d6ac63fbbbad7becc3feea9ab28529c",
+              "size": 473676
+            }
+          },
+          "canonical_sha256": "b4b310e488d0a5e77712721a864b6efa52e2681e99b430e84a2ba24a73e298de"
+        }
+      },
+      "binary_sha256": "abd508c76b9b6ec084c9b32e753c216f4387e86962b43cb8278ca211783d03a4",
+      "canonical_sha256": "2b954f97f1ed80e346838adf0351ba62b19b2ea078186274713796099b658cdc",
+      "qubits": 62,
+      "bits": 42006,
+      "registers": "{'x': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10), km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18), km.q(19), km.q(20), km.q(21)])}",
+      "mps_receipts": {
+        "whole": {
+          "status": "PASS",
+          "report_sha256": "4b55406d40bbab96f74c0464ecc3d06d5bc090cd5edab3fdbdd5e707d5f7e803",
+          "inputs": 3133452,
+          "streams": 2,
+          "scope": "All3133452 promised inputs at2 deterministic HMR streams, 64bit phase, restored input/clean scratch. Includes Syed public5-to4 decode on SomeJoint1511. Not all-HMR-history proof, arbitrary-boundary proof, or original full native verifier."
+        },
+        "negative": {
+          "status": "EXPECTED_FAIL",
+          "report_sha256": "a50690830fee03ecafa9e8549e82ba079562d136594385460b95effe4d43a4fc",
+          "rows": [
+            {
+              "stream": 0,
+              "restoration_failure": "input not restored",
+              "phase_failures": null
+            },
+            {
+              "stream": 1,
+              "restoration_failure": "input not restored",
+              "phase_failures": null
+            }
+          ],
+          "scope": "Negative-control comparison on all promised inputs and2 deterministic HMR streams; not official error counts."
+        },
+        "inherited_two_hmr_windows": {
+          "report_sha256": "94f2c5085388a090ea9a49a0ae498e061396a73ba59403cc45cf77b78de0100c",
+          "status": "PASS",
+          "cases": 4096,
+          "unchanged": true
+        }
+      },
+      "official_python_source_hashes": {
+        "verifiers/invsqrt/nr_reference_circuit.py": "bb90330dcf774f7b502de471293facba67f27952cc8808fe4a9970a9b1322e23",
+        "verifiers/invsqrt/verify_submission_invsqrt.py": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+        "verifiers/invsqrt/__init__.py": "e9a6ecf253c343528578be5fa92eb820ccade63333aebb784552fb4ae75dbc0b",
+        "verifiers/dqi/dqi_reference_circuit.py": "2b8e1b80a806157c333a7e308eaf2499ee09de499efbc05875202c327959959e",
+        "verifiers/dqi/__init__.py": "01c870aa9763f4e4357fc6654bff1d3296cec995bd0943f87b4a48946ada5b40",
+        "verifiers/dqi/verify_submission_dqi.py": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+        "verifiers/dfthcsos/__init__.py": "81915e324cc0cade67f52a54b7a51991fd96abaea94d1f8a4d423dae20e57348",
+        "verifiers/dfthcsos/verify.py": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+        "verifiers/dfthcsos/example_submission/angle_k_reference_circuit.py": "8daccdca69f2d718b0176cd9281803df84a988ea5ac6c167fbb02e461ac2b371",
+        "verifiers/dfthcsos/scoreinfra/dfthc_math.py": "ae82898d47a7a86b96378fb906e0f8a9f46003065cf19c7c09952a123b5b5af8",
+        "verifiers/dfthcsos/scoreinfra/reference.py": "a2d5a63191d655729e29f0fde1e85fe4630bf896a91a63bb894d8d7daf71ed39",
+        "verifiers/dfthcsos/scoreinfra/circuits.py": "fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c",
+        "verifiers/dfthcsos/scoreinfra/costs_prepare.py": "7f1e190c42fc5325f3e6689fbbef51f95b0cb12f1c828cda92b6c088e72206da",
+        "verifiers/dfthcsos/scoreinfra/__init__.py": "be90e0d503d5c20dcac0102af638b9a4ccad0341daa5baa5d49216a259e4516f"
+      },
+      "scope": "SomeJoint public1511 plus public SyedV2 five-to-four decode; our independent integration/audit. All-promised-input MPS at2 HMR streams is not all-history proof. This stage is not native accuracy validation.",
+      "native_status": "PASS",
+      "stage_conditions_native_attempts": 0,
+      "preregistration": {
+        "prepared_only": false,
+        "native_attempts": 1,
+        "native_verification": "PASS original full200540928shots, one preregistered attempt",
+        "salt": "nov4-syed-decode-independent",
+        "seed_override": null,
+        "candidate_canonical_sha256": "2b954f97f1ed80e346838adf0351ba62b19b2ea078186274713796099b658cdc",
+        "candidate_binary_sha256": "abd508c76b9b6ec084c9b32e753c216f4387e86962b43cb8278ca211783d03a4",
+        "source_pins": {
+          "somejoint": {
+            "archive_sha256": "924c7779ba66e063c9d855edb7fa050dbf519a2872ef329cd1e55f34ab76bcaa",
+            "version": 365444796,
+            "members": {
+              "dfthcsos/angle_k_0.kmb": {
+                "sha256": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+                "size": 422928
+              },
+              "dfthcsos/angle_k_1.kmb": {
+                "sha256": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+                "size": 429281
+              },
+              "dfthcsos/angle_k_10.kmb": {
+                "sha256": "a91e3d39bef5ab1b004e0bc56bdd056c355ea2dc1e388a3526ce606607b6d25a",
+                "size": 391870
+              },
+              "dfthcsos/angle_k_11.kmb": {
+                "sha256": "b2eaf111c895fa940e296c4c67c3e94ff6051746a1af3449bff0b3218375c065",
+                "size": 392427
+              },
+              "dfthcsos/angle_k_12.kmb": {
+                "sha256": "9d7b03b5a9ca21f12ca79a38c3e838878aa5e22a2dc509fe221676b31007ac78",
+                "size": 392528
+              },
+              "dfthcsos/angle_k_13.kmb": {
+                "sha256": "cc8b021a815c4d149ad8a2fb9151c29ac78de34a157d643dfbe32c04d889bf17",
+                "size": 391778
+              },
+              "dfthcsos/angle_k_14.kmb": {
+                "sha256": "b76f05f9c37ade1683c54a6d8ea2c3742f0141410e41881c9f7b222c17629763",
+                "size": 390725
+              },
+              "dfthcsos/angle_k_2.kmb": {
+                "sha256": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+                "size": 423575
+              },
+              "dfthcsos/angle_k_3.kmb": {
+                "sha256": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+                "size": 423389
+              },
+              "dfthcsos/angle_k_4.kmb": {
+                "sha256": "48d833b9fd8f329fde5c91af5b7e73c5e411c0b4851d8564a2bd78a94502c879",
+                "size": 391728
+              },
+              "dfthcsos/angle_k_5.kmb": {
+                "sha256": "fe1c5888f34bb27f774ff81dba45f61c4885141669a30b5f2d162f70c236f3c7",
+                "size": 390861
+              },
+              "dfthcsos/angle_k_6.kmb": {
+                "sha256": "8edaf0b8c860f5f87443ac089d46f5cd635053488f08f6ff3695dc9a3ca6228c",
+                "size": 390702
+              },
+              "dfthcsos/angle_k_7.kmb": {
+                "sha256": "6723253f4ee6ddf7064aeb20fa5d0424a011a4ceba5c1c4c7403f0955e97f407",
+                "size": 390157
+              },
+              "dfthcsos/angle_k_8.kmb": {
+                "sha256": "46b64e6c2b6340fc2d5841d72062baf156143f5a79b939c4ef6d66b5c90c97a8",
+                "size": 390934
+              },
+              "dfthcsos/angle_k_9.kmb": {
+                "sha256": "e691f578764ec5c0079ff3c06c4f6f8ce99819add32fb274d04bb58c594a2b58",
+                "size": 390127
+              },
+              "dfthcsos/submission.npz": {
+                "sha256": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+                "size": 2019532
+              },
+              "dqi.kmb": {
+                "sha256": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374",
+                "size": 529710545
+              },
+              "invsqrt.kmb": {
+                "sha256": "15118bfa94a4084cd853c752100442ec41d8a80bae0f483af98a0cac2677e64c",
+                "size": 477668
+              }
+            },
+            "canonical_sha256": "03252c118d26593c85f45cf664356d0d7bb1c8b36282b3c42107a5a6afe5330f"
+          },
+          "syed": {
+            "archive_sha256": "116e7f4796f175bdbe744136e57436227b16a59c8117dec3dc8bad9352e7e80c",
+            "version": 365469277,
+            "members": {
+              "dfthcsos/angle_k_0.kmb": {
+                "sha256": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+                "size": 422345
+              },
+              "dfthcsos/angle_k_1.kmb": {
+                "sha256": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+                "size": 422317
+              },
+              "dfthcsos/angle_k_10.kmb": {
+                "sha256": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+                "size": 390112
+              },
+              "dfthcsos/angle_k_11.kmb": {
+                "sha256": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+                "size": 387411
+              },
+              "dfthcsos/angle_k_12.kmb": {
+                "sha256": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+                "size": 387890
+              },
+              "dfthcsos/angle_k_13.kmb": {
+                "sha256": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+                "size": 387032
+              },
+              "dfthcsos/angle_k_14.kmb": {
+                "sha256": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+                "size": 391415
+              },
+              "dfthcsos/angle_k_2.kmb": {
+                "sha256": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+                "size": 423379
+              },
+              "dfthcsos/angle_k_3.kmb": {
+                "sha256": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+                "size": 422311
+              },
+              "dfthcsos/angle_k_4.kmb": {
+                "sha256": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+                "size": 389637
+              },
+              "dfthcsos/angle_k_5.kmb": {
+                "sha256": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+                "size": 391227
+              },
+              "dfthcsos/angle_k_6.kmb": {
+                "sha256": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+                "size": 390141
+              },
+              "dfthcsos/angle_k_7.kmb": {
+                "sha256": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+                "size": 386959
+              },
+              "dfthcsos/angle_k_8.kmb": {
+                "sha256": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+                "size": 390085
+              },
+              "dfthcsos/angle_k_9.kmb": {
+                "sha256": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+                "size": 386641
+              },
+              "dfthcsos/submission.npz": {
+                "sha256": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+                "size": 2019532
+              },
+              "dqi.kmb": {
+                "sha256": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+                "size": 529710482
+              },
+              "invsqrt.kmb": {
+                "sha256": "6eea5d218bd058c3d5628abe9b97ae4e6d6ac63fbbbad7becc3feea9ab28529c",
+                "size": 473676
+              }
+            },
+            "canonical_sha256": "b4b310e488d0a5e77712721a864b6efa52e2681e99b430e84a2ba24a73e298de"
+          }
+        },
+        "source_sha256": "f7743c2196ee6a2196d0bd21c11808783c409083ac61b43dd3aca8a087630952",
+        "mps_receipts": {
+          "whole": {
+            "status": "PASS",
+            "report_sha256": "4b55406d40bbab96f74c0464ecc3d06d5bc090cd5edab3fdbdd5e707d5f7e803",
+            "inputs": 3133452,
+            "streams": 2,
+            "scope": "All3133452 promised inputs at2 deterministic HMR streams, 64bit phase, restored input/clean scratch. Includes Syed public5-to4 decode on SomeJoint1511. Not all-HMR-history proof, arbitrary-boundary proof, or original full native verifier."
+          },
+          "negative": {
+            "status": "EXPECTED_FAIL",
+            "report_sha256": "a50690830fee03ecafa9e8549e82ba079562d136594385460b95effe4d43a4fc",
+            "rows": [
+              {
+                "stream": 0,
+                "restoration_failure": "input not restored",
+                "phase_failures": null
+              },
+              {
+                "stream": 1,
+                "restoration_failure": "input not restored",
+                "phase_failures": null
+              }
+            ],
+            "scope": "Negative-control comparison on all promised inputs and2 deterministic HMR streams; not official error counts."
+          },
+          "inherited_two_hmr_windows": {
+            "report_sha256": "94f2c5085388a090ea9a49a0ae498e061396a73ba59403cc45cf77b78de0100c",
+            "status": "PASS",
+            "cases": 4096,
+            "unchanged": true
+          }
+        },
+        "original_conditions": "ProblemSpecInvSqrt.for_n_p(10), all3133452 inputs x64shots, no original SDK/spec/verifier changes",
+        "sdk_parity": "PASS",
+        "sdk_parity_conditions": "cpu_reports/decode_inverse_stage_conditions.json",
+        "staged_at": "2026-11-04T07:42:46.031521+03:00",
+        "native_status": "PASS",
+        "native_call_requested_at": "2026-11-04T07:44:02.839305+03:00",
+        "native_report": "cpu_reports/observed_decode_inverse.json",
+        "native_report_read_at": "2026-11-04T07:56:58.735097+03:00"
+      }
+    },
+    "dfthcsos": {
+      "salt": "nov4-round2-independent",
+      "seed_override": null,
+      "native_attempts": 1,
+      "source_pins": {
+        "syed": {
+          "version": 365469277,
+          "dataset_version_id": 21655186,
+          "archive": "116e7f4796f175bdbe744136e57436227b16a59c8117dec3dc8bad9352e7e80c",
+          "members": {
+            "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+            "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+            "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+            "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+            "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+            "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+            "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+            "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+            "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+            "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+            "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+            "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+            "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+            "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+            "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+            "dfthcsos/submission.npz": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+            "dqi.kmb": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+            "invsqrt.kmb": "6eea5d218bd058c3d5628abe9b97ae4e6d6ac63fbbbad7becc3feea9ab28529c"
+          }
+        },
+        "isabe": {
+          "version": 365423520,
+          "dataset_version_id": 21649221,
+          "archive": "df8da9f17ebf25522fd3f4f9a0303b118fb92f33e3e1140d46e686b80e633c06",
+          "members": {
+            "dfthcsos/angle_k_0.kmb": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+            "dfthcsos/angle_k_1.kmb": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+            "dfthcsos/angle_k_2.kmb": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+            "dfthcsos/angle_k_3.kmb": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+            "dfthcsos/angle_k_4.kmb": "b7de6e8c2f4a74a25d355bc768203ae71a9bf00a1187af1ca09b756b1ca6acab",
+            "dfthcsos/angle_k_5.kmb": "661ad32d50912ca84f9f76bdb6ca3511dd4c533eb6e7f680ba20aedbce8e1c64",
+            "dfthcsos/angle_k_6.kmb": "d29e947a3a4d863891f547e10dc8b6dab0b9177fc31db98c57c79364b4018cd6",
+            "dfthcsos/angle_k_7.kmb": "eb2ac674d7741fb3093388823143407de40153dc46968c1d6dc70e6172ce062f",
+            "dfthcsos/angle_k_8.kmb": "e419d5b7a50e606b72445d3f83f0176acfe80d5ceb0a66db9e942e2a0eb28e89",
+            "dfthcsos/angle_k_9.kmb": "6b4f3853126350c035ab24835c49e0e455e82a6b804b9f17bdca1a740a7a1825",
+            "dfthcsos/angle_k_10.kmb": "35727ab5287c508e96ceddf5dec18e3828279cb27e0471ff8b3f6451d519a70d",
+            "dfthcsos/angle_k_11.kmb": "bcfb598def83ab5daef86b705e74fb6c93d76b0286a335ab6826ba75ed6e3edd",
+            "dfthcsos/angle_k_12.kmb": "9f4e4df1fc959098e2d6292d3032be2780a53a738f3ffd2efff3ec228f22b4d9",
+            "dfthcsos/angle_k_13.kmb": "4c7978bac3b94251b81a62c01447e56fb76bc9015e95e513ddd39646e2f62f4d",
+            "dfthcsos/angle_k_14.kmb": "7ccaab8c77d389a8ae95fc402116a32db1ce0d0d752df924740fef17af472427",
+            "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036",
+            "invsqrt.kmb": "3827b5f0a772a2b2496f7c068e21e27a6b04e86b889cbdbffb1dbef707b5ae5d",
+            "dqi.kmb": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374"
+          }
+        }
+      },
+      "selected_members": {
+        "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+        "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+        "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+        "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+        "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+        "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+        "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+        "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+        "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+        "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+        "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+        "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+        "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+        "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+        "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+        "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036"
+      },
+      "original_verifier_conditions": "Original Hamiltonian, fixed shifts, bounds, gap floor and default full 87232 shots; no spec/verifier edits.",
+      "official_source_hashes": {
+        "verifiers/invsqrt/nr_reference_circuit.py": "bb90330dcf774f7b502de471293facba67f27952cc8808fe4a9970a9b1322e23",
+        "verifiers/invsqrt/verify_submission_invsqrt.py": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+        "verifiers/invsqrt/__init__.py": "e9a6ecf253c343528578be5fa92eb820ccade63333aebb784552fb4ae75dbc0b",
+        "verifiers/dqi/dqi_reference_circuit.py": "2b8e1b80a806157c333a7e308eaf2499ee09de499efbc05875202c327959959e",
+        "verifiers/dqi/__init__.py": "01c870aa9763f4e4357fc6654bff1d3296cec995bd0943f87b4a48946ada5b40",
+        "verifiers/dqi/verify_submission_dqi.py": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+        "verifiers/dfthcsos/__init__.py": "81915e324cc0cade67f52a54b7a51991fd96abaea94d1f8a4d423dae20e57348",
+        "verifiers/dfthcsos/verify.py": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+        "verifiers/dfthcsos/example_submission/angle_k_reference_circuit.py": "8daccdca69f2d718b0176cd9281803df84a988ea5ac6c167fbb02e461ac2b371",
+        "verifiers/dfthcsos/scoreinfra/dfthc_math.py": "ae82898d47a7a86b96378fb906e0f8a9f46003065cf19c7c09952a123b5b5af8",
+        "verifiers/dfthcsos/scoreinfra/reference.py": "a2d5a63191d655729e29f0fde1e85fe4630bf896a91a63bb894d8d7daf71ed39",
+        "verifiers/dfthcsos/scoreinfra/circuits.py": "fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c",
+        "verifiers/dfthcsos/scoreinfra/costs_prepare.py": "7f1e190c42fc5325f3e6689fbbef51f95b0cb12f1c828cda92b6c088e72206da",
+        "verifiers/dfthcsos/scoreinfra/__init__.py": "be90e0d503d5c20dcac0102af638b9a4ccad0341daa5baa5d49216a259e4516f"
+      },
+      "mps_receipt": {
+        "status": "PASS",
+        "cases": 40890,
+        "device": "mps",
+        "fallback": false,
+        "report_sha256": "9910bcebb08d70a32de7eec13d0520d2b9def0bba4763dcfac500e87baf18682",
+        "binary_members": {
+          "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+          "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+          "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+          "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+          "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+          "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+          "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+          "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+          "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+          "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+          "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+          "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+          "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+          "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+          "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+          "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036"
+        },
+        "negative_value_failures": 0,
+        "negative_phase_coefficient_failures": 6,
+        "scope": "SyedV2 306/292-AND actual loader streams with exact Isabe65ec words. All1363 addresses x2 reachable incoming words x15 streams, every independent HMR phase coefficient. Flat guarded CZ blocks are exactly expanded, original canonical hashes retained. Address/scratch restored, reset only on zero, sign-copy words satisfy bit7==bit6. Narrow reachable forward/reverse proof, not arbitrary-target XOR, generic quantum or DQI proof. New native SDK parity and full original native chemistry remain NOT RUN.",
+        "normalization": "Only flat guarded diagonal CZ blocks are expanded to CZ-if-bit for the unchanged formal-phase MPS engine; original text also saved.",
+        "normalization_reader_sha256": "dc7e9c15642ca581a6e4ec2c4708dabc6a575a181394676b19830856fe1eba83",
+        "new_native_parity": "NOT RUN: assert original canonical hashes, then original full native check once"
+      },
+      "export_rows": [
+        {
+          "k": 0,
+          "binary_sha256": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+          "canonical_sha256": "40c96d8bb9924da5540c52a6c43c68bc20382aa46e36ca7e872c55d5a280066c",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 1,
+          "binary_sha256": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+          "canonical_sha256": "d8fd33c9b3065df36a8cac764ad197cdc821b623d9ceb3b60d212cb3fe2ee2a8",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 2,
+          "binary_sha256": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+          "canonical_sha256": "3055909535dfe38d45924b542a25b5e11df50997f486c9f43af6514b904c2e59",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 3,
+          "binary_sha256": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+          "canonical_sha256": "0953d7dc3906ee1dd9bc3cf7fe2b297707ca0f7eaaa1797e95b1f6ba6d386e93",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 4,
+          "binary_sha256": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+          "canonical_sha256": "6d21c51981efbaa772262a2b09e4dec5dc3050692b4b54290a78e95d375f8c00",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 5,
+          "binary_sha256": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+          "canonical_sha256": "9b0e25f2bbf99bb0c17d63acfd6be44fe300d9bdb97da45abbda37186279480f",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 6,
+          "binary_sha256": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+          "canonical_sha256": "5eddaef644bf26459a35a05e739f9cbddbb6c4752ad3752e6bb3398dcb3cdf55",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 7,
+          "binary_sha256": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+          "canonical_sha256": "83e765bd59a8a9731019674eed2372d23fd903e92b696e05715fda412cfc916b",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 8,
+          "binary_sha256": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+          "canonical_sha256": "0f15bb76e71e823582cc3b95ec10e032feb2356efdc9e94e4cce275b7a61237a",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 9,
+          "binary_sha256": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+          "canonical_sha256": "c256501f48219050b1a766d3d147c251da2b2a9686fe648007cb77e7a1feafce",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 10,
+          "binary_sha256": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+          "canonical_sha256": "e566ed569218b7eb3bab1bc8758d2003836e36a745a0565a12be245473481392",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 11,
+          "binary_sha256": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+          "canonical_sha256": "9169ca15f57fdf4430dac273df2484011e1f1c4ca623c44f8919438003354e70",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 12,
+          "binary_sha256": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+          "canonical_sha256": "81c31fc49bf1245dcb709cdd3412f995be0ce9ff04b5567e4877d583e3e6c07d",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 13,
+          "binary_sha256": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+          "canonical_sha256": "70706447f2509cdc231c399a84d6ceb6658c667a8c85ca15ba980a7a549eae97",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        },
+        {
+          "k": 14,
+          "binary_sha256": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+          "canonical_sha256": "dd13a75dabdc87be029aa7b2c93849e879497f7ffad7576b1184529b0468192b",
+          "qubits": 128,
+          "bits": 78,
+          "register_data": "{'selection': km.array([km.q(0), km.q(1), km.q(2), km.q(3), km.q(4), km.q(5), km.q(6), km.q(7), km.q(8), km.q(9), km.q(10)]), 'word_0': km.array([km.q(11), km.q(12), km.q(13), km.q(14), km.q(15), km.q(16), km.q(17), km.q(18)]), 'word_1': km.array([km.q(19), km.q(20), km.q(21), km.q(22), km.q(23), km.q(24), km.q(25), km.q(26)]), 'word_2': km.array([km.q(27), km.q(28), km.q(29), km.q(30), km.q(31), km.q(32), km.q(33), km.q(34)]), 'word_3': km.array([km.q(35), km.q(36), km.q(37), km.q(38), km.q(39), km.q(40), km.q(41), km.q(42)]), 'word_4': km.array([km.q(43), km.q(44), km.q(45), km.q(46), km.q(47), km.q(48), km.q(49), km.q(50)])}"
+        }
+      ],
+      "scope": "New Syed292 loaders plus unchanged exact Isabe65ec factor bytes. Canonical data exports are not a generator-source rebuild or correctness proof.",
+      "native_status": "PASS",
+      "stage_conditions_native_attempts": 0,
+      "preregistration": {
+        "prepared_only": false,
+        "candidate": "SyedV2 306/292 plus exact Isabe65ec",
+        "native_attempts": 1,
+        "native_verification": "PASS; original full 87232 shots, one preregistered attempt",
+        "salt": "nov4-round2-independent",
+        "seed_override": null,
+        "source_pins": {
+          "syed": {
+            "version": 365469277,
+            "dataset_version_id": 21655186,
+            "archive": "116e7f4796f175bdbe744136e57436227b16a59c8117dec3dc8bad9352e7e80c",
+            "members": {
+              "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+              "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+              "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+              "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+              "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+              "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+              "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+              "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+              "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+              "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+              "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+              "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+              "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+              "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+              "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+              "dfthcsos/submission.npz": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+              "dqi.kmb": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+              "invsqrt.kmb": "6eea5d218bd058c3d5628abe9b97ae4e6d6ac63fbbbad7becc3feea9ab28529c"
+            }
+          },
+          "isabe": {
+            "version": 365423520,
+            "dataset_version_id": 21649221,
+            "archive": "df8da9f17ebf25522fd3f4f9a0303b118fb92f33e3e1140d46e686b80e633c06",
+            "members": {
+              "dfthcsos/angle_k_0.kmb": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+              "dfthcsos/angle_k_1.kmb": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+              "dfthcsos/angle_k_2.kmb": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+              "dfthcsos/angle_k_3.kmb": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+              "dfthcsos/angle_k_4.kmb": "b7de6e8c2f4a74a25d355bc768203ae71a9bf00a1187af1ca09b756b1ca6acab",
+              "dfthcsos/angle_k_5.kmb": "661ad32d50912ca84f9f76bdb6ca3511dd4c533eb6e7f680ba20aedbce8e1c64",
+              "dfthcsos/angle_k_6.kmb": "d29e947a3a4d863891f547e10dc8b6dab0b9177fc31db98c57c79364b4018cd6",
+              "dfthcsos/angle_k_7.kmb": "eb2ac674d7741fb3093388823143407de40153dc46968c1d6dc70e6172ce062f",
+              "dfthcsos/angle_k_8.kmb": "e419d5b7a50e606b72445d3f83f0176acfe80d5ceb0a66db9e942e2a0eb28e89",
+              "dfthcsos/angle_k_9.kmb": "6b4f3853126350c035ab24835c49e0e455e82a6b804b9f17bdca1a740a7a1825",
+              "dfthcsos/angle_k_10.kmb": "35727ab5287c508e96ceddf5dec18e3828279cb27e0471ff8b3f6451d519a70d",
+              "dfthcsos/angle_k_11.kmb": "bcfb598def83ab5daef86b705e74fb6c93d76b0286a335ab6826ba75ed6e3edd",
+              "dfthcsos/angle_k_12.kmb": "9f4e4df1fc959098e2d6292d3032be2780a53a738f3ffd2efff3ec228f22b4d9",
+              "dfthcsos/angle_k_13.kmb": "4c7978bac3b94251b81a62c01447e56fb76bc9015e95e513ddd39646e2f62f4d",
+              "dfthcsos/angle_k_14.kmb": "7ccaab8c77d389a8ae95fc402116a32db1ce0d0d752df924740fef17af472427",
+              "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036",
+              "invsqrt.kmb": "3827b5f0a772a2b2496f7c068e21e27a6b04e86b889cbdbffb1dbef707b5ae5d",
+              "dqi.kmb": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374"
+            }
+          }
+        },
+        "selected_members": {
+          "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+          "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+          "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+          "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+          "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+          "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+          "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+          "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+          "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+          "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+          "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+          "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+          "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+          "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+          "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+          "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036"
+        },
+        "expected_native_canonical_sha256": {
+          "0": "40c96d8bb9924da5540c52a6c43c68bc20382aa46e36ca7e872c55d5a280066c",
+          "1": "d8fd33c9b3065df36a8cac764ad197cdc821b623d9ceb3b60d212cb3fe2ee2a8",
+          "2": "3055909535dfe38d45924b542a25b5e11df50997f486c9f43af6514b904c2e59",
+          "3": "0953d7dc3906ee1dd9bc3cf7fe2b297707ca0f7eaaa1797e95b1f6ba6d386e93",
+          "4": "6d21c51981efbaa772262a2b09e4dec5dc3050692b4b54290a78e95d375f8c00",
+          "5": "9b0e25f2bbf99bb0c17d63acfd6be44fe300d9bdb97da45abbda37186279480f",
+          "6": "5eddaef644bf26459a35a05e739f9cbddbb6c4752ad3752e6bb3398dcb3cdf55",
+          "7": "83e765bd59a8a9731019674eed2372d23fd903e92b696e05715fda412cfc916b",
+          "8": "0f15bb76e71e823582cc3b95ec10e032feb2356efdc9e94e4cce275b7a61237a",
+          "9": "c256501f48219050b1a766d3d147c251da2b2a9686fe648007cb77e7a1feafce",
+          "10": "e566ed569218b7eb3bab1bc8758d2003836e36a745a0565a12be245473481392",
+          "11": "9169ca15f57fdf4430dac273df2484011e1f1c4ca623c44f8919438003354e70",
+          "12": "81c31fc49bf1245dcb709cdd3412f995be0ce9ff04b5567e4877d583e3e6c07d",
+          "13": "70706447f2509cdc231c399a84d6ceb6658c667a8c85ca15ba980a7a549eae97",
+          "14": "dd13a75dabdc87be029aa7b2c93849e879497f7ffad7576b1184529b0468192b"
+        },
+        "mps_receipt": {
+          "status": "PASS",
+          "cases": 40890,
+          "device": "mps",
+          "fallback": false,
+          "report_sha256": "9910bcebb08d70a32de7eec13d0520d2b9def0bba4763dcfac500e87baf18682",
+          "binary_members": {
+            "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+            "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+            "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+            "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+            "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+            "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+            "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+            "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+            "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+            "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+            "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+            "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+            "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+            "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+            "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+            "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036"
+          },
+          "negative_value_failures": 0,
+          "negative_phase_coefficient_failures": 6,
+          "scope": "SyedV2 306/292-AND actual loader streams with exact Isabe65ec words. All1363 addresses x2 reachable incoming words x15 streams, every independent HMR phase coefficient. Flat guarded CZ blocks are exactly expanded, original canonical hashes retained. Address/scratch restored, reset only on zero, sign-copy words satisfy bit7==bit6. Narrow reachable forward/reverse proof, not arbitrary-target XOR, generic quantum or DQI proof. New native SDK parity and full original native chemistry remain NOT RUN.",
+          "normalization": "Only flat guarded diagonal CZ blocks are expanded to CZ-if-bit for the unchanged formal-phase MPS engine; original text also saved.",
+          "normalization_reader_sha256": "dc7e9c15642ca581a6e4ec2c4708dabc6a575a181394676b19830856fe1eba83",
+          "new_native_parity": "NOT RUN: assert original canonical hashes, then original full native check once"
+        },
+        "source_sha256": "df63103b258e45a5163c948c1dcfa35167960a8a418425b2370fb41abc072903",
+        "sdk_parity": "PASS15",
+        "namespace_binding": "Staged family, verifier, salt and receipt bound as function defaults. Local attempts1 must precede explicit full call.",
+        "native_status": "PASS",
+        "native_call_requested_at": "2026-11-04T07:42:46.031521+03:00",
+        "sdk_parity_conditions": "cpu_reports/chemistry292_stage_conditions.json",
+        "native_report": "cpu_reports/observed_chemistry292.json",
+        "native_report_read_at": "2026-11-04T07:44:02.839305+03:00"
+      }
+    },
+    "dqi": {
+      "salt": "nov4-independent-control",
+      "seed_override": null,
+      "verified_shots": 102400,
+      "original_generator": "ProblemSpecDQI.benchmark_instance(), unchanged original generator/default shots",
+      "exact_binary_sha256": "06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374",
+      "reused_own_receipt": true
+    }
+  },
+  "receipt_salts": {
+    "invsqrt": "nov4-syed-decode-independent",
+    "dfthcsos": "nov4-round2-independent",
+    "dqi": "nov4-independent-control"
+  },
+  "mps_reports": {
+    "mps_syed_decode_inverse": {
+      "status": "PASS",
+      "device": "mps",
+      "fallback": false,
+      "inputs": 3133452,
+      "measurement_streams": 2,
+      "controls": 2,
+      "rows": [
+        {
+          "stream": 0,
+          "inputs": 3133452,
+          "control": "research/nov4/somejoint365444796/somejoint_v32.kmx",
+          "phase": "PASS",
+          "restored_input": "PASS",
+          "clean_scratch": "PASS"
+        },
+        {
+          "stream": 0,
+          "inputs": 3133452,
+          "control": "research/nov4/combined_inverse.kmx",
+          "phase": "PASS",
+          "restored_input": "PASS",
+          "clean_scratch": "PASS"
+        },
+        {
+          "stream": 1,
+          "inputs": 3133452,
+          "control": "research/nov4/somejoint365444796/somejoint_v32.kmx",
+          "phase": "PASS",
+          "restored_input": "PASS",
+          "clean_scratch": "PASS"
+        },
+        {
+          "stream": 1,
+          "inputs": 3133452,
+          "control": "research/nov4/combined_inverse.kmx",
+          "phase": "PASS",
+          "restored_input": "PASS",
+          "clean_scratch": "PASS"
+        }
+      ],
+      "seconds": 4.951369042042643,
+      "input_text_hashes": {
+        "research/nov4/syed_decode_on_somejoint1511.kmx": "2b954f97f1ed80e346838adf0351ba62b19b2ea078186274713796099b658cdc",
+        "research/nov4/somejoint365444796/somejoint_v32.kmx": "03252c118d26593c85f45cf664356d0d7bb1c8b36282b3c42107a5a6afe5330f",
+        "research/nov4/combined_inverse.kmx": "5f1306c4bbb0cfda5c13d4917e8cc4b9f58be32d0b730fc3f60b1f776afeb587"
+      },
+      "scope": "All3133452 promised inputs at2 deterministic HMR streams, 64bit phase, restored input/clean scratch. Includes Syed public5-to4 decode on SomeJoint1511. Not all-HMR-history proof, arbitrary-boundary proof, or original full native verifier."
+    },
+    "mps_syed_decode_negative": {
+      "status": "EXPECTED_FAIL",
+      "registration": {
+        "rule": "Remove first CCX in the transplanted public Syed decode span",
+        "removed": "CCX q14 q40 q50",
+        "slice_line0": 345,
+        "streams": [
+          0,
+          1
+        ],
+        "selected_before_running": true,
+        "device": "mps",
+        "fallback": false
+      },
+      "rows": [
+        {
+          "stream": 0,
+          "restoration_failure": "input not restored",
+          "phase_failures": null
+        },
+        {
+          "stream": 1,
+          "restoration_failure": "input not restored",
+          "phase_failures": null
+        }
+      ],
+      "seconds": 3.260499582858756,
+      "native_calls": 0,
+      "scope": "Negative-control comparison on all promised inputs and2 deterministic HMR streams; not official error counts."
+    },
+    "mps_somejoint_hmr_windows": {
+      "status": "PASS",
+      "device": "mps",
+      "fallback": false,
+      "cases": 4096,
+      "records": [
+        {
+          "window": 0,
+          "old_slice": [
+            21512,
+            21534
+          ],
+          "new_slice": [
+            21512,
+            21535
+          ],
+          "wires": [
+            8,
+            9,
+            14,
+            18,
+            19,
+            20,
+            25,
+            26,
+            34,
+            53
+          ],
+          "cases": 2048,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "measurement_input_failures": 0,
+          "old_ccx": 3,
+          "new_ccx": 2
+        },
+        {
+          "window": 1,
+          "old_slice": [
+            25533,
+            25555
+          ],
+          "new_slice": [
+            25534,
+            25557
+          ],
+          "wires": [
+            0,
+            1,
+            15,
+            21,
+            22,
+            28,
+            29,
+            40,
+            41,
+            50
+          ],
+          "cases": 2048,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "measurement_input_failures": 0,
+          "old_ccx": 3,
+          "new_ccx": 2
+        }
+      ],
+      "negative_control": {
+        "status": "EXPECTED_FAIL",
+        "cases": 2048,
+        "removed": "CX q14 q19",
+        "value_failures": 512,
+        "phase_failures": 0,
+        "measurement_input_failures": 0
+      },
+      "seconds": 0.3536986669059843,
+      "old_text_sha256": "4e98dd0060b319d294e879507c91ffff7d590be3aaa50b71f4469575d6112692",
+      "new_text_sha256": "03252c118d26593c85f45cf664356d0d7bb1c8b36282b3c42107a5a6afe5330f",
+      "attribution": "Two HMR-crossing windows are SomeJoint/Agniv Banerjee's public V32 work; this is our independent audit.",
+      "scope": "Exhaustive values and relative phase on all 1024 dirty ten-wire basis states and both HMR outcomes per window; identical wire input at measurement. Full gate stream differs only by these two replacements. This proves local branch equivalence by linearity, including entangled dirty inputs. It is not a whole-inverse reachable-history proof, native SDK parity, or original full native verifier result."
+    },
+    "mps_syed292_full": {
+      "device": "mps",
+      "status": "PASS",
+      "scope": "SyedV2 306/292-AND actual loader streams with exact Isabe65ec words. All1363 addresses x2 reachable incoming words x15 streams, every independent HMR phase coefficient. Flat guarded CZ blocks are exactly expanded, original canonical hashes retained. Address/scratch restored, reset only on zero, sign-copy words satisfy bit7==bit6. Narrow reachable forward/reverse proof, not arbitrary-target XOR, generic quantum or DQI proof. New native SDK parity and full original native chemistry remain NOT RUN.",
+      "basis_trajectories": 40890,
+      "phase_method": "Every HMR event has its own formal variable; final phase coefficient of each must vanish. All classical gates are measurement independent; only single-bit-conditioned CZ allowed.",
+      "batches": [
+        {
+          "batch": 0,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 1,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 2,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 3,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 4,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 5,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 6,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 7,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 8,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 9,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 10,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 11,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 12,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 13,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        },
+        {
+          "batch": 14,
+          "value_failures": 0,
+          "phase_failures": 0,
+          "first_value_counterexample": null
+        }
+      ],
+      "seconds": 101.94301391602494,
+      "preregistration": {
+        "case_count": 40890,
+        "addresses": 1363,
+        "reachable_inputs_per_address": 2,
+        "measurement_method": "Independent formal coefficient for every HMR event",
+        "salt": null,
+        "seed": null,
+        "device": "mps",
+        "fallback": false,
+        "implementation_sha256": "38f33a66d5298902de5d871304cfaece271d936e3b42689bb94330b3acda0fcf",
+        "binary_members": {
+          "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+          "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+          "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+          "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+          "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+          "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+          "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+          "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+          "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+          "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+          "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+          "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+          "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+          "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+          "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+          "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036"
+        },
+        "canonical_streams": {
+          "0": "40c96d8bb9924da5540c52a6c43c68bc20382aa46e36ca7e872c55d5a280066c",
+          "1": "d8fd33c9b3065df36a8cac764ad197cdc821b623d9ceb3b60d212cb3fe2ee2a8",
+          "2": "3055909535dfe38d45924b542a25b5e11df50997f486c9f43af6514b904c2e59",
+          "3": "0953d7dc3906ee1dd9bc3cf7fe2b297707ca0f7eaaa1797e95b1f6ba6d386e93",
+          "4": "6d21c51981efbaa772262a2b09e4dec5dc3050692b4b54290a78e95d375f8c00",
+          "5": "9b0e25f2bbf99bb0c17d63acfd6be44fe300d9bdb97da45abbda37186279480f",
+          "6": "5eddaef644bf26459a35a05e739f9cbddbb6c4752ad3752e6bb3398dcb3cdf55",
+          "7": "83e765bd59a8a9731019674eed2372d23fd903e92b696e05715fda412cfc916b",
+          "8": "0f15bb76e71e823582cc3b95ec10e032feb2356efdc9e94e4cce275b7a61237a",
+          "9": "c256501f48219050b1a766d3d147c251da2b2a9686fe648007cb77e7a1feafce",
+          "10": "e566ed569218b7eb3bab1bc8758d2003836e36a745a0565a12be245473481392",
+          "11": "9169ca15f57fdf4430dac273df2484011e1f1c4ca623c44f8919438003354e70",
+          "12": "81c31fc49bf1245dcb709cdd3412f995be0ce9ff04b5567e4877d583e3e6c07d",
+          "13": "70706447f2509cdc231c399a84d6ceb6658c667a8c85ca15ba980a7a549eae97",
+          "14": "dd13a75dabdc87be029aa7b2c93849e879497f7ffad7576b1184529b0468192b"
+        },
+        "normalized_streams": {
+          "0": "90df466d1e4d94c2dec0b3724d97f8f9b13e1d27494e987701d489810195b109",
+          "1": "6767038c5d2c84ca15cf41378243e3da06a8943e0b36083e6c33debdfdb8603a",
+          "2": "f181e5bb384c1e211a0cf7fe8eda4e5e50e923a10f0d129032226ab4c204564c",
+          "3": "b24b3cd0f250c470b9f2b3612e47463dfb8b9c433036790d5e3fe845589d114f",
+          "4": "1af61f97b4afe75055ba61e7306ee17d76ff2224cdceed24135ab8787ee83aaa",
+          "5": "edecdadd16309ad71b9735fe5d91cc0e39893eebffc39cc86e19fa0d68fc3ced",
+          "6": "5fff7f7c2f9e9b21a221bc19ac0ea831c2695ad96d347e0c96b79315ef703152",
+          "7": "eb65e09942869fb9b5e2b45a5c84986c902be7fe8b150bd2cf8c62b6a9b7472e",
+          "8": "e22ca83019802e38976bd81dc6d0fc85165065cb6e4af103067838f2e0dfb7ae",
+          "9": "e7d64ac93ca0699934f37df4a4798244d1f5c8015d5c2ce6e1dcf76cf963f31b",
+          "10": "3a7291d34d8fdcf7bc902845a5cf81e50698a7cc34bccf2046a76b5b36193f50",
+          "11": "036651c6824745cd9a2559e37aece6fbfc5ae9a0fb4f4027c30c55c9e633c0ed",
+          "12": "2b7a55dd24aaa243b8f66da4d584c46d060418991e11f49fb108e227aaabe8ba",
+          "13": "4e3d517040e6fb2afce87dbe5d8f1eefcae372bbe1443ba34b4c56dc352d8848",
+          "14": "5af151a8c7cf83f3e4635c48cda6351f2561c9cd0bb07bc96abf25eb8a85b6ac"
+        },
+        "normalization": "Only flat guarded diagonal CZ blocks are expanded to CZ-if-bit for the unchanged formal-phase MPS engine; original text also saved.",
+        "normalization_reader_sha256": "dc7e9c15642ca581a6e4ec2c4708dabc6a575a181394676b19830856fe1eba83",
+        "negative_control": {
+          "batch": 4,
+          "line_index": 1730,
+          "removed": "CZ q61 q10 if b0",
+          "rule": "First single-bit-conditioned CZ in batch4, chosen before either MPS run"
+        },
+        "native_chemistry_attempts": 0,
+        "native_sdk_parity": "PENDING"
+      }
+    },
+    "mps_syed292_negative": {
+      "device": "mps",
+      "status": "FAIL",
+      "scope": "Expected negative control on SyedV2 batch4: remove preregistered first conditionalCZ. Counts are formal-coefficient failures, not official native error counts.",
+      "basis_trajectories": 2726,
+      "phase_method": "Every HMR event has its own formal variable; final phase coefficient of each must vanish. All classical gates are measurement independent; only single-bit-conditioned CZ allowed.",
+      "batches": [
+        {
+          "batch": 4,
+          "value_failures": 0,
+          "phase_failures": 6,
+          "first_value_counterexample": null
+        }
+      ],
+      "seconds": 6.570030584000051,
+      "negative_control": {
+        "batch": 4,
+        "line_index": 1730,
+        "removed": "CZ q61 q10 if b0",
+        "rule": "First single-bit-conditioned CZ in batch4, chosen before either MPS run"
+      },
+      "implementation_sha256": "d7b02ce07a49d57635b7dcf9211d5650d711c40058fba6944f11a18d73fe9fda"
+    },
+    "mps_syed293_compatibility": {
+      "device": "mps",
+      "fallback": false,
+      "status": "PASS",
+      "source_version": 365434474,
+      "dataset_version": 21650650,
+      "previous_sha256": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+      "new_factor_sha256": "932ea389b1e30548e2af2f239c404c05dfb11fe00ec0fbb8d2315103326df6e0",
+      "checks": [
+        {
+          "array": "H1_I",
+          "same_shape": true,
+          "byte_identical": true,
+          "finite": true
+        },
+        {
+          "array": "H2_I",
+          "same_shape": true,
+          "byte_identical": false,
+          "finite": true
+        },
+        {
+          "array": "Hsym_lower",
+          "same_shape": true,
+          "byte_identical": true,
+          "finite": true
+        },
+        {
+          "array": "U",
+          "same_shape": true,
+          "byte_identical": true,
+          "finite": true
+        },
+        {
+          "array": "W",
+          "same_shape": true,
+          "byte_identical": false,
+          "finite": true
+        },
+        {
+          "array": "angle_words",
+          "same_shape": true,
+          "byte_identical": true,
+          "finite": null
+        },
+        {
+          "array": "brot",
+          "same_shape": true,
+          "byte_identical": true,
+          "finite": null
+        },
+        {
+          "array": "tree_edges",
+          "same_shape": true,
+          "byte_identical": true,
+          "finite": null
+        }
+      ],
+      "changed": [
+        "H2_I",
+        "W"
+      ],
+      "added_metadata": [],
+      "removed_metadata": [],
+      "same_reachable_words": true,
+      "angle_words": 102225,
+      "bit7_eq_bit6_violations": 0,
+      "changed_loaders": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "scope": "Only exact common table bytes, finiteness and encoded word domain. New 293-AND loader gates need canonical exports, independent MPS formal-phase checks and unchanged original full native chemistry verification. Combining these loaders with Isabe65ec weights is a hypothesis until those checks."
+    },
+    "mps_isabe_factor_compatibility": {
+      "device": "mps",
+      "status": "PASS",
+      "checks": [
+        {
+          "array": "H1_I",
+          "shape": [],
+          "byte_identical": true,
+          "finite": true
+        },
+        {
+          "array": "H2_I",
+          "shape": [
+            9,
+            39
+          ],
+          "byte_identical": false,
+          "finite": true
+        },
+        {
+          "array": "Hsym_lower",
+          "shape": [
+            2926
+          ],
+          "byte_identical": true,
+          "finite": true
+        },
+        {
+          "array": "U",
+          "shape": [
+            9,
+            143,
+            76
+          ],
+          "byte_identical": true,
+          "finite": true
+        },
+        {
+          "array": "W",
+          "shape": [
+            9,
+            143,
+            39
+          ],
+          "byte_identical": false,
+          "finite": true
+        },
+        {
+          "array": "angle_words",
+          "shape": [
+            1363,
+            75
+          ],
+          "byte_identical": true,
+          "finite": null
+        },
+        {
+          "array": "brot",
+          "shape": [],
+          "byte_identical": true,
+          "finite": null
+        },
+        {
+          "array": "tree_edges",
+          "shape": [
+            75,
+            2
+          ],
+          "byte_identical": true,
+          "finite": null
+        }
+      ],
+      "changed": [
+        "H2_I",
+        "W"
+      ],
+      "added_metadata": [
+        "offset_W"
+      ],
+      "removed_metadata": [],
+      "metadata_scope": "offset_W is an added finite 9x39 array; original official read_factorization reads only FACTORIZATION_KEYS, not offset_W; preserve original archive bytes.",
+      "angle_words": 102225,
+      "encoded_domain_violations": 0,
+      "previous_sha256": "dacae42ff04d1474b1b76923e6c182dbb55634d4cbc134ed40439074618dd489",
+      "selected_sha256": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036",
+      "scope": "Exact common array bytes compared on GPU, all arrays finite, word/address/rotation data unchanged. Accuracy and cost require a separate complete original native chemistry check, not performed by this MPS audit; that check is prepared but not yet run."
+    },
+    "mps_cached_product_kernel": {
+      "device": "mps",
+      "status": "PASS",
+      "cases": 80,
+      "preconditions": "Initial scratch q844/q848/q853 zero; start product a*b equals end product c*d. Both outcomes of the one added HMR, arbitrary accumulator/phase target, all four controls covered.",
+      "old_kernel": [
+        "CCX q885 q889 q881",
+        "CCZ q886 q850 q840"
+      ],
+      "new_kernel": [
+        "CCX q885 q889 q844",
+        "CX q844 q881",
+        "SWAP q844 q848",
+        "SWAP q848 q844",
+        "SWAP q844 q848",
+        "SWAP q848 q853",
+        "CZ q853 q840",
+        "HMR q853 b101621",
+        "CZ q886 q850 if b101621"
+      ],
+      "values": "PASS",
+      "phase": "PASS",
+      "scratch": "PASS",
+      "negative_control": {
+        "remove": "final CZ if b101621",
+        "value_failures": 0,
+        "phase_failures": 4,
+        "expected": "FAIL"
+      },
+      "scope": "Exhaustive coupled start/end product kernel under stated equality, complementary to a separate global symbolic cache/lifetime audit; not a whole-DQI proof or a new native verifier run."
+    }
+  },
+  "incomplete_cache_audit": {
+    "status": "INCONCLUSIVE",
+    "error": null,
+    "same_product": false,
+    "symbolic_products": 999,
+    "unexpected_cache_touches": 0,
+    "clean_moves": 4,
+    "initial_reset": {
+      "wire": "q844",
+      "line": 50917426,
+      "op": "HMR",
+      "condition_depth": 0
+    },
+    "start_line": 50917473,
+    "end_line": 51027685,
+    "final_carrier": "q853",
+    "stored_terms": [
+      200000
+    ],
+    "required_terms": [
+      201046
+    ],
+    "anf_refinement": {
+      "status": "INCONCLUSIVE",
+      "reason": "Bounded ANF multiplication budget exceeded",
+      "expanded_atoms": 39
+    },
+    "sat_refinement": "prepared, not yet observed/executed; Mac locked",
+    "scope": "Partial diagnostic facts read from our completed Kaggle console audit, not a proof of global product equality and not a native verifier failure"
+  },
+  "official_public_score_this_version": null,
+  "warning": "Local GM and successful Save&Run are not an official competition submission or score"
+}

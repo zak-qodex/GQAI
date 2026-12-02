@@ -1,0 +1,558 @@
+{
+  "changed": 28,
+  "moves": [
+    {
+      "original_first": 27568,
+      "original_hmr": 27574,
+      "earlier_boundary": 27492,
+      "moved_operations": 7,
+      "crossed_operations": 76,
+      "measurement": "HMR q57 b308",
+      "quantum_support": [
+        7,
+        57
+      ],
+      "classical_reads": [
+        417
+      ],
+      "classical_writes": [
+        308
+      ],
+      "crossed_sha256": "8d05ed2cc76f139bfcb3564be286443de81fb89e32e0124f33297fde66db7041"
+    },
+    {
+      "original_first": 28498,
+      "original_hmr": 28504,
+      "earlier_boundary": 28402,
+      "moved_operations": 7,
+      "crossed_operations": 96,
+      "measurement": "HMR q60 b308",
+      "quantum_support": [
+        10,
+        60
+      ],
+      "classical_reads": [
+        418
+      ],
+      "classical_writes": [
+        308
+      ],
+      "crossed_sha256": "9b47c4334c737bcd0a92d143524ff05a1029b63c799fdd8c3260e6a5f908bc0c"
+    },
+    {
+      "original_first": 32373,
+      "original_hmr": 32374,
+      "earlier_boundary": 32370,
+      "moved_operations": 2,
+      "crossed_operations": 3,
+      "measurement": "HMR q16 b0",
+      "quantum_support": [
+        16,
+        60
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "4b1f83d8fb2a235dad37303e28e1b383c128d734101d21a7f989b389d9e03f67"
+    },
+    {
+      "original_first": 32375,
+      "original_hmr": 32376,
+      "earlier_boundary": 32370,
+      "moved_operations": 2,
+      "crossed_operations": 3,
+      "measurement": "HMR q15 b0",
+      "quantum_support": [
+        15,
+        48
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "4b1f83d8fb2a235dad37303e28e1b383c128d734101d21a7f989b389d9e03f67"
+    },
+    {
+      "original_first": 32468,
+      "original_hmr": 32469,
+      "earlier_boundary": 32464,
+      "moved_operations": 2,
+      "crossed_operations": 4,
+      "measurement": "HMR q16 b0",
+      "quantum_support": [
+        16,
+        60
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "9980d4164e99abee9f964a598120437aa1d95612dc2a871a9ecae318378119e6"
+    },
+    {
+      "original_first": 32560,
+      "original_hmr": 32561,
+      "earlier_boundary": 32557,
+      "moved_operations": 2,
+      "crossed_operations": 3,
+      "measurement": "HMR q16 b0",
+      "quantum_support": [
+        16,
+        60
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "d7d5459310c4dee2f076caa7889f85f87c2ae080aba2de79c4cfbb1dda361bc4"
+    },
+    {
+      "original_first": 32562,
+      "original_hmr": 32563,
+      "earlier_boundary": 32557,
+      "moved_operations": 2,
+      "crossed_operations": 3,
+      "measurement": "HMR q15 b0",
+      "quantum_support": [
+        15,
+        48
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "d7d5459310c4dee2f076caa7889f85f87c2ae080aba2de79c4cfbb1dda361bc4"
+    },
+    {
+      "original_first": 41435,
+      "original_hmr": 41436,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q25 b0",
+      "quantum_support": [
+        25,
+        57
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41437,
+      "original_hmr": 41438,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q24 b0",
+      "quantum_support": [
+        23,
+        24,
+        52
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41439,
+      "original_hmr": 41440,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q23 b0",
+      "quantum_support": [
+        23,
+        57
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41441,
+      "original_hmr": 41442,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q21 b0",
+      "quantum_support": [
+        14,
+        21,
+        60
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41443,
+      "original_hmr": 41444,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q20 b0",
+      "quantum_support": [
+        20,
+        57
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41445,
+      "original_hmr": 41446,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q19 b0",
+      "quantum_support": [
+        19,
+        52,
+        60
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41447,
+      "original_hmr": 41448,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q18 b0",
+      "quantum_support": [
+        18,
+        57,
+        60
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41449,
+      "original_hmr": 41450,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q17 b0",
+      "quantum_support": [
+        17,
+        57
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41451,
+      "original_hmr": 41452,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q16 b0",
+      "quantum_support": [
+        14,
+        16,
+        52
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41453,
+      "original_hmr": 41454,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q15 b0",
+      "quantum_support": [
+        14,
+        15,
+        57
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41455,
+      "original_hmr": 41456,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q37 b0",
+      "quantum_support": [
+        37,
+        52,
+        57
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41457,
+      "original_hmr": 41458,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q36 b0",
+      "quantum_support": [
+        36,
+        56
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41459,
+      "original_hmr": 41460,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q35 b0",
+      "quantum_support": [
+        34,
+        35,
+        47
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41461,
+      "original_hmr": 41462,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q34 b0",
+      "quantum_support": [
+        34,
+        56
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41463,
+      "original_hmr": 41464,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q33 b0",
+      "quantum_support": [
+        33,
+        48,
+        49
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41465,
+      "original_hmr": 41466,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q32 b0",
+      "quantum_support": [
+        32,
+        56
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41467,
+      "original_hmr": 41468,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q31 b0",
+      "quantum_support": [
+        31,
+        47,
+        49
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41469,
+      "original_hmr": 41470,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q30 b0",
+      "quantum_support": [
+        30,
+        49,
+        56
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41471,
+      "original_hmr": 41472,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q29 b0",
+      "quantum_support": [
+        29,
+        56
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41473,
+      "original_hmr": 41474,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q28 b0",
+      "quantum_support": [
+        28,
+        47,
+        48
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    },
+    {
+      "original_first": 41475,
+      "original_hmr": 41476,
+      "earlier_boundary": 41434,
+      "moved_operations": 2,
+      "crossed_operations": 1,
+      "measurement": "HMR q27 b0",
+      "quantum_support": [
+        27,
+        48,
+        56
+      ],
+      "classical_reads": [
+        0
+      ],
+      "classical_writes": [
+        0
+      ],
+      "crossed_sha256": "db6820afc2eba3d120bffd98dc694d6a1ae8a1cde60145abd461aa8ff222df5c"
+    }
+  ],
+  "old_peak": 65,
+  "new_peak": 65,
+  "proof": "Exact disjoint-operand commutation; no crossed classical write/read dependency; complete condition scopes; identical operation multiset.",
+  "source_sha256": "c6bf9c45c33f30b8054da8c598c45573c9635652e84c37a3b09854e9f4883c4e",
+  "circuit_sha256": "2a358ab066684ac62870c53def729cf631fd544c3587a6c10abfb295df954de2",
+  "Q": 65,
+  "static_toffolis": 1504,
+  "fine_rotations": 44
+}

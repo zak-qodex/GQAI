@@ -1,0 +1,24 @@
+{
+  "id": "ghazarosbarseghyan91/vqcc-28-18965-combined",
+  "id_no": 145783802,
+  "title": "VQCC 28.18965 combined",
+  "code_file": "vqcc-28-18965-combined.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "ghazarosbarseghyan91/vqcc-28-18965-explainability",
+    "adityaravi2/qcc-28-18965-lb-guarded-invsqrt-phase-refit"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

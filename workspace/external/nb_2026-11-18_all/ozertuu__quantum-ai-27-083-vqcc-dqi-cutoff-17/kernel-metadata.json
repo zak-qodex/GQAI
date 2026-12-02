@@ -1,0 +1,26 @@
+{
+  "id": "ozertuu/quantum-ai-27-083-vqcc-dqi-cutoff-17",
+  "id_no": 144676226,
+  "title": "Quantum AI 27.083+ VQCC: DQI cutoff 17",
+  "code_file": "quantum-ai-27-083-vqcc-dqi-cutoff-17.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "optimization",
+    "physics"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "leotang09/vqcc-t7421-submission"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

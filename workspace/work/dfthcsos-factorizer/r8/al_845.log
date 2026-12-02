@@ -1,0 +1,17 @@
+start: error_2 19.9801 mHa, E_gap 3.9181, lambda_eff 47.2668
+outer 0: 104 its, error_2 20.2621 mHa, E_gap 3.91482, Lambda 286.712, lambda_eff 47.2179, y 0.000 0.000 rho 1.0 (28 s)
+outer 1: 59 its, error_2 20.2115 mHa, E_gap 3.91502, Lambda 286.601, lambda_eff 47.2098, y 0.263 0.088 rho 2.0 (44 s)
+outer 2: 300 its, error_2 20.2411 mHa, E_gap 3.91490, Lambda 286.360, lambda_eff 47.1891, y 0.687 0.000 rho 4.0 (87 s)
+outer 3: 17 its, error_2 20.1861 mHa, E_gap 3.91491, Lambda 286.393, lambda_eff 47.1920, y 1.653 0.045 rho 8.0 (96 s)
+outer 4: 62 its, error_2 20.1664 mHa, E_gap 3.91490, Lambda 286.411, lambda_eff 47.1934, y 3.146 0.007 rho 16.0 (110 s)
+outer 5: 198 its, error_2 20.0688 mHa, E_gap 3.91491, Lambda 286.152, lambda_eff 47.1720, y 5.817 0.062 rho 32.0 (149 s)
+outer 6: 20 its, error_2 20.0684 mHa, E_gap 3.91491, Lambda 286.153, lambda_eff 47.1720, y 8.033 0.025 rho 64.0 (155 s)
+outer 7: 16 its, error_2 20.0654 mHa, E_gap 3.91496, Lambda 286.163, lambda_eff 47.1731, y 12.446 0.000 rho 128.0 (161 s)
+outer 8: 72 its, error_2 20.0252 mHa, E_gap 3.91523, Lambda 286.346, lambda_eff 47.1899, y 20.881 0.000 rho 200.0 (182 s)
+outer 9: 7 its, error_2 20.0255 mHa, E_gap 3.91491, Lambda 286.346, lambda_eff 47.1880, y 26.022 0.000 rho 200.0 (187 s)
+outer 10: 43 its, error_2 20.0247 mHa, E_gap 3.91492, Lambda 286.349, lambda_eff 47.1884, y 31.218 0.101 rho 200.0 (198 s)
+outer 11: 3 its, error_2 20.0247 mHa, E_gap 3.91491, Lambda 286.349, lambda_eff 47.1883, y 36.261 0.000 rho 200.0 (200 s)
+moves 0 {"error_1": 0.011009728772077985, "error_2": 0.020024720159100434, "Lambda": 286.29507822632587, "E_gap": 3.914907488884637, "lambda_eff": 47.183800089772205}
+moves 1 {"error_1": 0.010561216782914372, "error_2": 0.020024720159101814, "Lambda": 286.29418144061674, "E_gap": 3.9149074706074316, "lambda_eff": 47.183725572735376}
+moves 2 {"error_1": 0.010291190912760146, "error_2": 0.020024720159102352, "Lambda": 286.2938020543155, "E_gap": 3.9149074287233816, "lambda_eff": 47.18369384378812}
+no feasible candidate: nothing saved

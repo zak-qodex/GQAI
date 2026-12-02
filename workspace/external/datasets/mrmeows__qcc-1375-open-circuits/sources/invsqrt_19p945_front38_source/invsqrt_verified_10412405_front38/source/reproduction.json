@@ -1,0 +1,11 @@
+{
+  "status": "BYTE_IDENTICAL_REPRODUCTION_PASS",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.41",
+  "source_kmx_sha256": "76db8e8c1526bdb8def9ceaa7023d535bb97dfe5d5d3f9d73cfc7991c0adf494",
+  "circuit_sha256": "30b3cf3c9c4caa02b15c96425650f4632a8cbd5976cc1fcbce387d3c5a5a8db7",
+  "packaged_circuit_sha256": "30b3cf3c9c4caa02b15c96425650f4632a8cbd5976cc1fcbce387d3c5a5a8db7",
+  "official_verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "seconds": 5.194320377000167,
+  "reproduction_scope": "Both new deterministic stages replayed from the included frozen 32-stage checkpoint; inherited stages are included but were not replayed by this command."
+}

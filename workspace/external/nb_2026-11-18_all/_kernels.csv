@@ -1,0 +1,555 @@
+ref,title,author,lastRunTime,totalVotes
+mzishran/google-quantum-ai-toffoli-circuit-analysis,Google Quantum AI | Toffoli & Circuit Analysis,Mirza Ishran,2026-11-18 17:13:07.213000,12
+mizeroluckygall/quantum-circuits-28-21-hybrid-explained,"Quantum Circuits | 28.21 Hybrid, Explained",Mizero Lucky Gall,2026-11-18 17:10:35.620000,8
+mzishran/google-quantum-ai-inside-the-iadd-circuit,Google Quantum AI | Inside the iadd Circuit.,Mirza Ishran,2026-11-18 17:09:36.287000,10
+evgendvorkin/google-quantum-ai-deep-eda-with-analogies,🧠 Google Quantum AI | Deep EDA with Analogies,Дворкин Евгений Владимирович,2026-11-18 17:03:37.127000,87
+ozertuu/25-218-starter-notebook,25.218 Starter Notebook,Ertuğrul Özer,2026-11-18 16:40:16.720000,0
+ozertuu/28-23163-sota-verified-compilation-top-portfolio,28.23163 SOTA Verified Compilation | Top Portfolio,Ertuğrul Özer,2026-11-18 16:39:54.083000,3
+alexahern/vqcc-cand-v56-reproduction-28-180695,VQCC cand-v56 reproduction 28.180695,Alex Ahern,2026-11-18 16:14:01.053000,0
+ratnachand/vqcc-verified-floor-and-circuit-anatomy,VQCC verified floor and circuit anatomy,Ratnachand Kancharla,2026-11-18 15:46:36.200000,0
+ozertuu/quantum-ai-fast-runner-starter-notebook,Quantum AI Fast Runner Starter Notebook,Ertuğrul Özer,2026-11-18 15:36:19.960000,51
+masumhuq/qai-per-task-max-composite-28-09,QAI Per Task Max Composite 28 09,Masum Huq,2026-11-18 15:28:59.560000,2
+pablodiegoo/google-quantum-compilation-starter-notebook,Google Quantum Compilation Starter Notebook,Pablo Diego Pereira,2026-11-18 15:23:53.827000,26
+aiokajima/quantum-junmiao-2819w-reproduction-public,Quantum Junmiao 2819W Reproduction Public,AI OKAJIMA,2026-11-18 14:54:56.573000,0
+rishabhbafnaiiitd/frontier-quantum-circuit-compilation,Frontier Quantum Circuit Compilation,Rishabh Bafna,2026-11-18 14:49:23.510000,6
+rishabhbafnaiiitd/quantum-circuit-compilation-apex-grandmaster,Quantum Circuit Compilation Apex Grandmaster,Rishabh Bafna,2026-11-18 14:12:03.800000,3
+asteriospanoras/qcc-28-20041-lb-what-works-what-fails-and-why,"QCC 28.20041 | lb + What Works, What Fails and Why",Asterios Panoras,2026-11-18 13:55:09.407000,28
+ozertuu/vqcc-super-sota-verified-portfolio-28-091,VQCC Super-SOTA Verified Portfolio 28.091,Ertuğrul Özer,2026-11-18 13:25:35.320000,20
+leotang09/vqcc-t7421-submission,VQCC T7421 Submission,Leo Tang,2026-11-18 13:21:57.403000,2
+kawh1111/qcomp-harvest-1118w,Qcomp harvest 1118w,kawh1111,2026-11-18 13:15:00.827000,0
+maoxin123/qcc-28-20-4-022-toffoli-chemistry-loaders,"QCC 28.20 | 4,022-Toffoli chemistry loaders",maoxin123,2026-11-18 13:02:38.460000,33
+balramsrinivasan/vqcc-cand-28199-submit,VQCC cand 28199 submit,Balram Srinivasan,2026-11-18 12:56:58.100000,5
+ghazarosbarseghyan91/vqcc-28-18965-combined,VQCC 28.18965 combined,Ghazaros Barseghyan,2026-11-18 12:35:02.157000,0
+manwithacat/vqcc-hedge-wizardry-notebook,VQCC Hedge Wizardry Notebook,manwithacat,2026-11-18 12:30:22.747000,71
+atakanaldemir/qcc-shared-products-and-controlled-refits,QCC: Shared Products and Controlled Refits,Atakan Aldemir,2026-11-18 11:42:10.247000,38
+aviral342/quantum-optimized-public-portfolio-v2,Quantum_Optimized_Public_Portfolio_V2,Aviral Trivedi,2026-11-18 11:06:46.517000,1
+manwithacat/the-real-150k-was-the-friends-we-made,The Real $150K Was the Friends We Made,manwithacat,2026-11-18 10:48:45.020000,103
+aniruddhapawar05/the-df-thc-retrain-ceiling-is-1-32x-not-2x,"The DF-THC retrain ceiling is 1.32x, not 2x",Aniruddha Pawar05,2026-11-18 10:00:33.473000,0
+arizalfirdaus123/vqcc-df-thc-schur-nullspace-refit,VQCC DF-THC Schur-Nullspace Refit,Arizal Muluk,2026-11-18 09:32:09.247000,13
+henritonnang/vqcc-prize-build,vqcc-prize-build,Henri Tonnang,2026-11-18 09:07:23.557000,0
+varianceofx/a-25-cheaper-dqi-decoder-is-not-a-rewrite,A 25% cheaper DQI decoder is not a rewrite,varianceofx,2026-11-18 08:16:38.863000,0
+srinath2495/vqcc-portfolio-v26-regenerator,VQCC portfolio v26 regenerator,sixer srinath,2026-11-18 07:59:08.930000,0
+adityaravi2/qcc-28-18965-lb-guarded-invsqrt-phase-refit,QCC 28.18965 LB | guarded invsqrt phase refit,ADITYA RAVI,2026-11-18 07:44:41.287000,2
+alexchilton/28-19-lb-which-circuits-survive-private-salt,28.19 LB | Which Circuits Survive Private Salt?,alex chilton,2026-11-18 07:27:36.070000,30
+ghazarosbarseghyan91/vqcc-boristown-five-iterations,VQCC boristown five iterations,Ghazaros Barseghyan,2026-11-18 06:30:13.377000,1
+ghazarosbarseghyan91/vqcc-28-18965-explainability,VQCC 28.18965 explainability,Ghazaros Barseghyan,2026-11-18 06:22:44.363000,11
+ghazarosbarseghyan91/vqcc-28-09486-verified-portfolio,VQCC 28.09486 verified portfolio,Ghazaros Barseghyan,2026-11-18 06:14:07.387000,4
+thomasgamet/quantum-attempt-reset,Quantum Attempt - Reset,ThomasG,2026-11-18 04:44:35.487000,3
+boristown/qcc-gap-3-residue-repair-and-c43-native-compiler,QCC: Gap-3 Residue Repair and C43 Native Compiler,暗黑AGI,2026-11-18 04:19:44.263000,80
+junmiaotiao/qcc-28-19-public-frontier-combo-w,QCC 28.19 | public frontier combo W,tiraJoon,2026-11-18 04:16:57.473000,0
+juventininizar/quantum-circuit-compilation-phase-0-baseline,Quantum Circuit Compilation - Phase 0 Baseline,Juventini Nizar,2026-11-18 02:58:20.903000,0
+kawh1111/qcomp-harvest-1118u,Qcomp harvest 1118u,kawh1111,2026-11-18 01:31:49.907000,2
+kawh1111/qcomp-hybrid-1118,Qcomp hybrid 1118,kawh1111,2026-11-18 01:30:35.763000,0
+asteriospanoras/qcc-28-18084-could-be-top-1-public-try-it,QCC 28.18084? | Could Be Top 1 public | Try It,Asterios Panoras,2026-11-17 23:31:33.437000,52
+junmiaotiao/qcc-28-181-public-frontier-combo-u,QCC 28.181 | public frontier combo U,tiraJoon,2026-11-17 23:12:18.110000,0
+liuzewen123/qcc-frontier-s,qcc-frontier-s,liuzewen123,2026-11-17 20:56:24.213000,0
+ayman0al0araishi/notebook3639cceb7f,notebook3639cceb7f,Ayman Al-Araishi,2026-11-17 20:44:49.710000,0
+junmiaotiao/qcc-28-181-public-frontier-combo-s,QCC 28.181 | public frontier combo S,tiraJoon,2026-11-17 18:23:31.713000,0
+junmiaotiao/qcc-28-155-public-frontier-combo-r,QCC 28.155 | public frontier combo R,tiraJoon,2026-11-17 14:51:20.607000,5
+ghazarosbarseghyan91/qcc-28-17-4-022-toffoli-chemistry-loaders,"QCC 28.17 | 4,022-Toffoli chemistry loaders",Ghazaros Barseghyan,2026-11-17 14:20:45.067000,6
+mizeroluckygall/quantum-circuits-28-17-stack-new-44q-invsqrt,"Quantum Circuits | 28.17 Stack, New 44Q invsqrt",Mizero Lucky Gall,2026-11-17 13:36:01.583000,9
+ghazarosbarseghyan91/vqcc-28-15096-best-per-task,VQCC 28.15096 best per task,Ghazaros Barseghyan,2026-11-17 13:27:17.413000,3
+vumaniacom/qcc-verified-portfolio-and-where-the-gap-to-32-is,QCC verified portfolio and where the gap to 32 is,VUMANIAcom,2026-11-17 09:06:19.703000,0
+royalacecat/qcc-28-1509587-e8-submission,QCC 28.1509587 E8 Submission,E-Max AI,2026-11-17 08:37:55.717000,0
+mizeroluckygall/quantum-circuits-reference-package-to-28-147,Quantum Circuits | Reference Package to 28.147,Mizero Lucky Gall,2026-11-17 07:27:56.710000,7
+seshurajup/quantum-circuits-3-tasks-lb-27-2900,Quantum Circuits | 3 Tasks | [LB 27.2900],SeshuRaju 🧘‍♂️,2026-11-17 07:19:05.813000,6
+tuantran225/vqcc-portfolio-2814,vqcc portfolio 2814,chwenjun225,2026-11-17 05:15:34.063000,0
+kawh1111/qcomp-harvest-2813,Qcomp harvest 2813,kawh1111,2026-11-17 03:24:47.473000,0
+aiokajima/quantum-pramit-281277-reproduction-public,Quantum Pramit 281277 Reproduction Public,AI OKAJIMA,2026-11-17 02:53:34.137000,0
+grantprater/vqcc-dqi-merged-patches-closings-at-all-49,VQCC dqi: merged patches + closings at all 49,GrantPrater,2026-11-17 02:33:32.967000,1
+maoxin123/qcc-v27-a-44-qubit-invsqrt-on-the-28-09-frontier,QCC v27 | a 44-qubit invsqrt on the 28.09 frontier,maoxin123,2026-11-17 02:04:10.110000,56
+varianceofx/vqcc-28075-verified-bundle-cost-models-re-derived,VQCC 28075 verified bundle: cost models re-derived,varianceofx,2026-11-17 01:08:32.530000,0
+atakanaldemir/qcc-terminal-readout-and-phase-folds,QCC: Terminal Readout and Phase Folds,Atakan Aldemir,2026-11-16 21:54:39.047000,38
+igorholt/vqcc-28-11x-portfolio-28-cluster-public-members,VQCC 28.11x portfolio — 28-cluster public members ,Igor Holt,2026-11-16 20:26:58.190000,0
+igorholt/vqcc-28cluster-kaggle-full-verify,vqcc-28cluster-kaggle-full-verify,Igor Holt,2026-11-16 20:10:07.750000,0
+ahoirg/qcc-reproducible-circuit-portfolio,QCC | Reproducible Circuit Portfolio,Ali Haydar Özdağ,2026-11-16 19:45:47.223000,28
+pramitdas/qcc-public-frontier-28-1277-verified-portfolio,QCC public frontier 28.1277 verified portfolio,Pramit Das,2026-11-16 18:42:50.153000,1
+aviral342/quantum-circuit-verified-search,Quantum_Circuit_Verified_Search,Aviral Trivedi,2026-11-16 18:32:23.513000,1
+igorholt/vqcc-24-94x-portfolio-phase-0-live-circuits-ver,VQCC 24.94x portfolio — Phase 0 live circuits (ver,Igor Holt,2026-11-16 18:32:00.347000,0
+lucifer19/black-cat-quantum-heist-three-locks,🐈‍⬛⚛️ Black Cat Quantum Heist | Three Locks,Adaptive Agent Systems,2026-11-16 18:29:08.157000,16
+pramitdas/qcc-public-frontier-28-09-verified-portfolio,QCC public frontier 28.09 verified portfolio,Pramit Das,2026-11-16 17:37:35.367000,0
+taylorclark637/notebook2f60e4fa23,notebook2f60e4fa23,Taylor Clark,2026-11-16 16:48:21.307000,0
+balramsrinivasan/vqcc-28-10-gf24-closings-in-syed-v13-dqi,VQCC 28.10: GF24 closings in Syed v13 DQI,Balram Srinivasan,2026-11-16 15:31:16.243000,0
+koushikrudra/qcc-v54-best-verified,QCC v54 best verified,Koushik Rudra,2026-11-16 15:21:41.753000,3
+davidpiln/vqcc-sat-certificates-and-dqi-failure-classes,VQCC: SAT certificates and dqi failure classes,David Pilný,2026-11-16 14:39:32.437000,3
+asteriospanoras/qcc-lb-28-09535,QCC |   LB:28.09535,Asterios Panoras,2026-11-16 13:58:37.253000,44
+adityaravi2/qcc-frontier-rebase-refit-validation-20261116,QCC frontier rebase refit validation 20261116,ADITYA RAVI,2026-11-16 12:20:17.223000,4
+shadab80k/kickmix-quantum-circuit-optimization,Kickmix Quantum Circuit Optimization,Mohd Shadab,2026-11-16 11:29:24.633000,9
+muchat007/c44-universal-xor-chemistry-clean-workspace,C44 Universal XOR Chemistry: Clean Workspace,Mudit Chaturvedi,2026-11-16 10:28:10.790000,3
+rdaccel/qcc-28-09090-reproduction-ozertuu,QCC 28.09090 reproduction (ozertuu),RD_Accel,2026-11-16 10:17:56.323000,0
+aiokajima/quantum-alex-2809486-reproduction-public,Quantum Alex 2809486 Reproduction Public,AI OKAJIMA,2026-11-16 09:36:53.007000,3
+drpatrickchan/qcc-chem-refit-sub1-on-the-28-09-frontier,QCC Chem Refit sub1 on the 28.09 frontier,Patrick Chan,2026-11-16 07:49:29.793000,4
+neoluxlee/vqcc-verified-portfolio-reproduce-20261116-v2,VQCC Verified Portfolio Reproduce 20261116 V2,neoluxlee,2026-11-16 05:53:25.827000,4
+radheshversharma/notebook77dad68819,notebook77dad68819,radheshver sharma,2026-11-16 05:51:08.357000,0
+derrickirons/invsqrt-precision-trimming-a-verifiable-quantum,invsqrt — Precision Trimming a Verifiable Quantum ,Derrick Irons,2026-11-16 04:17:18.723000,1
+kawh1111/qcomp-harvest-2806,Qcomp harvest 2806,kawh1111,2026-11-16 03:56:04.297000,1
+hayatohikawa/qcc-c8-milestone-public-repro-lb-28-066,QCC C8 Milestone Public Repro LB 28.066,Hayato Hikawa,2026-11-16 01:33:58.207000,1
+kirderf/vqcc-portfolio-28-08-reproduced,VQCC Portfolio 28.08 Reproduced,Kirderf,2026-11-15 22:52:09.117000,0
+jeffemerson/28-071-44-qubit-stack-our-and-merge-cut,28.071: 44-Qubit Stack + Our AND-Merge Cut,jeff emerson,2026-11-15 19:34:03.920000,6
+manwithacat/vqcc-agent-toolkit-tour,VQCC agent toolkit tour,manwithacat,2026-11-15 19:03:15.273000,1
+avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design,Fiat-Shamir Quantum Subroutine Spacetime Co-Design,Avik Das,2026-11-15 18:46:02.507000,9
+areebbb/qai-fewer-toffolis-same-qubits-lb-28-06015,"QAI | Fewer Toffolis, Same Qubits | LB 28.06015",Areeb Ali,2026-11-15 17:50:48.683000,57
+orecord/quantum-circuit-compilation-pipeline,Quantum circuit compilation pipeline ,Or4k2!,2026-11-15 17:34:36.820000,11
+mizeroluckygall/quantum-circuits-28-06-stack-4028-chemistry,"Quantum Circuits | 28.06 Stack, 4028 Chemistry",Mizero Lucky Gall,2026-11-15 17:05:59.853000,9
+mzishran/google-quantum-ai-circuit-optimization,Google Quantum AI | Circuit Optimization,Mirza Ishran,2026-11-15 16:28:28.077000,8
+junthewise/verified-portfolio-bounded-chemistry-search,Verified Portfolio + Bounded Chemistry Search,Jun Kim,2026-11-15 15:43:59.160000,3
+masumhuq/qai-per-task-max-composite-27-307,QAI Per Task Max Composite 27 307,Masum Huq,2026-11-15 15:41:57.677000,0
+jeffemerson/invsqrt-x-ray-46-qubit-dead-ends-and-ideas,invsqrt X-ray: 46-qubit dead ends and ideas,jeff emerson,2026-11-15 15:07:34.313000,0
+jeffemerson/28-059-public-stack-44-qubit-invsqrt-x-ray,28.059 Public Stack + 44-Qubit invsqrt X-ray,jeff emerson,2026-11-15 15:06:19.407000,3
+heliosli/the-dataset-is-public-now-enjoy,The dataset is public now. Enjoy!⭐⭐⭐,Heliosli,2026-11-15 13:32:50.667000,125
+syed3000/vqcc-own-circuit-portfolio-notebook,VQCC Own-Circuit Portfolio Notebook,Syed Asad Ali,2026-11-15 12:58:49.457000,85
+marculera/df-thc-11-38x-codes-on-the-xor-of-five-words,DF-THC 11.38x: Codes on the XOR of Five Words,Lera,2026-11-15 12:45:39.220000,1
+chetanamachireddy/qcc-gap-3-residue-repair-and-c43-native-compiler,QCC: Gap-3 Residue Repair and C43 Native Compiler,Chetana Machireddy,2026-11-15 12:00:35.177000,0
+chetanamachireddy/quantum-circuit-compilation-from-source,Quantum Circuit Compilation from Source,Chetana Machireddy,2026-11-15 10:39:32.347000,0
+mrkunkun/ibm-quantum-part-5-jp,緩和は買う価値があるか | IBM Quantum Part 5 JP,mrkunkun,2026-11-15 10:17:12.303000,3
+mrkunkun/ibm-quantum-part-5-en,IBM Quantum Part 5 EN,mrkunkun,2026-11-15 10:17:05.547000,0
+mrkunkun/ibm-quantum-part-4-jp,校正表はどこまで本当か | IBM Quantum Part 4 JP,mrkunkun,2026-11-15 10:16:59.050000,0
+mrkunkun/ibm-quantum-part-4-en,IBM Quantum Part 4 EN,mrkunkun,2026-11-15 10:16:52.413000,0
+prvsiyan/verifier-guided-quantum-circuit-optimization,Verifier-Guided Quantum Circuit Optimization,prvsiyan,2026-11-15 09:29:42.003000,44
+hiddenmind/quantum-ai-fast-runner-starter-notebook,Quantum AI Fast Runner Starter Notebook,Aleesha Nadeem,2026-11-15 08:45:45.817000,0
+mrkunkun/ibm-quantum-part-3-jp,誤り訂正は実機で効くのか | IBM Quantum Part 3 JP,mrkunkun,2026-11-15 08:14:19.590000,0
+mrkunkun/ibm-quantum-part-3-en,IBM Quantum Part 3 EN,mrkunkun,2026-11-15 07:11:11.597000,0
+mrkunkun/ibm-quantum-part-2-en,IBM Quantum Part 2 EN,mrkunkun,2026-11-15 05:32:39.230000,1
+mrkunkun/2-ibm-quantum-part-2,実機の誤差を追う 第2弾 | IBM Quantum Part 2,mrkunkun,2026-11-15 05:32:05.683000,1
+alexchilton/24-94-lb-verified-three-task-portfolio,24.94 LB: Verified Three-Task Portfolio,alex chilton,2026-11-15 05:03:20.680000,167
+kvswim/gvqcc-verify,gvqcc verify,kvswim,2026-11-15 04:41:45.037000,0
+alexahern/vqcc-v50-reproduction-k-6-27-29699-gm,"VQCC v50 reproduction: K=6, 27.29699 GM",Alex Ahern,2026-11-15 04:17:06.943000,0
+alexahern/gf-2-n-rank-witnesses-symmetry-exact-oracle,"GF(2^n) rank: witnesses, symmetry, exact oracle",Alex Ahern,2026-11-15 04:13:10.537000,0
+kawh1111/qcomp-refresh-1115,Qcomp refresh 1115,kawh1111,2026-11-15 04:04:49.780000,1
+rajesh1joc/quantumai007ds,QuantumAI007ds,Moonlight,2026-11-15 02:47:15.410000,0
+rdaccel/qcc-27-31216-reproduction-ahoirg,QCC 27.31216 reproduction (ahoirg),RD_Accel,2026-11-15 02:33:56.713000,0
+masumhuq/qai-syed-v12-fork,QAI Syed v12 Fork,Masum Huq,2026-11-14 20:22:35.823000,0
+nicks037/submission-zip,submission.zip,EigenOS,2026-11-14 17:02:13.713000,0
+mizeroluckygall/quantum-circuits-4033-chemistry-refit-guide,Quantum Circuits | 4033 Chemistry Refit Guide,Mizero Lucky Gall,2026-11-14 15:03:52.557000,5
+kawh1111/qcomp-harvest-2729,Qcomp harvest 2729,kawh1111,2026-11-14 14:49:29.470000,2
+atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler,QCC: Gap-3 Residue Repair and C43 Native Compiler,Atakan Aldemir,2026-11-14 14:08:42.860000,52
+xianyu3/vqcc-v52-asterios-invsqrt-20261114,vqcc-v52-asterios-invsqrt-20261114,xianyu3,2026-11-14 13:53:21.483000,1
+sheroleg/quantum-circuits-from-zero-2-the-dqi-decoder,⚛️ Quantum Circuits from Zero 2: the DQI Decoder,Oleg Sher,2026-11-14 11:15:41.240000,0
+mizeroluckygall/quantum-circuits-one-toffoli-less-in-invsqrt,Quantum Circuits | One Toffoli Less in invsqrt,Mizero Lucky Gall,2026-11-14 11:03:00.260000,15
+philiplinhan/veripress-milestone-repro-v2,VeriPress Milestone Repro v2,PhilipLinHan,2026-11-14 10:45:45.990000,0
+asteriospanoras/qcc-27-30-public-frontier-free-cz-fix-in-invsq,QCC 27.30 | Public Frontier + Free CZ Fix in invsq,Asterios Panoras,2026-11-14 09:49:19.963000,15
+dmitrybatow/qcc-v27-frontier-live-assembly,QCC v27 | frontier live assembly,dmitry batov,2026-11-14 07:36:25.313000,0
+seanconnolly/qcc-sample-submission-baseline,QCC Sample Submission Baseline,Sean Connolly,2026-11-14 04:55:11.960000,0
+xianyu3/vqcc-v27-reproducible-portfolio-20261114,vqcc-v27-reproducible-portfolio-20261114,xianyu3,2026-11-14 04:47:37.230000,0
+philiplinhan/veripress-milestone-repro-v1,VeriPress Milestone Repro v1,PhilipLinHan,2026-11-14 04:35:34.710000,0
+ozertuu/quantum-ai-27-083-vqcc-dqi-cutoff-17,Quantum AI 27.083+ VQCC: DQI cutoff 17,Ertuğrul Özer,2026-11-13 22:42:21.167000,21
+atakanaldemir/quantum-circuits-iso-gap-dqi-h5,Quantum Circuits: Iso-Gap + DQI h5,Atakan Aldemir,2026-11-13 21:07:12.947000,51
+ghazarosbarseghyan91/vqcc-end-to-end,VQCC end to end,Ghazaros Barseghyan,2026-11-13 20:45:58.597000,0
+farhanazahra/quantum-quake-chemistry-gauge,Quantum Quake: Chemistry Gauge,Farhana Zahra,2026-11-13 19:07:01.810000,0
+farhanazahra/quantum-quake-fast-invsqrt,Quantum Quake: Fast InvSqrt,Farhana Zahra,2026-11-13 18:43:22.707000,0
+pramitdas/qcc-public-frontier-27-28983-verified-portfolio,QCC public frontier 27.28983 verified portfolio,Pramit Das,2026-11-13 17:16:13.430000,0
+sheroleg/quantum-circuits-from-zero-1-sqrt-x-explained,⚛️ Quantum Circuits from Zero: 1/sqrt(x) Explained,Oleg Sher,2026-11-13 17:13:07.027000,25
+kawh1111/qcomp-harvest-2711,Qcomp harvest 2711,kawh1111,2026-11-13 15:13:22.797000,0
+kawh1111/qcomp-inspect-salt,Qcomp inspect salt,kawh1111,2026-11-13 15:12:23.037000,0
+vaibhavp747/dfthcsos-why-c44-is-hard-to-beat,dfthcsos: why C44 is hard to beat,vaibhav_p747,2026-11-13 14:44:13.553000,1
+vibhanshus/qai-dependently-independent,QAI | Dependently Independent,Vibhanshu Singh,2026-11-13 13:39:18.013000,4
+maoxin123/qcc-v25-coded-word-chemistry,QCC v25 | coded-word chemistry,maoxin123,2026-11-13 13:18:17.577000,54
+ahoirg/qcc-submit-verify-and-package,QCC | submit - verify and package,Ali Haydar Özdağ,2026-11-13 11:25:00.893000,12
+kirderf/vqcc-portfolio-2711-reproduced,Vqcc Portfolio 2711 Reproduced,Kirderf,2026-11-13 08:55:05.447000,3
+hypery11/notebook2dcb6ea357,notebook2dcb6ea357,hypery11,2026-11-13 07:14:11.880000,0
+kirilltym/quantum-circuits-retained-product-audit,Quantum Circuits | Retained Product Audit,Kirill Tymchishin,2026-11-13 06:20:42.823000,56
+hypery11/invsqrt-prototype-packaged-submission,invsqrt-prototype-packaged-submission,hypery11,2026-11-13 04:44:33.723000,0
+namthi/clab-milq-neuclir-me5-conmix-latch,[CLAB] milq-neuclir-me5-conmix-latch,Nam Thái,2026-11-13 04:07:01.590000,2
+mahmouednemer/google-quantum-ai-sota-vqcc-portfolio-elnemer,Google Quantum AI - SOTA VQCC Portfolio - ElNeMeR ,mahmoued nemer,2026-11-13 03:14:15.290000,1
+apihpih/qcc-lb-25-396-verified-portfolio-credits-inside,"QCC LB 25.396 | Verified Portfolio, credits inside",Apih Pih,2026-11-13 00:30:11.043000,0
+manwithacat/fortysix-where-the-16-qubits-went,Fortysix | Where the 16 qubits went,manwithacat,2026-11-13 00:23:22.953000,2
+hirokikanotmc/invsqrt-removing-166-toffolis-that-never-fire,invsqrt: Removing 166 Toffolis That Never Fire,HIROKI KANO (TMC),2026-11-13 00:22:28.350000,0
+jakomina/kickmix-v1,kickmix-v1,Jacobo Tlacaelel Mina Rodriguez (jako),2026-11-12 19:54:04.863000,0
+mrkunkun/ibm-quantum,実機の量子コンピューターはどれくらい間違うのか | IBM Quantum,mrkunkun,2026-11-12 14:12:17.957000,2
+mrkunkun/how-wrong-is-a-real-quantum-computer,How Wrong Is a Real Quantum Computer?,mrkunkun,2026-11-12 14:02:04.470000,2
+pramitdas/qcc-public-frontier-25-405-verified-portfolio,QCC public frontier 25.405 verified portfolio,Pramit Das,2026-11-12 14:00:24.333000,1
+kuangyicheng/25-1509-i-m-great,25.1509+ I'M GREAT!,AbsoluterGeist,2026-11-12 13:52:55.737000,4
+knightfork/product-retention-133-free-toffolis-lb-25-40767,Product Retention: 133 Free Toffolis | LB 25.40767,Knight Fork,2026-11-12 13:52:53.403000,1
+rdaccel/qcc-25-39570-reproduction-ozertuu,QCC 25.39570 reproduction (ozertuu),RD_Accel,2026-11-12 12:51:41.687000,0
+ranjeet258/qcc-nov12-verified-expanded-portfolio,qcc-nov12-verified-expanded-portfolio,RanJeet Gupta,2026-11-12 09:53:15.573000,1
+apogean/vqcc-verified-portfolio-reproducible-assembly,VQCC Verified Portfolio Reproducible Assembly,peter ju,2026-11-12 06:06:06.457000,0
+attabeezy/gq-portfolio-frontier,gq-portfolio-frontier,Benjamin Ekow Attabra,2026-11-12 04:54:58.160000,0
+topeseun100/quantum-circuit-compilation-original-work-sprint,Quantum Circuit Compilation — original-work sprint,Abidemi Ibrahim ,2026-11-12 02:24:43.650000,0
+kawh1111/qcomp-harvest-v32,Qcomp harvest v32,kawh1111,2026-11-12 02:11:09.450000,10
+wcao24/vqcc-deterministic-open-portfolio,VQCC Deterministic Open Portfolio,WCao24,2026-11-11 20:31:14.760000,1
+pramitdas/qcc-public-frontier-25-367-verified-portfolio,QCC public frontier 25.367 — verified portfolio,Pramit Das,2026-11-11 19:44:37.153000,1
+pramitdas/qcc-public-frontier-submission-25-218,QCC public frontier submission (25.218),Pramit Das,2026-11-11 19:12:09.037000,0
+mos3santos/quantum-circuits,Quantum Circuits ,Márcio Santos,2026-11-11 19:07:00.293000,2
+rustambazarbayev/quantum-circuit-compilation-physics-from-zero,Quantum Circuit Compilation: Physics from Zero,Rustam Bazarbayev,2026-11-11 17:05:26.630000,1
+davidpiln/submission-preflight-the-metric-s-file-checks,Submission preflight: the metric's file checks,David Pilný,2026-11-11 16:51:18.330000,1
+malavika2003nair/quantum-7,Quantum 7 ,EnchantedEuphoria,2026-11-11 16:51:04.070000,0
+attabeezy/gq-invsqrt-precision-retune,gq-invsqrt-precision-retune,Benjamin Ekow Attabra,2026-11-11 11:38:34.900000,0
+busyaprime/lb-25-33133-grimoire-33-every-gate-a-pixel,LB 25.33133 | Grimoire 33: Every Gate a Pixel,Akmal Xodarev (Busya PRIME),2026-11-11 10:43:52.977000,57
+rdaccel/qcc-25-29657-reproduction-busyaprime,QCC 25.29657 reproduction (busyaprime),RD_Accel,2026-11-11 09:16:12.850000,0
+ranjeet258/qcc-final-verified-portfolio,QCC Final Verified Portfolio,RanJeet Gupta,2026-11-11 09:11:41.887000,1
+rishabh2007/core-ml-on-insomnia-dataset-sklearn-stats,Core ML on insomnia dataset |  Sklearn | stats ,Rishabh,2026-11-11 08:16:07.897000,4
+agentili/vqcc-milestone-notebook,VQCC Milestone Notebook,Amil Gentili,2026-11-11 04:23:05.140000,0
+maoxin123/lb-25-303-combined-invsqrt-refit-chem,LB 25.303 | Combined invsqrt + refit chem,maoxin123,2026-11-11 03:05:57.067000,26
+ozertuu/25-295-i-m-better-verified-sota-portfolio,25.295+ I'M BETTER! | Verified SOTA Portfolio,Ertuğrul Özer,2026-11-10 23:39:53.150000,62
+igorholt/notebook6b4589b9ce,notebook6b4589b9ce,Igor Holt,2026-11-10 22:37:38.800000,0
+samehbenhouria/verify-first-baselines-and-verification-protocol,Verify-First: Baselines and Verification Protocol,Sameh Ben Houria,2026-11-10 20:14:14.220000,0
+iwanttorungemma9b/vqcc-what-our-team-tried-and-the-evidence,"VQCC: what our team tried, and the evidence",i want to run gemma 9b,2026-11-10 18:03:18.747000,2
+ndaedzomukhuba/quantum-chem-refit,quantum-chem-refit,NDAEDZO MUKHUBA,2026-11-10 16:46:41.643000,0
+alancanto/quantum-circuit-compilation-alan-canto,Quantum Circuit Compilation — Alan Canto,ProKope,2026-11-10 16:21:09.297000,0
+ranjeet258/qcc-verified-portfolio-improvement,QCC Verified Portfolio Improvement,RanJeet Gupta,2026-11-10 14:25:30.813000,0
+auriclee/25-23800-one-small-step,25.23800 | One small step,Auric Lee,2026-11-10 14:11:24.490000,4
+nursrijan/qcc-25-2268-verified-sota-portfolio,QCC 25.2268 Verified SOTA Portfolio,Nur Srijan,2026-11-10 12:35:18.357000,0
+jessehermes840/tuannm3812-chem-verify-both-configs-interim-sweep,tuannm3812 chem verify both configs interim sweep,Jessehermes840,2026-11-10 09:13:26.643000,0
+ibillxia/qcc-25-23789-v104-invsqrt-dqi-marculera-chem,QCC 25.23789 | v104 invsqrt+DQI + marculera chem,Bill Xia,2026-11-10 08:54:45.147000,5
+tuannm3812/verifiable-quantum-circuit-compilation-portfolio,Verifiable Quantum Circuit Compilation Portfolio,tuannm3812,2026-11-10 06:52:02.530000,0
+rdaccel/qcc-25-22676-reproduction-gengsr,QCC 25.22676 reproduction (gengsr),RD_Accel,2026-11-10 05:59:13.157000,0
+romakulichkin/dqi-reed-solomon-decoding-from-scratch,DQI Reed-Solomon Decoding from Scratch,KulichkinRoma,2026-11-10 05:54:01.040000,0
+avazaku/spectral-trust-epigraph-889-qubit-dqi,Spectral Trust Epigraph + 889-Qubit DQI,Sargis Khachatryan,2026-11-09 23:26:43.570000,8
+avazaku/gauge-prox-sign-copy-qrom,Gauge-Prox + Sign-Copy QROM,Sargis Khachatryan,2026-11-09 23:24:51.630000,12
+johnnykhan1/quantum-the-25-2184-silver-line,Quantum: the 25.2184 Silver Line,John K,2026-11-09 22:07:11.610000,1
+gengsr/lb-25-2268-shifter-46-own-chemistry-loaders,LB 25.2268 | shifter 46 + own chemistry loaders,Gengsr,2026-11-09 19:01:38.633000,1
+kirilltym/quantum-circuits-conditional-uncompute-audit,Quantum Circuits | Conditional Uncompute Audit,Kirill Tymchishin,2026-11-09 11:08:34.650000,52
+nursrijan/qcc-25-1508-optimal-verified-sota-portfolio,QCC 25.1508 Optimal Verified SOTA Portfolio,Nur Srijan,2026-11-09 06:54:01.510000,7
+rishabhbafnaiiitd/quantum-circuit-compilation-rank-1-breakthrough,Quantum Circuit Compilation: Rank 1 Breakthrough,Rishabh Bafna,2026-11-09 06:40:52.287000,4
+guruprasaathas111/quantum-circuit-visualizer-diagnostic-guide-0, Quantum Circuit Visualizer & Diagnostic Guide 0,Guru Prasaath S,2026-11-09 05:36:25.820000,1
+yoyobar/lb-22-99-invsqrt-101-62-qubits,LB 22.99 | invsqrt 101 - 62 qubits,yoyobar,2026-11-09 04:52:02.303000,108
+topeseun100/quantum-circuit-compilation-work,quantum-circuit-compilation-work,Abidemi Ibrahim ,2026-11-09 01:47:41.767000,0
+haoxiangxuexi/exp-205-qc-23,exp-205-qc-23,suhan,2026-11-09 01:37:04.937000,0
+isabe11am00re/qcc-v66s33w-submission,QCC v66s33w submission,Isabe11aM00re,2026-11-08 22:49:19.877000,16
+rodrigotejos/google-quantum-ai-circuit-profiler-auditor,Google Quantum AI: Circuit Profiler & Auditor,RodrigoTejos,2026-11-08 21:03:52.437000,0
+rishabhbafnaiiitd/quantum-circuit-compilation-3-task-portfolio,Quantum Circuit Compilation: 3-Task Portfolio,Rishabh Bafna,2026-11-08 20:12:04.053000,4
+alexahern/vqcc-v45-frontier-25-09-local-21-63-65-22-11-20,VQCC v45 frontier: 25.09 local 21.63/65.22/11.20,Alex Ahern,2026-11-08 16:07:16.833000,0
+liuzewen123/qcc-three-task-portfolio-v1,qcc-three-task-portfolio-v1,liuzewen123,2026-11-08 12:07:40.217000,1
+maoxin123/lb-25-14-public-frontier-refit-chem-weights,LB 25.14 | Public frontier + refit chem weights,maoxin123,2026-11-08 11:17:05.437000,6
+rdaccel/qcc-25-13665-reproduction-ozertuu-kirilltym,QCC 25.13665 reproduction (ozertuu + kirilltym),RD_Accel,2026-11-08 07:32:25.157000,3
+kamalkadakara/gq26-q2-public-25137,gq26 q2 public 25137,Kamal Kadakara,2026-11-08 06:53:25.527000,0
+koushikkumardinda/verifiable-quantum-circuit-compilation,⚛️ Verifiable Quantum Circuit Compilation,KOUSHIK KUMAR DINDA,2026-11-08 02:10:58.657000,5
+kirilltym/quantum-circuits-pi-gauge-weight-refinement,Quantum Circuits | Pi-Gauge & Weight Refinement,Kirill Tymchishin,2026-11-08 01:34:42.273000,58
+apihpih/qcc-baseline-copy-of-yoyobar-portfolio-lb-24-94,QCC baseline - copy of yoyobar portfolio (LB 24.94,Apih Pih,2026-11-08 00:30:09.580000,0
+aiokajima/quantum-syed-own-reproduction-v3-public,Quantum Syed Own Reproduction V3 (Public),AI OKAJIMA,2026-11-07 21:00:55.277000,0
+atakanaldemir/qcc-early-measurement-and-domain-aware-inverse,QCC: Early Measurement and Domain-Aware Inverse,Atakan Aldemir,2026-11-07 20:43:57.037000,1
+clarelaurent/observatory-three-audited-circuit-studies,Observatory - Three Audited Circuit Studies,Clare Laurent,2026-11-07 17:53:43.367000,0
+kozykappa/google-quantum-ai-verifiable-quantum-circuit-comp,Google Quantum AI: Verifiable Quantum Circuit Comp,Kozykorpesh,2026-11-07 15:33:41.563000,21
+samanyu1808/vqcc-credited-stack-v4,VQCC credited stack v4,samanyu1808,2026-11-07 14:42:28.057000,1
+samanyu1808/vqcc-credited-stack-v3,VQCC credited stack v3,samanyu1808,2026-11-07 14:22:32.103000,1
+maoxin123/lb-25-09-syed-circuits-refit-chem-weights,LB 25.09 | Syed circuits + refit chem weights,maoxin123,2026-11-07 14:11:23.483000,14
+samanyu1808/credited-public-portfolio-v2,Credited public portfolio v2,samanyu1808,2026-11-07 13:32:21.090000,1
+dmitriigluzdov/quantum-circuit-compilation-from-source,Quantum Circuit Compilation from Source,Dmitrii Gluzdov,2026-11-07 12:30:28.467000,93
+samanyu1808/credited-public-portfolio,Credited public portfolio,samanyu1808,2026-11-07 10:39:45.380000,15
+vijaikm/quantum-ai-verifiable-circuit-sota-masterclass,⚛️ Quantum AI: Verifiable Circuit SOTA Masterclass,zoro-in-action,2026-11-07 10:09:41.997000,0
+aiokajima/quantum-kirill-2494140-reproduction-v1-public,Quantum Kirill 2494140 Reproduction V1 (Public),AI OKAJIMA,2026-11-07 09:11:02.383000,0
+aiokajima/quantum-alex-249411-reproduction-v1-public,Quantum Alex 249411 Reproduction V1 (Public),AI OKAJIMA,2026-11-07 03:00:32.553000,1
+billedenfield/vqcc-v14-three-task-package-notebook,VQCC v14 — three-task package notebook,Bill Edenfield,2026-11-06 22:52:40.497000,0
+aiokajima/quantum-daifanhao-2494096-reproduction-v1-public,Quantum Daifanhao 2494096 Reproduction V1 (Public),AI OKAJIMA,2026-11-06 20:59:43.377000,0
+ahmedberatozer/quantum-ai-df-thc-group-compression,Quantum AI - DF-THC Group Compression,Ahmed Berat Özer,2026-11-06 20:13:34.513000,122
+shedrackaji/vqcc-portfolio-24-9,VQCC Portfolio 24 9,Shedrack Aji,2026-11-06 19:45:37.437000,0
+leoprovorov/the-unbearable-lightness-of-quantum-circuits,🪶 The Unbearable Lightness of Quantum Circuits,AlekseiProvorov,2026-11-06 15:25:15.683000,32
+aiokajima/quantum-alex-2494-reproduction-v1-public,Quantum Alex 2494 Reproduction V1 (Public),AI OKAJIMA,2026-11-06 15:00:55.270000,0
+maoxin123/lb-24-94-chem-weight-refit-on-syed-loaders,LB 24.94 | Chem weight refit on Syed loaders,maoxin123,2026-11-06 14:14:21.840000,12
+prvsiyan/cfp-quantum-frontier-v5,cfp quantum frontier v5,prvsiyan,2026-11-06 12:10:28.313000,1
+prvsiyan/cfp-quantum-frontier-v4,cfp quantum frontier v4,prvsiyan,2026-11-06 11:32:44.167000,1
+aiokajima/quantum-syed-own-reproduction-v2-public,Quantum Syed Own Reproduction V2 (Public),AI OKAJIMA,2026-11-06 08:58:40.023000,1
+manwithacat/dfthc-refit-reproduce-hw-21-and-hw-23,dfthc_refit: reproduce HW-21 and HW-23,manwithacat,2026-11-06 08:57:24.860000,0
+daifanhao/lb-24-94096-c44-and-exact-dqi-product-reuse,LB 24.94096 C44 and Exact DQI Product Reuse,MAIDANG,2026-11-06 07:57:10.693000,3
+songoku2005/google-quantum-ai-verifiable-quantum-circuit-com,Google Quantum AI - Verifiable Quantum Circuit Com,Suryansh Vashisth,2026-11-06 07:43:53.503000,2
+aiokajima/quantum-syed-own-reproduction-public,Quantum Syed Own Reproduction (Public),AI OKAJIMA,2026-11-06 03:00:44.057000,0
+andrewoscar/qcc-v66s33w-fork,QCC v66s33w fork,Andrew Oscar,2026-11-06 02:24:03.947000,0
+manwithacat/dfthc-refit,dfthc_refit,manwithacat,2026-11-06 01:21:11.573000,0
+ozertuu/24-941-sota-multi-task-starter-notebook,24.941+ SOTA | Multi-Task Starter Notebook ,Ertuğrul Özer,2026-11-06 01:16:30.707000,5
+ozertuu/24-871-sota-multi-task-quantum-frontier,24.871+ SOTA | Multi-Task Quantum Frontier,Ertuğrul Özer,2026-11-06 00:43:16.640000,0
+leoprovorov/full-xor-chemistry-no-borrowed-bits,⚛️ Full-XOR Chemistry | No Borrowed Bits,AlekseiProvorov,2026-11-05 22:57:23.043000,10
+andrewoscar/qcc-24-86-fork,QCC 24.86 fork,Andrew Oscar,2026-11-05 22:43:12.480000,0
+aiokajima/quantum-alex-2480-reproduction-public,Quantum Alex 2480 Reproduction (Public),AI OKAJIMA,2026-11-05 20:56:42.910000,0
+kalidenaiarys/24-80179-public-lb-quantum-circuit-compilation, 24.80179 Public LB - Quantum Circuit Compilation,Kaliden Aiarys,2026-11-05 18:12:05.817000,1
+drpatrickchan/vqcc-syed-portfolio-plus,VQCC Syed portfolio plus,Patrick Chan,2026-11-05 17:44:45.637000,0
+aiokajima/quantum-malachi-2479-reproduction-public,Quantum Malachi 2479 Reproduction (Public),AI OKAJIMA,2026-11-05 15:14:12.107000,0
+rishabhbafnaiiitd/quantum-circuit-compilation-multi-task-sota,Quantum Circuit Compilation: Multi-Task SOTA,Rishabh Bafna,2026-11-05 13:25:15.237000,1
+maoxin123/lb-24-798-pi-gauge-loaders-refit-chem-weights,LB 24.798 | pi-gauge loaders + refit chem weights,maoxin123,2026-11-05 11:48:52.137000,15
+kawh1111/qcomp-harvest-sota,Qcomp harvest sota,kawh1111,2026-11-05 11:09:52.987000,0
+malachiwmoody/vqcc-lb-24-7928-public-parts-our-refits,"VQCC LB 24.7928: Public Parts, Our Refits",malachi w moody,2026-11-05 09:27:49.927000,1
+aiokajima/quantum-busya-2473-reproduction-public,Quantum Busya 2473 Reproduction (Public),AI OKAJIMA,2026-11-05 08:56:19.140000,1
+leoprovorov/but-some-q-squared-width-lab,🜁 But Some Q Squared | Width Lab,AlekseiProvorov,2026-11-05 06:59:50.177000,18
+emmanuelmirekumensah/ax-24-72-portfolio,ax-24-72-portfolio,Emmanuel Mireku Mensah,2026-11-05 04:27:24.273000,0
+zhongerdejie/qcc-portfolio-24p74915,QCC portfolio 24p74915,中二的芥,2026-11-05 03:32:36.760000,0
+qiuqiuh/qcc-refresh-v70z-k5-ay3-bound-dqi,QCC Refresh v70z-k5-ay3-bound-dqi,qiuqiu,2026-11-05 02:45:50.737000,0
+matousakura/best-of-public-portfolio-vqcc-24-0x-class,Best-of-public portfolio — VQCC (24.0x class),matousakura,2026-11-05 02:38:05.373000,2
+iwanttorungemma9b/vqcc-df-thc-loaders-what-worked-and-what-didn-t,VQCC | DF-THC loaders: what worked and what didn't,i want to run gemma 9b,2026-11-05 01:10:21.207000,3
+alexahern/vqcc-v41-portfolio-24-69-local-21-21-65-11-10-91,VQCC v41 portfolio: 24.69 local 21.21/65.11/10.91,Alex Ahern,2026-11-04 23:41:17.037000,0
+aiokajima/quantum-qwerty-2465-reproduction-public,Quantum Qwerty 2465 Reproduction (Public),AI OKAJIMA,2026-11-04 21:52:04.170000,0
+somejoint/quantum-circuits-24-65-local-gm-chem-refit,Quantum Circuits | 24.65 Local GM: Chem Refit,Agniv Banerjee,2026-11-04 21:35:06.110000,116
+nilanjansaha123/quantum-circuits-24-59-chem-gauge-refit,Quantum Circuits | 24.59+ Chem Gauge & Refit,Nilanjan_Saha123,2026-11-04 21:12:36.213000,3
+qwertykeypadapple/qcc-kernel-search-24-65,QCC Kernel Search 24.65,qwertykeypadapple,2026-11-04 19:20:08.010000,0
+mdkawsarahamed/verifiable-quantum-compilation-local-verification,Verifiable Quantum Compilation Local Verification,Md. Kawsar Ahamed,2026-11-04 16:24:41.697000,0
+kirilltym/quantum-circuits-four-loaders-eight-toffolis,"Quantum Circuits | Four Loaders, Eight Toffolis",Kirill Tymchishin,2026-11-04 15:03:59.480000,47
+isabe11am00re/qcc-v65wqq-submission,QCC v65wqq submission,Isabe11aM00re,2026-11-04 14:09:53.363000,7
+danielwycoff/circuit-diagnostic-baseline,Circuit Diagnostic Baseline,Daniel Wycoff,2026-11-04 13:40:33.260000,1
+ayodejiibrahimlateef/vqcc-24-56308-local,VQCC 24.56308 local,Ayodeji,2026-11-04 13:32:50.587000,4
+qiuqiuh/qcc-refresh-v65w-sx-sy7-inverse-cleanup,QCC Refresh v65w-sx-sy7-inverse-cleanup,qiuqiu,2026-11-04 11:31:09.127000,0
+coralfil/atlantis-vqcc-apex-quantum-circuit-portfolio,Atlantis VQCC Apex Quantum Circuit Portfolio,Roland Poulin,2026-11-04 10:28:59.473000,1
+qiuqiuh/qcc-refresh-v65w-sx-sy7-inverse,QCC Refresh v65w-sx-sy7-inverse,qiuqiu,2026-11-04 09:09:54.073000,6
+malachiwmoody/vqcc-open-notes,VQCC Open Notes,malachi w moody,2026-11-04 09:07:10.267000,1
+psalmprax/apedp-q-a-verified-89-qubit-inverse-square-root,APEDP-Q: a verified 89-qubit inverse square root,Samuel,2026-11-04 07:02:17.717000,0
+shreyanshsingh7777/google-quantum-ai-raw-model,Google Quantum AI Raw Model,Shreyansh Singh,2026-11-04 05:01:03.540000,2
+qiuqiuh/qcc-refresh-v64y-sx-sy6,QCC Refresh v64y-sx-sy6,qiuqiu,2026-11-04 02:59:46.273000,3
+isabe11am00re/qcc-v58x-submission,QCC v58x submission,Isabe11aM00re,2026-11-03 22:56:08.537000,11
+aiokajima/quantum-alexchilton-v82-reproduction-public,Quantum Alexchilton V82 Reproduction (Public),AI OKAJIMA,2026-11-03 21:27:41.390000,0
+manwithacat/df-thc-weight-refit-demo,DF-THC weight refit demo,manwithacat,2026-11-03 18:18:25.967000,0
+davidpiln/what-didn-t-work-dead-ends,What didn't work: dead ends,David Pilný,2026-11-03 17:56:00.400000,1
+syed3000/vqcc-24-43-portfolio,VQCC 24.43 Portfolio,Syed Asad Ali,2026-11-03 17:34:47.623000,14
+asimandia/task-iii-xor-contract-minimal-reproducer,Task III XOR contract: minimal reproducer,Pizzaboi,2026-11-03 15:03:40.913000,2
+manwithacat/kickmix-tools,kickmix_tools,manwithacat,2026-11-03 14:34:28.697000,1
+heliosli/quantum-ai-v1,Quantum AI - v1,Heliosli,2026-11-03 13:34:14.287000,126
+anglolodorf/qcc-agentic-qwen-sota-portfolio,QCC Agentic Qwen SOTA Portfolio,ANGOUAH,2026-11-03 12:45:11.470000,5
+marculera/df-thc-10x-compact-groups-from-the-hamiltonian,DF-THC 10x: Compact Groups From the Hamiltonian,Lera,2026-11-03 11:45:34.743000,15
+psalmprax/benchmark-iii-a-123-qubit-angle-family,Benchmark III: a 123-qubit angle family,Samuel,2026-11-03 10:53:54.793000,0
+qiuqiuh/qcc-verified-baseline-20261103,QCC Verified Baseline 20261103,qiuqiu,2026-11-03 09:28:55.140000,0
+nisargdavem/quantum-circuit-unified-optimization-pipeline,Quantum-Circuit-Unified-Optimization-Pipeline,Nisarg Dave M,2026-11-03 09:23:34.247000,0
+dcvxzyk/gvqcc-dfthcsos-anatomy-v1,GVQCC DFTHCSOS Anatomy V1,dcvxzyk,2026-11-03 07:39:31.973000,0
+adilshamim8/google-quantum-ai-101,Google Quantum AI 101,Adil Shamim,2026-11-03 07:23:14.750000,5
+dcvxzyk/gvqcc-dqi-producer-v1,GVQCC DQI Producer V1,dcvxzyk,2026-11-03 07:18:00.540000,0
+dcvxzyk/gvqcc-dqi-unextract-mass-v1,GVQCC DQI Unextract Mass V1,dcvxzyk,2026-11-03 06:44:50.220000,0
+dcvxzyk/gvqcc-dqi-collapse-v1,GVQCC DQI Collapse V1,dcvxzyk,2026-11-03 06:22:33.337000,0
+dcvxzyk/gvqcc-dqi-unextract-cache-v1,GVQCC DQI Unextract Cache V1,dcvxzyk,2026-11-03 06:11:02.253000,0
+dcvxzyk/gvqcc-dqi-rewrite-v1,GVQCC DQI Rewrite V1,dcvxzyk,2026-11-03 05:28:54.040000,0
+haoxiangxuexi/exp-206-qc-portfolio24,exp-206-qc-portfolio24,suhan,2026-11-03 03:00:46.477000,2
+harshalekkala1/fork-the-real-150k-friends-we-made,fork: the real 150k friends we made,HARSHA Lekkala1,2026-11-03 02:17:44.927000,1
+dcvxzyk/gvqcc-dqi-anatomy-v1,GVQCC DQI Anatomy V1,dcvxzyk,2026-11-03 00:57:34.477000,0
+dcpracmatic/google-quantum-ai-compilaci-n-verificable-de-cir,Google Quantum AI Compilación verificable de cir,Arturo Balderas,2026-11-02 23:20:07.717000,0
+sigmaborov/22-85569-lb-exact-gauge-search,22.85569 LB | Exact Gauge Search,sigmaborov,2026-11-02 19:20:52.633000,27
+mohanrajvelu/quantum-circuit-compilation-baseline,Quantum Circuit Compilation Baseline,Mohan Raj Velu,2026-11-02 17:45:53.620000,0
+dcvxzyk/gvqcc-verify-portfolio-v1,GVQCC Verify Portfolio V1,dcvxzyk,2026-11-02 17:45:33.167000,0
+dcvxzyk/gvqcc-pipeline-check-v1,GVQCC Pipeline Check V1,dcvxzyk,2026-11-02 17:34:39.317000,0
+utkarshkviim/quantum-compilation-starter-local-scorer,Quantum Compilation | Starter + Local Scorer,CodeWithUtkarsh,2026-11-02 16:42:12.087000,0
+jtheyogi/exp3-orthogonal-gauge-descent-sota-portfolio,Exp3 Orthogonal Gauge Descent SOTA Portfolio,JK,2026-11-02 16:25:18.020000,0
+olekis/dqi-quantum-decoder-optimization,DQI Quantum Decoder Optimization,Oleksandr Isaienkov,2026-11-02 16:18:30.687000,0
+olekis/verifiable-quantum-circuit-optimization-h14,Verifiable Quantum Circuit Optimization - H14,Oleksandr Isaienkov,2026-11-02 16:07:54.983000,0
+harshitsama/quantum-notebook-score-claims,Quantum Notebook Score Claims,Harshit Kumar,2026-11-02 12:23:24.100000,0
+harshitsama/quantum-leaderboard-anatomy,Quantum Leaderboard Anatomy,Harshit Kumar,2026-11-02 12:12:07.867000,1
+tobeetaylor/constseed-invsqrt-reconstruction,Constseed Invsqrt Reconstruction,Tobias Oberrauch,2026-11-02 07:35:45.553000,1
+arzarei/23-910-local-gm-exact-dqi-rewrites-892-qubits-pro,23-910-local-gm-exact-dqi-rewrites-892-qubits-pro,Alireza zarei,2026-11-02 05:48:42.790000,3
+emmanuelmirekumensah/q-busya-23-909-portfolio,q-busya-23-909-portfolio,Emmanuel Mireku Mensah,2026-11-02 01:28:33.807000,1
+isabe11am00re/qcc-v49-submission,QCC v49 submission,Isabe11aM00re,2026-11-01 23:34:24.313000,11
+alexahern/vqcc-v38-portfolio-23-85-local-20-65-64-02-10-27,VQCC v38 portfolio: 23.85 local 20.65/64.02/10.27,Alex Ahern,2026-11-01 20:08:51.777000,0
+josianobrito/josiano-de-brito-brito-v1-matriz-10-pesquisa,Josiano de Brito - Brito V1 - Matriz 10 - Pesquisa,Josiano Brito,2026-11-01 19:10:03.173000,0
+maazrahimkhan/google-quantum-ai-quantum-circuits-optimization,Google Quantum AI (Quantum Circuits Optimization),Maaz Rahim Khan,2026-11-01 18:54:21.637000,0
+itshimanshu666/google-quantum-ai-apex-35-frontier,Google Quantum AI Apex 35 Frontier,Himanshu Singh Yadav,2026-11-01 12:39:05.397000,1
+manwithacat/vqcc-chemistry-primer-df-thc-task-explained,VQCC Chemistry Primer: DF-THC Task Explained,manwithacat,2026-11-01 11:31:01.917000,3
+bgunshui/qcc-best-public-assembly,QCC best public assembly,bgunshui,2026-11-01 08:44:03.960000,3
+arzarei/quantum-circuit-compilation,Quantum Circuit Compilation,Alireza zarei,2026-11-01 05:45:42.693000,0
+rdaccel/qcc-v58-c40b-reproduction-lb-23-73311-heliosli,QCC v58_c40b reproduction — LB 23.73311 (heliosli),RD_Accel,2026-11-01 05:45:23.120000,4
+zachfeemster/notebook79b45abfbf,notebook79b45abfbf,Zach Feemster,2026-11-01 04:02:31.670000,0
+ozertuu/top-100-23-650,TOP-100 23.650,Ertuğrul Özer,2026-11-01 02:23:19.247000,0
+soumitrachavan/reproducible-18-75-from-generators-dead-ends,Reproducible 18.75 from generators + dead ends,Soumitra Chavan,2026-11-01 00:25:21.710000,0
+shedrackaji/vqcc-portfolio-23-42,VQCC Portfolio 23 42,Shedrack Aji,2026-10-31 21:49:45.170000,1
+isabe11am00re/qcc-v47-submission,QCC v47 submission,Isabe11aM00re,2026-10-31 19:07:25.350000,22
+shedrackaji/vqcc-portfolio-22-68,VQCC Portfolio 22 68,Shedrack Aji,2026-10-31 18:47:52.510000,0
+alexahern/vqcc-v35-portfolio-23-27-local-20-65-61-35-9-94,VQCC v35 portfolio: 23.27 local (20.65/61.35/9.94),Alex Ahern,2026-10-31 15:56:43.530000,0
+kiranmarne/notebookf815d1c1ec,notebookf815d1c1ec,Kiran Marne,2026-10-31 15:47:12.907000,0
+cosmorin/quantum-heliosli-v58-reproduction-lb-23-36258,Quantum Heliosli v58 Reproduction LB 23.36258,cosmorin,2026-10-31 14:49:21.857000,1
+manwithacat/dqi-salt-check-public-frontier,DQI Salt Check: Public Frontier,manwithacat,2026-10-31 13:40:08.343000,2
+navyadevadiga/qcc-verify,QCC Verify,Navya Devadiga,2026-10-31 10:28:41.503000,1
+nilanjansaha123/auto-portfolio-drop-in-best-of-all-circuits,Auto-Portfolio: Drop-In Best-of-All Circuits,Nilanjan_Saha123,2026-10-31 09:45:13.133000,2
+ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225,invsqrt 20.65: two 3-to-2 AND merges on y6225,Ehan Mallick,2026-10-31 09:20:13.057000,1
+shivajigshinde/verified-three-task-portfolio-notes,Verified three-task portfolio notes,Shivaji G Shinde,2026-10-31 07:18:50.753000,2
+manwithacat/tangfastic-learning-the-62-qubit-invsqrroot,Tangfastic | Learning the 62-qubit invsqrroot,manwithacat,2026-10-31 05:55:09.337000,1
+kawh1111/qcomp-hybrid-v44,Qcomp hybrid v44,kawh1111,2026-10-31 04:13:17.317000,1
+avazaku/probe-ranked-jacobi-889-qubit-dqi,Probe-Ranked Jacobi + 889-Qubit DQI,Sargis Khachatryan,2026-10-31 02:25:19.683000,4
+davidrolandpalsson/invsqrt-verifiable-quantum-circuit-compilation,invsqrt — Verifiable Quantum Circuit Compilation,World Champ,2026-10-31 01:42:35.420000,3
+avazaku/gauge-amplitude-cycle-888-qubit-dqi,Gauge-Amplitude Cycle + 888-Qubit DQI,Sargis Khachatryan,2026-10-31 00:39:36.787000,2
+avazaku/column-epigraph-889-qubit-dqi,Column Epigraph + 889-Qubit DQI,Sargis Khachatryan,2026-10-30 22:54:36.717000,1
+clarelaurent/three-programs-one-complete-submission,Three Programs - One Complete Submission,Clare Laurent,2026-10-30 16:50:04.147000,1
+clarelaurent/tables-and-bit-flips-first-molecular-zip,Tables and Bit Flips - First Molecular ZIP,Clare Laurent,2026-10-30 16:50:03.553000,0
+clarelaurent/two-clues-a-decoder-submission-walkthrough,Two Clues - A Decoder Submission Walkthrough,Clare Laurent,2026-10-30 16:40:44.900000,0
+clarelaurent/a-quarter-turn-your-first-circuit-zip,A Quarter Turn - Your First Circuit ZIP,Clare Laurent,2026-10-30 16:40:41.933000,0
+clarelaurent/syndrome-forge-iteration-budget-experiment,Syndrome Forge - Iteration Budget Experiment,Clare Laurent,2026-10-30 16:27:02.827000,0
+manwithacat/vqcc-quantum-voodoo,VQCC Quantum Voodoo,manwithacat,2026-10-30 16:10:35.827000,14
+dishantvaswani/google-quantum-compilation-starter-notebook,Google Quantum Compilation Starter Notebook,Dishant Vaswani,2026-10-30 15:32:36.693000,0
+kawh1111/qcomp-harvest-2298,Qcomp harvest 2298,kawh1111,2026-10-30 14:39:21.257000,0
+clarelaurent/reciprocal-root-exact-gate-rewrite-study,Reciprocal Root - Exact Gate Rewrite Study,Clare Laurent,2026-10-30 14:14:27.450000,0
+denpugovkin/twelve-bits-fails,Twelve bits fails,Den Pugovkin,2026-10-30 12:38:21.993000,3
+clarelaurent/molecular-xor-reversible-parity-compiler,Molecular XOR - Reversible Parity Compiler,Clare Laurent,2026-10-30 11:39:59.410000,0
+clarelaurent/three-verified-circuits-a-reproducible-entry,Three Verified Circuits - A Reproducible Entry,Clare Laurent,2026-10-30 11:36:03.300000,0
+nicks037/notebookf0cc1222d0,notebookf0cc1222d0,EigenOS,2026-10-30 11:35:19.547000,0
+dmitriyab/vqcc-cand-0045-bit-identical-submission-rebuild,VQCC cand-0045 bit identical submission rebuild,Dmitry Abulkhanov,2026-10-30 07:20:50.773000,2
+dmitriyab/vqcc-cand-0044-bit-identical-submission-rebuild,VQCC cand-0044 bit identical submission rebuild,Dmitry Abulkhanov,2026-10-30 04:39:57.470000,0
+avazaku/epigraph-rank-scales-889-qubit-dqi,Epigraph Rank Scales + 889-Qubit DQI,Sargis Khachatryan,2026-10-30 03:50:44.950000,5
+avazaku/free-gap-sqp-889-qubit-dqi,Free-Gap SQP + 889-Qubit DQI,Sargis Khachatryan,2026-10-30 01:33:39.870000,5
+dmitriyab/vqcc-cand-0040-bit-identical-submission-rebuild,VQCC cand-0040 bit identical submission rebuild,Dmitry Abulkhanov,2026-10-30 00:59:47.810000,0
+hansleestahl/verifiable-circuit-compilation-round-8,Verifiable Circuit Compilation — Round 8,Hans Simmons,2026-10-30 00:41:44.457000,0
+marculera/df-thc-merge-groups-before-dropping-them,DF-THC: Merge Groups Before Dropping Them,Lera,2026-10-29 23:55:51.367000,7
+arzarei/quantum-ai2,quantum-Ai2,Alireza zarei,2026-10-29 23:07:05.917000,0
+manwithacat/is-the-63-qubit-inverse-square-root-optimal,Is the 63-Qubit Inverse Square Root Optimal?,manwithacat,2026-10-29 22:14:53.933000,1
+avazaku/active-face-sqp-895-qubit-dqi,Active-Face SQP + 895-Qubit DQI,Sargis Khachatryan,2026-10-29 20:30:52.663000,1
+dmitriyab/vqcc-cand-0039-bit-identical-submission-rebuild,VQCC cand-0039 bit identical submission rebuild,Dmitry Abulkhanov,2026-10-29 20:21:40.273000,0
+johnnykhan1/quantum-lb-math-what-a-qubit-is-worth,Quantum LB Math: What a Qubit Is Worth,John K,2026-10-29 18:39:07.890000,1
+cosmorin/quantum-somejoint-22-75-guard-verified,Quantum SomeJoint 22 75 Guard Verified,cosmorin,2026-10-29 14:48:56.387000,0
+nilanjansaha123/auto-assemble-the-best-qcc-portfolio-22-70,🏆 Auto-Assemble the Best QCC Portfolio: 22.70+,Nilanjan_Saha123,2026-10-29 14:27:21.820000,1
+soucleberpaiva/what-does-not-move-this-baseline,What does NOT move this baseline,Cleber Paiva,2026-10-29 14:26:10.240000,0
+kirilltym/quantum-circuits-exact-gauge-5-word-qrom,Quantum Circuits | Exact Gauge + 5-Word QROM,Kirill Tymchishin,2026-10-29 14:08:24.177000,66
+hengck23/dqi-kmb-at-59-56854,DQI: kmb at 59.56854,hengck23,2026-10-29 12:56:15.990000,0
+clarelaurent/reciprocal-root-quantized-table-study,Reciprocal Root Quantized Table Study,Clare Laurent,2026-10-29 10:08:10.557000,0
+kaiwalyaatulraut/quantum-ai,Quantum AI,KAIWALYA RAUT,2026-10-29 09:46:16.807000,0
+saurabhkumar234/chemistry-brot-cliff-measured-and-closed,Chemistry Brot Cliff Measured And Closed,100rabh,2026-10-29 08:42:55.630000,0
+yashpalthakor/qubitopt-ai-guided-quantum-circuit-optimization,QubitOpt — AI-Guided Quantum Circuit Optimization,Yashpalsinh Thakor,2026-10-29 08:23:14.430000,1
+ndaedzomukhuba/quantum-helios-front,quantum-helios-front,NDAEDZO MUKHUBA,2026-10-29 06:32:59.373000,0
+muchat007/895q-streamed-decoder-measured-node-choices,895Q Streamed Decoder: Measured Node Choices,Mudit Chaturvedi,2026-10-29 04:00:39.983000,1
+avazaku/slack-homotopy-897-qubit-dqi,Slack Homotopy + 897-Qubit DQI,Sargis Khachatryan,2026-10-29 02:08:53.377000,3
+nilanjansaha123/21-87-fused-dqi-c46-chemistry-gold,🚀 21.87+ Fused DQI & C46 Chemistry [Gold],Nilanjan_Saha123,2026-10-28 22:25:05.430000,4
+manwithacat/kickmix-quickstart,kickmix quickstart,manwithacat,2026-10-28 19:52:40.983000,3
+vyassenthilkumar/verified-assembly-of-public-qcc-circuits,Verified Assembly of Public QCC Circuits,Vyas Senthilkumar,2026-10-28 19:45:33.157000,0
+zongaobian/quantum-circuits-signed-digits-bm-psi-qrom,"Quantum Circuits | Signed Digits, BM/Psi & QROM",Zongao Bian,2026-10-28 16:58:10.077000,9
+gedouluhui/qcc-heliosli-v12-22-7003-local-gm-verified-fork,QCC heliosli v12 22.7003 local GM (verified fork),gedouluhui,2026-10-28 16:28:27.607000,0
+gedouluhui/qcc-22-67-local-gm-full-xor-chem-verified-fork,QCC 22.67 local GM full-XOR chem (verified fork),gedouluhui,2026-10-28 16:26:48.317000,0
+geokocha/baseline-walkthrough,baseline walkthrough,Yuanchen Huang,2026-10-28 16:21:36.623000,1
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-10,Google Quantum AI - Verifiable Quantum Circuit 10,Chaitanya Jamble,2026-10-28 15:43:52.683000,0
+kawh1111/qcomp-harvest-2234,Qcomp harvest 2234,kawh1111,2026-10-28 13:57:20.240000,0
+harshitsama/quantum-circuits-marginal-value-calculator,Quantum Circuits Marginal Value Calculator,Harshit Kumar,2026-10-28 12:44:53.033000,0
+avazaku/c60-gauge-descent-full-xor-qrom,C60 Gauge Descent + Full-XOR QROM,Sargis Khachatryan,2026-10-28 12:30:54.597000,5
+povaj1/qcc-score-audit-local-vs-real-lb-scores,QCC Score Audit: Local vs Real LB Scores,ENES CAN,2026-10-28 12:08:30.317000,1
+abisheksrivastav/quantum-circuit-portfolio-reproducibility-audit,Quantum Circuit Portfolio: Reproducibility Audit,Ak,2026-10-28 10:45:36.603000,2
+saurabhkumar234/quantum-portfolio-ledger,Quantum Portfolio Ledger,100rabh,2026-10-28 10:40:10.657000,1
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-8,Google Quantum AI - Verifiable Quantum Circuit 8,Chaitanya Jamble,2026-10-28 10:30:14.813000,1
+avazaku/google-quantum-ai-r8-block-gauge-5-word-qrom,Google Quantum AI | R8 Block Gauge + 5-Word QROM,Sargis Khachatryan,2026-10-28 10:04:53.423000,4
+yuki16/google-quantum-vqcc-baseline-repro-and-dfthcsos-sw,Google_Quantum_VQCC_baseline_repro_and_dfthcsos_sw,yuki16,2026-10-28 08:28:02.557000,0
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-7,Google Quantum AI - Verifiable Quantum Circuit 7,Chaitanya Jamble,2026-10-28 08:07:12.373000,3
+saurabhkumar234/dqi-width-anatomy-897-qubits,DQI Width Anatomy 897 Qubits,100rabh,2026-10-28 06:23:12.483000,0
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-5,"""Google Quantum AI - Verifiable Quantum Circuit 5",Chaitanya Jamble,2026-10-28 05:51:09.133000,3
+kawh1111/qcomp-harvest-210,Qcomp harvest 210,kawh1111,2026-10-28 03:31:37.273000,0
+dungluongtuan/22-34-lb-reproducible-best-of-public-portfolio,22.34 LB Reproducible Best-of-Public Portfolio,Chiếc lá,2026-10-28 03:10:31.740000,0
+manwithacat/prove-angle-k-for-every-measurement-outcome,Prove ANGLE_k for every measurement outcome,manwithacat,2026-10-28 00:43:38.907000,0
+manwithacat/kickmix-fork-on-kaggle-same-results-less-memory,"kickmix fork on Kaggle: same results, less memory",manwithacat,2026-10-27 21:10:49.980000,0
+sakhawathossen/quntum-ai,quntum ai ,Sakhawat Hossen,2026-10-27 19:19:04.963000,3
+adityaravi2/qcc-source-rebuild-full-verification,QCC Source Rebuild Full Verification,ADITYA RAVI,2026-10-27 16:27:59.520000,0
+saddamaditya/narrowed-877q-dqi-and-progressive-r10-chemistry,Narrowed 877Q DQI and Progressive R10 Chemistry,Maman Salto,2026-10-27 15:54:14.130000,16
+anglolodorf/quantum-ai-frontier-v10,Quantum AI Frontier v10,ANGOUAH,2026-10-27 15:30:45.767000,1
+dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction,Quantum Circuits 21.37712 | Fused DQI Reproduction,奶龙,2026-10-27 14:20:46.117000,2
+clarelaurent/quantum-observatory-verified-metric,Quantum Observatory Verified Metric,Clare Laurent,2026-10-27 12:47:47.087000,3
+clarelaurent/molecular-lookup-verified-metric,Molecular Lookup Verified Metric,Clare Laurent,2026-10-27 12:47:44.913000,1
+clarelaurent/syndrome-forge-verified-metric,Syndrome Forge Verified Metric,Clare Laurent,2026-10-27 12:47:42.303000,1
+username1357/qcc-portfolio-21-34,QCC portfolio 21 34,username1357,2026-10-27 11:42:39.767000,0
+nilanjansaha123/auto-updating-verified-quantum-portfolio-picker,Auto-Updating Verified Quantum Portfolio Picker,Nilanjan_Saha123,2026-10-27 11:28:20.067000,0
+saurabhkumar234/quantum-v2-assembled-frontier-portfolio,Quantum V2 Assembled Frontier Portfolio,100rabh,2026-10-27 10:06:13.397000,0
+username1357/qcc-portfolio-manifest,QCC portfolio manifest,username1357,2026-10-27 09:45:03.397000,0
+avazaku/quantum-circuits-7-bit-bounds,Quantum Circuits | 7-Bit Bounds,Sargis Khachatryan,2026-10-27 08:57:21.967000,6
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-4,Google Quantum AI - Verifiable Quantum Circuit  4,Chaitanya Jamble,2026-10-27 08:40:32.397000,0
+zikuanqi/submit-helper,submit-helper,Zikuan Qi,2026-10-27 08:32:18.460000,0
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-3,Google Quantum AI - Verifiable Quantum Circuit  3,Chaitanya Jamble,2026-10-27 07:54:01.787000,0
+xhsmsuper/qcc-mix-submit,QCC Mix Submit,xhsmsuper,2026-10-27 07:51:35.693000,0
+saddamaditya/apex-portfolio-fused-dqi-c46-chemistry,Apex Portfolio: Fused DQI & C46 Chemistry,Maman Salto,2026-10-27 07:50:22,0
+cosmorin/muse-guard-quantum-20261027-mrmeows-v7,Muse Guard Quantum 20261027 Mrmeows V7,cosmorin,2026-10-27 07:02:43.953000,0
+saurabhkumar234/quantum-baseline-milestone-entry,Quantum Baseline Milestone Entry,100rabh,2026-10-27 07:00:01.937000,0
+saddamaditya/quantum-circuit-profiler-flame-charts-anatomy,Quantum Circuit Profiler: Flame Charts & Anatomy,Maman Salto,2026-10-27 06:59:14.060000,0
+saddamaditya/fused-decoder-c59-architecture-qcc-sota,Fused Decoder & C59 Architecture — QCC SOTA,Maman Salto,2026-10-27 06:42:11.317000,0
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-2,Google Quantum AI - Verifiable Quantum Circuit  2,Chaitanya Jamble,2026-10-27 05:50:51.113000,0
+username1357/qcc-portfolio-20-42,QCC portfolio 20 42,username1357,2026-10-27 05:14:56.413000,0
+saddamaditya/quantum-compiler-lab-taylor-dqi-j5-chemistry,Quantum Compiler Lab: Taylor DQI & J5 Chemistry,Maman Salto,2026-10-27 04:11:27.710000,0
+michaelrustad/vqcc-r10-c46-four-word-chemistry-21-41-lb,VQCC R10 C46 Four-Word Chemistry 21.41 LB,Michael Rustad,2026-10-27 03:57:32.647000,1
+chaitanyajamble/google-quantum-ai-1,GOOGLE Quantum AI 1,Chaitanya Jamble,2026-10-27 03:50:36.370000,0
+cosmorin/quantum-mrmeows-v7-reproduction,Quantum mrmeows V7 reproduction,cosmorin,2026-10-27 03:49:05.633000,0
+chaitanyajamble/google-quantum-ai-verifiable-quantum-circuit-1,Google Quantum AI - Verifiable Quantum Circuit 1,Chaitanya Jamble,2026-10-27 03:17:50.667000,0
+mrmeows/21-0-circuits-let-s-all-reach-the-plateau,"21.0 circuits, let's all reach the plateau!",mrmeows,2026-10-27 02:15:06.830000,54
+manwithacat/composite-v3-mrmeows-somejoint,Composite v3 MrMeows SomeJoint,manwithacat,2026-10-27 01:24:48.657000,1
+tamzidullah/quantura-quantum-compilation-audited-baseline,Quantura quantum compilation: audited baseline,Tamzid Ullah,2026-10-27 00:53:39.997000,0
+michaelrustad/vqcc-r10-c46-chemistry-20-05-lb,VQCC R10 C46 Chemistry 20.05 LB,Michael Rustad,2026-10-27 00:53:12.227000,0
+manwithacat/composite-v2-somejoint-heliosli-limbo,Composite v2 SomeJoint Heliosli Limbo,manwithacat,2026-10-27 00:22:53.293000,0
+manwithacat/composite-somejoint-dqi-limbo-c120,Composite SomeJoint DQI Limbo C120,manwithacat,2026-10-27 00:15:19.550000,0
+kchuang/vqc-reproducible-build-invsqrt-dqi-dfthcsos,VQC Reproducible Build: invsqrt / dqi / dfthcsos,Kuan-Chieh Huang,2026-10-26 22:56:26.167000,0
+manwithacat/limbo-ii-c120-portfolio,Limbo II C120 Portfolio,manwithacat,2026-10-26 22:30:37.167000,0
+clarelaurent/reciprocal-root-precision-proof-and-price,"Reciprocal Root: Precision, Proof and Price",Clare Laurent,2026-10-26 21:02:21.243000,0
+lightningv08/bezout-schur-5-word-qrom,Bezout-Schur + 5-Word QROM,Vladislav Lavrentev,2026-10-26 20:26:57.737000,55
+clarelaurent/reciprocal-root-artifact-metric,Reciprocal Root Artifact Metric,Clare Laurent,2026-10-26 20:25:07.550000,4
+manwithacat/cunning-circuits-ahmed-v8-explained,Cunning Circuits: Ahmed v8 Explained,manwithacat,2026-10-26 20:20:03.567000,0
+manwithacat/how-the-public-19-3-portfolio-works,How the Public 19.3 Portfolio Works,manwithacat,2026-10-26 20:01:47.817000,0
+manwithacat/chemistry-negative-results-what-fails-and-why,Chemistry negative results: what fails and why,manwithacat,2026-10-26 18:59:00.267000,1
+prvsiyan/quantum-circuit-compilation-visual-guide,Quantum Circuit Compilation: Visual Guide,prvsiyan,2026-10-26 18:07:20.643000,0
+manwithacat/how-public-15-75-circuits-gain,How Public 15.75 Circuits Gain,manwithacat,2026-10-26 17:35:35.493000,0
+kawh1111/qcomp-hybrid-submit,Qcomp hybrid submit,kawh1111,2026-10-26 13:21:03.683000,1
+kawh1111/qcomp-salt-test,Qcomp salt test,kawh1111,2026-10-26 13:12:52.327000,0
+kawh1111/qcomp-pitfalls-check,Qcomp pitfalls check,kawh1111,2026-10-26 13:10:47.107000,0
+username1357/qcc-verified-15-05-portfolio,QCC verified 15.05 portfolio,username1357,2026-10-26 11:22:05.583000,1
+knowautumnlarch/quantum-circuit-compilation-from-source,Quantum Circuit Compilation from Source,AutumnKnowLarch,2026-10-26 11:19:36.443000,0
+magmacot/quantum-circuits-clean-workspace-reuse,Quantum Circuits | Clean Workspace Reuse,Magmucot,2026-10-26 10:42:57.450000,14
+knowautumnlarch/notebook0896aec6d8,notebook0896aec6d8,AutumnKnowLarch,2026-10-26 09:16:56.067000,0
+cosmorin/quantum-mrmeows-combined-lb-13-92043,Quantum Mrmeows Combined LB 13 92043,cosmorin,2026-10-26 07:05:17.493000,1
+mrmeows/qcc-14-50-everything-i-learned-open-circuits,QCC 14.50 | Everything I learned + open circuits,mrmeows,2026-10-26 06:53:17.023000,6
+magmacot/qcc-76q-881q-dqi-verified-blend,QCC 76Q | 881Q DQI | Verified Blend,Magmucot,2026-10-26 04:50:52.267000,4
+magmacot/qcc-12-12890-verified-blend-and-offset-polish,QCC 12.12890 | Verified Blend and Offset Polish,Magmucot,2026-10-26 04:34:16.797000,0
+cosmorin/quantum-combined-portfolio-lb-12-12851,Quantum Combined Portfolio LB 12 12851,cosmorin,2026-10-26 03:50:18.063000,1
+rudrabhaskar/quantum-compilation-r113-verified-portfolio,Quantum Compilation | R113 Verified Portfolio,Rudra,2026-10-26 03:42:56.350000,3
+cosmorin/quantum-rudrabhaskar-r113-reproduction-lb-11-66988,Quantum Rudrabhaskar R113 Reproduction LB 11 66988,cosmorin,2026-10-26 01:44:31.127000,0
+michaelrustad/vqcc-r10-merged-group-chemistry-12-87-lb,VQCC | R10 Merged-Group Chemistry | 12.87 LB,Michael Rustad,2026-10-26 01:27:25.393000,5
+cosmorin/quantum-seshuraju-reproduction-lb-11-38438,Quantum SeshuRaju Reproduction LB 11 38438,cosmorin,2026-10-26 00:39:45.827000,0
+phucthaiv02/qcc-verified-portfolio-df-thc-retraining-study,QCC | Verified Portfolio + DF-THC Retraining Study,DePie,2026-10-25 19:26:49.240000,31
+kozykappa/quantum-ai-reproducible-verified-portfolio,Quantum AI — reproducible verified portfolio,Kozykorpesh,2026-10-25 18:51:56.580000,15
+devyanshchaudhary/quantum-circuit-compilation-from-source,Quantum Circuit Compilation from Source,Devyansh Chaudhary,2026-10-25 18:33:12.807000,1
+anazemcev/quantum-circuits-thc-joint-norm-881q-dqi,Quantum Circuits | THC Joint Norm + 881Q DQI,Artem1410,2026-10-25 15:12:12.780000,17
+anazemcev/quantum-circuits-881q-paired-dqi-r6-df-thc,Quantum Circuits | 881Q Paired DQI + R6 DF-THC,Artem1410,2026-10-25 14:28:22.083000,15
+cosmorin/1-1-quantum-circuits-japanese,なぜ1位は1位なのか ― 量子回路（Quantum Circuits）点差分析（Japanese）,cosmorin,2026-10-25 14:15:16.983000,1
+cosmorin/why-1-is-1-quantum-circuits-gap-analysis,Why #1 Is #1 — Quantum Circuits Gap Analysis,cosmorin,2026-10-25 14:02:50.903000,1
+cosmorin/why-1-is-1-gap-analysis-across-6-competitions,Why #1 Is #1: Gap Analysis Across 6 Competitions,cosmorin,2026-10-25 14:02:13.750000,2
+manwithacat/ahmed-v3-10-55-a-credited-replication,Ahmed v3 10.55: A Credited Replication,manwithacat,2026-10-25 13:06:57.783000,1
+rushikeshpundkar/qcc-verified-portfolio-df-thc-retraining-study,QCC | Verified Portfolio + DF-THC Retraining Study,Rushikesh Pundkar,2026-10-25 10:36:34.047000,2
+haideptry/qcc-verified-portfolio-modern-dqi-study,QCC | Verified Portfolio + Modern DQI Study,haideptry,2026-10-25 09:59:56.747000,2
+karthikyaddanapudix/quantum-dqi-matched-holdout-audit,Quantum DQI Matched Holdout Audit,Karthik Yaddanapudix ,2026-10-25 07:58:37.207000,2
+obstacledeveloper/qcc-9-12718-verified-three-task-walkthrough,QCC 9.12718 | Verified Three-Task Walkthrough,OBSTACLE DEVELOPER,2026-10-25 06:34:35.930000,2
+manwithacat/one-chemistry-copy-a-verified-dfthc-perturbation,One Chemistry Copy: A Verified DFTHC Perturbation,manwithacat,2026-10-25 06:18:33.713000,1
+mizeroluckygall/quantum-circuits-branch-aware-calibration,Quantum Circuits | Branch-Aware Calibration,Mizero Lucky Gall,2026-10-25 05:48:57.067000,1
+manwithacat/9-12718-a-credited-circuit-portfolio,9.12718: A Credited Circuit Portfolio,manwithacat,2026-10-25 04:19:23.780000,4
+cosmorin/quantum-some-joint-reproduction-lb-8-95302,Quantum Some Joint Reproduction — LB 8.95302,cosmorin,2026-10-25 04:17:08.750000,1
+michaelrustad/qcc-dft-build,qcc dft build,Michael Rustad,2026-10-25 03:52:16.790000,0
+kawh1111/qcomp-build-fact,Qcomp build fact,kawh1111,2026-10-25 03:42:21.630000,1
+rushikeshpundkar/the-unbearable-lightness-of-quantum-circuits,🪶  The Unbearable Lightness of Quantum Circuits,Rushikesh Pundkar,2026-10-25 03:37:20.017000,1
+kawh1111/qcomp-sweep-fact,Qcomp sweep fact,kawh1111,2026-10-25 03:34:09.877000,1
+kawh1111/qcomp-sweep-brot,Qcomp sweep brot,kawh1111,2026-10-25 03:24:27.867000,1
+kawh1111/qcomp-explore-kit,Qcomp explore kit,kawh1111,2026-10-25 03:23:15.283000,1
+palav17/verifiable-quantum-compilation-beating-the-refere,Verifiable Quantum Compilation: Beating the Refere,venkatesh pala,2026-10-25 03:14:01.190000,1
+cosmorin/quantum-kozykappa-reproduction-lb-8-04343,Quantum Kozykappa Reproduction — LB 8.04343,cosmorin,2026-10-25 01:51:51.673000,1
+manwithacat/one-bit-less-first-invsqrt-improvement,One Bit Less: First Invsqrt Improvement,manwithacat,2026-10-24 23:06:31.107000,1
+manwithacat/hello-world-quantum-circuit-compilation,Hello World: Quantum Circuit Compilation,manwithacat,2026-10-24 23:03:25.603000,1
+gleecf/vqcc-baseline-reference-submission,VQCC Baseline Reference Submission,GLee,2026-10-24 21:10:38.817000,1
+armineshaboyan/vqcc-signed-digit-invsqrt-submission,VQCC signed-digit invsqrt submission,Armine Shaboyan,2026-10-24 20:01:19.590000,2
+dcarrieri73/quantum-circuit-compilation-from-source-6-74x,Quantum Circuit Compilation from Source (6.74x),dcarrieri73,2026-10-24 18:45:47.983000,1
+mizeroluckygall/quantum-circuits-rotation-calibration,Quantum Circuits | Rotation Calibration,Mizero Lucky Gall,2026-10-24 17:25:08.740000,13
+cosmorin/quantum-gluzdov-reproduction-lb-6-74471,Quantum Gluzdov Reproduction — LB 6.74471,cosmorin,2026-10-24 17:17:41.197000,1
+alexchilton/qcc-dqi-port-private,QCC dqi port private,alex chilton,2026-10-24 17:13:53.270000,3
+vibhanshus/quantum-circuit-every-gate-counts,Quantum Circuit | Every Gate Counts,Vibhanshu Singh,2026-10-24 16:16:16.377000,3
+marsyas/vqcc-invsqrt-13-94x-full-source,VQCC invsqrt 13.94x - full source,Hossam Alayet,2026-10-24 15:12:04.793000,3
+rudrabhaskar/quantum-compilation-full-official-verification,Quantum Compilation | Full Official Verification,Rudra,2026-10-24 14:54:44.737000,1
+letusassume/verifiable-quantum-circuit-compilation-three-smal,Verifiable Quantum Circuit Compilation: three smal,Syed Shahed,2026-10-24 14:51:21.477000,3
+dariushafshar/vqcc-verified-portfolio-and-cost-anatomy,VQCC verified portfolio and cost anatomy,Dariush Afshar,2026-10-24 12:55:34.577000,1
+syedinayatullah/verifiable-circuits-field-isomorphism-dqi-port,Verifiable Circuits Field Isomorphism DQI Port,Syed Inayatullah,2026-10-24 12:14:20.303000,2
+anazemcev/quantum-circuits-source-exact-compilation,Quantum Circuits | Source & Exact Compilation,Artem1410,2026-10-24 08:05:29.987000,29
+dedquoc/quantum-circuit-synthesis-loop,Quantum Circuit Synthesis Loop,De DQ,2026-10-24 07:52:00.303000,6
+soukeaizenz/vqcc-from-source-gf2-banked-chemistry,VQCC from Source + GF2-Banked Chemistry,Sōsuke Aizen,2026-10-24 05:57:40.117000,6
+kawh1111/qcomp-koz-atlas,Qcomp koz atlas,kawh1111,2026-10-24 03:36:05.020000,1
+yangkuangou/quantum-gauge-workbench-exact-pair-descent,Quantum Gauge Workbench: Exact Pair Descent,Yang Kuang Ou,2026-10-24 03:18:06.607000,2
+marculera/kickmix-from-scratch-build-check-debug-verify,"kickmix from scratch: build, check, debug, verify",Lera,2026-10-24 02:13:23.877000,7
+kchuang/quantum-ai-verifiable-circuit-compilation,Quantum AI Verifiable Circuit Compilation,Kuan-Chieh Huang,2026-10-24 01:07:08.867000,4
+auqib92/qvcc-own-circuits-submission,QVCC own circuits submission,AUQIB HAMID LONE ,2026-10-23 23:18:59.337000,1
+hansleestahl/verifiable-circuit-compilation-round-3,Verifiable Circuit Compilation — Round 3,Hans Simmons,2026-10-23 22:24:39.903000,1
+vincentadithya/vqc-v20-verified-portfolio,VQC v20 Verified Portfolio,Adithya Dinesh,2026-10-23 19:00:29.757000,1
+vincentadithya/vqc-v19-dynamic-mask-dqi-portfolio,VQC v19 Dynamic-mask DQI Portfolio,Adithya Dinesh,2026-10-23 18:36:53.257000,1
+mizeroluckygall/quantum-circuits-rotation-calibration-39-char,Quantum Circuits | Rotation Calibration (39 char),Mizero Lucky Gall,2026-10-23 17:37:17.407000,12
+yashsahni889/yash-quantum,YASH QUANTUM,Yash Sahni 889,2026-10-23 17:03:52.317000,1
+vincentadithya/vqc-v18-pair-rotation-search,VQC v18 Pair Rotation Search,Adithya Dinesh,2026-10-23 16:25:15.447000,1
+vincentadithya/vqc-v17-single-rotation-search,VQC v17 Single Rotation Search,Adithya Dinesh,2026-10-23 16:18:52.717000,1
+vincentadithya/vqc-v16-rotation-calibration,VQC v16 Rotation Calibration,Adithya Dinesh,2026-10-23 16:00:33.030000,1
+mpwolke/quantum-ai-kickmix-say-it-isn-t-so,Quantum AI Kickmix: Say it isn't .So ,Marília Prata,2026-10-23 15:56:55.967000,19
+aamod06/verifier-guided-quantum-circuit-optimization,Verifier-Guided Quantum Circuit Optimization,Aamod06,2026-10-23 15:48:38.843000,2
+vincentadithya/vqc-v15-verified-portfolio,VQC v15 verified portfolio,Adithya Dinesh,2026-10-23 15:36:39.750000,1
+vincentadithya/vqc-v14-verified-portfolio,VQC v14 verified portfolio,Adithya Dinesh,2026-10-23 15:21:55.210000,1
+anazemcev/quantum-circuits-signed-digit-memory,Quantum Circuits | Signed-Digit Memory,Artem1410,2026-10-23 15:17:19.567000,21
+manderson240/vqcc-v1-invsqrt-linear-guess,VQCC v1 invsqrt linear guess,Mike Anderson,2026-10-23 15:16:32.890000,1
+vincentadithya/vqc-v13-verified-portfolio,VQC v13 verified portfolio,Adithya Dinesh,2026-10-23 14:46:48.080000,1
+vincentadithya/vqc-v12-verified-portfolio,VQC v12 verified portfolio,Adithya Dinesh,2026-10-23 14:26:59.310000,1
+vincentadithya/vqc-v11-verified-portfolio,VQC v11 verified portfolio,Adithya Dinesh,2026-10-23 13:43:36.823000,1
+mizeroluckygall/quantum-circuits-chemistry-weight-refit-41-char,Quantum Circuits |Chemistry Weight Refit (41 char),Mizero Lucky Gall,2026-10-23 13:20:39.690000,2
+kawh1111/qcomp-baseline-r6,Qcomp baseline r6,kawh1111,2026-10-23 13:13:22.437000,1
+vincentadithya/vqc-v10-verified-portfolio,VQC v10 verified portfolio,Adithya Dinesh,2026-10-23 13:04:01.020000,2
+seyitkaangunes/verified-portfolio-best-public-circuit-per-task,Verified portfolio: best public circuit per task,Seyit kaan Gunes,2026-10-23 11:39:19.367000,8
+rudrabhaskar/highest-public-score-direct-polynomial-phasing,Highest Public Score | Direct Polynomial Phasing,Rudra,2026-10-23 11:36:01.380000,17
+sahangunasekara92/detailed-eda-visualizations-quantum-ai,Detailed-EDA-&-Visualizations-Quantum-AI,Sahan Gunasekara,2026-10-23 10:36:30.553000,8
+aditya24497/quantum-computing-a-starter-notebook,Quantum Computing: A Starter Notebook,Aditya Agrawal,2026-10-23 09:38:02.127000,2
+avikdas567/fault-tolerant-kickmix-quantum-circuit-synthesis,Fault-Tolerant Kickmix Quantum Circuit Synthesis,Avik Das,2026-10-23 09:17:35.530000,17
+mizeroluckygall/quantum-circuits-verified-peephole-optimizer-46,Quantum Circuits| Verified Peephole Optimizer (46),Mizero Lucky Gall,2026-10-23 08:14:36.077000,2
+b05204047elias/vqcc-submission-pitfalls-what-the-metric-checks,VQCC submission pitfalls: what the metric checks,Elias T.-H. Shieh,2026-10-23 06:46:05.597000,2
+sumitchongder/notebook2f196e646b,notebook2f196e646b,Sumit Chongder,2026-10-23 05:58:06.607000,2
+kozykappa/quantum-circuits-sparse-sos-factors-and-circuit,Quantum circuits | sparse SOS factors and circuit,Kozykorpesh,2026-10-23 05:57:05.883000,6
+chovyxu/quantum-eda-zh-en,Quantum_EDA_ZH_EN,Chovy,2026-10-23 04:30:11.110000,6
+hansleestahl/verifiable-circuit-compilation-round-1,Verifiable Circuit Compilation — Round 1,Hans Simmons,2026-10-23 01:33:23.380000,1
+malyshevdanil/verifiable-quantum-compilation-getting-started,Verifiable Quantum Compilation | Getting Started,Malyshev Danil,2026-10-22 23:34:46.573000,4
+avazaku/dqi-exact-42-and-arithmetic-full-verification,DQI | Exact 42-AND Arithmetic + Full Verification,Sargis Khachatryan,2026-10-22 22:48:47.347000,11
+seyitkaangunes/verified-circuit-quick-wins,Verified circuit quick wins,Seyit kaan Gunes,2026-10-22 22:45:25.700000,8
+sharif485/quantum-for-everyone-bits-qubits-eda,"Quantum for Everyone: Bits, Qubits & EDA",zyvren,2026-10-22 19:17:18.077000,3
+metric/google-quantum-ai-metric,Google Quantum AI Metric,Kaggle Competition Metrics,2026-10-22 17:38:55.393000,74
+sohier/verifiable-circuit-compilation-starter,Verifiable Circuit Compilation Starter,Sohier Dane,2026-10-21 21:42:28.610000,90

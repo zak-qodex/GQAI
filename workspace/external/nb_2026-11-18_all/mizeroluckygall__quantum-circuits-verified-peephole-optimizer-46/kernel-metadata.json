@@ -1,0 +1,27 @@
+{
+  "id": "mizeroluckygall/quantum-circuits-verified-peephole-optimizer-46",
+  "id_no": 140337635,
+  "title": "Quantum Circuits| Verified Peephole Optimizer (46)",
+  "code_file": "quantum-circuits-verified-peephole-optimizer-46.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "sohier/verifiable-circuit-compilation-starter-kit"
+  ],
+  "kernel_sources": [
+    "sohier/verifiable-circuit-compilation-starter",
+    "deleted/140263331",
+    "lightningv08/bezout-schur-5-word-qrom"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

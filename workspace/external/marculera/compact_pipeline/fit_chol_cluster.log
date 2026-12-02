@@ -1,0 +1,7 @@
+seed (9, 143, 46) (chol_cluster.npz): error_2  791.113 mHa  D  204.93
+   1000: error_2   71.001 mHa  D  146.60  (340 s)
+   2000: error_2   49.247 mHa  D   97.58  (684 s)
+   3000: error_2   41.559 mHa  D   74.27  (1029 s)
+   4000: error_2   37.404 mHa  D   60.29  (1377 s)
+   5000: error_2   34.709 mHa  D   51.48  (3492 s)
+wrote fit_chol_cluster.npz

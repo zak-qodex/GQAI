@@ -1,0 +1,26 @@
+{
+  "id": "kchuang/vqc-reproducible-build-invsqrt-dqi-dfthcsos",
+  "id_no": 140689928,
+  "title": "VQC Reproducible Build: invsqrt / dqi / dfthcsos",
+  "code_file": "vqc-reproducible-build-invsqrt-dqi-dfthcsos.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "ahmedberatozer/df-thc-group-compression-factorization",
+    "ahmedberatozer/vqcc-v8-components"
+  ],
+  "kernel_sources": [
+    "ahmedberatozer/quantum-ai-df-thc-group-compression"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,326 @@
+# ---- [markdown]
+# V15 Spirit continuation · checked full-coefficient chemistry on unchanged circuits
+
+**Confirmed official score of the original V14: 23.94696**, submission 57913260,
+script version 364925262. **At build time this V15 candidate has no official score;
+only local validation has completed. Completed-version submission and the Kaggle
+score card provide the official result.** The existing notebook URL and metadata
+are retained.
+
+Three comparisons are kept distinct:
+
+| Portfolio | Role | Confirmed official Public Score |
+|---|---|---:|
+| Alex Chilton V83, script 364898949 | Frozen upstream reference | 23.94695 |
+| Original sigmaborov V14, script 364925262 | Experiment baseline | 23.94696 |
+| Ahmed Berat Özer V22, script 364943597 | Newest scored public chemistry source | 23.94701 |
+| This candidate | Local verification only | **Not measured** |
+
+The read-only ranking snapshot of 2 November 2026 identifies
+[Ahmed Berat Özer V22](https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression?scriptVersionId=364943597)
+as the strongest completed public source (tied with yoyobar V16 at 23.94701).
+No unscored newer version is selected. The gain from its starting coefficients
+belongs to its upstream authors. The original V14 receipt is embedded separately
+and compared with the same fixed salt and official evaluator.
+
+The exact 18-file baseline includes Lera's second R9/B143/C40 family and words,
+Heliosli's refined W/H2_I following Ahmed Berat Ozer, Dmitrii Gluzdov's loaders
+k=0 and 14 assembled by manwithacat, and Lera's other thirteen loaders.
+DQI is SomeJoint's 892Q architecture with ahoirg's flag carry and the later
+busyaprime/yoyobar product rewrites. Inverse is Ehan's inherited 62Q circuit.
+Original source and complete attribution are pinned with the archive.
+
+| Chemistry checkpoint | Native effective normalization |
+|---|---:|
+| Scored public V83 baseline | 47.0356020976 |
+| Ahmed Berat Özer V22 (confirmed 23.94701) | 47.0352460767 |
+| Candidate after deterministic local polish | **measured by Run All** |
+
+The candidate starts from the retained, full-verifier PASS Stage01 checkpoint produced from the first Spirit incumbent; its upstream starting weights are attributed to Ahmed Berat Özer V22 (script version 364943597, confirmed official Public Score 23.94701). The new full-coefficient W/H2_I ALM, Schur-face restoration and face restart are this project's Stage01 work; Ahmed's contribution is the upstream starting coefficients. It then applies a deterministic local exact-pair polish. Its source metadata has
+no explicit license field; existing Apache-2.0 and inherited component terms
+remain unchanged. Only `dfthcsos/submission.npz` changes; **all 17 compiled
+circuits are byte-identical to scored V83**. Public Score feedback, salts and
+simulator error counts do not select a checkpoint.
+
+## Candidate method and reproduction
+
+The builder authenticates Alex Chilton V83's frozen archive and the retained Stage01 candidate receipt, checks all
+17 circuit hashes against V83, and checks every immutable factorization array.
+It embeds only the new W/H2_I coordinates into the existing baseline container.
+Run All performs the existing eight-sweep exact-pair orthogonal polish with
+seed 20261102, radius 0.1, and the unchanged acceptance tests. This preserves
+the augmented Gram matrix to the original tolerance. The full original native
+chemistry verifier then measures 87,232 shots with `notebook-verification`.
+The source snapshot and its full credits are written to `source_v15/upstream/`.
+Reproduce locally with `PYTHONDONTWRITEBYTECODE=1 python build_public_v15.py`
+and `PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python run_public_local.py 15`.
+All inputs and outputs belong to this isolated project copy.
+
+## Stage01 measured research and negative controls
+
+The genuinely new measured contribution is Stage01's block gauge followed by
+checked full-coefficient W/H2_I optimization: analytic-gradient ALM continuation,
+Schur-face restoration and a face restart. The retained h11 checkpoint is selected
+only after the unchanged native/full verifier passes; salts and simulator error
+counts never select it. `full_gradient_fixtures.json`, `schur_gradient_fixture.json`,
+and `squared_objective_fixture.json` compare analytic and central directional
+fixtures, while H6 large-radius ALM and H5b stable-prox runs are recorded negative
+controls. Their compact reports, receipts and complete helper sources are saved in
+`source_v15/stage01/`.
+
+Positive amplitudes use `W'=W*t`, `p'=p/t`, `H2_I'=p/t+t*sum(W)`. The one-body
+matrix is preserved by that step; the two-body error is exactly quadratic in
+`u=t*t`. We use avazaku's Apache-2.0 spectral model and our epigraph SOC runner,
+then its proximal offset model with direct nonlinear acceptance.
+The [Clarabel formulation](https://clarabel.org/stable/python/getting_started_py/)
+and [solver tolerances](https://clarabel.org/stable/api_settings/) are public.
+Final acceptance uses the unchanged original native evaluator and strict margins
+to the 20 mHa accuracy limits and the energy-gap floor.
+
+The Stage01 **joint amplitude / identity-offset SOC** is included as a measured control.
+It uses `q=t*p_new`, so the one-body residual depends only on `q`, and the
+quadratic two-body error only on `u`. The gap has the quadratic perspective
+term `0.5*sum(q*q/u)`. Random directional fixtures and independent native checks
+validate the local model; nonlinear acceptance gates every retained step.
+The joint control changes the best sequential checkpoint by only about 1e-9
+in normalization, below meaningful reporting precision. An offset
+LP and an exhaustive symbolic zero-Toffoli screen are also reported, including
+negative results. This is a local numerical search, with no global optimum claim.
+
+Research code, fixtures and all candidate records are embedded. For research,
+install numpy/scipy/clarabel; set `QCC_COMP_DIR` and `QCC_NATIVE_DIR` and run:
+`continue_conic_v13.py baseline.npz out --family-dir /path/to/dfthcsos --seconds 180 --radius-initial .002 --radius-max .01`,
+then `offset_continuation_v13.py out/submission.npz offsets --family-dir /path/to/dfthcsos --seconds 120`.
+`joint_conic_v14.py` reproduces the joint control. Our helpers remain alongside
+the runners. Production **Run All** needs no extra solver packages.
+
+## Verification and score interpretation
+
+Use CPU, internet off, Run All. The [frozen input](https://www.kaggle.com/datasets/sigmaborov/qcc-frozen-alex-v83-public-baseline)
+pins scored V83's archive and original source. All 18 hashes are authenticated.
+Fresh original native chemistry verification compares **87,232 shots** for the
+baseline and the candidate. A symbolic proof checks both required clean host
+traversals over all **1,363 addresses**, including independent HMR outcomes.
+This is not a claim about arbitrary dirty-target inputs.
+
+The inherited independent fixed-salt DQI check: **PASS, 102,400 shots, zero value and
+phase errors**. The nonzero confidence bound and repetition penalty remain.
+The byte-identical inverse has our hash-bound **200,540,928-shot** receipt.
+Set `RUN_FULL_UNCHANGED_VERIFIERS=True` to rerun those checks. Sampled DQI PASS
+does not establish universal decoder correctness.
+
+Matched local scores retain every original error/confidence/resource penalty.
+The original V14 experiment baseline and frozen upstream V83 are reported
+separately. All verifiers are hash-authenticated and unchanged. Any projection
+is local only. At build time this V15 candidate has no official score; only local
+validation has completed. Completed-version submission and the Kaggle score card
+provide the official result.
+
+# ---- [markdown]
+## Measured local production result (official score not measured)
+
+| Portfolio | Status | Metric | Value |
+|---|---|---|---:|
+| Frozen Alex Chilton V83 | confirmed historical | Public Score | 23.94695 |
+| Original sigmaborov V14 | confirmed historical | Public Score | 23.94696 |
+| First Spirit incumbent | local PASS, 87,232 shots | matched local GM | 23.9470156189 |
+| Stage01 retained best | local PASS, 87,232 shots | matched local GM | 23.9476177232 |
+| V15 after deterministic polish | local PASS, 87,232 shots | matched local GM | **23.9476177304** |
+
+The resulting production chemistry cost is **326763183.59544694423676**, versus
+326787832.11297965049744 for the first Spirit incumbent (−0.007543%). The Stage01
+checkpoint before production polish was 326763183.88761663. Native metrics after
+polish are `lambda_eff=47.03168744116015`, `error_1=0.01999900000001604`,
+`error_2=0.019999950000000696`, and `E_gap=3.9148983499981114`. The strict
+remaining margins are 1.0e−6 Ha for error₁, 5.0e−8 Ha for error₂, and
+3.4999811e−7 Ha above the gap floor. All unchanged resource, confidence, error,
+and repetition penalties remain in the inherited inverse/DQI receipts.
+
+The official Public Score of this candidate is **not measured**. The local GM is
+a matched local metric and the historical official scores above remain separate.
+
+# ---- [code] (1686 chars)
+import os,sys,io,json,math,hashlib,shutil,subprocess,time,zipfile,base64,zlib
+from pathlib import Path
+os.environ.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+import numpy as np
+from IPython.display import display,Markdown
+INPUT=Path(os.environ.get('QCC_INPUT','/kaggle/input'))
+WORK=Path(os.environ.get('QCC_WORK','/kaggle/working'));WORK.mkdir(parents=True,exist_ok=True)
+SLUG='google-verifiable-quantum-circuit-compilation'
+COMP=next(p for p in [Path(os.environ.get('QCC_COMP_DIR','/nonexistent')),INPUT/'competitions'/SLUG,INPUT/SLUG] if (p/'verifiers').is_dir())
+SUB=WORK/'submission_v15';SUB.mkdir(exist_ok=True)
+SRC=WORK/'source_v15';SRC.mkdir(exist_ok=True)
+native=[os.environ['QCC_NATIVE_DIR']] if os.environ.get('QCC_NATIVE_DIR') else [str(COMP/'kickmix')]
+sys.path[:0]=native+[str(COMP/'verifiers'),str(SRC)]
+import kickmix as km
+from dfthcsos import verify as chemistry
+def sha(path):
+    with Path(path).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+started=time.monotonic()
+OFFICIAL_VERIFIERS={'dfthcsos/verify.py':'0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d','dqi/verify_submission_dqi.py':'f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65','invsqrt/verify_submission_invsqrt.py':'ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a'}
+for name,pin in OFFICIAL_VERIFIERS.items():assert sha(COMP/'verifiers'/name)==pin,name
+if not os.environ.get('QCC_NATIVE_DIR'):assert sha(COMP/'kickmix/kickmix.so')=='c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e'
+os.environ.setdefault('QCC_COMP_DIR',str(COMP));os.environ.setdefault('QCC_NATIVE_DIR',str(native[0]))
+
+# ---- [markdown]
+## Authenticate Alex Chilton V83 and measure the baseline
+# ---- [code] (2623 chars)
+PINS={'invsqrt.kmb': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47', 'dqi.kmb': '148bc9bcc77d5de13df6da6b33a487cc8c7c1f52e1b24a11bae03705b24b05ec', 'dfthcsos/angle_k_0.kmb': '8b698f14b339bd282e0332a1f105b41d60bfa5218d107c775db2532fbd88f774', 'dfthcsos/angle_k_1.kmb': '0d16c5108e48e40931d87f1e3ee12d4486e932b341989ce909a47b032e5a7745', 'dfthcsos/angle_k_10.kmb': 'e2668bf5666ca1e49541bef7a255b2100a8a513188fadef3a8dd4e892cfe2094', 'dfthcsos/angle_k_11.kmb': '5f69f385cb2040e7124e11e1cedb7cea0e0ffa6ad13abe81b2a337744cb9c2ac', 'dfthcsos/angle_k_12.kmb': 'f86995a0ea1990a11a43f1812f47e00a77658f71cc544d44bd5003e616111272', 'dfthcsos/angle_k_13.kmb': '4390c8114e191b0c74ccd8b6302e5e0ded4e8cb412a3f146eea9887551658876', 'dfthcsos/angle_k_14.kmb': '9e596deb120f20d1c92c350456ce9847314ba943a4d196e7942bac518a229f6c', 'dfthcsos/angle_k_2.kmb': 'b7b73491d3aeb59c70d023704df9f2ad69eb96c9d1f9e9920d33d60bd7852d11', 'dfthcsos/angle_k_3.kmb': 'c2437ad406d3772e961e7229580fba7b68c036b97ce36b4067c865e3af729f00', 'dfthcsos/angle_k_4.kmb': '0df35ae1cb26d3bc09f022b2a397a8b07e5c322283d2c8cf0a53a4bb11b9dd47', 'dfthcsos/angle_k_5.kmb': 'a9a649997bf0696a659c8cbf9e778f92bee2816b6212febc898ed51450ae42c3', 'dfthcsos/angle_k_6.kmb': '715673382c491b796865dbba235687eafebd16c745872d20f7ae1808f88a62ae', 'dfthcsos/angle_k_7.kmb': '31e004f932d42750e1dda98abdf3e0097941cb1b1bbd353ed692e52098119cfb', 'dfthcsos/angle_k_8.kmb': '046ac97b8c6ac9e1895a1da5dc89ea5df55bf487b1822d2ba11697c948145ff9', 'dfthcsos/angle_k_9.kmb': '10c37a55ab902357cf60c5cf529de0eec9e9497a03f0b2ad7a9888d26d9c1e63', 'dfthcsos/submission.npz': 'c5b5ad5b9a05fd20d7d60e7ed23a35fd301d0f748c7a1075cc647495d56a8035'}
+UPSTREAM_ZIP_SHA256='ef6e913b787936d040af2a50aa1ab4f4935ad4aa1bd319c9c12533a8128c8829'
+archive=next(p for p in INPUT.rglob('baseline-v14.zip.bin') if sha(p)==UPSTREAM_ZIP_SHA256)
+with zipfile.ZipFile(archive) as z:
+    assert len(z.namelist())==18 and set(z.namelist())==set(PINS)
+    for name,pin in PINS.items():
+        assert not Path(name).is_absolute() and '..' not in Path(name).parts
+        path=SUB/name;path.parent.mkdir(parents=True,exist_ok=True)
+        with z.open(name) as fi,path.open('wb') as fo:shutil.copyfileobj(fi,fo)
+        assert sha(path)==pin,name
+baseline_fresh=chemistry.verify(str(SUB/'dfthcsos'),salt='notebook-verification')
+assert baseline_fresh['status']=='PASS' and baseline_fresh['verified_shots']==87232
+BROT=int(baseline_fresh['brot'])
+(WORK/'baseline_chemistry_v15.json').write_text(json.dumps(baseline_fresh,indent=2))
+print('All 18 files authenticated. Baseline chemistry cost:',baseline_fresh['score'])
+
+# ---- [code] (471013 chars)
+SOURCES={'gauge_search.py': '"""Exact pairwise orthogonal descent of augmented DFTHC coefficient columns.\n\nRetains A A.T for A=[W; H2_I]. The piecewise trigonometric L1 objective\nis minimized over all zero crossings and all interior stationary points.\n"""\nimport argparse\nimport json\nimport time\nfrom pathlib import Path\nimport numpy as np\n\n\ndef objective(a):\n    return float(0.25 * np.square(np.abs(a).sum(axis=-2)).sum())\n\n\ndef pair_minimum(x, y, radius):\n    # Roots of x*cos(t)+y*sin(t) and y*cos(t)-x*sin(t), modulo pi.\n    roots = np.concatenate([np.arctan2(-x, y), np.arctan2(y, x)])\n    roots = (roots + np.pi / 2) % np.pi - np.pi / 2\n    cuts = np.unique(np.r_[-radius, 0., roots[(roots > -radius) & (roots < radius)], radius])\n    mids = (cuts[1:] + cuts[:-1]) / 2\n    c, s = np.cos(mids)[:, None], np.sin(mids)[:, None]\n    sx, sy = np.sign(c*x+s*y), np.sign(c*y-s*x)\n    p, q = sx@x, sx@y\n    r, u = sy@y, -sy@x\n    aa, bb, cc = p*p+r*r, q*q+u*u, p*q+r*u\n    base = .5*np.arctan2(-2*cc, bb-aa)\n    inside = []\n    for shift in (-np.pi/2, 0., np.pi/2):\n        points = base+shift\n        inside.extend(points[(points > cuts[:-1]) & (points < cuts[1:])])\n    theta = np.r_[cuts, inside]\n    c, s = np.cos(theta)[:, None], np.sin(theta)[:, None]\n    values = np.square(np.abs(c*x+s*y).sum(1)) + np.square(np.abs(c*y-s*x).sum(1))\n    idx = int(np.argmin(values))\n    return float(theta[idx]), float(values[idx])\n\n\ndef search(source, output, sweeps=5, radius=.03, seed=20261029):\n    with np.load(source, allow_pickle=False) as z:\n        data = {k: np.array(z[k]) for k in z.files}\n    original = np.concatenate([data[\'W\'], data[\'H2_I\'][:, None]], axis=1)\n    a = original.copy()\n    rotation = np.tile(np.eye(a.shape[-1]), (len(a), 1, 1))\n    before = objective(a)\n    rng = np.random.default_rng(seed)\n    history = []\n    started = time.time()\n    pairs = [(r,i,j) for r in range(len(a)) for i in range(a.shape[-1]) for j in range(i+1,a.shape[-1])]\n    for sweep in range(sweeps):\n        accepted = 0\n        for index in rng.permutation(len(pairs)):\n            r, i, j = pairs[index]\n            x,y = a[r,:,i].copy(),a[r,:,j].copy()\n            old = np.abs(x).sum()**2+np.abs(y).sum()**2\n            angle, value = pair_minimum(x,y,radius)\n            if value < old-1e-13:\n                c,s=np.cos(angle),np.sin(angle)\n                a[r,:,i],a[r,:,j]=c*x+s*y,c*y-s*x\n                ri,rj=rotation[r,:,i].copy(),rotation[r,:,j].copy()\n                rotation[r,:,i],rotation[r,:,j]=c*ri+s*rj,c*rj-s*ri\n                accepted+=1\n        record=dict(sweep=sweep,objective=objective(a),accepted=accepted,seconds=time.time()-started)\n        history.append(record)\n        print(json.dumps(record),flush=True)\n        data[\'W\'],data[\'H2_I\']=a[:,:-1],a[:,-1]\n        if \'offset_W\' in data:data[\'offset_W\']=data[\'H2_I\']-data[\'W\'].sum(1)\n        output=Path(output);output.parent.mkdir(parents=Tru
+...[truncated]...
+reverse_zero_count': 0, 'both_zero_lines': []}, {'batch': 11, 'before_toffolis': 310, 'forward_zero_count': 0, 'reverse_zero_count': 0, 'both_zero_lines': []}, {'batch': 12, 'before_toffolis': 310, 'forward_zero_count': 0, 'reverse_zero_count': 0, 'both_zero_lines': []}, {'batch': 13, 'before_toffolis': 310, 'forward_zero_count': 0, 'reverse_zero_count': 0, 'both_zero_lines': []}, {'batch': 14, 'before_toffolis': 310, 'forward_zero_count': 0, 'reverse_zero_count': 0, 'both_zero_lines': []}]}}
+for relative,text in SOURCES.items():
+    path=SRC/relative;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
+for name,text in SOURCES.items():
+    if name.endswith('.ipynb.zlib.b64'):
+        (SRC/name.removesuffix('.zlib.b64')).write_bytes(zlib.decompress(base64.b64decode(text)))
+    elif name=='stage01_bundle.zip.zlib.b64':
+        bundle=zlib.decompress(base64.b64decode(text))
+        with zipfile.ZipFile(io.BytesIO(bundle)) as z:
+            for member in z.infolist():
+                rel=Path('stage01')/member.filename
+                assert not rel.is_absolute() and '..' not in rel.parts and member.filename
+                dest=SRC/rel;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(z.read(member))
+
+# Smoke-test the saved research layout and its transitive helper imports.
+helper_env=dict(os.environ,QCC_COMP_DIR=str(COMP),QCC_NATIVE_DIR=str(native[0]),PYTHONPATH=os.pathsep.join(native+[str(COMP/'verifiers'),str(SRC/'stage01')]))
+for helper in ['free_alm.py','free_prox.py','free_prox_schur.py','free_prox_spectral.py','retract.py']:
+    smoke=subprocess.run([sys.executable,str(SRC/'stage01'/helper),'--help'],env=helper_env,capture_output=True,text=True)
+    assert smoke.returncode==0,(helper,smoke.stderr)
+print('Exported stage01 helpers smoke-tested: imports and --help pass.')
+(WORK/'search_records_v15.json').write_text(json.dumps(SEARCH_RECORDS,indent=2))
+print('Search code, records, Original V83 source, search records and credits saved.')
+
+# ---- [code] (796 chars)
+RELEASE_FILE_SHA256={'manifest.json': 'e5d9a5e4e50f9b1f99fffed6b2acc31c138d88459486f54c26b236e065a18fbd', 'ALEX_CREDITS.md': '42e30c05a70a5541b95c66c770b90be1d00c6b095e296f1a1552adb6f2f738ea', 'UPSTREAM_COMPONENT_LICENSE.md': 'ddd71764aaf7930662ae40ecd18070bf099d5537397cd6edf51db706261340fe', 'UPSTREAM_LICENSE_AND_CREDITS.txt': '4cdfb06558510544c3aa53f248e998698e9689b1b8e645be83a770566801b84d'}
+release_dir=SRC/'upstream/release';release_dir.mkdir(exist_ok=True)
+for name,pin in RELEASE_FILE_SHA256.items():
+    path=archive.parent/name;assert sha(path)==pin,name
+    shutil.copyfile(path,release_dir/name)
+release=json.loads((release_dir/'manifest.json').read_text())
+assert release['members']==PINS
+print('Original V83 source, full attribution and inherited component terms authenticated.')
+
+# ---- [markdown]
+## Selected coefficients and exact pair polishing
+# ---- [code] (481365 chars)
+CANDIDATE_SOURCE={'stage01_checkpoint': 'outputs/spirit_continuation/chemistry01/best.npz', 'stage01_checkpoint_sha256': '04aa0c65681eae11d10c4f3a08e5954602956f8badd3d8e0af1d9f481a793094', 'stage01_receipt': 'outputs/spirit_continuation/chemistry01/best_verification_receipt.json', 'upstream_starting_weights': 'ahmedberatozer/quantum-ai-df-thc-group-compression/22', 'upstream_script_version_id': 364943597, 'upstream_confirmed_official_public_score': 23.94701}
+WEIGHT_BYTES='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
+...[truncated]...
+hVeDKOaChxLTyhdk1LLqQPhqEq2zst+X+KO3/EWybQyyHontQZ4iSxPDVwZhIqL3876SUcTAQVT47NhnYAisTuw8NAYZnDjVV9HjkPl0wE1gcwiKjLK+9451gdnDhAvpoz1oLuOZX9fRMWTc578UnT4FJ05t4pUWvgDzBwlFRtHJv9dTqbdasPv6BSKP7Mt2YuhGkrLKYUlHxyFEisb01nAbxHOF0eqq9aHVKXnIedaF1jsOiG2M96Nl3NEiuN2DacIPbVY/ms3AbffuOhHvEVgusHCzNGlHd5IGL9g+6EZs5VJS499ykba53P0l5z5IaT7UzNHRhiqF5tkqPvRCMge11jRbF9Dt4o4Mt7bDZP/QUn9pL4rzCk6UF/wAZA6OTXL03X+vt7seXdm9NIj8djxfffX/gFxLv9xqt+5HL4ZoN688f4/uKxoZen4cgewPd0UvSffAp0m2EVaffoQCf170FuxCKTmjW5dlesDDPZ6HgbEfY9wvMPooea8PmM45Csj+6EefqEQzBNr6kbmISSsv/SDGvDjNyxxo0QoG93XEPfk/Qrx0vvSlCyPoemZafttG3x/Nn5DoODGm+5/ks7+loruP4F9v0n+PZBP+z/jLv8yA/+8p/zIX/mUO/OtN9v865eyfTv4f48FYj3Tf/3Qh/vnz/FeqjMW/Pv4P2J0RtA=='
+WEIGHT_SHA256='24d2a9bd54342a85da6c9ceb2a6e54ffa3752d83b0874eab384de3ee505bfcc9'
+raw=zlib.decompress(base64.b64decode(WEIGHT_BYTES));assert hashlib.sha256(raw).hexdigest()==WEIGHT_SHA256
+factor=SUB/'dfthcsos/submission.npz'
+with np.load(factor,allow_pickle=False) as z:base={k:np.array(z[k]) for k in z.files}
+with np.load(io.BytesIO(raw),allow_pickle=False) as z:selected=dict(base,W=np.array(z['W']),H2_I=np.array(z['H2_I']))
+if 'offset_W' in selected:selected['offset_W']=selected['H2_I']-selected['W'].sum(1)
+checkpoint=WORK/'selected_checkpoint_v15.npz';np.savez(checkpoint,**selected)
+from gauge_search import search
+optimized=WORK/'production_optimized_v15.npz'
+search_result=search(checkpoint,optimized,sweeps=8,radius=.1,seed=20261102)
+with np.load(optimized,allow_pickle=False) as z:production={k:np.array(z[k]) for k in z.files}
+for key in base:
+    if key not in {'W','H2_I','offset_W'}:assert np.array_equal(base[key],production[key]),key
+assert search_result['after']<=search_result['before']
+numerical=chemistry.evaluate_words(chemistry.load_inputs(optimized),production['angle_words'],production['tree_edges'],BROT)
+assert chemistry.passes_accuracy(numerical)
+shutil.copyfile(optimized,factor)
+print('Native deterministic accuracy checks pass; angle words and all immutable arrays unchanged.')
+
+# ---- [code] (287 chars)
+env=dict(os.environ,PYTHONPATH=os.pathsep.join(native+[str(COMP/'verifiers')]))
+proof=WORK/'reachable_proof_v15.json'
+subprocess.run([sys.executable,str(SRC/'verify_reachable.py'),str(SUB/'dfthcsos'),str(proof)],env=env,check=True)
+assert json.loads(proof.read_text())['status']=='PASS'
+
+# ---- [markdown]
+## Full receipts and fresh native verification
+# ---- [code] (4155 chars)
+INVERSE_FULL_RECEIPT={'status': 'PASS', 'score': 100568.51342962148, 'toffoli_equivalent': 1622.0727972519594, 'toffoli_count': 1325.4820270603316, 'max_toffoli_count': 1495, 't_count': 6.999785210927118, 'rotation_count': 41.0, 'rotation_eps': 2.434041480874084e-13, 'num_qubits': 62, 'reaction_depth': 805, 'num_ops': 47258, 'verified_shots': 200540928, 'worst_error_over_tolerance': 0.9993237694056958, 'worst_x': 161, 'circuit_sha256': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47'}
+DQI_FULL_RECEIPT={'status': 'PASS', 'score': 377371404814.63477, 'm': 4095, 'n': 70, 'degree': 12, 'r': 2016, 'verified_shots': 102400, 'value_errors': 0, 'phase_errors': 0, 'empirical_error_rate': 0.0, 'effective_error_rate': 0.0008660587301657926, 'log2_delta': -128.0, 'repetition_factor': 1.1912604648115832, 'mean_error_weight': 31.046737331746655, 'toffoli_count': 398137.0104003906, 'max_toffoli_count': 453310, 'reaction_depth': 63750, 'num_ops': 64168176, 'shot_operation_counts': {'NEG': 36401763, 'BIT_INVERT': 183218327864, 'BIT_STORE0': 23393068660, 'BIT_STORE1': 4374554354, 'X': 26044912664, 'Z': 2357413196, 'R': 5721623026, 'HMR': 8409823146, 'CX': 5606419453735, 'CZ': 42775028478, 'SWAP': 162166135997, 'CSWAP': 1143296000, 'CCX': 39386951355, 'CCZ': 238982510, 'INFO_TAG': 1819033600, 'POP_CONDITION': 10985062400, 'PUSH_CONDITION': 10985062400}, 'num_qubits': 892, 'num_bits': 104142, 'circuit_sha256': '148bc9bcc77d5de13df6da6b33a487cc8c7c1f52e1b24a11bae03705b24b05ec'}
+RUN_FULL_UNCHANGED_VERIFIERS=False
+if RUN_FULL_UNCHANGED_VERIFIERS:
+    tasks={'invsqrt':[COMP/'verifiers/invsqrt/verify_submission_invsqrt.py',SUB/'invsqrt.kmb','--max-workers','4'],'dqi':[COMP/'verifiers/dqi/verify_submission_dqi.py',SUB/'dqi.kmb']}
+    for task,cmd in tasks.items():
+        run=subprocess.run([sys.executable,*map(str,cmd),'--salt','notebook-verification'],env=env,capture_output=True,text=True,check=True)
+        receipt=json.loads(run.stdout[run.stdout.index('{'):])
+        assert receipt['status']=='PASS'
+        if task=='invsqrt':INVERSE_FULL_RECEIPT=receipt
+        else:DQI_FULL_RECEIPT=receipt
+assert sha(SUB/'invsqrt.kmb')==INVERSE_FULL_RECEIPT['circuit_sha256']
+assert sha(SUB/'dqi.kmb')==DQI_FULL_RECEIPT['circuit_sha256']
+assert INVERSE_FULL_RECEIPT['status']=='PASS' and INVERSE_FULL_RECEIPT['verified_shots']==200540928
+assert DQI_FULL_RECEIPT['status']=='PASS' and DQI_FULL_RECEIPT['verified_shots']==102400
+fresh=chemistry.verify(str(SUB/'dfthcsos'),salt='notebook-verification')
+assert fresh['status']=='PASS' and fresh['verified_shots']==87232
+assert fresh['score']<baseline_fresh['score'],'Must improve the frozen public leader'
+assert fresh['score']<EXPERIMENT_BASELINE['results']['dfthcsos']['score'],'Must improve original V14'
+assert EXPERIMENT_BASELINE['official_verifier_hashes']==OFFICIAL_VERIFIERS
+REFERENCE={'invsqrt':2076774.233715282,'dqi':24439463583672.93,'dfthcsos':3355599588.3155375}
+results=dict(invsqrt=INVERSE_FULL_RECEIPT,dqi=DQI_FULL_RECEIPT,dfthcsos=fresh)
+ratios={t:REFERENCE[t]/r['score'] for t,r in results.items()}
+local_score=math.prod(ratios.values())**(1/3)
+baseline_local_score=(REFERENCE['invsqrt']/INVERSE_FULL_RECEIPT['score']*REFERENCE['dqi']/DQI_FULL_RECEIPT['score']*REFERENCE['dfthcsos']/baseline_fresh['score'])**(1/3)
+projected_public_score=23.94695*(baseline_fresh['score']/fresh['score'])**(1/3)
+for task,r in results.items():print(task,'PASS','cost',r['score'],'shots',r['verified_shots'])
+display(Markdown(f'### Matched measured local scores: **{baseline_local_score:.8f} → {local_score:.8f}**'))
+display(Markdown(f"Chemistry cost: **{baseline_fresh['score']:.6f} → {fresh['score']:.6f}**. Projected Public Score: **{projected_public_score:.8f}** — local projection only; candidate official score not measured."))
+display(Markdown(f"First Spirit local GM: **{EXPERIMENT_BASELINE['local_score']:.8f}** → candidate **{local_score:.8f}**. Original V14 official: **23.94696**; candidate official: **not measured**."))
+print('DQI errors retained:',DQI_FULL_RECEIPT['value_errors'],DQI_FULL_RECEIPT['phase_errors'],'repetition penalty',DQI_FULL_RECEIPT['repetition_factor'])
+
+# ---- [code] (2205 chars)
+names=sorted(p.relative_to(SUB).as_posix() for p in SUB.rglob('*') if p.is_file())
+assert names==sorted(PINS) and len(names)==18
+hashes={name:sha(SUB/name) for name in names}
+changed=[name for name in names if hashes[name]!=PINS[name]]
+assert changed==['dfthcsos/submission.npz'],changed
+ALLOWED={'X','CX','CCX','Z','CZ','CCZ','Z_POW','NEG','SWAP','CSWAP','R','HMR','BIT_INVERT','BIT_STORE0','BIT_STORE1','PUSH_CONDITION','POP_CONDITION','INFO_TAG','DEBUG_PRINT'}
+for name in names:
+    if name.endswith('.kmb'):
+        c=km.Circuit.from_file(SUB/name,format='kmb')
+        assert not(set(c.operation_statistics())-ALLOWED)
+        assert max(c.num_qubits,c.num_bits)<2**30//1536
+        assert all(isinstance(k,str) for k in c.register_data)
+archive=WORK/'submission.zip'
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for name in names:z.write(SUB/name,name)
+with zipfile.ZipFile(archive) as z:
+    assert sorted(z.namelist())==names and z.testzip() is None
+    for name,pin in hashes.items():
+        with z.open(name) as f:assert hashlib.file_digest(f,'sha256').hexdigest()==pin
+receipt=dict(status='PASS',local_score=local_score,baseline_local_score=baseline_local_score,official_verifier_hashes=OFFICIAL_VERIFIERS,results=results,reference=REFERENCE,ratios=ratios, candidate_source=CANDIDATE_SOURCE,
+    upstream_kernel='alexchilton/23-94-lb-verified-three-task-portfolio/83',upstream_public_score=23.94695,
+    upstream_sha256=UPSTREAM_ZIP_SHA256,baseline_chemistry=baseline_fresh,projected_public_score=projected_public_score,
+    changed_files=changed,files=hashes,archive_sha256=sha(archive),search=search_result,checkpoint_sha256=WEIGHT_SHA256,
+    numerical={k:float(numerical[k]) for k in ['lambda_eff','error_1','error_2','E_gap']},fixed_salt='notebook-verification',
+    leaderboard_score_measured=False,official_score_measured=False,experiment_baseline_local_score=EXPERIMENT_BASELINE['local_score'],experiment_baseline_chemistry=EXPERIMENT_BASELINE['results']['dfthcsos'],elapsed_seconds=time.monotonic()-started)
+(WORK/'verification_receipt_v15.json').write_text(json.dumps(receipt,indent=2))
+print('18-member verified submission ready:',sha(archive))
+
+# ---- [markdown]
+## Sources and credits
+
+- **Scored baseline and reproduction:** [Alex Chilton V83](https://www.kaggle.com/code/alexchilton/23-94-lb-verified-three-task-portfolio?scriptVersionId=364898949), official 23.94695. Original notebook and complete Credits section are saved under `source_v15/upstream/`. His notebook code and credited public source helpers are Apache-2.0; component terms remain unchanged.
+- **Chemistry candidate:** [Ahmed Berat Özer](https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression) V22 (script version 364943597, confirmed official 23.94701) supplies the starting weights; the local exact-pair polish is measured separately. The snapshot metadata declares no explicit license field.
+- **Chemistry lineage:** [Lera / marculera](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian)'s second R9/B143/C40 factorization, angle words and thirteen loaders. [Heliosli](https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy?scriptVersionId=364875602)'s newest coefficients continue [Ahmed Berat Ozer](https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression)'s refinement. [Dmitrii Gluzdov](https://www.kaggle.com/code/dmitriigluzdov/quantum-circuit-compilation-from-source)'s loaders k=0 and k=14 were assembled by [manwithacat](https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made). Original lineage is preserved in Alex's complete Credits.
+- **DQI:** [SomeJoint / Agniv Banerjee](https://www.kaggle.com/code/somejoint/quantum-circuits-23-85-local-gm-892-qubit-dqi)'s 892Q decoder, ahoirg / Ali Haydar Ozdag's flag carry, [busyaprime / Akmal Xodarev](https://www.kaggle.com/code/busyaprime/lb-23-91003-exact-dqi-rewrites-at-892-qubits)'s exact product caching and [yoyobar](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits)'s subsequent rewrites, with Ahmed, manwithacat, GPT-6 Astra Pro, Claude and all credited original contributors. The inherited jday96314/QuantumAI decoder source states no licence in Heliosli's component notice: only published compiled artifacts are reused; that decoder source is not copied.
+- **Inverse:** Ehan Mallick's two-AND improvement on yoyobar's 62Q circuit, Ahmed's patch and busyaprime/mrmeows/team selenium, DePie, Dmitrii and marsyas, inherited exactly via Alex. No regeneration is claimed.
+- **Our contribution:** sigmaborov's Stage01 full-coefficient W/H2_I ALM, Schur-face restoration and face restart, followed by exact pair polish and independent verification; avazaku's Apache-2.0 amplitude/offset models are upstream research inputs. Ahmed Berat Özer V22 supplies the upstream starting coefficients. Existing Apache-2.0 and inherited circuit terms remain unchanged; portfolio gains from those sources remain attributed to their authors.
+- **Proof and hosts:** mrmeows / Ozer's symbolic HMR audit, generalized here to native address count; Google Quantum AI / Qualtran benchmark data, Kickmix and the unchanged original verifiers. [Competition](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation), [measurement uncomputation](https://quantum-journal.org/papers/q-2018-06-18-74/).

@@ -1,0 +1,23 @@
+{
+  "id": "iwanttorungemma9b/vqcc-what-our-team-tried-and-the-evidence",
+  "id_no": 144247476,
+  "title": "VQCC: what our team tried, and the evidence",
+  "code_file": "vqcc-what-our-team-tried-and-the-evidence.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "iwanttorungemma9b/vqcc-team-experiments-condensed"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

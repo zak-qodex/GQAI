@@ -1,0 +1,42 @@
+{
+  "id": "aiokajima/quantum-alexchilton-v82-reproduction-public",
+  "id_no": 142583060,
+  "title": "Quantum Alexchilton V82 Reproduction (Public)",
+  "code_file": "quantum-alexchilton-v82-reproduction-public.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mrmeows/qcc-1375-open-circuits",
+    "alexchilton/qcc-schur-dqi-rebuild",
+    "alexchilton/qcc-llm-gauge",
+    "alexchilton/uncompute-dqi-port",
+    "ahmedberatozer/vqcc-v8-components"
+  ],
+  "kernel_sources": [
+    "mrmeows/21-0-circuits-let-s-all-reach-the-plateau",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "manwithacat/vqcc-quantum-voodoo",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "isabe11am00re/qcc-v49-submission",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "matousakura/best-of-public-portfolio-vqcc-24-0x-class",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "heliosli/quantum-ai-v1",
+    "syed3000/vqcc-24-43-portfolio",
+    "leotang09/vqcc-t7421-submission",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "manwithacat/the-real-150k-was-the-friends-we-made",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,23 @@
+{
+  "device": "mps",
+  "status": "FAIL",
+  "scope": "Expected negative control on SyedV2 batch4: remove preregistered first conditionalCZ. Counts are formal-coefficient failures, not official native error counts.",
+  "basis_trajectories": 2726,
+  "phase_method": "Every HMR event has its own formal variable; final phase coefficient of each must vanish. All classical gates are measurement independent; only single-bit-conditioned CZ allowed.",
+  "batches": [
+    {
+      "batch": 4,
+      "value_failures": 0,
+      "phase_failures": 6,
+      "first_value_counterexample": null
+    }
+  ],
+  "seconds": 6.570030584000051,
+  "negative_control": {
+    "batch": 4,
+    "line_index": 1730,
+    "removed": "CZ q61 q10 if b0",
+    "rule": "First single-bit-conditioned CZ in batch4, chosen before either MPS run"
+  },
+  "implementation_sha256": "d7b02ce07a49d57635b7dcf9211d5650d711c40058fba6944f11a18d73fe9fda"
+}

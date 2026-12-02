@@ -1,0 +1,10 @@
+start e2 201.3065 mHa  shape 9x143x39 brot 7
+pre-fit e2 28.1345 mHa (418s)
+stage  0 frozen 0.0010  e2 124.8499 ->  27.3586 mHa  D 15.80 (688s)
+stage  1 frozen 0.0020  e2  94.2168 ->  27.0231 mHa  D 15.55 (958s)
+stage  2 frozen 0.0030  e2  92.0711 ->  26.7364 mHa  D 14.42 (1224s)
+stage  3 frozen 0.0050  e2 112.6321 ->  27.0612 mHa  D 14.68 (1490s)
+stage  4 frozen 0.0070  e2 105.8573 ->  27.3065 mHa  D 14.63 (1755s)
+stage  5 frozen 0.0100  e2 106.3843 ->  28.0122 mHa  D 14.83 (2022s)
+stage  6 frozen 0.0140  e2 111.2254 ->  28.5904 mHa  D 14.94 (2290s)
+stage  7 frozen 0.0200  e2 112.5040 ->  29.8002 mHa  D 15.07 (2560s)

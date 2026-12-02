@@ -1,0 +1,51 @@
+{
+  "id": "andrewoscar/qcc-24-86-fork",
+  "id_no": 142956057,
+  "title": "QCC 24.86 fork",
+  "code_file": "qcc-24-86-fork.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mrmeows/qcc-1375-open-circuits",
+    "alexchilton/qcc-schur-dqi-rebuild",
+    "alexchilton/qcc-llm-gauge",
+    "alexchilton/uncompute-dqi-port",
+    "ahmedberatozer/vqcc-v8-components"
+  ],
+  "kernel_sources": [
+    "mrmeows/21-0-circuits-let-s-all-reach-the-plateau",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "manwithacat/vqcc-quantum-voodoo",
+    "isabe11am00re/qcc-v49-submission",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "syed3000/vqcc-24-43-portfolio",
+    "ayodejiibrahimlateef/vqcc-24-56308-local",
+    "kirilltym/quantum-circuits-four-loaders-eight-toffolis",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit",
+    "alexahern/vqcc-v41-portfolio-24-69-local-21-21-65-11-10-91",
+    "matousakura/best-of-public-portfolio-vqcc-24-0x-class",
+    "leotang09/vqcc-t7421-submission",
+    "heliosli/the-dataset-is-public-now-enjoy",
+    "malachiwmoody/vqcc-lb-24-7928-public-parts-our-refits",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "maoxin123/lb-24-798-pi-gauge-loaders-refit-chem-weights",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "manwithacat/the-real-150k-was-the-friends-we-made",
+    "kirilltym/quantum-circuits-pi-gauge-weight-refinement",
+    "syed3000/vqcc-own-circuit-portfolio-notebook",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "isabe11am00re/qcc-v66s33w-submission"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

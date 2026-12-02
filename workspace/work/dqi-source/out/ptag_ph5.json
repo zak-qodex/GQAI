@@ -1,0 +1,612 @@
+{
+ "mean_total": 404735.43115234375,
+ "segments": 1256,
+ "rows": [
+  {
+   "label": "convert",
+   "static": 105255,
+   "mean": 105112.18603515625,
+   "pieces": 1
+  },
+  {
+   "label": "unextract",
+   "static": 143737,
+   "mean": 99704.0302734375,
+   "pieces": 1
+  },
+  {
+   "label": "extract",
+   "static": 63211,
+   "mean": 63211.0,
+   "pieces": 1
+  },
+  {
+   "label": "unconvert",
+   "static": 77415,
+   "mean": 62362.177734375,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|mul_xor0<rank_affine<full_product<full_product",
+   "static": 26208,
+   "mean": 26208.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|mul_xor0<rank_affine<low_product<low_product",
+   "static": 24612,
+   "mean": 24612.0,
+   "pieces": 31
+  },
+  {
+   "label": "unsynthesis|multiplier<mul24_xor99_zero<multiply_forward99<divide_fused",
+   "static": 3168,
+   "mean": 3168.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|mul_xor0<divide_fused<absorb_even_low_crt<choose",
+   "static": 2688,
+   "mean": 2688.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<divide_fused",
+   "static": 1920,
+   "mean": 1920.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "static": 1866,
+   "mean": 1866.0,
+   "pieces": 65
+  },
+  {
+   "label": "synthesis|mul_xor0<rank_affine<full_product<absorb_even",
+   "static": 1470,
+   "mean": 1470.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|mul_xor0<undo<decode<decode",
+   "static": 1386,
+   "mean": 1386.0,
+   "pieces": 33
+  },
+  {
+   "label": "unsynthesis|mul_xor0<add_tail_a<add_tail<undo",
+   "static": 1386,
+   "mean": 1386.0,
+   "pieces": 33
+  },
+  {
+   "label": "synthesis|mul_xor0<synthesize<decode<decode",
+   "static": 1386,
+   "mean": 1386.0,
+   "pieces": 33
+  },
+  {
+   "label": "synthesis|mul_xor0<add_tail_a<add_tail<synthesize",
+   "static": 1386,
+   "mean": 1386.0,
+   "pieces": 33
+  },
+  {
+   "label": "unsynthesis|mul_xor0<after<divide_fused<absorb_even_low_crt",
+   "static": 1344,
+   "mean": 1344.0,
+   "pieces": 32
+  },
+  {
+   "label": "synthesis|zero_flag<absorb_even<synthesize<decode",
+   "static": 759,
+   "mean": 759.0,
+   "pieces": 33
+  },
+  {
+   "label": "unsynthesis|zero_flag<absorb_even_low_crt<choose<undo",
+   "static": 736,
+   "mean": 736.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|rankone_xor<rebuild<divide_fused<absorb_even_low_crt",
+   "static": 384,
+   "mean": 384.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|controlled_linear_xor<absorb_even_low_crt<choose<undo",
+   "static": 384,
+   "mean": 384.0,
+   "pieces": 32
+  },
+  {
+   "label": "synthesis|controlled_linear_xor<absorb_even<synthesize<decode",
+   "static": 384,
+   "mean": 384.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|inverse6_retained19<divide_fused<absorb_even_low_crt<choose",
+   "static": 320,
+   "mean": 320.0,
+   "pieces": 192
+  },
+  {
+   "label": "unsynthesis|accumulate<low_product<after<divide_fused",
+   "static": 252,
+   "mean": 252.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|retained_prefix<inverse6_retained19<divide_fused<absorb_even_low_crt",
+   "static": 192,
+   "mean": 192.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|phase_product<divide_fused<absorb_even_low_crt<choose",
+   "static": 16256,
+   "mean": 126.041015625,
+   "pieces": 64
+  },
+  {
+   "label": "unsynthesis|mul_xor0<tail_inplace<undo<decode",
+   "static": 126,
+   "mean": 126.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|mul_xor0<tail_inplace<synthesize<decode",
+   "static": 126,
+   "mean": 126.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|mul_xor0<term_correction_with_inverse<tail_finish<tail_inplace",
+   "static": 204,
+   "mean": 116.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|multiplier<mul24_xor99_zero<multiply_forward99<divide_retained_u",
+   "static": 99,
+   "mean": 99.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|inverse3_inplace<retained_prefix<inverse6_retained19<divide_fused",
+   "static": 96,
+   "mean": 96.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|mul_xor0<masked_update<reverse_masked_multiply<tail_finish",
+   "static": 84,
+   "mean": 84.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|mul_xor0<divide_retained_u<absorb_virtual_one<choose",
+   "static": 84,
+   "mean": 84.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|mul_xor0<masked_update<tail_finish<tail_inplace",
+   "static": 84,
+   "mean": 84.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|mul_xor0<term_correction_with_inverse<tail_finish<tail_inplace",
+   "static": 84,
+   "mean": 84.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "static": 45,
+   "mean": 45.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|phase_masked_product<reverse_masked_multiply<multiply<inverse_apply_safe",
+   "static": 132,
+   "mean": 44.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_masked_product<reverse_masked_multiply<divide<tail_inplace",
+   "static": 132,
+   "mean": 43.99609375,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|mul_xor0<masked_update<reverse_masked_multiply<multiply",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|mul_xor0<masked_update<reverse_masked_multiply<divide",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|mul_xor0<divide<tail_inplace<undo",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|mul_xor0<deferred_multiply<reverse_deferred_multiply<divide",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|mul_xor0<absorb_virtual_one<choose<undo",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|mul_xor0<multiply<tail_inplace<synthesize",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|mul_xor0<masked_update<multiply<tail_inplace",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|mul_xor0<masked_update<divide<inverse_apply_safe",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|mul_xor0<deferred_multiply<multiply<tail_inplace",
+   "static": 42,
+   "mean": 42.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_product<divide_retained_u<absorb_virtual_one<choose",
+   "static": 120,
+   "mean": 32.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<raw_cache<cached_inverse<inverse_zero_cached12",
+   "static": 30,
+   "mean": 30.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|rankone_xor<raw_cache<cached_inverse<inverse_zero_cached12",
+   "static": 30,
+   "mean": 30.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|rankone_xor<cached_inverse<inverse_zero_cached12<tail_finish",
+   "static": 25,
+   "mean": 25.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<cached_inverse<inverse_zero_cached12<inverse_apply_safe",
+   "static": 25,
+   "mean": 25.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<cached_inverse<inverse_initialized_flagfree12<tail_inplace",
+   "static": 25,
+   "mean": 25.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|rankone_xor<cached_inverse<inverse_zero_cached12<tail_finish",
+   "static": 25,
+   "mean": 25.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|rankone_xor<cached_inverse<inverse_zero_cached12<inverse_apply_safe",
+   "static": 25,
+   "mean": 25.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_masked_product<reverse_masked_multiply<tail_finish<tail_inplace",
+   "static": 24,
+   "mean": 24.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|masked_update<reverse_masked_multiply<tail_finish<tail_inplace",
+   "static": 24,
+   "mean": 24.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|masked_update<tail_finish<tail_inplace<synthesize",
+   "static": 24,
+   "mean": 24.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|tail_finish<tail_inplace<undo<decode",
+   "static": 24,
+   "mean": 24.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|tail_finish<tail_inplace<synthesize<decode",
+   "static": 24,
+   "mean": 24.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|zero_flag<absorb_virtual_one<choose<undo",
+   "static": 23,
+   "mean": 23.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "static": 18,
+   "mean": 18.0,
+   "pieces": 8
+  },
+  {
+   "label": "synthesis|rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "static": 18,
+   "mean": 18.0,
+   "pieces": 8
+  },
+  {
+   "label": "unsynthesis|rankone_xor<raw_cache<cached_inverse<inverse_initialized_flagfree12",
+   "static": 15,
+   "mean": 15.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|term_correction_with_inverse<tail_finish<tail_inplace<undo",
+   "static": 13,
+   "mean": 13.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|term_correction_with_inverse<tail_finish<tail_inplace<synthesize",
+   "static": 13,
+   "mean": 13.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<inverse_zero_cached12",
+   "static": 12,
+   "mean": 12.0,
+   "pieces": 10
+  },
+  {
+   "label": "synthesis|inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<inverse_zero_cached12",
+   "static": 12,
+   "mean": 12.0,
+   "pieces": 10
+  },
+  {
+   "label": "unsynthesis|masked_update<reverse_masked_multiply<multiply<inverse_apply_safe",
+   "static": 12,
+   "mean": 12.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|masked_update<reverse_masked_multiply<divide<tail_inplace",
+   "static": 12,
+   "mean": 12.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|masked_update<multiply<tail_inplace<synthesize",
+   "static": 12,
+   "mean": 12.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|masked_update<divide<inverse_apply_safe<inverse_apply",
+   "static": 12,
+   "mean": 12.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|zero_toggle<fresh_zero_flag<term_correction_with_inverse<tail_finish",
+   "static": 11,
+   "mean": 11.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|zero_toggle<fresh_zero_flag<tail_inplace<synthesize",
+   "static": 11,
+   "mean": 11.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<inverse6_initialized17_retire_last<leaf_fast<cached_inverse",
+   "static": 10,
+   "mean": 10.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<inverse6_init19<inverse6_xor19<inverse_initialized",
+   "static": 10,
+   "mean": 10.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|inverse6_initialized17_retire_last<leaf_fast<cached_inverse<inverse_initialized_flagfree12",
+   "static": 7,
+   "mean": 7.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "static": 6,
+   "mean": 6.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|inverse6_init19<inverse6_xor19<inverse_initialized<inverse_initialized",
+   "static": 6,
+   "mean": 6.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "static": 6,
+   "mean": 6.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|rankone_xor<inverse3_virtual<inverse6_init19<inverse6_xor19",
+   "static": 3,
+   "mean": 3.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|retire<inverse6_retained19<divide_fused<absorb_even_low_crt",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 192
+  },
+  {
+   "label": "unsynthesis|phase_product<phase_product24<divide_fused<absorb_even_low_crt",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|phase_product<_phase_norm<_erase_norm<divide_fused",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 32
+  },
+  {
+   "label": "unsynthesis|phase_product<_phase_norm<_erase_norm<cached_inverse",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 3
+  },
+  {
+   "label": "unsynthesis|reverse_masked_multiply<tail_finish<tail_inplace<undo",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|phase_product<erase_product<divide_retained_u<absorb_virtual_one",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|phase_product<_phase_norm<_erase_norm<inverse_initialized",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 2
+  },
+  {
+   "label": "synthesis|phase_product<_phase_norm<_erase_norm<cached_inverse",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 2
+  },
+  {
+   "label": "unsynthesis|reverse_masked_multiply<multiply<inverse_apply_safe<inverse_apply",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|reverse_masked_multiply<divide<tail_inplace<undo",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_product<reverse_deferred_multiply<divide<tail_inplace",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_product<phase_product24<divide_retained_u<absorb_virtual_one",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_product<_phase_norm<_erase_norm<inverse6_init19",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|phase_product<_phase_norm<_erase_norm<divide_retained_u",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|cached_inverse<inverse_zero_cached12<tail_finish<tail_inplace",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|cached_inverse<inverse_zero_cached12<inverse_apply_safe<inverse_apply",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "unsynthesis|cached_inverse<inverse_initialized_flagfree12<tail_inplace<undo",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|phase_product<full_product<absorb_even<synthesize",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|cached_inverse<inverse_zero_cached12<tail_finish<tail_inplace",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "synthesis|cached_inverse<inverse_zero_cached12<inverse_apply_safe<inverse_apply",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  },
+  {
+   "label": "(pre)",
+   "static": 0,
+   "mean": 0.0,
+   "pieces": 1
+  }
+ ]
+}

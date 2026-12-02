@@ -1,0 +1,390 @@
+{
+  "batch": 0,
+  "method": "JOINT_STAGE_BRIDGE_34_16_ALGEBRAIC_TRIPLES",
+  "T": 274,
+  "Q": 128,
+  "high_cache_qubits": 78,
+  "peak_low_cache_qubits": 7,
+  "low_ANDs_computed": 11,
+  "stage_products": [
+    90,
+    95
+  ],
+  "proof": {
+    "status": "PASS",
+    "all_addresses": 1366,
+    "arbitrary_target_bits": 32,
+    "all_target_assignments": "2^32",
+    "independent_HMR_outcomes": 89,
+    "all_HMR_assignments": "2^89",
+    "zero_phase_for_every_outcome": true,
+    "all_scratch_zero": true,
+    "CCX_unconditional": true,
+    "CCX": 274,
+    "Q": 128
+  },
+  "native_targets_per_address": 1,
+  "sha256": "595d3d0ff7cd4f5b60944e37132830cde073a7f4955625ae07da72e72b1c74f6",
+  "planning_attempts": [
+    {
+      "relation_count": 50,
+      "target_rank": 370,
+      "template_span_rank": 370,
+      "contains_target": true,
+      "templates": 869,
+      "allowed_planes": 41314,
+      "seed": 0,
+      "relation_degrees": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        12,
+        13,
+        13,
+        13,
+        16,
+        16,
+        16,
+        16
+      ],
+      "groups": [
+        [
+          8,
+          9,
+          1,
+          2
+        ],
+        [
+          8,
+          9,
+          1,
+          2
+        ],
+        [
+          8,
+          9,
+          1,
+          2
+        ],
+        [
+          9,
+          1,
+          2,
+          5
+        ],
+        [
+          9,
+          1,
+          2,
+          5
+        ],
+        [
+          9,
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          5,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          3
+        ],
+        [
+          2,
+          5,
+          3,
+          7
+        ],
+        [
+          2,
+          5,
+          3,
+          7
+        ],
+        [
+          2,
+          5,
+          3,
+          7
+        ],
+        [
+          5,
+          3,
+          7,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          4
+        ],
+        [
+          3,
+          7,
+          4,
+          0
+        ],
+        [
+          3,
+          7,
+          4,
+          0
+        ],
+        [
+          3,
+          7,
+          4,
+          0
+        ],
+        [
+          7,
+          4,
+          0,
+          10
+        ],
+        [
+          7,
+          4,
+          0,
+          10
+        ],
+        [
+          7,
+          4,
+          0,
+          10
+        ],
+        [
+          4,
+          0,
+          10,
+          6
+        ],
+        [
+          4,
+          0,
+          10,
+          6
+        ],
+        [
+          4,
+          0,
+          10,
+          6
+        ],
+        [
+          0,
+          10,
+          6,
+          8
+        ],
+        [
+          0,
+          10,
+          6,
+          8
+        ],
+        [
+          0,
+          10,
+          6,
+          8
+        ],
+        [
+          10,
+          6,
+          8,
+          9
+        ],
+        [
+          10,
+          6,
+          8,
+          9
+        ],
+        [
+          10,
+          6,
+          8,
+          9
+        ],
+        [
+          10,
+          6,
+          8,
+          9
+        ],
+        [
+          6,
+          8,
+          9,
+          1
+        ],
+        [
+          6,
+          8,
+          9,
+          1
+        ],
+        [
+          6,
+          8,
+          9,
+          1
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "plane_output_dimension_histogram": {
+        "0": 41035,
+        "1": 194,
+        "2": 34,
+        "3": 28,
+        "4": 21,
+        "5": 2
+      },
+      "partition_relation_counts": [
+        34,
+        16
+      ],
+      "basis_attempts": {
+        "method": "GF256_ALTERNATING_SELF_REDUCTION",
+        "trace": [
+          {
+            "trial": 0,
+            "round": 0,
+            "alternating_rank": 370,
+            "active_pairs": 185
+          }
+        ],
+        "exact_GF2_independent_pair_count": 185,
+        "seconds": 5.687017309999646
+      },
+      "exact_tensor_reconstruction": true,
+      "paired_products": 185,
+      "stage_product_counts": [
+        90,
+        95
+      ]
+    }
+  ],
+  "seconds": 22.577323428002273
+}

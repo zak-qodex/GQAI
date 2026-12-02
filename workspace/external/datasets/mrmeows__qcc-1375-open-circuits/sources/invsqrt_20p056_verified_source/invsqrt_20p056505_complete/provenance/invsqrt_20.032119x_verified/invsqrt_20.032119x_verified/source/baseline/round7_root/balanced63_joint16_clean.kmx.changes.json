@@ -1,0 +1,13 @@
+[
+  {
+    "line": 253,
+    "old": "CCX q41 q24 q2",
+    "new": [
+      "CX q22 q2",
+      "CX q24 q2",
+      "CX q41 q2"
+    ],
+    "kind": "affine_product",
+    "conditional_depth": 0
+  }
+]

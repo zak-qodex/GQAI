@@ -1,0 +1,61 @@
+{
+  "status": "EXACT_FULL_DOMAIN_COMPONENT_PASS",
+  "legal_inputs": 3133452,
+  "source": "round7_root/overlap63_joint16_clean.kmx",
+  "source_sha256": "fa1cbc80efd5e71744344d74ed6f30797dbc0a190819f10d7704209a0de8fe88",
+  "exponent": "floor((22-bit_length(x))/2)",
+  "G": "e>=2, equivalently x<2^18",
+  "G_wire": 24,
+  "production_instruction": 47,
+  "production_gate": "CCX q23 q18 q24",
+  "old_HMR_and_repair": [
+    {
+      "instruction": 140,
+      "gate": "HMR q24 b0"
+    },
+    {
+      "instruction": 141,
+      "gate": "CZ q23 q18 if b0"
+    }
+  ],
+  "old_measurement_bit_dead_before_next_unconditional_overwrite": true,
+  "next_b0_write": {
+    "instruction": 142,
+    "gate": "HMR q23 b0"
+  },
+  "unchanged_normalization_interval": [
+    146,
+    234
+  ],
+  "first_CSWAP": 166,
+  "no_q24_operand_use_after_old_HMR_before_lookup": true,
+  "next_q24_use": {
+    "instruction": 270,
+    "gate": "CCX q16 q14 q24"
+  },
+  "retained_q24_matches_G_on_full_domain": true,
+  "every_other_wire_equals_original_after_normalization": true,
+  "clean_exponent_flags_after_instruction233": {
+    "41": true,
+    "42": true,
+    "43": true,
+    "44": true
+  },
+  "exact_G_repair": "q42 XOR q43 XOR q44 XOR(q42 AND q43) XOR(q42 AND q44)",
+  "new_HMR_and_zero_Toffoli_repair": [
+    "HMR q24 b483",
+    "Z q42 if b483",
+    "Z q43 if b483",
+    "Z q44 if b483",
+    "CZ q42 q43 if b483",
+    "CZ q42 q44 if b483"
+  ],
+  "all_independent_HMR_phase_coefficients_zero": true,
+  "retained_then_erased_component_all_endpoints_equal": true,
+  "marker_gate": "CCX q41 q24 q2",
+  "marker_component_all_endpoints_and_phases_match": true,
+  "extra_G_construction_toffolis": 0,
+  "extra_G_repair_toffolis": 0,
+  "G_erased_before_lookup": true,
+  "conflict_note": "Retained F=q22 also requires replacing old compression at243; G=q24 itself is unused until270."
+}

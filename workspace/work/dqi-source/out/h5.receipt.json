@@ -1,0 +1,201 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/h5.kmb",
+ "sha256": "81e9d1ead450f03eb6e323fcfe56ea52fff4d30ee79bd208ca957bcba901d481",
+ "guard": null,
+ "patches": [
+  "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/patches/homog5.py"
+ ],
+ "changed_files": [
+  "portable_builder/transform.py"
+ ],
+ "Q": 894,
+ "ops": 63042814,
+ "static_toffoli": 483100,
+ "bank": 7,
+ "seconds": 106.36553308396833,
+ "peak_rss_mib": 3331.328125,
+ "alloc_hist_top": {
+  "889": 277,
+  "890": 1363,
+  "891": 38,
+  "892": 94,
+  "893": 59,
+  "894": 10
+ },
+ "peak_sites": [
+  {
+   "alloc": 893,
+   "n": 6,
+   "count": 24,
+   "stack": "decode_inverse20_12.py:retained_prefix:39 < decode_inverse20_12.py:inverse6_consume20_12:81 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16 < nonzero_consume16.py:stream_nonzero:72 < decode_nonzero19_stream.py:chosen:23 < decode_stream12_cached.py:stream:14"
+  },
+  {
+   "alloc": 893,
+   "n": 0,
+   "count": 24,
+   "stack": "decode_inverse20_12.py:inverse6_consume20_12:82 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16 < nonzero_consume16.py:stream_nonzero:72 < decode_nonzero19_stream.py:chosen:23 < decode_stream12_cached.py:stream:14 < retained_core_safe27.py:linear_inverse_character:28"
+  },
+  {
+   "alloc": 892,
+   "n": 12,
+   "count": 20,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:36 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 24,
+   "count": 10,
+   "stack": "decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 892,
+   "n": 1,
+   "count": 10,
+   "stack": "decode_partial_divide.py:normalize_first_half:15 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 893,
+   "n": 1,
+   "count": 10,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271"
+  },
+  {
+   "alloc": 894,
+   "n": 1,
+   "count": 10,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:paired_source:87 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58"
+  },
+  {
+   "alloc": 892,
+   "n": 12,
+   "count": 10,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:13 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 892,
+   "n": 3,
+   "count": 10,
+   "stack": "kernels.py:inverse3_noscratch:48 < schedules.py:inverse_stream_noscratch:38 < inverse_consume17.py:inverse_stream_narrow:78 < schedules.py:inverse_stream_noscratch:42 < inverse_consume17.py:inverse_stream_narrow:78 < schedules.py:inverse_stream_noscratch:42 < decode_inverse20_12.py:chosen:118"
+  },
+  {
+   "alloc": 892,
+   "n": 3,
+   "count": 10,
+   "stack": "schedules.py:inverse_stream_noscratch:43 < inverse_consume17.py:inverse_stream_narrow:78 < schedules.py:inverse_stream_noscratch:42 < decode_inverse20_12.py:chosen:118 < preserve_streams.py:chosen:16 < inverse_consume17.py:inverse_stream_narrow:78 < decode_stream12_cached.py:stream:14"
+  },
+  {
+   "alloc": 892,
+   "n": 6,
+   "count": 10,
+   "stack": "schedules.py:inverse_stream_noscratch:43 < decode_inverse20_12.py:chosen:118 < preserve_streams.py:chosen:16 < inverse_consume17.py:inverse_stream_narrow:78 < decode_stream12_cached.py:stream:14 < finish_character.py:finish_partial_chart:14 < decode_nine_character.py:use_chart_owner:18"
+  },
+  {
+   "alloc": 892,
+   "n": 12,
+   "count": 10,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:15 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 892,
+   "n": 12,
+   "count": 10,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:31 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 24,
+   "count": 9,
+   "stack": "carry_hybrid.py:previous_pole:60 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 12,
+   "count": 8,
+   "stack": "decode_partial_many.py:inverse24_reverse_partial:67 < decode_retimed.py:external_extraction:13 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 892,
+   "n": 1,
+   "count": 2,
+   "stack": "pro_jet.py:inverse6_joint18_12extra:321 < exact_subs.py:inverse6_init18:511 < schedules.py:inverse_stream_noscratch:33 < decode_inverse20_12.py:chosen:118 < preserve_streams.py:chosen:16 < inverse_consume17.py:inverse_stream_narrow:78 < decode_stream12_cached.py:stream:14"
+  },
+  {
+   "alloc": 891,
+   "n": 12,
+   "count": 2,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:36 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 1,
+   "count": 1,
+   "stack": "pro_jet.py:inverse6_joint18_12extra:321 < exact_subs.py:inverse6_init18:511 < schedules.py:inverse_stream_noscratch:33 < decode_inverse20_12.py:chosen:118 < preserve_streams.py:chosen:16 < inverse_consume17.py:inverse_stream_narrow:78 < decode_stream12_cached.py:stream:14"
+  },
+  {
+   "alloc": 891,
+   "n": 1,
+   "count": 1,
+   "stack": "decode_partial_divide.py:normalize_first_half:15 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 892,
+   "n": 1,
+   "count": 1,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271"
+  },
+  {
+   "alloc": 893,
+   "n": 1,
+   "count": 1,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:paired_source:87 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58"
+  },
+  {
+   "alloc": 891,
+   "n": 12,
+   "count": 1,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:13 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 3,
+   "count": 1,
+   "stack": "kernels.py:inverse3_noscratch:48 < schedules.py:inverse_stream_noscratch:38 < inverse_consume17.py:inverse_stream_narrow:78 < schedules.py:inverse_stream_noscratch:42 < inverse_consume17.py:inverse_stream_narrow:78 < schedules.py:inverse_stream_noscratch:42 < decode_inverse20_12.py:chosen:118"
+  },
+  {
+   "alloc": 891,
+   "n": 3,
+   "count": 1,
+   "stack": "schedules.py:inverse_stream_noscratch:43 < inverse_consume17.py:inverse_stream_narrow:78 < schedules.py:inverse_stream_noscratch:42 < decode_inverse20_12.py:chosen:118 < preserve_streams.py:chosen:16 < inverse_consume17.py:inverse_stream_narrow:78 < decode_stream12_cached.py:stream:14"
+  },
+  {
+   "alloc": 891,
+   "n": 6,
+   "count": 1,
+   "stack": "schedules.py:inverse_stream_noscratch:43 < decode_inverse20_12.py:chosen:118 < preserve_streams.py:chosen:16 < inverse_consume17.py:inverse_stream_narrow:78 < decode_stream12_cached.py:stream:14 < finish_character.py:finish_partial_chart:14 < decode_nine_character.py:use_chart_owner:18"
+  },
+  {
+   "alloc": 891,
+   "n": 12,
+   "count": 1,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:15 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 12,
+   "count": 1,
+   "stack": "frozen_chart.py:scale_defer:25 < finish_character.py:finish_partial_chart:31 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "alloc": 891,
+   "n": 1,
+   "count": 1,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271"
+  },
+  {
+   "alloc": 892,
+   "n": 1,
+   "count": 1,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:paired_source:87 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58"
+  }
+ ]
+}

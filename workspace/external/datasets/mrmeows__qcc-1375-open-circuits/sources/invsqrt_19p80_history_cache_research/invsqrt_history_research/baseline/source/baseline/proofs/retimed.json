@@ -1,0 +1,34 @@
+{
+  "source_sha256": "51bd13781643522d801a21a1a21ad6b924528dd1652e8d16b055a6cadf5598b9",
+  "circuit_sha256": "8f48a6b9b9e93e8bcfe22db1e7f2e7f21620d76df9fe65475892a85994e5c059",
+  "Q": 65,
+  "static_toffolis": 1533,
+  "fine_rotations": 44,
+  "seconds": 1.8022636329988018,
+  "recolor": {
+    "Q": 65,
+    "peak_live": 65,
+    "routing": []
+  },
+  "changed": 1,
+  "records": [
+    {
+      "first": 17554,
+      "replaced": true,
+      "full_domain_inputs": 3133452,
+      "relation": "r=d XOR (g AND t)",
+      "exact_basis_identity": true,
+      "exact_outer_phase_identity": true,
+      "exact_random_measurement_phase_identity": true,
+      "added_conditional_ccz": 0,
+      "variables": {
+        "g": "q65",
+        "d": "q10",
+        "r": "q47",
+        "t": "q15",
+        "m": "b409",
+        "mr": "b308"
+      }
+    }
+  ]
+}

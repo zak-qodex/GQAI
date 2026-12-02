@@ -1,0 +1,30 @@
+{
+  "id": "mizeroluckygall/quantum-circuits-28-06-stack-4028-chemistry",
+  "id_no": 145173638,
+  "title": "Quantum Circuits | 28.06 Stack, 4028 Chemistry",
+  "code_file": "quantum-circuits-28-06-stack-4028-chemistry.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "marculera/dfthc-c44-build",
+    "atakanaldemir/qcc-c44-five-helper-release-sources",
+    "maoxin123/qcc-chemistry-4028-toffoli-loaders",
+    "maoxin123/qcc-chemistry-4030-toffoli-loaders",
+    "maoxin123/qcc-chemistry-4033-toffoli-loaders",
+    "heliosli/qcc-circuits-live",
+    "atakanaldemir/qcc-repaired-dqi-native-cache",
+    "syed3000/vqcc-own-circuit-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

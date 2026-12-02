@@ -1,0 +1,86 @@
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "all_address_patterns": 256,
+  "source": "/workspace/scratch/250710674cb0/deliverables/invsqrt20_phase7_graynorm_guard/compiler/partial3_front38_phase_clean.kmx",
+  "source_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+  "interface": "/workspace/scratch/250710674cb0/deliverables/invsqrt20_phase7_graynorm_guard/compiler/retained_derivative_phase_interface.json",
+  "graph": "/workspace/scratch/250710674cb0/deliverables/invsqrt20_phase7_graynorm_guard/compiler/retained_seed7_cleanup.json",
+  "graph_sha256": "df33b9aa6ef39a103c42270ba31448b635fc6a52d6affdaf0ac1722f6d9c1747",
+  "source_interval": [
+    37362,
+    44788
+  ],
+  "new_interval": [
+    37362,
+    46152
+  ],
+  "retained_derivative_seeds": 10,
+  "old_seed_measurements_replaced": 10,
+  "old_phase_functions": 58,
+  "new_AND_helpers": 7,
+  "ground_plus_seeds_quadratic_rank": 256,
+  "helpers_and_ground_quadratic_rank": 226,
+  "seed_retirement": [
+    {
+      "seed": 0,
+      "wire": 45,
+      "Clifford_terms": 131
+    },
+    {
+      "seed": 1,
+      "wire": 27,
+      "Clifford_terms": 125
+    },
+    {
+      "seed": 2,
+      "wire": 28,
+      "Clifford_terms": 132
+    },
+    {
+      "seed": 3,
+      "wire": 29,
+      "Clifford_terms": 126
+    },
+    {
+      "seed": 4,
+      "wire": 50,
+      "Clifford_terms": 110
+    },
+    {
+      "seed": 5,
+      "wire": 30,
+      "Clifford_terms": 142
+    },
+    {
+      "seed": 6,
+      "wire": 31,
+      "Clifford_terms": 137
+    },
+    {
+      "seed": 8,
+      "wire": 33,
+      "Clifford_terms": 121
+    },
+    {
+      "seed": 7,
+      "wire": 32,
+      "Clifford_terms": 129
+    },
+    {
+      "seed": 9,
+      "wire": 34,
+      "Clifford_terms": 115
+    }
+  ],
+  "all_new_HMR_fixups_Clifford": true,
+  "Q": 63,
+  "static_toffolis": 1431,
+  "T": 1,
+  "fine_rotations": 41,
+  "saved_unconditional_Toffoli": 4,
+  "kmx_sha256": "24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6",
+  "kmb_sha256": "d64a9f9a9ec3115feb884d1edd8ae5233fcbf3850c6d78d418b248b018794a18",
+  "seconds": 5.805410812001355
+}

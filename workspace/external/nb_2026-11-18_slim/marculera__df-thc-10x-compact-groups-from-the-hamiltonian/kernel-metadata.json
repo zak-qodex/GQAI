@@ -1,0 +1,24 @@
+{
+  "id": "marculera/df-thc-10x-compact-groups-from-the-hamiltonian",
+  "id_no": 141849174,
+  "title": "DF-THC 10x: Compact Groups From the Hamiltonian",
+  "code_file": "df-thc-10x-compact-groups-from-the-hamiltonian.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "marculera/dfthc-compact-pipeline",
+    "sohier/verifiable-circuit-compilation-starter-kit"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

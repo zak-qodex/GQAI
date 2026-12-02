@@ -1,0 +1,46 @@
+{
+  "id": "namthi/clab-milq-neuclir-me5-conmix-latch",
+  "id_no": 144712751,
+  "title": "[CLAB] milq-neuclir-me5-conmix-latch",
+  "code_file": "clab-milq-neuclir-me5-conmix-latch.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "nhhsag12/dataset-neuclir",
+    "",
+    "",
+    "",
+    "",
+    "camvsfd/code-switch-ir",
+    "camvsfd/e5-neuclir",
+    "viktoriyaupi/facebooknllb-200-distilled-600m",
+    "camvsfd/lexicon-multilingual",
+    "nguyenlhuogngiang/mixed-querries",
+    "nguyenlhuogngiang/mixed-query-training-data-csir",
+    "camvsfd/multilingual-lateon",
+    "camvsfd/multilingual-msmarco",
+    "camvsfd/neuclir-me5zh",
+    "parkwave1/neuclir-train-dataset",
+    "camvsfd/non-code-switch",
+    "thinam4/rvq-wheels"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [
+    "",
+    "levantaokkz/e5-large-v2/PyTorch/default/1",
+    "gsasikiran/multilingual-e5-large/Transformers/version-1/1",
+    "amritha18/nllb-200-distilled-600m/Transformers/600m/1",
+    "chocolouis/nllb-200-distilled-600m/PyTorch/default/1",
+    "qwen-lm/qwen-3-embedding/Transformers/8b/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:57e612b484cf3df5026ee4dcc3cb176974b22b2bc0937fb1e16132a8be4cb13c",
+  "machine_shape": "None"
+}

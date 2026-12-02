@@ -1,0 +1,3 @@
+New coalescence and protected constrained-refit experiments: Vladislav Lavrentev, 2026.
+Upstream dft_eval.py, qat.py and gauge.py: Michael Rustad public R10 dataset, Apache 2.0.
+Official verifiers and reference data: Google Quantum AI.

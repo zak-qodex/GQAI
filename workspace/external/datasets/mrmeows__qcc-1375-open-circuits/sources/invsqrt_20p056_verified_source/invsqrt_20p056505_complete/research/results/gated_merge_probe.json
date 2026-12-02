@@ -1,0 +1,1263 @@
+[
+  {
+    "merge_original_rotations": 3,
+    "total_rotations": 41,
+    "range_max": 63,
+    "condition_sample": 63,
+    "affine_dimension": 43,
+    "quadratic_rank": 63,
+    "deltas": [
+      {
+        "high_bit": 8,
+        "popcount": 34,
+        "quadratic_on_condition": true,
+        "full_domain_pass": true,
+        "products": 6,
+        "terms": [
+          [
+            18
+          ],
+          [
+            20
+          ],
+          [
+            21
+          ],
+          [
+            25
+          ],
+          [
+            26
+          ],
+          [
+            29
+          ],
+          [
+            32
+          ],
+          [
+            33
+          ],
+          [
+            35
+          ],
+          [
+            37
+          ],
+          [
+            40
+          ],
+          [
+            41
+          ],
+          [
+            43
+          ],
+          [
+            44
+          ],
+          [
+            45
+          ],
+          [
+            46
+          ],
+          [
+            50
+          ],
+          [
+            51
+          ],
+          [
+            52
+          ],
+          [
+            54
+          ],
+          [
+            56
+          ],
+          [
+            57
+          ],
+          [
+            59
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            16,
+            27
+          ]
+        ]
+      },
+      {
+        "high_bit": 9,
+        "popcount": 21,
+        "quadratic_on_condition": true,
+        "full_domain_pass": true,
+        "products": 13,
+        "terms": [
+          [
+            16
+          ],
+          [
+            17
+          ],
+          [
+            18
+          ],
+          [
+            19
+          ],
+          [
+            23
+          ],
+          [
+            25
+          ],
+          [
+            27
+          ],
+          [
+            28
+          ],
+          [
+            29
+          ],
+          [
+            30
+          ],
+          [
+            31
+          ],
+          [
+            32
+          ],
+          [
+            33
+          ],
+          [
+            38
+          ],
+          [
+            41
+          ],
+          [
+            42
+          ],
+          [
+            43
+          ],
+          [
+            45
+          ],
+          [
+            47
+          ],
+          [
+            49
+          ],
+          [
+            50
+          ],
+          [
+            52
+          ],
+          [
+            53
+          ],
+          [
+            54
+          ],
+          [
+            55
+          ],
+          [
+            58
+          ],
+          [
+            59
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            21,
+            26
+          ]
+        ]
+      },
+      {
+        "high_bit": 10,
+        "popcount": 8,
+        "quadratic_on_condition": true,
+        "full_domain_pass": true,
+        "products": 12,
+        "terms": [
+          [],
+          [
+            17
+          ],
+          [
+            21
+          ],
+          [
+            23
+          ],
+          [
+            26
+          ],
+          [
+            28
+          ],
+          [
+            29
+          ],
+          [
+            30
+          ],
+          [
+            33
+          ],
+          [
+            34
+          ],
+          [
+            41
+          ],
+          [
+            42
+          ],
+          [
+            44
+          ],
+          [
+            47
+          ],
+          [
+            53
+          ],
+          [
+            54
+          ],
+          [
+            56
+          ],
+          [
+            57
+          ],
+          [
+            58
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            21,
+            26
+          ]
+        ]
+      },
+      {
+        "high_bit": 11,
+        "popcount": 3,
+        "quadratic_on_condition": true,
+        "full_domain_pass": true,
+        "products": 6,
+        "terms": [
+          [],
+          [
+            17
+          ],
+          [
+            19
+          ],
+          [
+            20
+          ],
+          [
+            23
+          ],
+          [
+            24
+          ],
+          [
+            31
+          ],
+          [
+            35
+          ],
+          [
+            37
+          ],
+          [
+            38
+          ],
+          [
+            39
+          ],
+          [
+            40
+          ],
+          [
+            41
+          ],
+          [
+            44
+          ],
+          [
+            45
+          ],
+          [
+            49
+          ],
+          [
+            53
+          ],
+          [
+            54
+          ],
+          [
+            56
+          ],
+          [
+            57
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            20,
+            29
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 4,
+    "total_rotations": 40,
+    "range_max": 255,
+    "condition_sample": 255,
+    "affine_dimension": 46,
+    "quadratic_rank": 249,
+    "deltas": [
+      {
+        "high_bit": 7,
+        "popcount": 114,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 78,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 40,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 15,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 6,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 1,
+        "quadratic_on_condition": true,
+        "full_domain_pass": true,
+        "products": 70,
+        "terms": [
+          [
+            14
+          ],
+          [
+            16
+          ],
+          [
+            18
+          ],
+          [
+            19
+          ],
+          [
+            23
+          ],
+          [
+            24
+          ],
+          [
+            25
+          ],
+          [
+            30
+          ],
+          [
+            34
+          ],
+          [
+            36
+          ],
+          [
+            37
+          ],
+          [
+            39
+          ],
+          [
+            42
+          ],
+          [
+            45
+          ],
+          [
+            46
+          ],
+          [
+            49
+          ],
+          [
+            52
+          ],
+          [
+            54
+          ],
+          [
+            56
+          ],
+          [
+            58
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            14,
+            33
+          ],
+          [
+            14,
+            35
+          ],
+          [
+            14,
+            37
+          ],
+          [
+            14,
+            41
+          ],
+          [
+            14,
+            43
+          ],
+          [
+            14,
+            44
+          ],
+          [
+            14,
+            47
+          ],
+          [
+            14,
+            49
+          ],
+          [
+            14,
+            51
+          ],
+          [
+            14,
+            52
+          ],
+          [
+            14,
+            53
+          ],
+          [
+            14,
+            58
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            15,
+            32
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            34
+          ],
+          [
+            15,
+            38
+          ],
+          [
+            15,
+            40
+          ],
+          [
+            15,
+            42
+          ],
+          [
+            15,
+            43
+          ],
+          [
+            15,
+            44
+          ],
+          [
+            15,
+            45
+          ],
+          [
+            15,
+            50
+          ],
+          [
+            15,
+            54
+          ],
+          [
+            15,
+            56
+          ],
+          [
+            15,
+            57
+          ],
+          [
+            15,
+            58
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            16,
+            35
+          ],
+          [
+            16,
+            36
+          ],
+          [
+            16,
+            37
+          ],
+          [
+            16,
+            39
+          ],
+          [
+            16,
+            43
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            16,
+            46
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            16,
+            51
+          ],
+          [
+            16,
+            57
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            17,
+            33
+          ],
+          [
+            17,
+            36
+          ],
+          [
+            17,
+            39
+          ],
+          [
+            17,
+            40
+          ],
+          [
+            17,
+            41
+          ],
+          [
+            17,
+            47
+          ],
+          [
+            17,
+            49
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 5,
+    "total_rotations": 39,
+    "range_max": 1023,
+    "condition_sample": 1023,
+    "affine_dimension": 46,
+    "quadratic_rank": 346,
+    "deltas": [
+      {
+        "high_bit": 6,
+        "popcount": 373,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 236,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 146,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 74,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 30,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 13,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 6,
+    "total_rotations": 38,
+    "range_max": 4095,
+    "condition_sample": 3364,
+    "affine_dimension": 46,
+    "quadratic_rank": 388,
+    "deltas": [
+      {
+        "high_bit": 5,
+        "popcount": 1294,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 6,
+        "popcount": 756,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 462,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 256,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 121,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 51,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 18,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 7,
+    "total_rotations": 37,
+    "range_max": 16383,
+    "condition_sample": 5210,
+    "affine_dimension": 46,
+    "quadratic_rank": 389,
+    "deltas": [
+      {
+        "high_bit": 4,
+        "popcount": 4977,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 5,
+        "popcount": 2735,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 6,
+        "popcount": 1613,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 873,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 428,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 199,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 69,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 18,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 8,
+    "total_rotations": 36,
+    "range_max": 65535,
+    "condition_sample": 5885,
+    "affine_dimension": 46,
+    "quadratic_rank": 391,
+    "deltas": [
+      {
+        "high_bit": 3,
+        "popcount": 19683,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 4,
+        "popcount": 10663,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 5,
+        "popcount": 6123,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 6,
+        "popcount": 3243,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 1556,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 740,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 271,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 69,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 18,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 9,
+    "total_rotations": 35,
+    "range_max": 262143,
+    "condition_sample": 6084,
+    "affine_dimension": 46,
+    "quadratic_rank": 391,
+    "deltas": [
+      {
+        "high_bit": 2,
+        "popcount": 78594,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 3,
+        "popcount": 42332,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 4,
+        "popcount": 24162,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 5,
+        "popcount": 12616,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 6,
+        "popcount": 5962,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 2797,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 1025,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 271,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 69,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 18,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 10,
+    "total_rotations": 34,
+    "range_max": 1048575,
+    "condition_sample": 6133,
+    "affine_dimension": 46,
+    "quadratic_rank": 391,
+    "deltas": [
+      {
+        "high_bit": 1,
+        "popcount": 314061,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 2,
+        "popcount": 169077,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 3,
+        "popcount": 96275,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 4,
+        "popcount": 50103,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 5,
+        "popcount": 23476,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 6,
+        "popcount": 10918,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 3935,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 1025,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 271,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 69,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 18,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  },
+  {
+    "merge_original_rotations": 11,
+    "total_rotations": 33,
+    "range_max": 3133452,
+    "condition_sample": 6136,
+    "affine_dimension": 46,
+    "quadratic_rank": 391,
+    "deltas": [
+      {
+        "high_bit": 0,
+        "popcount": 1129688,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 1,
+        "popcount": 597560,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 2,
+        "popcount": 335824,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 3,
+        "popcount": 182978,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 4,
+        "popcount": 89085,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 5,
+        "popcount": 43296,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 6,
+        "popcount": 15470,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 7,
+        "popcount": 3935,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 8,
+        "popcount": 1025,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 9,
+        "popcount": 271,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 10,
+        "popcount": 69,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 11,
+        "popcount": 18,
+        "quadratic_on_condition": false
+      },
+      {
+        "high_bit": 12,
+        "popcount": 3,
+        "quadratic_on_condition": false
+      }
+    ]
+  }
+]

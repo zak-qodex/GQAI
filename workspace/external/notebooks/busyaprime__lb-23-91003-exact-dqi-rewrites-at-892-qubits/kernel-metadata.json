@@ -1,0 +1,23 @@
+{
+  "id": "busyaprime/lb-23-91003-exact-dqi-rewrites-at-892-qubits",
+  "id_no": 140863012,
+  "title": "LB 23.91003 | Exact DQI Rewrites at 892 Qubits",
+  "code_file": "lb-23-91003-exact-dqi-rewrites-at-892-qubits.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "busyaprime/33-qcc-v8-members"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:2757e0c7d1e0a9cb43da657b97e223c321a98f5014bdf64f44f2f6b083ad2b2f",
+  "machine_shape": "NvidiaTeslaT4"
+}

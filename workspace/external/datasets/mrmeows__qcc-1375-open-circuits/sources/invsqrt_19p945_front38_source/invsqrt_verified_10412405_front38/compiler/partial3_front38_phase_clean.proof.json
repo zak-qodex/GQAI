@@ -1,0 +1,302 @@
+{
+  "status": "EXACT_FRONTIER_COMPOSED_GLOBAL_PHASE_AUDIT_PENDING",
+  "official_verifier": false,
+  "source": "/workspace/scratch/250710674cb0/deliverables/invsqrt_verified_front38/compiler/partial3_cached_curvature51_normstream.kmx",
+  "source_sha256": "bf5e53398805563b2b1a3eb1a08f1d97ecb96a5d4ebae28a7410dd91cb6d10f8",
+  "component": "/workspace/scratch/250710674cb0/deliverables/invsqrt_verified_front38/compiler/frozen_front",
+  "component_proof": "/workspace/scratch/250710674cb0/deliverables/invsqrt_verified_front38/compiler/frozen_front.json",
+  "all_legal_input_interface_audit": "/workspace/scratch/250710674cb0/deliverables/invsqrt_verified_front38/compiler/front_interface.json",
+  "source_interval": [
+    18340,
+    19650
+  ],
+  "replacement_interval": [
+    18340,
+    23058
+  ],
+  "old_static_toffolis": 1445,
+  "new_static_toffolis": 1435,
+  "Toffoli_delta": -10,
+  "Q": 63,
+  "T": 1,
+  "rotations": 41,
+  "all_fine_angles_unchanged": true,
+  "old_incoming_random_outcomes": [],
+  "removed_external_phase_gates": [
+    31844,
+    31845,
+    31846,
+    31847,
+    31848,
+    32602,
+    32641,
+    32694,
+    34056,
+    34057,
+    34231,
+    34232,
+    34233,
+    34436,
+    34437,
+    34438,
+    34439,
+    34616,
+    34617,
+    34618,
+    34815,
+    34816,
+    34817,
+    35058,
+    35059,
+    35272,
+    35273,
+    35499,
+    35500,
+    35623,
+    35752,
+    35753,
+    35754,
+    35972,
+    35973,
+    35974,
+    36184,
+    36185,
+    36186,
+    36300,
+    36412,
+    36413,
+    36523,
+    36632,
+    36633,
+    36634,
+    36869,
+    36870,
+    36871,
+    37120,
+    37121,
+    37241,
+    37359,
+    37360,
+    37628,
+    37829,
+    38030,
+    38031,
+    38244,
+    38245,
+    38246,
+    38473,
+    38474,
+    38690,
+    38691,
+    38937,
+    39155,
+    39156,
+    39157,
+    39158,
+    39270,
+    39399,
+    39400,
+    39625,
+    39626,
+    39627,
+    39855,
+    39856,
+    39954,
+    40065,
+    40066,
+    40181,
+    40297,
+    40542,
+    40543,
+    40544,
+    40882,
+    41007,
+    41008,
+    41009,
+    41010
+  ],
+  "old_outcomes": [
+    {
+      "bit": "b335",
+      "quantum": "q18",
+      "later_uses": [
+        31847
+      ]
+    },
+    {
+      "bit": "b337",
+      "quantum": "q35",
+      "later_uses": [
+        31848
+      ]
+    },
+    {
+      "bit": "b276",
+      "quantum": "q35",
+      "later_uses": [
+        32602
+      ]
+    },
+    {
+      "bit": "b331",
+      "quantum": "q14",
+      "later_uses": [
+        31844
+      ]
+    },
+    {
+      "bit": "b200",
+      "quantum": "q35",
+      "later_uses": [
+        32641
+      ]
+    },
+    {
+      "bit": "b332",
+      "quantum": "q15",
+      "later_uses": [
+        31845
+      ]
+    },
+    {
+      "bit": "b12",
+      "quantum": "q46",
+      "later_uses": [
+        34057,
+        34233,
+        34439,
+        34618,
+        34817,
+        35059,
+        35273,
+        35500,
+        35754,
+        35974,
+        36186,
+        36413,
+        36634,
+        36871,
+        37121,
+        37360,
+        37829,
+        38246,
+        38691,
+        39158,
+        39627,
+        40066,
+        40544,
+        41010
+      ]
+    },
+    {
+      "bit": "b11",
+      "quantum": "q18",
+      "later_uses": [
+        34232,
+        34438,
+        34617,
+        34816,
+        35973,
+        36185,
+        36412,
+        36633,
+        37628,
+        38031,
+        38474,
+        38690,
+        39157,
+        39400,
+        39856,
+        40297,
+        40543,
+        41009
+      ]
+    },
+    {
+      "bit": "b9",
+      "quantum": "q20",
+      "later_uses": [
+        34056,
+        34436,
+        34616,
+        34815,
+        35058,
+        35272,
+        35752,
+        35972,
+        36184,
+        36869,
+        38030,
+        38244,
+        38937,
+        39155,
+        39399,
+        39625,
+        41007
+      ]
+    },
+    {
+      "bit": "b10",
+      "quantum": "q59",
+      "later_uses": [
+        34231,
+        34437,
+        35499,
+        35623,
+        35753,
+        36300,
+        36523,
+        36632,
+        36870,
+        37120,
+        37241,
+        37359,
+        38245,
+        38473,
+        39156,
+        39270,
+        39626,
+        39855,
+        39954,
+        40065,
+        40181,
+        40542,
+        40882,
+        41008
+      ]
+    },
+    {
+      "bit": "b201",
+      "quantum": "q35",
+      "later_uses": [
+        32694
+      ]
+    },
+    {
+      "bit": "b333",
+      "quantum": "q16",
+      "later_uses": [
+        31846
+      ]
+    }
+  ],
+  "fresh_measurement_renaming": {
+    "b6499": "b7902",
+    "b6500": "b7903",
+    "b6501": "b7904",
+    "b6502": "b7905",
+    "b6503": "b7906",
+    "b6504": "b7907",
+    "b6505": "b7908",
+    "b6506": "b7909",
+    "b6507": "b7910",
+    "b6508": "b7911",
+    "b6509": "b7912",
+    "b6510": "b7913",
+    "b6511": "b7914",
+    "b6512": "b7915",
+    "b6513": "b7916"
+  },
+  "output_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+  "limitation": "New component is fully phase-clean on256address states; external uses of its old random outcomes were only Clifford phases and removed. Whole-circuit phase-ledger proof and unchanged official verification remain to be run."
+}

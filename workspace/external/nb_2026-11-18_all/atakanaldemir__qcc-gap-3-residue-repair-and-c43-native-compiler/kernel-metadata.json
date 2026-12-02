@@ -1,0 +1,27 @@
+{
+  "id": "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+  "id_no": 141938336,
+  "title": "QCC: Gap-3 Residue Repair and C43 Native Compiler",
+  "code_file": "qcc-gap-3-residue-repair-and-c43-native-compiler.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "atakanaldemir/qcc-c44-five-helper-release-sources",
+    "maoxin123/qcc-chemistry-4033-toffoli-loaders",
+    "heliosli/qcc-circuits-live",
+    "atakanaldemir/qcc-repaired-dqi-native-cache",
+    "syed3000/vqcc-own-circuit-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

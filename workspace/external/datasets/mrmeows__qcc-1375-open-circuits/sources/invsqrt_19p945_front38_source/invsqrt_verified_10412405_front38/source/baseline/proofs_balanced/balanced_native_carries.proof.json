@@ -1,0 +1,33 @@
+{
+  "cap": 63,
+  "Q": 63,
+  "stages": [
+    {
+      "start": 19309,
+      "fe": 19313,
+      "bs": 19317,
+      "end": 19321,
+      "a": 48,
+      "t": 46,
+      "c": 18,
+      "d": 35
+    },
+    {
+      "start": 19342,
+      "fe": 19346,
+      "bs": 19360,
+      "end": 19364,
+      "a": 18,
+      "t": 46,
+      "c": 62,
+      "d": 14
+    }
+  ],
+  "tails": [],
+  "extra_toffolis": 2,
+  "initial_blocked": 0,
+  "legal_inputs_certified": 3133452,
+  "source_sha256": "58e4edb392882e6016efb9814be2691d4033e7d72ad57ad19a7b75e982a4a0c9",
+  "kmb_sha256": "940b037c4176c0686019266ce7c93bf1ab89b223192032e5971ae088b0804464",
+  "static_toffolis": 1485
+}

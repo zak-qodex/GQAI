@@ -1,0 +1,13 @@
+  3158741 T 3039 cx186377 hmr 177 cz6110 sw1029 priv 51  -
+  4031529 T   42 cx 1942 hmr   0 cz   0 sw   0 priv 21  inverse24 norm
+  4033514 T    0 cx  152 hmr   0 cz   0 sw   0 priv 12  -
+  4033667 T    0 cx   54 hmr   0 cz   0 sw   6 priv 12  inverse24 scalar
+  4033728 T   15 cx  202 hmr   0 cz   0 sw   0 priv 22  inverse24 scalar/inverse12 norm
+  4033946 T    0 cx   24 hmr   0 cz   0 sw   0 priv 18  inverse24 scalar
+  4033971 T   18 cx  437 hmr   6 cz  81 sw  16 priv 18  inverse24 scalar/inverse12 scalar
+  4034558 T    0 cx  309 hmr   4 cz  28 sw  13 priv 24  inverse24 scalar
+  4034913 T   25 cx  835 hmr   0 cz   0 sw   0 priv 30  inverse24 scalar/inverse12 products
+  4035774 T    0 cx  110 hmr   6 cz  51 sw   6 priv 30  inverse24 scalar
+  4035972 T    0 cx  360 hmr   0 cz   0 sw  16 priv 24  -
+  4036349 T   70 cx11560 hmr   0 cz   0 sw   0 priv 36  inverse24 products
+  4047980 T    0 cx 1357 hmr  37 cz 392 sw 122 priv 37  -

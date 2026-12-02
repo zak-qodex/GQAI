@@ -1,0 +1,32 @@
+{
+  "invsqrt": {
+    "match": true,
+    "sha256": "e2bf8eb64350a4460a271fc7f1d591ef125b1e276377e9a0f64b96ab3ca321e1",
+    "model_max_relative_error": 2.8426147154402056e-08,
+    "model_worst_x": 2588411,
+    "model_log2_error": -25.06820618797355,
+    "wall_clock_seconds": 2.1
+  },
+  "dqi": {
+    "match": true,
+    "sha256": "959471d05a26373b4f14ca0cae2d8639ea25f18170d9f6532139aa51ccc04995",
+    "wall_clock_seconds": 10.1
+  },
+  "dfthcsos": {
+    "match": true,
+    "num_circuits": 10,
+    "per_circuit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "wall_clock_seconds": 1.7
+  }
+}

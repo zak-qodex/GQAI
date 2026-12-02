@@ -1,0 +1,170 @@
+[
+  {
+    "shape": [
+      15,
+      64,
+      32
+    ],
+    "brot": 7,
+    "stats": {
+      "T": 260,
+      "Q": 103
+    },
+    "per_call_bound": 260,
+    "proof": {
+      "status": "PASS",
+      "all_addresses": 1036,
+      "arbitrary_target_bits": 28,
+      "all_target_assignments": "2^28",
+      "independent_HMR_outcomes": 68,
+      "all_HMR_assignments": "2^68",
+      "zero_phase_for_every_outcome": true,
+      "all_scratch_zero": true,
+      "CCX_unconditional": true,
+      "CCX": 260,
+      "Q": 103
+    },
+    "native_T": 260.0,
+    "chemistry_PASS": false
+  },
+  {
+    "shape": [
+      15,
+      64,
+      32
+    ],
+    "brot": 8,
+    "stats": {
+      "T": 292,
+      "Q": 107
+    },
+    "per_call_bound": 292,
+    "proof": {
+      "status": "PASS",
+      "all_addresses": 1036,
+      "arbitrary_target_bits": 32,
+      "all_target_assignments": "2^32",
+      "independent_HMR_outcomes": 68,
+      "all_HMR_assignments": "2^68",
+      "zero_phase_for_every_outcome": true,
+      "all_scratch_zero": true,
+      "CCX_unconditional": true,
+      "CCX": 292,
+      "Q": 107
+    },
+    "native_T": 292.0,
+    "chemistry_PASS": false
+  },
+  {
+    "shape": [
+      19,
+      16,
+      16
+    ],
+    "brot": 7,
+    "stats": {
+      "T": 136,
+      "Q": 125
+    },
+    "per_call_bound": 136,
+    "proof": {
+      "status": "PASS",
+      "all_addresses": 380,
+      "arbitrary_target_bits": 28,
+      "all_target_assignments": "2^28",
+      "independent_HMR_outcomes": 88,
+      "all_HMR_assignments": "2^88",
+      "zero_phase_for_every_outcome": true,
+      "all_scratch_zero": true,
+      "CCX_unconditional": true,
+      "CCX": 136,
+      "Q": 125
+    },
+    "native_T": 136.0,
+    "chemistry_PASS": false
+  },
+  {
+    "shape": [
+      20,
+      16,
+      16
+    ],
+    "brot": 7,
+    "stats": {
+      "T": 143,
+      "Q": 84
+    },
+    "per_call_bound": 143,
+    "proof": {
+      "status": "PASS",
+      "all_addresses": 396,
+      "arbitrary_target_bits": 28,
+      "all_target_assignments": "2^28",
+      "independent_HMR_outcomes": 47,
+      "all_HMR_assignments": "2^47",
+      "zero_phase_for_every_outcome": true,
+      "all_scratch_zero": true,
+      "CCX_unconditional": true,
+      "CCX": 143,
+      "Q": 84
+    },
+    "native_T": 143.0,
+    "chemistry_PASS": false
+  },
+  {
+    "shape": [
+      13,
+      24,
+      24
+    ],
+    "brot": 7,
+    "stats": {
+      "T": 138,
+      "Q": 127
+    },
+    "per_call_bound": 138,
+    "proof": {
+      "status": "PASS",
+      "all_addresses": 388,
+      "arbitrary_target_bits": 28,
+      "all_target_assignments": "2^28",
+      "independent_HMR_outcomes": 90,
+      "all_HMR_assignments": "2^90",
+      "zero_phase_for_every_outcome": true,
+      "all_scratch_zero": true,
+      "CCX_unconditional": true,
+      "CCX": 138,
+      "Q": 127
+    },
+    "native_T": 138.0,
+    "chemistry_PASS": false
+  },
+  {
+    "shape": [
+      10,
+      129,
+      60
+    ],
+    "brot": 8,
+    "stats": {
+      "T": 313,
+      "Q": 128
+    },
+    "per_call_bound": 313,
+    "proof": {
+      "status": "PASS",
+      "all_addresses": 1366,
+      "arbitrary_target_bits": 32,
+      "all_target_assignments": "2^32",
+      "independent_HMR_outcomes": 89,
+      "all_HMR_assignments": "2^89",
+      "zero_phase_for_every_outcome": true,
+      "all_scratch_zero": true,
+      "CCX_unconditional": true,
+      "CCX": 313,
+      "Q": 128
+    },
+    "native_T": 313.0,
+    "chemistry_PASS": false
+  }
+]

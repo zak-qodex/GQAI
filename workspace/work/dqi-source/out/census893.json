@@ -1,0 +1,49 @@
+{
+ "file": "/home/zbradshaw/dqi-source/q893.kmx",
+ "rows": [
+  {
+   "stage": "extract",
+   "static": 65379,
+   "conditional": 0,
+   "hmr": 6031
+  },
+  {
+   "stage": "synthesis",
+   "static": 32267,
+   "conditional": 0,
+   "hmr": 1706
+  },
+  {
+   "stage": "convert",
+   "static": 60980,
+   "conditional": 144,
+   "hmr": 6197
+  },
+  {
+   "stage": "scan",
+   "static": 44275,
+   "conditional": 44275,
+   "hmr": 44275
+  },
+  {
+   "stage": "unconvert",
+   "static": 77415,
+   "conditional": 15940,
+   "hmr": 14159
+  },
+  {
+   "stage": "unsynthesis",
+   "static": 58561,
+   "conditional": 16736,
+   "hmr": 20842
+  },
+  {
+   "stage": "unextract",
+   "static": 143925,
+   "conditional": 45220,
+   "hmr": 28166
+  }
+ ],
+ "total": 482802,
+ "total_cond": 122315
+}

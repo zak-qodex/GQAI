@@ -1,0 +1,1 @@
+New Kirill integration/audit code: Apache-2.0. Public compiled components retain upstream terms and credited chains; see CREDITS.md and exact source licences. No blanket relicensing of historical DQI source is asserted.

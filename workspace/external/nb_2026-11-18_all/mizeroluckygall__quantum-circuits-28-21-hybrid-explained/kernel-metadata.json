@@ -1,0 +1,23 @@
+{
+  "id": "mizeroluckygall/quantum-circuits-28-21-hybrid-explained",
+  "id_no": 145725326,
+  "title": "Quantum Circuits | 28.21 Hybrid, Explained",
+  "code_file": "quantum-circuits-28-21-hybrid-explained.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "balramsrinivasan/vqcc-public-work-1118"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "BYTE_IDENTICAL",
+  "sha256": "a5c447ef6fd3e2fd61a7b5302ea21c1762d4bdd7bc628d8c7b3991a216bad253",
+  "num_qubits": 64,
+  "static_toffolis": 1440,
+  "full_official_verifier_repeated": false
+}

@@ -1,0 +1,39 @@
+{
+  "id": "malavika2003nair/quantum-7",
+  "id_no": 144361947,
+  "title": "Quantum 7 ",
+  "code_file": "quantum-7.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "alexchilton/qcc-llm-gauge"
+  ],
+  "kernel_sources": [
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "manwithacat/vqcc-quantum-voodoo",
+    "ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225",
+    "alexahern/vqcc-v38-portfolio-23-85-local-20-65-64-02-10-27",
+    "isabe11am00re/qcc-v49-submission",
+    "heliosli/quantum-ai-v1",
+    "matousakura/best-of-public-portfolio-vqcc-24-0x-class",
+    "leotang09/vqcc-t7421-submission",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "heliosli/the-dataset-is-public-now-enjoy",
+    "manwithacat/the-real-150k-was-the-friends-we-made"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

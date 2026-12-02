@@ -1,0 +1,44 @@
+{
+  "changed": 1,
+  "records": [
+    {
+      "first": 28505,
+      "stop": 28514,
+      "variables": {
+        "a": "q18",
+        "b": "q45",
+        "c": "q60",
+        "d": "q10",
+        "t": "q16",
+        "g": "q64",
+        "predicate": "b308",
+        "removed_outcome": "b0"
+      },
+      "local_basis_and_measurement_assignments": 128,
+      "old": [
+        "R q64",
+        "CCX q18 q45 q64",
+        "CX q60 q64",
+        "Z q10 if b308",
+        "CZ q64 q16 if b308",
+        "CX q64 q16",
+        "CX q60 q64",
+        "HMR q64 b0",
+        "CZ q18 q45 if b0"
+      ],
+      "new": [
+        "Z q10 if b308",
+        "CZ q60 q16 if b308",
+        "CCZ q18 q45 q16 if b308",
+        "CX q60 q16",
+        "CCX q18 q45 q16"
+      ]
+    }
+  ],
+  "proof": "Universal local basis and phase equality for every data assignment and both independent random outcomes; removed classical outcome overwritten before any later read.",
+  "Q": 64,
+  "static_toffolis": 1505,
+  "fine_rotations": 44,
+  "source_sha256": "aeb9fde7fa11a4420e56cfb8f8744d568420a4b993c22323a28f12dcdac11685",
+  "circuit_sha256": "67f75a8ea8228e3f5075a19a1751bd1dff7d4335a1ecb7182555de16283d69d2"
+}

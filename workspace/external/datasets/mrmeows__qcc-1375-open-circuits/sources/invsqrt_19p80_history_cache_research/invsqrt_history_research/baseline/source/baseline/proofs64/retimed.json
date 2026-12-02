@@ -1,0 +1,52 @@
+{
+  "source_sha256": "19f04c6af655e7529e9795af72df9c8055fae992fe7f1a33bb1c8b29d445c747",
+  "circuit_sha256": "fcbb1f680e0966e2c8a6c6256ec62883af0ea8382b5399beafea362cc87a1951",
+  "Q": 65,
+  "static_toffolis": 1504,
+  "fine_rotations": 44,
+  "seconds": 1.8503804720003245,
+  "recolor": {
+    "Q": 65,
+    "peak_live": 65,
+    "routing": []
+  },
+  "changed": 2,
+  "records": [
+    {
+      "first": 27568,
+      "replaced": true,
+      "full_domain_inputs": 3133452,
+      "relation": "r=d XOR (g AND t)",
+      "exact_basis_identity": true,
+      "exact_outer_phase_identity": true,
+      "exact_random_measurement_phase_identity": true,
+      "added_conditional_ccz": 0,
+      "variables": {
+        "g": "q64",
+        "d": "q7",
+        "r": "q57",
+        "t": "q44",
+        "m": "b417",
+        "mr": "b308"
+      }
+    },
+    {
+      "first": 28498,
+      "replaced": true,
+      "full_domain_inputs": 3133452,
+      "relation": "r=d XOR (g AND t)",
+      "exact_basis_identity": true,
+      "exact_outer_phase_identity": true,
+      "exact_random_measurement_phase_identity": true,
+      "added_conditional_ccz": 0,
+      "variables": {
+        "g": "q65",
+        "d": "q10",
+        "r": "q60",
+        "t": "q16",
+        "m": "b418",
+        "mr": "b308"
+      }
+    }
+  ]
+}

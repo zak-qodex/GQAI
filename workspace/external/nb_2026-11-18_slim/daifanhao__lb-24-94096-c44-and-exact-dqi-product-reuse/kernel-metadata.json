@@ -1,0 +1,23 @@
+{
+  "id": "daifanhao/lb-24-94096-c44-and-exact-dqi-product-reuse",
+  "id_no": 143018306,
+  "title": "LB 24.94096 C44 and Exact DQI Product Reuse",
+  "code_file": "lb-24-94096-c44-and-exact-dqi-product-reuse.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "daifanhao/qcc-2494096-c44-dqi-reproduction"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

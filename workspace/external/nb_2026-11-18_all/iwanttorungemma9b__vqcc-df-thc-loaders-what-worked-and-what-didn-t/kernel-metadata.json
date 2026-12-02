@@ -1,0 +1,23 @@
+{
+  "id": "iwanttorungemma9b/vqcc-df-thc-loaders-what-worked-and-what-didn-t",
+  "id_no": 142792473,
+  "title": "VQCC | DF-THC loaders: what worked and what didn't",
+  "code_file": "vqcc-df-thc-loaders-what-worked-and-what-didn-t.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "iwanttorungemma9b/vqcc-dfthc-soft-word-loaders"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

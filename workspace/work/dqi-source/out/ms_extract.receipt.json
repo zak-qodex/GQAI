@@ -1,0 +1,28 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/ms_extract.kmb",
+ "sha256": null,
+ "guard": null,
+ "patches": [],
+ "changed_files": [],
+ "Q": 893,
+ "ops": 63176209,
+ "static_toffoli": 482802,
+ "bank": 7,
+ "seconds": 131.0132708029705,
+ "peak_rss_mib": 3335.55859375,
+ "alloc_hist_top": {
+  "888": 181,
+  "889": 1504,
+  "890": 37,
+  "891": 93,
+  "892": 11,
+  "893": 54
+ },
+ "mark_sites": [
+  {
+   "count": 1,
+   "stack": "alloc=840 decode.py:decode:265 < decode_norm5log7_character.py:decode:24"
+  }
+ ],
+ "peak_sites": []
+}

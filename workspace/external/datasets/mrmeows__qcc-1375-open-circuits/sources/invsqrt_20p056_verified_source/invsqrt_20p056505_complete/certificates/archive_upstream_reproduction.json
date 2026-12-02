@@ -1,0 +1,55 @@
+{
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-B",
+    "/mnt/data/plateau_break/archive_replay_clean/invsqrt_20p056505_complete/generate.py",
+    "--build-dir",
+    "/mnt/data/plateau_break/archive_replay_clean/build",
+    "--replay-upstream"
+  ],
+  "returncode": 0,
+  "seconds": 98.80869091400018,
+  "extracted_directory": "/mnt/data/plateau_break/archive_replay_clean/invsqrt_20p056505_complete",
+  "archived_source": "/mnt/data/plateau_break/replay_input_archive.zip",
+  "result": {
+    "status": "BYTE_FOR_BYTE_REPRODUCTION_PASS",
+    "source_kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+    "circuit_sha256": "0766a111a76f241aa57fbbed466436d743be13436943ddb0628c291ca07d67d6",
+    "kmx_sha256": "4b3dba48c147a211399d226c2907a6f984da301843affa09fe8d3c983d56b230",
+    "qubits": 63,
+    "static_toffoli_like": 1416,
+    "t_like": 1,
+    "fine_rotations": 41,
+    "new_unconditional_toffolis_removed": 2,
+    "boundary_check": {
+      "status": "ALL_LEGAL_INPUT_BOUNDARIES_MATCH",
+      "legal_inputs": 3133452,
+      "blocks": [
+        {
+          "source_line_zero_based": 27939,
+          "legal_inputs": 3133452,
+          "all_wires_matched": 63
+        },
+        {
+          "source_line_zero_based": 29213,
+          "legal_inputs": 3133452,
+          "all_wires_matched": 63
+        }
+      ],
+      "input_restored": true,
+      "scratch_cleared": true,
+      "measurement_branch": "all old HMR outcomes set to zero, for this supplementary basis check only",
+      "all_quantum_branches_covered_by_universal_local_proof": true,
+      "seconds": 1.682528198
+    },
+    "inherited_selected_pipeline_replayed": true,
+    "inherited_receipt": {
+      "status": "BYTE_FOR_BYTE_REPRODUCTION_PASS",
+      "kmb_sha256": "3ed5f7fb321dec6a174c2e736dbe64b436b798f3021f02cacaa7961f636e090f",
+      "kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+      "component_inputs": 3133452
+    },
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "seconds": 97.91420439900003
+  }
+}

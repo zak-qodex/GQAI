@@ -1,0 +1,24 @@
+{
+  "id": "rishabhbafnaiiitd/quantum-circuit-compilation-multi-task-sota",
+  "id_no": 142615696,
+  "title": "Quantum Circuit Compilation: Multi-Task SOTA",
+  "code_file": "quantum-circuit-compilation-multi-task-sota.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "kirilltym/q19-checked-pi-gauge-and-product-cache-data",
+    "prvsiyan/vqcc-verified-best-of-circuits-1105d"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

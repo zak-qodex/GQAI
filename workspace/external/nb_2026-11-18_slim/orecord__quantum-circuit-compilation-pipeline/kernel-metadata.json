@@ -1,0 +1,34 @@
+{
+  "id": "orecord/quantum-circuit-compilation-pipeline",
+  "id_no": 140824219,
+  "title": "Quantum circuit compilation pipeline ",
+  "code_file": "quantum-circuit-compilation-pipeline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "",
+    "",
+    "ahmedberatozer/df-thc-group-compression-factorization",
+    "heliosli/qcc-circuits-live",
+    "isabe11am00re/qcc-v84337cb049akt21-circuits",
+    "kozykappa/quantum-ai-dataset",
+    "manwithacat/vqcc-hedge-wizardry",
+    "syed3000/vqcc-own-circuit-portfolio",
+    "manwithacat/vqcc-apache-public-circuits",
+    "ahmedberatozer/vqcc-v9-components"
+  ],
+  "kernel_sources": [
+    "alexchilton/24-94-lb-verified-three-task-portfolio"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "full_domain_inputs": 3133452,
+  "original_prefix_stop": 9712,
+  "new_prefix_stop": 20277,
+  "expanded_prefix_stop": 20367,
+  "native_swaps_expanded": 45,
+  "fresh_measurement_slot_renaming": {
+    "343": 349
+  },
+  "all_wire_junction_equal": true,
+  "prefix_independent_measurement_proof": "EXACT_FULL_DOMAIN_PASS",
+  "initial_lookup_toffolis": 189,
+  "initial_lookup_outputs": 35,
+  "destination_source_sha256": "1e818d2b4aabaa3775338a1f6fbecab5324c3119d1cd9c2d1f5a2aa6eb18b79c",
+  "encoded_prefix_source_sha256": "e815ed5653e93df870e00f05307879c981758c6f7cfd4cbb83628f8f968896b0",
+  "staged_address": {
+    "status": "EXACT_FULL_DOMAIN_PASS",
+    "full_domain_inputs": 3133452,
+    "start": 28054,
+    "stop": 30090,
+    "old_toffolis": 51,
+    "new_toffolis": 55,
+    "postponed_target": 16,
+    "erased_helper": 78,
+    "all_wire_gate_identity": true,
+    "all_independent_measurement_phase_coefficients_equal": true,
+    "source_sha256": "ef352f2f3906eff1b9e48cc0b6be52b80298e50ac3dac00b9a105927430b0c7b",
+    "output_sha256": "3ed58ba52287d51dcdef89f9acffeed78f217a54c9b44a72f62316521d8c08e0"
+  },
+  "output_sha256": "3ed58ba52287d51dcdef89f9acffeed78f217a54c9b44a72f62316521d8c08e0"
+}

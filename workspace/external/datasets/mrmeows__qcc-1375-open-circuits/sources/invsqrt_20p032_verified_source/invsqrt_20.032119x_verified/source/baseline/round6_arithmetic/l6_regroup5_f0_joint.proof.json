@@ -1,0 +1,13 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "full_domain_inputs": 3133452,
+  "all_wire_gate_simulation_equal": true,
+  "no_new_qubits": true,
+  "no_new_measurements": true,
+  "old_toffolis": 22,
+  "new_toffolis": 15,
+  "start": 9712,
+  "stop": 10264,
+  "source_sha256": "e87051f2bcb2e35f1e1511c1681fcea6573bd5509efc13106e568762d128361c",
+  "output_sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844"
+}

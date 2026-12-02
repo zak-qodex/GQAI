@@ -1,0 +1,11 @@
+import kickmix as km, time, resource
+t=time.time()
+c = km.Circuit.from_file('work/dqi-arithmetic/data/dqi.kmb', format='kmb')
+print('loaded', time.time()-t, c.num_qubits, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1e6,'GB')
+s = c.operation_statistics()
+print([n for n in dir(s) if not n.startswith('_')])
+print(s.num_toffoli_like)
+t=time.time()
+svg = c.flame_chart_svg()
+open('work/dqi-arithmetic/data/public_flame.svg','w').write(svg)
+print('svg', len(svg), time.time()-t)

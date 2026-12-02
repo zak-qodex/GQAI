@@ -1,0 +1,24 @@
+{
+ "members": {
+  "dfthcsos/angle_k_0.kmb": "b631c3cafd2edc600edeed997f28c1b1b8a71234189bcc7d6a3afdf4a47408db",
+  "dfthcsos/angle_k_1.kmb": "974dc12398186f359e79d38d733720c5231686d7f591dcb1ac1b5d20be27f47e",
+  "dfthcsos/angle_k_10.kmb": "ac3cdb0d8d742d9629d3d5e3d5acb843012a084557587fe2c0ad9b9058da06d5",
+  "dfthcsos/angle_k_11.kmb": "9b103b5aadfc52e1b481894dff426dbf7443b5a3530db2c1e325ef6a39ba63e2",
+  "dfthcsos/angle_k_12.kmb": "d872682a1672429fdbbb44f56dbac9f4a0e951231817926d5470ff36f64aac3d",
+  "dfthcsos/angle_k_13.kmb": "42044bcb48d80947ef2900aea4eb2eaa8593f1b809d37bada48f1ab169b44ae3",
+  "dfthcsos/angle_k_14.kmb": "f3bb8ce79e39ecddad5bb1ff57e6818158c4cba1133b54f0009f1133b8585d49",
+  "dfthcsos/angle_k_2.kmb": "e25d78895511c50babe940b21314ede6ad79794d38a9da53efaefbdc802864ac",
+  "dfthcsos/angle_k_3.kmb": "ac59a43cf75a516937ad12900916c292add65558902df77b18d0600cc45a7ecb",
+  "dfthcsos/angle_k_4.kmb": "64d9dfc71e0fb4c5c55e4a01ba9063c579d17d2602551a0899253f8edd1dc136",
+  "dfthcsos/angle_k_5.kmb": "6c4b1e3a59e46a604528f80912f4ccfd9ce689c0f39cd548521d0663d9d1821a",
+  "dfthcsos/angle_k_6.kmb": "9932019836bbe8217a8fd34d1b54bbaccf9591d1c83f56c2a0cb20e2e14a2c7d",
+  "dfthcsos/angle_k_7.kmb": "7f1444666cf99cac8533089c862edfeb60db5e41daedf693c03af0d0be4b4392",
+  "dfthcsos/angle_k_8.kmb": "d748449d2c77cf858bdd90d69054bc3a3ac1d81ad2501c21d85e5b04a824e66b",
+  "dfthcsos/angle_k_9.kmb": "039ec2a8c81ff647a83832dc76a687947a80f81202361b9af2f1c6cef1e29268",
+  "dfthcsos/submission.npz": "a5eabd76c2b2869e39511a53130cd909034dec6f26fa3db61354a9d12ffe6413",
+  "dqi.kmb": "569863ae0fafd5f94fe91b498ec67ed0a4d96b826ced31cb0ff57c7fe6c063cb",
+  "invsqrt.kmb": "9ac50386192a544f353ab0f46604e5e072981b8bfc8521e8551c689a9445e3b9"
+ },
+ "dqi_xz_sha256": "e09106a0dd08b9f1b8f355947a3b208775a1d4b9c38cb39784a8a37038acb311",
+ "invsqrt_source_archive": "d4e76cb5ccadf4688115e4a60ccc987cf2babc95046a1b3bc60ed0a05ae10fd6"
+}

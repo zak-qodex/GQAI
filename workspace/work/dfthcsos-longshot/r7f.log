@@ -1,0 +1,29 @@
+start e2 20.0000 mHa  shape 9x143x39 brot 7
+loaded continuous point e2 16.7511 mHa
+stage  0 frozen 0.0010  e2 163.8236 ->  19.5771 mHa  D 8.00 (270s)
+stage  1 frozen 0.0020  e2 145.3162 ->  20.9402 mHa  D 8.41 (533s)
+stage  2 frozen 0.0030  e2 120.2535 ->  21.8154 mHa  D 8.71 (801s)
+stage  3 frozen 0.0050  e2 141.0190 ->  23.7116 mHa  D 9.36 (1071s)
+stage  4 frozen 0.0070  e2 107.0693 ->  24.5618 mHa  D 9.49 (1337s)
+stage  5 frozen 0.0100  e2 112.9698 ->  25.7656 mHa  D 9.97 (1609s)
+stage  6 frozen 0.0140  e2 109.4487 ->  26.8427 mHa  D 10.04 (1881s)
+stage  7 frozen 0.0200  e2 107.0312 ->  28.3385 mHa  D 10.37 (2149s)
+stage  8 frozen 0.0300  e2 110.0847 ->  30.0286 mHa  D 10.55 (2421s)
+stage  9 frozen 0.0400  e2  91.9259 ->  30.9618 mHa  D 10.52 (2698s)
+stage 10 frozen 0.0600  e2  99.7447 ->  32.7783 mHa  D 10.92 (2941s)
+stage 11 frozen 0.0800  e2  83.6734 ->  33.7056 mHa  D 10.84 (3155s)
+stage 12 frozen 0.1100  e2  74.1838 ->  34.8208 mHa  D 10.84 (3309s)
+stage 13 frozen 0.1500  e2  64.8695 ->  35.7797 mHa  D 10.87 (3465s)
+stage 14 frozen 0.2000  e2  55.8356 ->  36.4395 mHa  D 10.75 (3622s)
+stage 15 frozen 0.2700  e2  49.2522 ->  37.0835 mHa  D 10.53 (3777s)
+stage 16 frozen 0.3500  e2  43.8905 ->  37.3569 mHa  D 10.35 (3935s)
+stage 17 frozen 0.4500  e2  40.8512 ->  37.5599 mHa  D 10.12 (4089s)
+stage 18 frozen 0.5500  e2  39.0029 ->  37.5595 mHa  D 9.88 (4244s)
+stage 19 frozen 0.6500  e2  38.0646 ->  37.4658 mHa  D 9.68 (4400s)
+stage 20 frozen 0.7500  e2  37.6282 ->  37.3724 mHa  D 9.41 (4556s)
+stage 21 frozen 0.8500  e2  37.3515 ->  37.2843 mHa  D 9.22 (4711s)
+stage 22 frozen 0.9300  e2  37.2270 ->  37.2151 mHa  D 9.03 (4861s)
+stage 23 frozen 1.0000  e2  37.2089 ->  37.2073 mHa  D 8.70 (5300s)
+polish: converged
+final words e2 37.2073 mHa
+saved work/dfthcsos-longshot/r7f.npz

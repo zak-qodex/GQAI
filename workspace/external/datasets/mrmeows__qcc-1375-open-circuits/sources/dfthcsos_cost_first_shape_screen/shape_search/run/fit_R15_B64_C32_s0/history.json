@@ -1,0 +1,122 @@
+[
+  {
+    "iteration": 0,
+    "error2": 2.001678297841356,
+    "segment_iteration": 10,
+    "seconds": 2.341467955999974
+  },
+  {
+    "iteration": 10,
+    "error2": 1.235523675900629,
+    "segment_iteration": 20,
+    "seconds": 4.079244434999964
+  },
+  {
+    "iteration": 20,
+    "error2": 0.9814570116780136,
+    "segment_iteration": 30,
+    "seconds": 6.312174386000038
+  },
+  {
+    "iteration": 30,
+    "error2": 0.8641925963867796,
+    "segment_iteration": 40,
+    "seconds": 8.607391763999999
+  },
+  {
+    "iteration": 40,
+    "error2": 0.7782409680936198,
+    "segment_iteration": 50,
+    "seconds": 10.647143836000055
+  },
+  {
+    "iteration": 50,
+    "error2": 0.7125803456228833,
+    "segment_iteration": 60,
+    "seconds": 12.654258454
+  },
+  {
+    "iteration": 60,
+    "error2": 0.6576666979333243,
+    "segment_iteration": 70,
+    "seconds": 14.794172831999958
+  },
+  {
+    "iteration": 70,
+    "error2": 0.6074828170531799,
+    "segment_iteration": 80,
+    "seconds": 16.57090624500006
+  },
+  {
+    "iteration": 80,
+    "error2": 0.5660269314275123,
+    "segment_iteration": 90,
+    "seconds": 18.325292773
+  },
+  {
+    "iteration": 90,
+    "error2": 0.5246441942322392,
+    "segment_iteration": 100,
+    "seconds": 20.170424240999978
+  },
+  {
+    "iteration": 100,
+    "error2": 0.4900947398875746,
+    "segment_iteration": 110,
+    "seconds": 21.956761181000047
+  },
+  {
+    "iteration": 110,
+    "error2": 0.4589718155365347,
+    "segment_iteration": 120,
+    "seconds": 23.982995712000047
+  },
+  {
+    "iteration": 120,
+    "error2": 0.41975975915232683,
+    "segment_iteration": 10,
+    "seconds": 3.1917741530000967
+  },
+  {
+    "iteration": 130,
+    "error2": 0.4005232618171908,
+    "segment_iteration": 20,
+    "seconds": 6.565708718999986
+  },
+  {
+    "iteration": 140,
+    "error2": 0.3815595921768635,
+    "segment_iteration": 30,
+    "seconds": 9.362726451000071
+  },
+  {
+    "iteration": 150,
+    "error2": 0.3644242695424471,
+    "segment_iteration": 40,
+    "seconds": 12.133661558000085
+  },
+  {
+    "iteration": 160,
+    "error2": 0.3472435802567199,
+    "segment_iteration": 50,
+    "seconds": 15.13257693200012
+  },
+  {
+    "iteration": 170,
+    "error2": 0.3317006717850741,
+    "segment_iteration": 60,
+    "seconds": 18.073905045000174
+  },
+  {
+    "iteration": 180,
+    "error2": 0.3184891097144956,
+    "segment_iteration": 70,
+    "seconds": 20.581915981000066
+  },
+  {
+    "iteration": 190,
+    "error2": 0.30703418951003986,
+    "segment_iteration": 80,
+    "seconds": 23.88275033800005
+  }
+]

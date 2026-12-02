@@ -1,0 +1,25 @@
+{
+  "id": "apogean/vqcc-verified-portfolio-reproducible-assembly",
+  "id_no": 143352581,
+  "title": "VQCC Verified Portfolio Reproducible Assembly",
+  "code_file": "vqcc-verified-portfolio-reproducible-assembly.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "ozertuu/quantum-sim-linalg-cache"
+  ],
+  "kernel_sources": [
+    "asteriospanoras/qcc-lb-28-09535"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

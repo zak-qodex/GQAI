@@ -1,0 +1,11 @@
+{
+  "status": "VERIFIED_PREFIX_REUSED",
+  "stages": 22,
+  "source_archive": "invsqrt_verified_10887548_joint46.zip",
+  "source_archive_sha256": "f757905d5b1d32747e798afce86b3c2aa16a8723bdf0dece65ca4e80664027ba",
+  "archive_manifest_all_files_verified": true,
+  "selected_boundary_kmb_sha256": "abe8b0a2db7e6a7032ff6c9959bc09d9763207cdf06d1199d7a98f2512b39a44",
+  "selected_boundary_kmx_sha256": "75e73c76f6814c8c003449e5c86d1e1cffea1a4d6ef3be800f5e461cfd1cf39e",
+  "canonical_stage02_sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844",
+  "previous_reproduction_sha256": "dff76e329439567f352b2ef8feb37227957cdc4df20dde9988ac18d51f874da2"
+}

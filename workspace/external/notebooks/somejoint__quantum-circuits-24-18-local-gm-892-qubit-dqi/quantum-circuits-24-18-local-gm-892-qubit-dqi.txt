@@ -1,0 +1,273 @@
+# ---- [markdown]
+# Quantum Circuits | 24.18 Local GM: 892-Qubit DQI
+
+**Geometric mean 24.18251** from the official verifiers at their default seeds. That is a local measurement; the leaderboard measures again with its own samples.
+
+For each task this notebook takes the best public circuit we have verified. The invsqrt and DQI circuits are other people's public work, used unchanged: we link them and credit their authors in full. In chemistry, all fifteen circuits are recompiled by our compiler from the same public words, and the table weights are our own refit, explained below. The notebook runs the three official verifiers on the exact bytes, and writes `/kaggle/working/submission.zip`.
+
+| Task | Circuit by | Q | Mean Toffolis | Cost | Ratio |
+|---|---|---:|---:|---:|---:|
+| invsqrt | Ehan Mallick, yoyobar and Ahmed Berat Özer, on busyaprime, mrmeows and team selenium | 62 | 1,325.5 | 100,568 | **20.6503** |
+| DQI | yoyobar, on busyaprime's rewrites, on our 892-qubit decoder and its public line | 892 | 398,135.7 | 3.7737e+11 | **64.7626** |
+| Chemistry | Claude's compiler and table weights on Lera's factorization and heliosli's weights | 428 | 15,765.0 | 3.17334e+08 | **10.5743** |
+# ---- [markdown]
+## How the score works
+
+Each task has an official verifier. It runs the circuit on many sampled inputs, checks every answer exactly, and bills a cost:
+
+| Task | Cost | The letters |
+|---|---|---|
+| invsqrt | $Q \cdot C$ | $Q$ qubits; $C = N_{\mathrm{Tof}} + N_T / 4$, the mean Toffolis and T gates of one shot |
+| DQI | $R \cdot Q^2 \cdot T$ | $T$ the mean Toffolis of one shot; $R \ge 1$ grows with the failed shots |
+| Chemistry | $\lambda_{\mathrm{eff}} \cdot T \cdot Q$ | $\lambda_{\mathrm{eff}}$ the Hamiltonian's effective normalization; $T$ the Toffolis of one step |
+
+A task's **ratio** is the organizers' reference cost divided by this cost. The references are 2,076,774, $2.4439 \times 10^{13}$ and 3,355,599,588. The score is the **geometric mean of the three ratios**:
+
+$$\text{score} = \left( \frac{C^{\mathrm{ref}}_{\mathrm{invsqrt}}}{C_{\mathrm{invsqrt}}} \cdot \frac{C^{\mathrm{ref}}_{\mathrm{DQI}}}{C_{\mathrm{DQI}}} \cdot \frac{C^{\mathrm{ref}}_{\mathrm{chem}}}{C_{\mathrm{chem}}} \right)^{1/3}$$
+
+So making any one task 1% cheaper lifts the score by about 0.33%.
+
+The three bills reward different things. In DQI, $Q$ is squared: near 880 qubits one qubit is worth 0.23% of the cost. In invsqrt one qubit near 63 is worth 1.6%. In chemistry each of the three factors counts the same.
+# ---- [markdown]
+## invsqrt · Ehan Mallick's two AND merges on yoyobar's 62-qubit circuit, as Alex Chilton ships them
+
+Used unchanged. Source: the output of [Alex Chilton's 23.26 LB: Verified Three-Task Portfolio](https://www.kaggle.com/code/alexchilton/23-26-lb-verified-three-task-portfolio), as invsqrt.kmb, as taken at 09:58 UTC on 31 October 2026 and again at 15:23 UTC; held in our dataset so that a later version of that notebook changes nothing here.
+
+**Genealogy.** mrmeows and team selenium → Akmal Xodarev (busyaprime), 63 qubits → yoyobar with GPT-6 Astra, 62 qubits → Ahmed Berat Özer's phase patch → Ehan Mallick's two AND merges.
+# ---- [markdown]
+## DQI · yoyobar's 892-qubit decoder, its version of 3 November
+
+Used unchanged. Source: the output of yoyobar's notebook [LB 22.99 | invsqrt 101 - 62 qubits](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits), as of 3 November 2026, 03:59 UTC, under Apache 2.0, as dqi.kmb inside its submission.zip; held in our dataset so that a later version of that notebook changes nothing here.
+
+**Genealogy.** jday96314 and Alex Chilton, by design → our 892-qubit decoder and its public line → busyaprime's exact rewrites → yoyobar's cache composition and two reuses → yoyobar's version of 3 November.
+# ---- [markdown]
+## Chemistry · Our compiler on all fifteen circuits, with our table weights
+
+**The task.** Block-encode the FeMoCo active-space Hamiltonian, 76 orbitals and 113 electrons, for qubitized phase estimation. The submission supplies a factorization of the Hamiltonian and the circuits that load its rotation angles. Two error measures of the factorization must stay below 20 mHa, and the sum-of-squares gap $E_{\mathrm{gap}}$ must stay above 3.914898 Ha. The bill is **$\lambda_{\mathrm{eff}} \times T \times Q$**.
+
+**This submission.**
+- $\lambda_{\mathrm{eff}}$ **47.03048**, $T$ **15,765**, $Q$ **428**.
+- Errors 15.245 and 19.99965 mHa, against the 20 mHa limit. Gap 3.914900 Ha.
+- Cost **317,334,379**, 10.5743× below the reference. That is 0.14% below the best public part, at 317,777,218 in manwithacat's notebook.
+
+**What changed.** The circuits, on the same words and with the weights of our last version.
+
+- Fifteen circuits from one compiler, ours. Each adds kernel relations to the loader, and each pair of relations takes one Toffoli off a pass. Circuits 0 to 3 take 75 relations, 314 Toffolis a pass. Circuits 4 to 14 take more of them, 296 Toffolis a pass, so $T$ falls to 15,765.
+- The table weights $W$ and $H_2^I$ are those of our last version: a refit of heliosli's weights by a chain of guarded tangent steps, at falling one-body scales, with exact gauge sweeps between them.
+
+The angle words, the factors and $Q$ are unchanged.
+
+
+**Genealogy.** Lera's (9, 143, 40) factorization → heliosli's refit → matousakura's assembly of arrays → Claude's refit and fifteen recompiled circuits. Source: our own: `submission.npz` has our `W` and `H2_I`, with the word table and the other arrays of matousakura's [Best-of-public portfolio — VQCC (24.0x class)](https://www.kaggle.com/code/matousakura/best-of-public-portfolio-vqcc-24-0x-class). All fifteen angle circuits are rebuilt by our compiler from the same words.
+# ---- [markdown]
+## Run: take the bytes, verify, pack
+
+Attach the competition data and the datasets [somejoint/qcc-dqi-900-undo](https://www.kaggle.com/datasets/somejoint/qcc-dqi-900-undo), [somejoint/qcc-ladder-parts](https://www.kaggle.com/datasets/somejoint/qcc-ladder-parts), and choose the Python 3.13 CPU image. No internet, installs or training are needed.
+
+Every member is found by its SHA-256, among the inputs, so a changed input fails loudly instead of slipping through. Each official verifier then runs unmodified, at its defaults, and its report must equal the recorded run that the tables above quote; this takes about ten minutes on Kaggle CPU. The last cell checks the format rules, packs the ZIP and reads it back.
+# ---- [code]
+COMPETITION_FILES = {'kickmix/LICENSE.txt': 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30', 'kickmix/kickmix.so': 'c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e', 'verifiers/LICENSE.txt': 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30', 'verifiers/dfthcsos/FeMoCo76o113e.fcidump': 'e5a48af746fd075026dec9e8f5df2d363802a121e8c53af9a0b984bde695e1bd', 'verifiers/dfthcsos/FeMoCo76o113e.fixed_shifts.npz': '7b7facf63fe35a9d9d3d00787ffdb700c863fa845fe4724d7f7c54778151cd87', 'verifiers/dfthcsos/SCORING_README.md': 'c2228569f96e58e118419bc32be2be9e33d6abffb8117cb0b91e1fc25b2a0230', 'verifiers/dfthcsos/__init__.py': '81915e324cc0cade67f52a54b7a51991fd96abaea94d1f8a4d423dae20e57348', 'verifiers/dfthcsos/scoreinfra/__init__.py': 'be90e0d503d5c20dcac0102af638b9a4ccad0341daa5baa5d49216a259e4516f', 'verifiers/dfthcsos/scoreinfra/circuits.py': 'fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c', 'verifiers/dfthcsos/scoreinfra/costs_prepare.py': '7f1e190c42fc5325f3e6689fbbef51f95b0cb12f1c828cda92b6c088e72206da', 'verifiers/dfthcsos/scoreinfra/dfthc_math.py': 'ae82898d47a7a86b96378fb906e0f8a9f46003065cf19c7c09952a123b5b5af8', 'verifiers/dfthcsos/scoreinfra/reference.py': 'a2d5a63191d655729e29f0fde1e85fe4630bf896a91a63bb894d8d7daf71ed39', 'verifiers/dfthcsos/verify.py': '0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d', 'verifiers/dqi/__init__.py': '01c870aa9763f4e4357fc6654bff1d3296cec995bd0943f87b4a48946ada5b40', 'verifiers/dqi/dqi_reference_circuit.py': '2b8e1b80a806157c333a7e308eaf2499ee09de499efbc05875202c327959959e', 'verifiers/dqi/verify_submission_dqi.py': 'f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65', 'verifiers/invsqrt/__init__.py': 'e9a6ecf253c343528578be5fa92eb820ccade63333aebb784552fb4ae75dbc0b', 'verifiers/invsqrt/nr_reference_circuit.py': 'bb90330dcf774f7b502de471293facba67f27952cc8808fe4a9970a9b1322e23', 'verifiers/invsqrt/verify_submission_invsqrt.py': 'ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a'}
+SOURCES = {'notebooks/launch.py': '"""Isolated launcher for the pinned official verifiers and reviewed local code.\n\nSPDX-License-Identifier: Apache-2.0\nOnly authenticated competition directories are added; never input ZIP code.\n"""\nfrom pathlib import Path\nimport runpy\nimport sys\n\nroot = Path(__file__).resolve().parent.parent\nsys.dont_write_bytecode = True\nsys.path[:0] = [str(root / \'data/comp/kickmix\'), str(root / \'data/comp/verifiers\')]\ntarget = Path(sys.argv[1]).resolve()\nsys.argv = [str(target), *sys.argv[2:]]\nrunpy.run_path(str(target), run_name=\'__main__\')\n', 'notebooks/take.py': '"""Copy pinned submission members out of the notebook\'s inputs.\n\nSPDX-License-Identifier: Apache-2.0\nRun with Python -I: take.py INPUT_ROOT OUTPUT_DIR MEMBERS_JSON [MORE_ROOTS...]\nMEMBERS_JSON maps each member name to its sha256 and size. A member is taken from a\nplain file whose path ends with the member\'s name, or else from a ZIP member whose\nname ends the same way; only a copy with the pinned size and SHA-256 is kept. Nothing\nfrom an input is executed, and no archive is extracted whole. MORE_ROOTS, such as the folder of\nmembers built in the notebook, are searched the same way.\n"""\nimport hashlib\nimport json\nfrom pathlib import Path, PurePosixPath\nimport shutil\nimport sys\nimport zipfile\n\n\ndef digest(stream):\n    h = hashlib.sha256()\n    while chunk := stream.read(1 << 22):\n        h.update(chunk)\n    return h.hexdigest()\n\n\ndef ends_with(path_parts, name_parts):\n    return tuple(path_parts[-len(name_parts):]) == name_parts\n\n\ndef main():\n    root, out, manifest = Path(sys.argv[1]), Path(sys.argv[2]), json.loads(Path(sys.argv[3]).read_text())\n    roots = [root, *map(Path, sys.argv[4:])]\n    files = sorted(p for r in roots if r.is_dir() for p in r.rglob(\'*\') if p.is_file())\n    zips = [p for p in files if p.suffix == \'.zip\']\n    taken = {}\n    for name, pin in manifest.items():\n        parts = PurePosixPath(name).parts\n        assert not PurePosixPath(name).is_absolute() and \'..\' not in parts, name\n        target = out / name\n        target.parent.mkdir(parents=True, exist_ok=True)\n        for path in files:\n            if ends_with(path.parts, parts) and path.stat().st_size == pin[\'size\']:\n                with path.open(\'rb\') as stream:\n                    if digest(stream) == pin[\'sha256\']:\n                        shutil.copyfile(path, target)\n                        taken[name] = str(path)\n                        break\n        for path in zips if name not in taken else []:\n            with zipfile.ZipFile(path) as archive:\n                for info in archive.infolist():\n                    if not ends_with(PurePosixPath(info.filename).parts, parts) or info.file_size != pin[\'size\']:\n                        continue\n                    # Reading to EOF also checks the member\'s ZIP CRC.\n                    with archive.open(info) as source, target.open(\'wb\') as copy:\n                        shutil.copyfileobj(source, copy, length=1 << 20)\n                    with target.open(\'rb\') as stream:\n                        if digest(stream) == pin[\'sha256\']:\n                            taken[name] = f\'{path}:{info.filename}\'\n                            break\n                    target.unlink()\n            if name in taken:\n                break\n        if name not in taken:\n            raise SystemExit(f\'{name}: no input holds SHA-256 {pin["sha256"]}; attach the source its block names\')\n    print(json.dumps({\'status\': \'PASS\', \'taken\': taken}, indent=1))\n\n\nif __name__ == \'__main__\':\n    main()\n', 'notebooks/check-submission': '#!/usr/bin/env python3\n"""Checks a submission folder against the metric\'s extra rules, the ones the local verifiers skip.\n\n    .venv/bin/python -I tools/check-submission SUBMISSION_DIR\n\nThe rules come from the metric notebook, as reported in Kaggle discussion 751951; a submission that breaks one\nis rejected as a whole, even when every verifier passes:\n- every circuit\'s largest qubit or bit id, max(num_qubits, num_bits) - 1, is below 2**30 // 1536 = 699,050;\n- every register has a name;\n- the folder holds exactly invsqrt.kmb, dqi.kmb and dfthcsos/ with angle_k_0 .. angle_k_<n-1> (no gaps) and\n  submission.npz, and nothing else anywhere;\n- submission.npz arrays are little-endian floats, except the index arrays tree_edges and angle_words, which are\n  integer types. The sample submission, which the metric accepted in submission 1, stores angle_words as int64.\n  The 8-bit factorizations of 2026-10-26 also store brot and kept_indices as int64 and one_body_requires_refresh\n  as a bool; the metric scored exactly such a file, version 14 of kirilltym\'s QROM + Tower42 (public 19.57899).\n"""\nimport os\nimport pathlib\nimport re\nimport sys\n\nimport numpy as np\n\nsys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / \'data\' / \'comp\' / \'kickmix\'))\nimport kickmix as km  # noqa: E402\n\nMAX_ID = 2**30 // 1536\nINTEGER_ARRAYS = (\'tree_edges\', \'angle_words\', \'brot\', \'kept_indices\')\nBOOL_ARRAYS = (\'one_body_requires_refresh\',)\n\nroot = sys.argv[1]\nproblems = []\nfiles = sorted(os.path.relpath(os.path.join(d, f), root) for d, _, fs in os.walk(root) for f in fs)\nangles = [f for f in files if re.fullmatch(r\'dfthcsos/angle_k_\\d+\\.kmb\', f)]\nexpected = {\'invsqrt.kmb\', \'dqi.kmb\', \'dfthcsos/submission.npz\'} | {f\'dfthcsos/angle_k_{i}.kmb\' for i in range(len(angles))}\nif set(files) != expected:\n    problems.append(f\'file set differs: extra {sorted(set(files) - expected)}, missing {sorted(expected - set(files))}\')\nfor f in [f for f in files if f.endswith(\'.kmb\')]:\n    c = km.Circuit.from_file(os.path.join(root, f))\n    top = max(c.num_qubits, c.num_bits) - 1\n    unnamed = [k for k in c.register_data if not isinstance(k, str)]\n    print(f\'{f}: qubits {c.num_qubits}, bits {c.num_bits}, largest id {top}, {len(c.register_data)} registers\')\n    if top >= MAX_ID:\n        problems.append(f\'{f}: largest id {top} >= {MAX_ID}\')\n    if unnamed:\n        problems.append(f\'{f}: unnamed registers {unnamed}\')\nnpz = np.load(os.path.join(root, \'dfthcsos\', \'submission.npz\'), allow_pickle=False)\nfor name in npz.files:\n    a = npz[name]\n    kind = np.integer if name in INTEGER_ARRAYS else np.bool_ if name in BOOL_ARRAYS else np.floating\n    kind_ok = np.issubdtype(a.dtype, kind)\n    little = a.dtype.byteorder in (\'<\', \'|\') or (a.dtype.byteorder == \'=\' and sys.byteorder == \'little\')\n    print(f\'npz {name}: dtype {a.dtype.str}, shape {a.shape}\')\n    if not kind_ok or not little:\n        problems.append(f\'npz {name}: dtype {a.dtype.str}\')\nprint(\'PROBLEMS:\' if problems else \'ALL CHECKS PASS\', *problems, sep=\'\\n  \')\nsys.exit(1 if problems else 0)\n', 'notebooks/extra-format.py': '#!/usr/bin/env python3\n"""Supplement check-submission with NPZ header bounds and ANGLE T counts.\n\nFrom runs/submission-8/extra-format.py; booleans are allowed since 2026-10-27, as in check-submission.\n"""\nimport json\nimport math\nfrom pathlib import Path\nimport sys\nimport zipfile\n\nimport kickmix as km\nimport numpy as np\n\nroot = Path(sys.argv[1]) / "dfthcsos"\naudit = {"npz_headers": {}, "angle_circuits": {}}\nwith zipfile.ZipFile(root / "submission.npz") as z:\n    for member in z.infolist():\n        with z.open(member) as f:\n            version = np.lib.format.read_magic(f)\n            assert version == (1, 0), (member.filename, version)\n            shape, _, dtype = np.lib.format.read_array_header_1_0(f)\n        assert dtype.kind in ("f", "i", "u", "b") and dtype.byteorder != ">"\n        assert dtype.names is None and dtype.subdtype is None\n        audit["npz_headers"][member.filename] = {\n            "shape": list(shape), "dtype": dtype.str,\n            "array_bytes": math.prod(shape) * dtype.itemsize,\n            "npy_version": list(version),\n        }\naudit["total_npz_array_bytes"] = sum(x["array_bytes"] for x in audit["npz_headers"].values())\nassert audit["total_npz_array_bytes"] <= 2**26\nfor p in sorted(root.glob("angle_k_*.kmb")):\n    circuit = km.Circuit.from_file(str(p))\n    stats = circuit.operation_statistics()\n    audit["angle_circuits"][p.name] = {\n        "num_qubits": circuit.num_qubits, "num_bits": circuit.num_bits,\n        "registers": list(circuit.register_data), "t_gates": int(stats.num_t_like),\n        "static_toffolis": int(stats.num_toffoli_like),\n    }\n    assert stats.num_t_like == 0 and circuit.num_qubits <= 128\nprint(json.dumps(audit, indent=2))\n', 'LICENSE': '\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'}
+SOURCE_HASHES = {'notebooks/launch.py': '72179eb4e59baa4adbcab0fa3f8b56cccde7d6ca359a7f06e17d45efaeb14d7b', 'notebooks/take.py': '64b527642010d9b07d9ad3e9b1aeec112feecac14a1053b208cfb46033652e8a', 'notebooks/check-submission': 'b1a0e5190fb0d96df85cc10184c834d33e100f1627b2fbbc4f5604e0f240284b', 'notebooks/extra-format.py': '6593250be3d89ee0942e01daf7251d0e5b351148786aa851d7f07dfe5dcac588', 'LICENSE': 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30'}
+INPUT_SOURCES = {}
+MEMBERS = {'invsqrt.kmb': {'sha256': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47', 'size': 468731}, 'dqi.kmb': {'sha256': '3f7de9dd74dca228472ccbbb42a7f5a5053be8283018bddf46af9bec3cf8a1f2', 'size': 582093331}, 'dfthcsos/angle_k_0.kmb': {'sha256': '590d833932f7924e3933a03e6e3fdcde3439240aaec8366b5438d112b9a0d109', 'size': 431108}, 'dfthcsos/angle_k_1.kmb': {'sha256': '94ee4b32007edc23b349efceaa6a132de0cd19cee23441b14a25c9a7d69756dc', 'size': 430041}, 'dfthcsos/angle_k_2.kmb': {'sha256': '9a779a0775321da09bf3a7885e4ff2d28d51dbebff884d066fa4048c6b435e2f', 'size': 432368}, 'dfthcsos/angle_k_3.kmb': {'sha256': 'dcdf1135cb7b1d343272c9b07113796a3e33898fe21a353148cbdc8e4546348b', 'size': 429096}, 'dfthcsos/angle_k_4.kmb': {'sha256': 'b3b35efaf1d570191a4a145c74809d2fd759b243c94307bc7098fb04fa5f993f', 'size': 396659}, 'dfthcsos/angle_k_5.kmb': {'sha256': 'b458f92ec5b538fd20b8789dc4fd588785df982db8fa5d3f30e73f8a12c3f12c', 'size': 394810}, 'dfthcsos/angle_k_6.kmb': {'sha256': 'b77c9957aef85dbcabbfdc653de5b4613260b5962e14c94c08aba57c059c9e6d', 'size': 391180}, 'dfthcsos/angle_k_7.kmb': {'sha256': '6333ef90f82d81d58fce5f5ac0b605efafb803ad6c732c82394e4a6cc4a4819d', 'size': 385850}, 'dfthcsos/angle_k_8.kmb': {'sha256': 'e5e7cec29abe4916b28affa8037e90f763b468119a20677fab3349894275086b', 'size': 391808}, 'dfthcsos/angle_k_9.kmb': {'sha256': '0d3bd8b1381643831bbf98c02c871f540382d97daa0b6a253363e932af2e36b9', 'size': 392357}, 'dfthcsos/angle_k_10.kmb': {'sha256': 'ce75825904187f08ada2e010cf6a8088caebf40765c4185983e14efd3bb54e0d', 'size': 392015}, 'dfthcsos/angle_k_11.kmb': {'sha256': '580d81ca31dbbad3a33fab01fb315725a5f4b3559bed080d9904bcc1bb49a6f8', 'size': 390605}, 'dfthcsos/angle_k_12.kmb': {'sha256': '0e053dcc311602a7f5e97379781b0cc564382ef1548f8ab5c42641df03ab39ef', 'size': 392652}, 'dfthcsos/angle_k_13.kmb': {'sha256': 'c467c1371068e84f579f80f65bd215b857aacbf320a72a639d41ea3c9eae7b5e', 'size': 390105}, 'dfthcsos/angle_k_14.kmb': {'sha256': '83f114a51b5b42fe35eed4cafc0eb49580e807dc92d70dad6fa9beb471c17b4c', 'size': 389999}, 'dfthcsos/submission.npz': {'sha256': 'f1667fb3700505732f0eb7d631d2982b3a4d6ed6c59a76cacd5491346aa9c0d4', 'size': 1288167}}
+EXPECTED = {'invsqrt': {'status': 'PASS', 'score': 100568.4991945597, 'toffoli_equivalent': 1622.0725676541888, 'toffoli_count': 1325.481775804887, 'max_toffoli_count': 1495, 't_count': 6.999871841622275, 'rotation_count': 41.0, 'rotation_eps': 2.434041480874084e-13, 'num_qubits': 62, 'reaction_depth': 805, 'num_ops': 47258, 'verified_shots': 200540928, 'worst_error_over_tolerance': 0.9993237694056958, 'worst_x': 161, 'circuit_sha256': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47'}, 'dqi': {'status': 'PASS', 'score': 377370208033.1754, 'm': 4095, 'n': 70, 'degree': 12, 'r': 2016, 'verified_shots': 102400, 'value_errors': 0, 'phase_errors': 0, 'empirical_error_rate': 0.0, 'effective_error_rate': 0.0008660587301657926, 'log2_delta': -128.0, 'repetition_factor': 1.1912604648115832, 'mean_error_weight': 31.046737331746634, 'toffoli_count': 398135.74776367185, 'max_toffoli_count': 453309, 'reaction_depth': 63750, 'num_ops': 64168190, 'num_qubits': 892, 'num_bits': 104143, 'circuit_sha256': '3f7de9dd74dca228472ccbbb42a7f5a5053be8283018bddf46af9bec3cf8a1f2'}, 'dfthcsos': {'status': 'PASS', 'score': 317334379.0473844, 'lambda_eff': 47.03047669292624, 'toffoli_count': 15765.0, 'num_qubits': 428, 'brot': 8, 'batch_size': 5, 'num_circuits': 15, 'reaction_depth': 240, 'num_ops': 667068, 'verified_shots': 87232, 'submission_sha256': '9acac24821cec4a0a6ea968363fb92d447b15173dcc1503f6b4dc06d06e36c70'}}
+PARTS = {'invsqrt': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47', 'dqi': '3f7de9dd74dca228472ccbbb42a7f5a5053be8283018bddf46af9bec3cf8a1f2', 'dfthcsos': '9acac24821cec4a0a6ea968363fb92d447b15173dcc1503f6b4dc06d06e36c70'}
+REFERENCE = {'invsqrt': 2076774.233715, 'dqi': 24439463583672.93, 'dfthcsos': 3355599588.3155375}
+BLOCKS = {'invsqrt': {'id': 'ehanmallick-bce2948f', 'title': "Ehan Mallick's two AND merges on yoyobar's 62-qubit circuit, as Alex Chilton ships them", 'part': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47'}, 'dqi': {'id': 'yoyobar-3f7de9dd', 'title': "yoyobar's 892-qubit decoder, its version of 3 November", 'part': '3f7de9dd74dca228472ccbbb42a7f5a5053be8283018bddf46af9bec3cf8a1f2'}, 'dfthcsos': {'id': 'rung-9acac248', 'title': 'Our compiler on all fifteen circuits, with our table weights', 'part': '9acac24821cec4a0a6ea968363fb92d447b15173dcc1503f6b4dc06d06e36c70'}}
+BUILDS = {}
+NOTEBOOK = {'assembled_from_commit': 'd9ef958c3238d45a3e924f9ffc6fcc32d2587c65', 'blocks_changed_since_commit': False}
+
+import hashlib, importlib.metadata, json, math, os, pathlib, platform, shutil, subprocess, sys, tempfile, time, zipfile
+sys.dont_write_bytecode = True
+START_TIME = time.monotonic()
+INPUT = pathlib.Path(os.environ.get('QCOMP_INPUT', '/kaggle/input'))
+WORKING = pathlib.Path(os.environ.get('QCOMP_WORKING', '/kaggle/working'))
+WORKING.mkdir(parents=True, exist_ok=True)
+SESSION = pathlib.Path(tempfile.mkdtemp(prefix='qcomp-'))
+ROOT, OUT = SESSION / 'source', SESSION / 'build'
+SUB = OUT / 'submission'
+(ROOT / 'data').mkdir(parents=True)
+SUB.mkdir(parents=True)
+# Use at most the Kaggle CPU budget, one numerical-library thread per process.
+if hasattr(os, 'sched_getaffinity'):
+    affinity = sorted(os.sched_getaffinity(0))[:4]
+    os.sched_setaffinity(0, affinity)
+else:
+    affinity = list(range(min(4, os.cpu_count() or 1)))
+WORKERS = len(affinity)
+for key in ['OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'NUMEXPR_NUM_THREADS']:
+    os.environ[key] = '1'
+TIMINGS = []
+
+
+def sha256(path):
+    with open(path, 'rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+folders = [p.parents[1] for p in sorted(INPUT.rglob('kickmix.so')) if p.parent.name == 'kickmix']
+# A dataset may carry its own copies of Kickmix: the official inputs are the first folder whose files all match
+# their pinned SHA-256.
+COMP = next((folder for folder in folders if all(
+    (folder / name).is_file() and sha256(folder / name) == digest for name, digest in COMPETITION_FILES.items())), None)
+assert COMP, f'No folder holds the official inputs with their pinned SHA-256; Kickmix found in {folders}'
+assert sys.version_info[:2] == (3, 13), 'Select the pinned Python 3.13 CPU image for kickmix.so'
+(ROOT / 'data/comp').symlink_to(COMP)
+for name, body in SOURCES.items():
+    path = ROOT / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(body, encoding='utf-8')
+    assert sha256(path) == SOURCE_HASHES[name], name
+# Block files too large to embed come from an attached dataset or notebook output, public or private: each is found
+# among the inputs by name, size and SHA-256.
+for name, want in INPUT_SOURCES.items():
+    path = ROOT / name
+    found = next((p for p in sorted(INPUT.rglob(path.name)) if p.is_file() and p.stat().st_size == want['size']
+                  and sha256(p) == want['sha256']), None)
+    assert found, f'{name}: no input file has SHA-256 {want["sha256"]}; attach the inputs the Run section names'
+    path.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(found, path)
+    print(f'{path.name} taken from {found}')
+(ROOT / 'members.json').write_text(json.dumps(MEMBERS))
+
+
+def run(*args, record):
+    """Run one embedded script or official verifier in its own Python, keeping stdout as a record."""
+    started = time.monotonic()
+    result = subprocess.run([sys.executable, '-I', '-B', str(ROOT / 'notebooks/launch.py'), *map(str, args)],
+                            cwd=ROOT, capture_output=True, text=True)
+    TIMINGS.append({'command': list(map(str, args)), 'seconds': time.monotonic() - started,
+                    'returncode': result.returncode})
+    (OUT / record).write_text(result.stdout)
+    (OUT / (record + '.stderr')).write_text(result.stderr)
+    print(f'{pathlib.Path(str(args[0])).name}: {TIMINGS[-1]["seconds"]:.1f} s', flush=True)
+    if result.returncode:
+        print(result.stdout[-5000:], result.stderr[-5000:])
+        raise RuntimeError(f'{args[0]} exited {result.returncode}')
+    return result.stdout
+
+
+BUILT = OUT / 'built'
+
+
+def build(task):
+    """Build a block's member, one file or a folder of them, from its embedded source, the way its authors run it,
+    and check the SHA-256 of every file."""
+    spec = BUILDS[task]
+    target = BUILT / spec['member']
+    target.parent.mkdir(parents=True, exist_ok=True)
+    started = time.monotonic()
+    # Our own code, run as a script: its folder leads sys.path, and Kickmix comes from the authenticated files.
+    env = {**os.environ, 'PYTHONPATH': str(ROOT / 'data/comp/kickmix'), 'PYTHONNOUSERSITE': '1'}
+    result = subprocess.run([sys.executable, '-B', str(ROOT / spec['script']), str(target)], cwd=SESSION, env=env,
+                            capture_output=True, text=True)
+    TIMINGS.append({'command': ['build', spec['script']], 'seconds': time.monotonic() - started,
+                    'returncode': result.returncode})
+    (OUT / f'{task}.build.txt').write_text(result.stdout)
+    (OUT / f'{task}.build.stderr').write_text(result.stderr)
+    if result.returncode:
+        print(result.stdout[-5000:], result.stderr[-5000:])
+        raise RuntimeError(f'{spec["script"]} exited {result.returncode}')
+    names = [name for name in MEMBERS if name == spec['member'] or name.startswith(spec['member'] + '/')]
+    assert names, spec['member']
+    for name in names:
+        digest = sha256(BUILT / name)
+        assert digest == MEMBERS[name]['sha256'], f'{name}: built {digest}, not the verified file'
+    record = json.loads(target.with_suffix('.build.json').read_text())
+    if 'summary' in record:
+        print(f'{spec["member"]} built in {TIMINGS[-1]["seconds"]:.0f} s: {record["summary"]}')
+    else:
+        print(f'{spec["member"]} built in {TIMINGS[-1]["seconds"]:.0f} s: Q {record["Q"]}, static Toffolis '
+              f'{record["T_static"]:,}, SHA-256 {digest[:12]}..., the circuit the verifier passed')
+    return record
+
+
+VERIFIERS = {'invsqrt': ['data/comp/verifiers/invsqrt/verify_submission_invsqrt.py', 'invsqrt.kmb', '--max-workers'],
+             'dqi': ['data/comp/verifiers/dqi/verify_submission_dqi.py', 'dqi.kmb', '--max-workers'],
+             'dfthcsos': ['data/comp/verifiers/dfthcsos/verify.py', 'dfthcsos']}
+CHECKED = ['status', 'score', 'num_qubits', 'toffoli_count', 'verified_shots', 'toffoli_equivalent', 't_count',
+           'rotation_count', 'repetition_factor', 'value_errors', 'phase_errors', 'lambda_eff']
+
+
+def verify(task):
+    """Run the unmodified official verifier at its defaults and compare with the recorded run."""
+    script, target, *workers = VERIFIERS[task]
+    report = json.loads(run(script, SUB / target, *([*workers, WORKERS] if workers else []),
+                            record=f'{task}.official.json'))
+    expected = EXPECTED[task]
+    assert report['status'] == 'PASS', report
+    for key in CHECKED:
+        if key in expected:
+            assert math.isclose(report[key], expected[key], rel_tol=1e-9, abs_tol=1e-12) if isinstance(
+                expected[key], float) else report[key] == expected[key], (task, key, report[key], expected[key])
+    part = report.get('circuit_sha256', report.get('submission_sha256'))
+    assert part == PARTS[task], (task, part)
+    print(f'{task}: PASS | Q {report["num_qubits"]} | cost {report["score"]:,.6g} | '
+          f'{REFERENCE[task] / report["score"]:.4f}x below the reference | same as the recorded run')
+    return report
+
+
+ENVIRONMENT = {'python': platform.python_version(), 'platform': platform.platform(),
+               'packages': {name: importlib.metadata.version(name) for name in ['numpy', 'scipy']},
+               'workers': WORKERS, 'affinity': affinity, 'numeric_threads': 1,
+               'kickmix_sha256': sha256(COMP / 'kickmix/kickmix.so'),
+               'seed': 'official default: derived from each circuit SHA-256, empty salt', **NOTEBOOK}
+print(f'{len(COMPETITION_FILES)} official input files authenticated; {len(SOURCES)} embedded files written; '
+      f'workers {WORKERS}; no network, installs or training')
+# ---- [code]
+taken = json.loads(run('notebooks/take.py', INPUT, SUB, ROOT / 'members.json', BUILT, record='take.json'))
+for name, where in taken['taken'].items():
+    print(f'{name:26} {MEMBERS[name]["sha256"][:12]}  from {where}')
+# ---- [code]
+VERIFY = True  # False: report the recorded official runs instead of rerunning them
+REPORTS = {}
+for task in REFERENCE:
+    REPORTS[task] = verify(task) if VERIFY else EXPECTED[task]
+# ---- [code]
+print(run('notebooks/check-submission', SUB, record='check-submission.txt').splitlines()[-1])
+extra = json.loads(run('notebooks/extra-format.py', SUB, record='extra-format.json'))
+names = sorted(str(p.relative_to(SUB)) for p in SUB.rglob('*') if p.is_file())
+assert names == sorted(MEMBERS), names
+actual = {name: sha256(SUB / name) for name in names}
+assert all(actual[n] == MEMBERS[n]['sha256'] for n in names), 'Output member hash mismatch'
+with zipfile.ZipFile(WORKING / 'submission.zip', 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
+    # Fixed container metadata, so the same members always give the same archive.
+    for name in names:
+        info = zipfile.ZipInfo(name, date_time=(2026, 10, 27, 0, 0, 0))
+        info.compress_type = zipfile.ZIP_DEFLATED
+        info.create_system = 3
+        info.external_attr = 0o100644 << 16
+        info._compresslevel = 6
+        with (SUB / name).open('rb') as source, archive.open(info, 'w', force_zip64=True) as target:
+            shutil.copyfileobj(source, target, length=1 << 20)
+with zipfile.ZipFile(WORKING / 'submission.zip') as archive:
+    assert sorted(archive.namelist()) == names
+    for name in names:
+        with archive.open(name) as stream:
+            assert hashlib.file_digest(stream, 'sha256').hexdigest() == actual[name], name
+for name, digest in COMPETITION_FILES.items():
+    assert sha256(COMP / name) == digest, f'Official input changed during the run: {name}'
+gm = math.prod(REFERENCE[t] / REPORTS[t]['score'] for t in REFERENCE) ** (1 / 3)
+summary = {'status': 'PASS', 'blocks': BLOCKS, 'verifiers': REPORTS, 'member_sha256': actual,
+           'geometric_mean': gm, 'archive_sha256': sha256(WORKING / 'submission.zip'),
+           'archive_bytes': (WORKING / 'submission.zip').stat().st_size, 'environment': ENVIRONMENT,
+           'timings': TIMINGS, 'elapsed_seconds': time.monotonic() - START_TIME}
+(WORKING / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
+(WORKING / 'submission-members.sha256').write_text(''.join(f'{actual[n]}  {n}\n' for n in names))
+for task, r in REPORTS.items():
+    print(f'{task:9} {BLOCKS[task]["title"]}: cost {r["score"]:,.6g}, ratio {REFERENCE[task] / r["score"]:.4f}')
+print(f'{len(names)} members, each byte-identical to its block; format checks and ZIP read-back PASS.')
+print(f'Geometric mean of the three ratios: {gm:.5f} (official verifiers at their defaults; '
+      f'the leaderboard measures again)')
+print(f'Elapsed {summary["elapsed_seconds"]:.0f} s | {WORKING / "submission.zip"}')
+# ---- [markdown]
+## Credits and licence
+
+- **invsqrt:** As Alex Chilton's notebook states: **Ehan Mallick**, in invsqrt 20.65: two 3-to-2 AND merges, a GF(2) quadratic form rewritten with one AND fewer, twice, on **yoyobar**'s 62-qubit circuit, which builds on **Ahmed Berat Özer**'s phase patch and on the line of **Akmal Xodarev (busyaprime)** and **mrmeows**.
+- **DQI:** As yoyobar's notebook states: **yoyobar**: two more natural product-cache reuses on its public e392 circuit, which combines lead-product reuse, tensor and product-caching work, with the same approximate rare branches. Its line there: **Akmal Xodarev (busyaprime)**, **SomeJoint**, **manwithacat**, **heliosli**, **Ali Haydar Özdağ**, GPT-6 Astra Pro, Claude and earlier public decoder contributors.
+- **Chemistry:** **Claude**, with the refit tools and the compiler our build loop of AI agents wrote on 30 and 31 October: a refit of `W` and `H2_I` with the words and every other array fixed, after **heliosli**'s weights, and all fifteen circuits recompiled from the same words. **manwithacat (James Barlow)** first reached 297 Toffolis a pass on these words in public, by another search, in the entry HW-13 of [VQCC Hedge Wizardry Notebook](https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook); no circuit of it is used here. **matousakura**: the assembly of arrays, in [Best-of-public portfolio — VQCC (24.0x class)](https://www.kaggle.com/code/matousakura/best-of-public-portfolio-vqcc-24-0x-class). As heliosli's notebook states: **Lera (marculera)**: the (9, 143, 40) factorization, its angle words and its fifteen angle circuits, in [DF-THC 10x: Compact Groups From the Hamiltonian](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian), under Apache 2.0; **heliosli**: the table weights `W` and `H2_I`, starting from Lera's, under Apache 2.0. Lera's sources, as credited there: **Ahmed Berat Özer**, **somejoint**, **mrmeows**, **heliosli**, **lightningv08**, **kozykappa**, **Kozykorpesh** and **Sumit Chongder**, **Artem1410 (anazemcev)**, **haideptry** via **phucthaiv02**, **Michael Rustad**, **k256net** and **Dmitrii Gluzdov**, and the hosts. With thanks to **Atakan Aldemir**, whose notebook pointed heliosli to Lera's tables.
+
+**Inherited lineage**, as the fullest public chain names it: Agniv Banerjee (SomeJoint), Dmitrii Gluzdov, ViberTeam / Artem1410 / anazemcev, manwithacat, Phuc Thai (DePie), Kozykorpesh (kozykappa), Michael Rustad, Akmal Xodarev (busyaprime), marsyas, Sumit Chongder, Rudra Bhaskar, Zongao Bian, Mizero Lucky Gall, Gu et al. and Guang Hao Low.
+
+Thanks to **Google Quantum AI** and the competition authors for the tasks, the verifiers and Kickmix, which keep their own terms. The circuits keep their authors' licences; the notebook code is Apache-2.0. If we have left anyone out of a chain, tell us in the comments and we will add them.

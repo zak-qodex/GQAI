@@ -1,0 +1,74 @@
+{
+  "status": "INDEPENDENT_FROZEN_COMPOSITION_AUDIT_PASS",
+  "official_verifier": false,
+  "scope": "Source hashes, exact disjoint splices, component proof coverage, exact guard instruction/angle reconstruction, statistics and byte-identical KMB serialization. Existing exhaustive component algebra certificates are linked; this is not a new official run.",
+  "all_legal_inputs": 3133452,
+  "source_hash_chain": [
+    {
+      "source": "/workspace/scratch/250710674cb0/decoder_round10/partial3_front38_phase_clean.kmx",
+      "source_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+      "candidate_kmx": "/workspace/scratch/250710674cb0/phase_round10/partial3_front38_retained_phase7.kmx",
+      "candidate_kmx_sha256": "24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6",
+      "candidate_kmb_sha256": "d64a9f9a9ec3115feb884d1edd8ae5233fcbf3850c6d78d418b248b018794a18",
+      "proof_sha256": "cd17d24c4feded5634f13a3dbce5b804a7fa15d932ce57d5cef6e03421009627",
+      "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS"
+    },
+    {
+      "source": "/workspace/scratch/250710674cb0/phase_round10/partial3_front38_retained_phase7.kmx",
+      "source_sha256": "24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6",
+      "candidate_kmx": "/workspace/scratch/250710674cb0/decoder_round10/partial3_front38_phase7_graynorm.kmx",
+      "candidate_kmx_sha256": "7c6cc340796268ce698cdac3671e6f9be3e007727e72913999f200bff3c9b1a0",
+      "candidate_kmb_sha256": "e6122d2ac7ec6c5b198e39a543f728cd0070465fd997765f58a7d364c1a77145",
+      "proof_sha256": "f4ab0ab3f615eee1b327768fa094a95d1ff7cb58b49cfd4a06c0fc095122bf64",
+      "status": "EXACT_ALL_LEGAL_ALL_NORM_BRANCHES_AND_ALL_OTHER_HMR_PHASES_PASS"
+    },
+    {
+      "source": "/workspace/scratch/250710674cb0/decoder_round10/partial3_front38_phase7_graynorm.kmx",
+      "source_sha256": "7c6cc340796268ce698cdac3671e6f9be3e007727e72913999f200bff3c9b1a0",
+      "candidate_kmx": "/workspace/scratch/250710674cb0/root_round10/invsqrt20_phase7_graynorm_guard.kmx",
+      "candidate_kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+      "candidate_kmb_sha256": "3ed5f7fb321dec6a174c2e736dbe64b436b798f3021f02cacaa7961f636e090f",
+      "proof_sha256": "67141d315beab2e4b97a28e88148e4898038e59c42c68a98dac2b7692a5c8e79",
+      "status": "ALL_LEGAL_DIRECT_PHASE_FEATURE_AND_INTEGER_ERROR_PASS"
+    }
+  ],
+  "phase7_global_proof_sha256": "76dd20560df209eb4afcad478f75a69b8033e0e841fa4e7ae2fdd5e95608d0a5",
+  "phase7_block_sha256": "b4d52d7592a7b6f0f525f78b904605403273033b43edd7f2e0a9f3faab137fc2",
+  "phase7_global_all_quantum_HMR_and_48_angular_sites_equal": true,
+  "phase7_new_interval": [
+    37362,
+    46152
+  ],
+  "normalization_source_interval": [
+    46232,
+    46732
+  ],
+  "components_are_disjoint": true,
+  "normalization_original_random_assignments": 32,
+  "normalization_other_HMR_outcomes_independent_symbolic": true,
+  "normalization_exact_expected_Toffoli_saving": 2.5,
+  "guard_original_fine_rotation_line": 28007,
+  "guard_basis_instructions": [
+    "CX q14 q56",
+    "CCX q52 q56 q40",
+    "CX q14 q56"
+  ],
+  "guard_independent_measurement_phase_repairs": [
+    "CZ q52 q56 if b350",
+    "CZ q52 q14 if b350"
+  ],
+  "guard_all41_angles_match_frozen_integer_certificate": true,
+  "guard_certified_min_margin_units64": 58597850,
+  "guard_certified_worst_error_over_tolerance": 0.9993237694056958,
+  "Q": 63,
+  "static_toffolis": 1418,
+  "T": 1,
+  "fine_rotations": 41,
+  "final_kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+  "final_kmb_sha256": "3ed5f7fb321dec6a174c2e736dbe64b436b798f3021f02cacaa7961f636e090f",
+  "final_KMB_is_exact_serialization_of_audited_KMX": true,
+  "seconds": 0.04661981100070989,
+  "all_new_helper_HMR_and_guard_fixups_Clifford_phase_only": true,
+  "non_Clifford_original_outcome_phase_repairs_present_and_counted": true,
+  "final_static_CCZ_count": 49
+}

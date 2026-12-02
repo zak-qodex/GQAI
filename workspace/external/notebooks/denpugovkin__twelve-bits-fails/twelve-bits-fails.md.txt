@@ -1,0 +1,323 @@
+# ---- [markdown]
+<div style="background:#0B1F3A;padding:26px;border-radius:18px;">
+<h1 style="color:#F6F1E7;">Keep 59 squares. Spend the error budget on cost.</h1>
+<p style="color:#F4C95D;">Den Pugovkin · feasible normalization descent · Kaggle GPU</p></div>
+
+- v8 completed but exported no ZIP: C58 error_2 was 20.272 mHa, above 20 mHa.
+- This experiment retains C59 and starts at the original feasible coefficients.
+- Preserve the one-body contraction and SOS offset norm; optimize LCU normalization with a hard two-body error bound.
+- Full official verification on two fixed salts chooses the candidate or the credited input fallback. Both paths export a verified submission.zip. A fallback is explicitly **not a new improvement**.
+
+Contents: pinned inputs → physical residual → feasible cost descent → official checks → ZIP.
+Enable a CUDA GPU, Internet off. Attach competition data and [mrmeows/qcc-1375-open-circuits](https://www.kaggle.com/datasets/mrmeows/qcc-1375-open-circuits). No leaderboard gain is promised.
+
+# ---- [code] (1872 chars)
+import os, sys, json, math, hashlib, shutil, subprocess, time, platform
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from scipy.optimize import minimize_scalar
+
+assert Path('/kaggle/input').is_dir(), 'Run this notebook on Kaggle GPU.'
+INPUT = Path('/kaggle/input')
+WORK = Path('/kaggle/working/feasible_cost_portfolio')
+WORK.mkdir(exist_ok=True)
+archive = Path('/kaggle/working/submission.zip')
+archive.unlink(missing_ok=True)  # Never expose a stale ZIP after a failed run.
+roots = [p.parent for p in INPUT.rglob('sample_submission')
+         if p.is_dir() and (p.parent/'verifiers/invsqrt/verify_submission_invsqrt.py').is_file()]
+assert len(roots) == 1, f'Expected one competition mount, found {roots}'
+DATA = roots[0]
+starts = [p.parent for p in INPUT.rglob('dqi.kmb')
+          if p.parent.name == 'circuits' and (p.parent/'dfthcsos/submission.npz').is_file()]
+assert len(starts) == 1, f'Attach mrmeows/qcc-1375-open-circuits; found {starts}'
+BASE = starts[0]
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as f:
+        for block in iter(lambda: f.read(2**20), b''): h.update(block)
+    return h.hexdigest()
+assert sha(BASE/'invsqrt.kmb') == '0766a111a76f241aa57fbbed466436d743be13436943ddb0628c291ca07d67d6'
+assert sha(BASE/'dqi.kmb') == '569863ae0fafd5f94fe91b498ec67ed0a4d96b826ced31cb0ff57c7fe6c063cb'
+assert sha(BASE/'dfthcsos/submission.npz') == '8229861b3ee22316e144c900737dfc54f7a30ea88de77ff5391f3375d050fa87'
+manifest = {str(p.relative_to(BASE)): sha(p) for p in sorted(BASE.rglob('*')) if p.is_file()}
+(WORK/'input_manifest.json').write_text(json.dumps(manifest, indent=2))
+print('Pinned public circuits found:', BASE)
+
+RUN_START = time.monotonic()
+CODE_SHA256 = '911e862a4b35f9601fcc8cf8376261c2143b08b37da25c7aaa1dc23e3c510f28'
+os.environ['CUBLAS_WORKSPACE_CONFIG'] = ':4096:8'
+
+# ---- [markdown]
+## 1. Use the decoded physical basis
+The same unmodified official functions decode circuits and measure the full Hamiltonian. No folds apply: public and private evaluation differ by salt. All fitting runs here on Kaggle, never on the laptop.
+
+# ---- [code] (1941 chars)
+import dataclasses
+import torch
+assert torch.cuda.is_available(), 'Enable a Kaggle CUDA GPU (P100 recommended).'
+DEVICE = torch.device('cuda')
+torch.set_default_dtype(torch.float64)
+for p in DATA.rglob('kickmix.so'): sys.path.insert(0,str(p.parent))
+sys.path.insert(0,str(DATA/'verifiers'))
+from dfthcsos.verify import (load_inputs, evaluate_circuits, evaluate_words,
+    resource_costs, score_from_metrics, native_inputs)
+from dfthcsos.scoreinfra.circuits import load_circuits
+from dfthcsos.scoreinfra.dfthc_math import reconstruct_u_vectors
+with np.load(BASE/'dfthcsos/submission.npz',allow_pickle=False) as f:
+    original = {k:f[k].copy() for k in f.files}
+inputs = load_inputs(BASE/'dfthcsos/submission.npz')
+base_eval = evaluate_circuits(inputs,BASE/'dfthcsos',original['tree_edges'],salt='rank-refit-decode-v1')
+assert math.isfinite(base_eval['score'])
+words, brot = base_eval['angle_words'], base_eval['brot']
+vectors = reconstruct_u_vectors(words/2.0**(brot-1),original['tree_edges'])
+vectors /= np.linalg.norm(vectors,axis=1,keepdims=True)
+w0, offset0 = inputs.w, inputs.W
+R,B,C = w0.shape
+N = vectors.shape[1]
+assert C == 59, f'Unexpected parent rank {C}'
+u = vectors[N:].reshape(R,B,N)
+A = np.einsum('rbp,rbq->rbpq',u,u).reshape(R,B,N*N)
+def gpu(x): return torch.as_tensor(x,dtype=torch.float64,device=DEVICE)
+a = gpu(A)
+x0 = torch.einsum('rbc,rbd->rcd',gpu(w0),a).reshape(R*C,N*N)
+target = gpu(np.asarray(inputs.ref['tei'],dtype=np.float64).reshape(N*N,N*N))
+shift = np.asarray(inputs.S,dtype=np.float64)
+shift_tensor = np.zeros((N,N,N,N),dtype=np.float64)
+diag = np.arange(N)
+shift_tensor[:,:,diag,diag] += .5*shift[:,:,None]
+shift_tensor[diag,diag,:,:] += .5*shift[None,:,:]
+target += gpu(shift_tensor.reshape(N*N,N*N))
+residual = x0.T@x0-target
+base_error2 = float(torch.linalg.vector_norm(residual).cpu())
+assert abs(base_error2-base_eval['metrics']['error_2']) < 1e-7
+print('Actual decoded reference residual:',base_error2)
+# ---- [markdown]
+## 2. Change coefficients, keep the one-body contraction
+For each native offset vector v, construct Q with Qᵀv=0 and use W=W_parent+ZQᵀ. Then Wv and ||v||² remain fixed. This preserves the one-body matrix and the SOS gap, while the two-body tensor is allowed to change within the official error budget.
+
+First try a small residual-restoration step. Then descend the actual two-body LCU normalization. Backtracking accepts only lower normalization and error_2 ≤ 19.999 mHa. Near the boundary, remove the outward component of the normalization gradient. This is a local heuristic, with no claim of finding a global optimum. The official verifier independently checks the result.
+
+# ---- [code] (1301 chars)
+# Anchored residual expansion in the fixed basis; all arrays float64.
+flat_a = a.reshape(R*B,N*N)
+kernel = (flat_a@flat_a.T).reshape(R,B,R,B).permute(0,2,1,3).contiguous()
+linear = torch.stack([a[r]@residual@a[r].T for r in range(R)])
+constant = torch.sum(residual*residual).detach()
+base_gram = gpu(w0)@gpu(w0).transpose(1,2)
+del residual, target, x0, flat_a
+def residual_loss(weights):
+    delta = weights@weights.transpose(1,2)-base_gram
+    dk = torch.einsum('rab,rsbc->rsac',delta,kernel)
+    return constant + 2*torch.sum(delta*linear) + torch.einsum('rsab,srba->',dk,dk)
+
+
+SEED = 42
+np.random.seed(SEED)
+torch.manual_seed(SEED)
+torch.cuda.manual_seed_all(SEED)
+torch.use_deterministic_algorithms(True)
+q_rest = []
+for r in range(R):
+    v = offset0[r]
+    assert np.linalg.norm(v) > 1e-12
+    q, _ = np.linalg.qr(v[:,None],mode='complete')
+    q_rest.append(q[:,1:])
+q_rest = gpu(np.stack(q_rest))
+parent = gpu(w0)
+def coefficients(z):
+    return parent + z@q_rest.transpose(1,2)
+def normalization(z):
+    w = coefficients(z)
+    stored = gpu(offset0)+w.sum(dim=1)
+    return .25*torch.sum((torch.abs(w).sum(dim=1)+torch.abs(stored))**2)
+cap = 0.019999**2
+z = torch.zeros((R,B,C-1),device=DEVICE,requires_grad=True)
+assert float(residual_loss(coefficients(z)).detach().cpu()) <= cap
+trace = []
+
+# ---- [code] (2852 chars)
+
+# Restore residual headroom without rotating the original L1-optimized basis.
+restore = torch.nn.Parameter(z.detach().clone())
+solver = torch.optim.LBFGS([restore],max_iter=250,max_eval=350,
+    tolerance_grad=1e-11,tolerance_change=1e-14,history_size=12,line_search_fn='strong_wolfe')
+def closure():
+    solver.zero_grad()
+    value = residual_loss(coefficients(restore))
+    assert torch.isfinite(value)
+    value.backward()
+    return value
+solver.step(closure)
+with torch.no_grad():
+    restored_error = float(residual_loss(coefficients(restore)).cpu())
+    restored_cost = float(normalization(restore).cpu())
+    parent_cost = float(normalization(z).cpu())
+    # A restoration is useful only if its interpolation stays feasible and cheaper.
+    for fraction in (1.,.5,.25,.125,.0625):
+        proposal = fraction*restore
+        if (float(residual_loss(coefficients(proposal)).cpu()) <= cap
+                and float(normalization(proposal).cpu()) < parent_cost):
+            z.copy_(proposal)
+            break
+print('Restoration diagnostics:',restored_error**.5,restored_cost,'parent LCU2',parent_cost)
+
+step_scale = .001*float(torch.linalg.vector_norm(parent).cpu())
+for iteration in range(400):
+    objective = normalization(z)
+    constraint = residual_loss(coefficients(z))
+    grad_f, = torch.autograd.grad(objective,z)
+    grad_g, = torch.autograd.grad(constraint,z)
+    direction = -grad_f
+    outward = torch.sum(direction*grad_g)
+    if float(constraint.detach().cpu()) > cap*.98 and float(outward.cpu()) > 0:
+        direction = direction-outward/torch.clamp(torch.sum(grad_g*grad_g),min=1e-30)*grad_g
+    direction /= torch.clamp(torch.linalg.vector_norm(direction),min=1e-30)
+    before = float(objective.detach().cpu())
+    accepted = False
+    for backtrack in range(30):
+        step = step_scale*2.**(-backtrack)
+        with torch.no_grad():
+            proposal = z+step*direction
+            proposed_error = float(residual_loss(coefficients(proposal)).cpu())
+            proposed_cost = float(normalization(proposal).cpu())
+        assert math.isfinite(proposed_error) and math.isfinite(proposed_cost)
+        if proposed_error <= cap and proposed_cost < before-1e-11:
+            with torch.no_grad(): z.copy_(proposal)
+            accepted = True
+            break
+    trace.append({'iteration':iteration,'accepted':accepted,'LCU2':proposed_cost if accepted else before,
+                  'error_2':float(torch.sqrt(torch.clamp(residual_loss(coefficients(z)),min=0)).detach().cpu())})
+    if iteration%20 == 0: print(trace[-1],flush=True)
+    if not accepted: break
+(WORK/'optimization_trace.json').write_text(json.dumps(trace,indent=2))
+fitted = coefficients(z).detach().cpu().numpy()
+assert np.allclose(np.einsum('rbc,rc->rb',fitted,offset0),
+                   np.einsum('rbc,rc->rb',w0,offset0),rtol=1e-10,atol=1e-10)
+
+# ---- [markdown]
+## 3. Measure with the official scorer
+The screen must pass every accuracy/floor condition and improve total chemistry cost by at least 0.01%. If not, keep the original input. No constraint is relaxed to obtain a ZIP.
+
+# ---- [code] (1451 chars)
+
+params = {k:v.copy() for k,v in original.items()}
+params['W'] = fitted
+params['H2_I'] = offset0+fitted.sum(axis=1)
+native_w,native_v,S,beta = native_inputs({**inputs.params,**params})
+candidate_inputs = dataclasses.replace(inputs,params={**inputs.params,**params},
+    factorization_file=None,w=native_w,W=native_v,S=S,beta_1=beta)
+candidate_metrics = evaluate_words(candidate_inputs,words,original['tree_edges'],brot)
+resources = resource_costs(candidate_inputs,load_circuits(BASE/'dfthcsos'),brot,
+                           base_eval['resources']['angles_toffoli'])
+candidate_cost = score_from_metrics(candidate_metrics,resources)
+anchored_error = float(torch.sqrt(torch.clamp(residual_loss(gpu(fitted)),min=0)).cpu())
+assert abs(anchored_error-candidate_metrics['error_2']) < 1e-6
+CHEM = WORK/'candidate'
+CHEM.mkdir(exist_ok=True)
+np.savez(CHEM/'submission.npz',**params)
+for p in (BASE/'dfthcsos').glob('angle_k_*.kmb'): shutil.copy2(p,CHEM/p.name)
+screen = {'parent_cost':float(base_eval['score']),
+          'candidate_cost':float(candidate_cost) if math.isfinite(candidate_cost) else None,
+          'candidate_metrics':candidate_metrics,'resources':resources}
+qualified = math.isfinite(candidate_cost) and candidate_cost < .9999*base_eval['score']
+(WORK/'screen.json').write_text(json.dumps(screen,indent=2))
+display(pd.DataFrame([base_eval['metrics'],candidate_metrics],index=['input','candidate']))
+print('Candidate qualified:',qualified)
+
+# ---- [code] (2023 chars)
+env = os.environ.copy()
+libdirs = sorted({str(p.parent) for p in DATA.rglob('kickmix.so')})
+env['PYTHONPATH'] = os.pathsep.join(libdirs + [env.get('PYTHONPATH','')])
+for key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS']:
+    env[key] = '1'
+SALTS = ['feasible-cost-v1-a', 'feasible-cost-v1-b']
+reports = {}
+def verify(task, path, label, salt):
+    flags = ['--salt', salt]
+    if task == 'dfthcsos':
+        cmd, cwd = [sys.executable, 'dfthcsos/verify.py', str(path), *flags], DATA/'verifiers'
+    else:
+        script = DATA/f'verifiers/{task}/verify_submission_{task}.py'
+        flags += ['--max-workers','2']
+        if task == 'invsqrt':
+            flags += ['--n-p','10','--beta','1','--precision-bits','24','--eta','218',
+                      '--max-x','3133452','--shots-per-x','64','--batch-size','256']
+        cmd, cwd = [sys.executable,str(script),str(path),*flags], DATA
+    print('Running',label,salt,flush=True)
+    start = time.monotonic()
+    run = subprocess.run(cmd,cwd=cwd,env=env,capture_output=True,text=True,check=False)
+    key = f'{label}_{salt}'
+    (WORK/f'{key}.stdout').write_text(run.stdout)
+    (WORK/f'{key}.stderr').write_text(run.stderr)
+    report = None
+    decoder = json.JSONDecoder()
+    for i,ch in enumerate(run.stdout):
+        if ch != '{': continue
+        try: value,_ = decoder.raw_decode(run.stdout[i:])
+        except json.JSONDecodeError: continue
+        if isinstance(value,dict) and 'status' in value: report = value
+    if report is None: report = {'status':'FAIL','error':'No verifier JSON; inspect logs'}
+    report.update(returncode=run.returncode, seconds=time.monotonic()-start)
+    reports[key] = report
+    (WORK/'reports.json').write_text(json.dumps(reports,indent=2))
+    print(label,report.get('status'),report.get('score'),flush=True)
+    return report
+
+def passed(r):
+    v = r.get('score')
+    return r.get('status') == 'PASS' and r.get('returncode') == 0 and isinstance(v,(int,float)) and math.isfinite(v) and v>0
+
+# ---- [code] (1004 chars)
+
+for salt in SALTS:
+    for task in ('invsqrt','dqi'):
+        assert passed(verify(task,BASE/f'{task}.kmb',task,salt)), f'{task} failed; no ZIP'
+    assert passed(verify('dfthcsos',BASE/'dfthcsos','chemistry_base',salt)), 'Input chemistry failed; no ZIP'
+    if qualified:
+        verify('dfthcsos',CHEM,'chemistry_candidate',salt)
+use_gauge = qualified and all(passed(reports[f'chemistry_candidate_{s}']) and
+    reports[f'chemistry_candidate_{s}']['score'] < .9999*reports[f'chemistry_base_{s}']['score'] for s in SALTS)
+rows = []
+for salt in SALTS:
+    before = reports[f'chemistry_base_{salt}']['score']
+    after = reports.get(f'chemistry_candidate_{salt}',{}).get('score')
+    chosen = after if use_gauge else before
+    rows.append({'salt':salt,'input_cost':before,'candidate_cost':after,
+                 'selected_cost':chosen,'GM_multiplier':(before/chosen)**(1/3)})
+display(pd.DataFrame(rows))
+print('Selected:', 'IMPROVED CANDIDATE' if use_gauge else 'VERIFIED INPUT FALLBACK; no new gain')
+
+# ---- [markdown]
+## 4. Download the ZIP, submit the ZIP
+Only `/kaggle/working/submission.zip` goes to the competition's Submit Predictions form. Neither this notebook nor metrics.json is a submission. Output → submission.zip → Download, then upload that file to the competition. The receipt records whether the candidate or input fallback was selected. The parent's observed public LB was 20.50608; a new public score is unknown until submission.
+
+The Apache-2.0 input assets are from mrmeows and all authors named in the attached NOTICE: invsqrt contributions by Akmal Xodarev, Phuc Thai, Dmitrii Gluzdov, marsyas and others; DQI by Gu, Kemeny, Yelin, Lukin, jday96314, Alex Chilton, Ahmed Berat Ozer and upstream authors; chemistry by Michael Rustad, Ahmed Berat Ozer, marculera, Vladislav Lavrentev, mrmeows and upstream authors. Google Quantum AI provides official verifiers and kickmix. The complete upstream license and credits are copied beside the output. Our new contribution is protected full-rank feasible cost descent. Numbers come from exp006 and this exp007 run.
+
+# ---- [code] (1655 chars)
+import zipfile
+TREE = WORK/'submission'
+if TREE.exists(): shutil.rmtree(TREE)
+TREE.mkdir()
+for task in ('invsqrt','dqi'): shutil.copy2(BASE/f'{task}.kmb',TREE/f'{task}.kmb')
+shutil.copytree(CHEM if use_gauge else BASE/'dfthcsos',TREE/'dfthcsos')
+credits = WORK/'upstream_attribution'
+credits.mkdir(exist_ok=True)
+for p in sorted(BASE.parent.rglob('*')):
+    if p.is_file() and (p.name.lower().startswith(('notice','license')) or p == BASE.parent/'README.md'):
+        dest = credits/p.relative_to(BASE.parent)
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(p,dest)
+with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED) as z:
+    for p in sorted(TREE.rglob('*')):
+        if p.is_file(): z.write(p,p.relative_to(TREE).as_posix())
+receipt = {'experiment':'exp007','verified':True,'improved':use_gauge,'selection':'candidate' if use_gauge else 'input_fallback',
+           'dataset':'mrmeows/qcc-1375-open-circuits','input_manifest':manifest,
+           'salts':SALTS,'reports':reports,'comparisons':rows,
+           'screen':screen,'seed':SEED,'parent_public_LB':20.50608,'torch':torch.__version__,'cuda':torch.version.cuda,'device':torch.cuda.get_device_name(0),'duration_seconds':time.monotonic()-RUN_START,'code_sha256':CODE_SHA256,
+           'submission_sha256':sha(archive),'python':platform.python_version(),
+           'numpy':np.__version__,'leaderboard_score':None}
+(WORK/'metrics.json').write_text(json.dumps(receipt,indent=2))
+print('READY:',archive,'SHA-256:',receipt['submission_sha256'])
+print('Upload submission.zip; download feasible_cost_portfolio/metrics.json and logs for the experiment record.')

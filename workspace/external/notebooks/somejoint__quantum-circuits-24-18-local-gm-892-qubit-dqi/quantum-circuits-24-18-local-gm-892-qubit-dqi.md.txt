@@ -1,0 +1,159 @@
+# ---- [markdown]
+# Quantum Circuits | 24.18 Local GM: 892-Qubit DQI
+
+**Geometric mean 24.18251** from the official verifiers at their default seeds. That is a local measurement; the leaderboard measures again with its own samples.
+
+For each task this notebook takes the best public circuit we have verified. The invsqrt and DQI circuits are other people's public work, used unchanged: we link them and credit their authors in full. In chemistry, all fifteen circuits are recompiled by our compiler from the same public words, and the table weights are our own refit, explained below. The notebook runs the three official verifiers on the exact bytes, and writes `/kaggle/working/submission.zip`.
+
+| Task | Circuit by | Q | Mean Toffolis | Cost | Ratio |
+|---|---|---:|---:|---:|---:|
+| invsqrt | Ehan Mallick, yoyobar and Ahmed Berat Özer, on busyaprime, mrmeows and team selenium | 62 | 1,325.5 | 100,568 | **20.6503** |
+| DQI | yoyobar, on busyaprime's rewrites, on our 892-qubit decoder and its public line | 892 | 398,135.7 | 3.7737e+11 | **64.7626** |
+| Chemistry | Claude's compiler and table weights on Lera's factorization and heliosli's weights | 428 | 15,765.0 | 3.17334e+08 | **10.5743** |
+# ---- [markdown]
+## How the score works
+
+Each task has an official verifier. It runs the circuit on many sampled inputs, checks every answer exactly, and bills a cost:
+
+| Task | Cost | The letters |
+|---|---|---|
+| invsqrt | $Q \cdot C$ | $Q$ qubits; $C = N_{\mathrm{Tof}} + N_T / 4$, the mean Toffolis and T gates of one shot |
+| DQI | $R \cdot Q^2 \cdot T$ | $T$ the mean Toffolis of one shot; $R \ge 1$ grows with the failed shots |
+| Chemistry | $\lambda_{\mathrm{eff}} \cdot T \cdot Q$ | $\lambda_{\mathrm{eff}}$ the Hamiltonian's effective normalization; $T$ the Toffolis of one step |
+
+A task's **ratio** is the organizers' reference cost divided by this cost. The references are 2,076,774, $2.4439 \times 10^{13}$ and 3,355,599,588. The score is the **geometric mean of the three ratios**:
+
+$$\text{score} = \left( \frac{C^{\mathrm{ref}}_{\mathrm{invsqrt}}}{C_{\mathrm{invsqrt}}} \cdot \frac{C^{\mathrm{ref}}_{\mathrm{DQI}}}{C_{\mathrm{DQI}}} \cdot \frac{C^{\mathrm{ref}}_{\mathrm{chem}}}{C_{\mathrm{chem}}} \right)^{1/3}$$
+
+So making any one task 1% cheaper lifts the score by about 0.33%.
+
+The three bills reward different things. In DQI, $Q$ is squared: near 880 qubits one qubit is worth 0.23% of the cost. In invsqrt one qubit near 63 is worth 1.6%. In chemistry each of the three factors counts the same.
+# ---- [markdown]
+## invsqrt · Ehan Mallick's two AND merges on yoyobar's 62-qubit circuit, as Alex Chilton ships them
+
+Used unchanged. Source: the output of [Alex Chilton's 23.26 LB: Verified Three-Task Portfolio](https://www.kaggle.com/code/alexchilton/23-26-lb-verified-three-task-portfolio), as invsqrt.kmb, as taken at 09:58 UTC on 31 October 2026 and again at 15:23 UTC; held in our dataset so that a later version of that notebook changes nothing here.
+
+**Genealogy.** mrmeows and team selenium → Akmal Xodarev (busyaprime), 63 qubits → yoyobar with GPT-6 Astra, 62 qubits → Ahmed Berat Özer's phase patch → Ehan Mallick's two AND merges.
+# ---- [markdown]
+## DQI · yoyobar's 892-qubit decoder, its version of 3 November
+
+Used unchanged. Source: the output of yoyobar's notebook [LB 22.99 | invsqrt 101 - 62 qubits](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits), as of 3 November 2026, 03:59 UTC, under Apache 2.0, as dqi.kmb inside its submission.zip; held in our dataset so that a later version of that notebook changes nothing here.
+
+**Genealogy.** jday96314 and Alex Chilton, by design → our 892-qubit decoder and its public line → busyaprime's exact rewrites → yoyobar's cache composition and two reuses → yoyobar's version of 3 November.
+# ---- [markdown]
+## Chemistry · Our compiler on all fifteen circuits, with our table weights
+
+**The task.** Block-encode the FeMoCo active-space Hamiltonian, 76 orbitals and 113 electrons, for qubitized phase estimation. The submission supplies a factorization of the Hamiltonian and the circuits that load its rotation angles. Two error measures of the factorization must stay below 20 mHa, and the sum-of-squares gap $E_{\mathrm{gap}}$ must stay above 3.914898 Ha. The bill is **$\lambda_{\mathrm{eff}} \times T \times Q$**.
+
+**This submission.**
+- $\lambda_{\mathrm{eff}}$ **47.03048**, $T$ **15,765**, $Q$ **428**.
+- Errors 15.245 and 19.99965 mHa, against the 20 mHa limit. Gap 3.914900 Ha.
+- Cost **317,334,379**, 10.5743× below the reference. That is 0.14% below the best public part, at 317,777,218 in manwithacat's notebook.
+
+**What changed.** The circuits, on the same words and with the weights of our last version.
+
+- Fifteen circuits from one compiler, ours. Each adds kernel relations to the loader, and each pair of relations takes one Toffoli off a pass. Circuits 0 to 3 take 75 relations, 314 Toffolis a pass. Circuits 4 to 14 take more of them, 296 Toffolis a pass, so $T$ falls to 15,765.
+- The table weights $W$ and $H_2^I$ are those of our last version: a refit of heliosli's weights by a chain of guarded tangent steps, at falling one-body scales, with exact gauge sweeps between them.
+
+The angle words, the factors and $Q$ are unchanged.
+
+
+**Genealogy.** Lera's (9, 143, 40) factorization → heliosli's refit → matousakura's assembly of arrays → Claude's refit and fifteen recompiled circuits. Source: our own: `submission.npz` has our `W` and `H2_I`, with the word table and the other arrays of matousakura's [Best-of-public portfolio — VQCC (24.0x class)](https://www.kaggle.com/code/matousakura/best-of-public-portfolio-vqcc-24-0x-class). All fifteen angle circuits are rebuilt by our compiler from the same words.
+# ---- [markdown]
+## Run: take the bytes, verify, pack
+
+Attach the competition data and the datasets [somejoint/qcc-dqi-900-undo](https://www.kaggle.com/datasets/somejoint/qcc-dqi-900-undo), [somejoint/qcc-ladder-parts](https://www.kaggle.com/datasets/somejoint/qcc-ladder-parts), and choose the Python 3.13 CPU image. No internet, installs or training are needed.
+
+Every member is found by its SHA-256, among the inputs, so a changed input fails loudly instead of slipping through. Each official verifier then runs unmodified, at its defaults, and its report must equal the recorded run that the tables above quote; this takes about ten minutes on Kaggle CPU. The last cell checks the format rules, packs the ZIP and reads it back.
+# ---- [code] (34972 chars)
+COMPETITION_FILES = {'kickmix/LICENSE.txt': 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30', 'kickmix/kickmix.so': 'c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e', 'verifiers/LICENSE.txt': 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30', 'verifiers/dfthcsos/FeMoCo76o113e.fcidump': 'e5a48af746fd075026dec9e8f5df2d363802a121e8c53af9a0b984bde695e1bd', 'verifiers/dfthcsos/FeMoCo76o113e.fixed_shifts.npz': '7b7facf63fe35a9d9d3d00787ffdb700c863fa845fe4724d7f7c54778151cd87', 'verifiers/dfthcsos/SCORING_README.md': 'c2228569f96e58e118419bc32be2be9e33d6abffb8117cb0b91e1fc25b2a0230', 'verifiers/dfthcsos/__init__.py': '81915e324cc0cade67f52a54b7a51991fd96abaea94d1f8a4d423dae20e57348', 'verifiers/dfthcsos/scoreinfra/__init__.py': 'be90e0d503d5c20dcac0102af638b9a4ccad0341daa5baa5d49216a259e4516f', 'verifiers/dfthcsos/scoreinfra/circuits.py': 'fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c', 'verifiers/dfthcsos/scoreinfra/costs_prepare.py': '7f1e190c42fc5325f3e6689fbbef51f95b0cb12f1c828cda92b6c088e72206da', 'verifiers/dfthcsos/scoreinfra/dfthc_math.py': 'ae82898d47a7a86b96378fb906e0f8a9f46003065cf19c7c09952a123b5b5af8', 'verifiers/dfthcsos/scoreinfra/reference.py': 'a2d5a63191d655729e29f0fde1e85fe4630bf896a91a63bb894d8d7daf71ed39', 'verifiers/dfthcsos/verify.py': '0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d', 'verifiers/dqi/__init__.py': '01c870aa9763f4e4357fc6654bff1d3296cec995bd0943f87b4a48946ada5b40', 'verifiers/dqi/dqi_reference_circuit.py': '2b8e1b80a806157c333a7e308eaf2499ee09de499efbc05875202c327959959e', 'verifiers/dqi/verify_submission_dqi.py': 'f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65', 'verifiers/invsqrt/__init__.py': 'e9a6ecf253c343528578be5fa92eb820ccade63333aebb784552fb4ae75dbc0b', 'verifiers/invsqrt/nr_reference_circuit.py': 'bb90330dcf774f7b502de471293facba67f27952cc8808fe4a9970a9b1322e23', 'verifiers/invsqrt/verify_submission_invsqrt.py': 'ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a'}
+SOURCES = {'notebooks/launch.py': '"""Isolated launcher for the pinned official verifiers and reviewed local code.\n\nSPDX-License-Identifier: Apache-2.0\nOnly authenticated competition directories are added; never input ZIP code.\n"""\nfrom pathlib import Path\nimport runpy\nimport sys\n\nroot = Path(__file__).resolve().parent.parent\nsys.dont_write_bytecode = True\nsys.path[:0] = [str(root / \'data/comp/kickmix\'), str(root / \'data/comp/verifiers\')]\ntarget = Path(sys.argv[1]).resolve()\nsys.argv = [str(target), *sys.argv[2:]]\nrunpy.run_path(str(target), run_name=\'__main__\')\n', 'notebooks/take.py': '"""Copy pinned submission members out of the notebook\'s inputs.\n\nSPDX-License-Identifier: Apache-2.0\nRun with Python -I: take.py INPUT_ROOT OUTPUT_DIR MEMBERS_JSON [MORE_ROOTS...]\nMEMBERS_JSON maps each member name to its sha256 and size. A member is taken from a\nplain file whose path ends with the member\'s name, or 
+...[truncated]...
+-workers'],
+             'dqi': ['data/comp/verifiers/dqi/verify_submission_dqi.py', 'dqi.kmb', '--max-workers'],
+             'dfthcsos': ['data/comp/verifiers/dfthcsos/verify.py', 'dfthcsos']}
+CHECKED = ['status', 'score', 'num_qubits', 'toffoli_count', 'verified_shots', 'toffoli_equivalent', 't_count',
+           'rotation_count', 'repetition_factor', 'value_errors', 'phase_errors', 'lambda_eff']
+
+
+def verify(task):
+    """Run the unmodified official verifier at its defaults and compare with the recorded run."""
+    script, target, *workers = VERIFIERS[task]
+    report = json.loads(run(script, SUB / target, *([*workers, WORKERS] if workers else []),
+                            record=f'{task}.official.json'))
+    expected = EXPECTED[task]
+    assert report['status'] == 'PASS', report
+    for key in CHECKED:
+        if key in expected:
+            assert math.isclose(report[key], expected[key], rel_tol=1e-9, abs_tol=1e-12) if isinstance(
+                expected[key], float) else report[key] == expected[key], (task, key, report[key], expected[key])
+    part = report.get('circuit_sha256', report.get('submission_sha256'))
+    assert part == PARTS[task], (task, part)
+    print(f'{task}: PASS | Q {report["num_qubits"]} | cost {report["score"]:,.6g} | '
+          f'{REFERENCE[task] / report["score"]:.4f}x below the reference | same as the recorded run')
+    return report
+
+
+ENVIRONMENT = {'python': platform.python_version(), 'platform': platform.platform(),
+               'packages': {name: importlib.metadata.version(name) for name in ['numpy', 'scipy']},
+               'workers': WORKERS, 'affinity': affinity, 'numeric_threads': 1,
+               'kickmix_sha256': sha256(COMP / 'kickmix/kickmix.so'),
+               'seed': 'official default: derived from each circuit SHA-256, empty salt', **NOTEBOOK}
+print(f'{len(COMPETITION_FILES)} official input files authenticated; {len(SOURCES)} embedded files written; '
+      f'workers {WORKERS}; no network, installs or training')
+# ---- [code] (218 chars)
+taken = json.loads(run('notebooks/take.py', INPUT, SUB, ROOT / 'members.json', BUILT, record='take.json'))
+for name, where in taken['taken'].items():
+    print(f'{name:26} {MEMBERS[name]["sha256"][:12]}  from {where}')
+# ---- [code] (182 chars)
+VERIFY = True  # False: report the recorded official runs instead of rerunning them
+REPORTS = {}
+for task in REFERENCE:
+    REPORTS[task] = verify(task) if VERIFY else EXPECTED[task]
+# ---- [code] (2536 chars)
+print(run('notebooks/check-submission', SUB, record='check-submission.txt').splitlines()[-1])
+extra = json.loads(run('notebooks/extra-format.py', SUB, record='extra-format.json'))
+names = sorted(str(p.relative_to(SUB)) for p in SUB.rglob('*') if p.is_file())
+assert names == sorted(MEMBERS), names
+actual = {name: sha256(SUB / name) for name in names}
+assert all(actual[n] == MEMBERS[n]['sha256'] for n in names), 'Output member hash mismatch'
+with zipfile.ZipFile(WORKING / 'submission.zip', 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
+    # Fixed container metadata, so the same members always give the same archive.
+    for name in names:
+        info = zipfile.ZipInfo(name, date_time=(2026, 10, 27, 0, 0, 0))
+        info.compress_type = zipfile.ZIP_DEFLATED
+        info.create_system = 3
+        info.external_attr = 0o100644 << 16
+        info._compresslevel = 6
+        with (SUB / name).open('rb') as source, archive.open(info, 'w', force_zip64=True) as target:
+            shutil.copyfileobj(source, target, length=1 << 20)
+with zipfile.ZipFile(WORKING / 'submission.zip') as archive:
+    assert sorted(archive.namelist()) == names
+    for name in names:
+        with archive.open(name) as stream:
+            assert hashlib.file_digest(stream, 'sha256').hexdigest() == actual[name], name
+for name, digest in COMPETITION_FILES.items():
+    assert sha256(COMP / name) == digest, f'Official input changed during the run: {name}'
+gm = math.prod(REFERENCE[t] / REPORTS[t]['score'] for t in REFERENCE) ** (1 / 3)
+summary = {'status': 'PASS', 'blocks': BLOCKS, 'verifiers': REPORTS, 'member_sha256': actual,
+           'geometric_mean': gm, 'archive_sha256': sha256(WORKING / 'submission.zip'),
+           'archive_bytes': (WORKING / 'submission.zip').stat().st_size, 'environment': ENVIRONMENT,
+           'timings': TIMINGS, 'elapsed_seconds': time.monotonic() - START_TIME}
+(WORKING / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
+(WORKING / 'submission-members.sha256').write_text(''.join(f'{actual[n]}  {n}\n' for n in names))
+for task, r in REPORTS.items():
+    print(f'{task:9} {BLOCKS[task]["title"]}: cost {r["score"]:,.6g}, ratio {REFERENCE[task] / r["score"]:.4f}')
+print(f'{len(names)} members, each byte-identical to its block; format checks and ZIP read-back PASS.')
+print(f'Geometric mean of the three ratios: {gm:.5f} (official verifiers at their defaults; '
+      f'the leaderboard measures again)')
+print(f'Elapsed {summary["elapsed_seconds"]:.0f} s | {WORKING / "submission.zip"}')
+# ---- [markdown]
+## Credits and licence
+
+- **invsqrt:** As Alex Chilton's notebook states: **Ehan Mallick**, in invsqrt 20.65: two 3-to-2 AND merges, a GF(2) quadratic form rewritten with one AND fewer, twice, on **yoyobar**'s 62-qubit circuit, which builds on **Ahmed Berat Özer**'s phase patch and on the line of **Akmal Xodarev (busyaprime)** and **mrmeows**.
+- **DQI:** As yoyobar's notebook states: **yoyobar**: two more natural product-cache reuses on its public e392 circuit, which combines lead-product reuse, tensor and product-caching work, with the same approximate rare branches. Its line there: **Akmal Xodarev (busyaprime)**, **SomeJoint**, **manwithacat**, **heliosli**, **Ali Haydar Özdağ**, GPT-6 Astra Pro, Claude and earlier public decoder contributors.
+- **Chemistry:** **Claude**, with the refit tools and the compiler our build loop of AI agents wrote on 30 and 31 October: a refit of `W` and `H2_I` with the words and every other array fixed, after **heliosli**'s weights, and all fifteen circuits recompiled from the same words. **manwithacat (James Barlow)** first reached 297 Toffolis a pass on these words in public, by another search, in the entry HW-13 of [VQCC Hedge Wizardry Notebook](https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook); no circuit of it is used here. **matousakura**: the assembly of arrays, in [Best-of-public portfolio — VQCC (24.0x class)](https://www.kaggle.com/code/matousakura/best-of-public-portfolio-vqcc-24-0x-class). As heliosli's notebook states: **Lera (marculera)**: the (9, 143, 40) factorization, its angle words and its fifteen angle circuits, in [DF-THC 10x: Compact Groups From the Hamiltonian](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian), under Apache 2.0; **heliosli**: the table weights `W` and `H2_I`, starting from Lera's, under Apache 2.0. Lera's sources, as credited there: **Ahmed Berat Özer**, **somejoint**, **mrmeows**, **heliosli**, **lightningv08**, **kozykappa**, **Kozykorpesh** and **Sumit Chongder**, **Artem1410 (anazemcev)**, **haideptry** via **phucthaiv02**, **Michael Rustad**, **k256net** and **Dmitrii Gluzdov**, and the hosts. With thanks to **Atakan Aldemir**, whose notebook pointed heliosli to Lera's tables.
+
+**Inherited lineage**, as the fullest public chain names it: Agniv Banerjee (SomeJoint), Dmitrii Gluzdov, ViberTeam / Artem1410 / anazemcev, manwithacat, Phuc Thai (DePie), Kozykorpesh (kozykappa), Michael Rustad, Akmal Xodarev (busyaprime), marsyas, Sumit Chongder, Rudra Bhaskar, Zongao Bian, Mizero Lucky Gall, Gu et al. and Guang Hao Low.
+
+Thanks to **Google Quantum AI** and the competition authors for the tasks, the verifiers and Kickmix, which keep their own terms. The circuits keep their authors' licences; the notebook code is Apache-2.0. If we have left anyone out of a chain, tell us in the comments and we will add them.

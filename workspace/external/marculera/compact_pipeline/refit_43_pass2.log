@@ -1,0 +1,405 @@
+start: error_2 19.5568 mHa, E_gap 3.9223, lambda_eff 47.2715
+lbfgs 16 216 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 0: 16 its, error_2 19.5974 mHa, E_gap 3.91540, Lambda 286.696, lambda_eff 47.2200, y 0.000 0.000 rho 1.0 (1 s)
+lbfgs 366 722 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 1: 366 its, error_2 20.4383 mHa, E_gap 3.91530, Lambda 285.868, lambda_eff 47.1507, y 0.000 0.000 rho 1.0 (6 s)
+lbfgs 470 869 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 2: 470 its, error_2 20.0511 mHa, E_gap 3.91540, Lambda 285.848, lambda_eff 47.1496, y 0.458 0.102 rho 2.0 (12 s)
+lbfgs 170 443 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 3: 170 its, error_2 19.9953 mHa, E_gap 3.91539, Lambda 285.822, lambda_eff 47.1474, y 0.600 0.103 rho 4.0 (15 s)
+lbfgs 69 332 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 4: 69 its, error_2 20.0035 mHa, E_gap 3.91540, Lambda 285.801, lambda_eff 47.1457, y 0.662 0.117 rho 4.0 (17 s)
+lbfgs 28 119 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 5: 28 its, error_2 19.9817 mHa, E_gap 3.91540, Lambda 285.807, lambda_eff 47.1462, y 0.756 0.118 rho 8.0 (17 s)
+lbfgs 276 502 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 6: 276 its, error_2 20.0149 mHa, E_gap 3.91540, Lambda 285.747, lambda_eff 47.1412, y 0.769 0.092 rho 8.0 (21 s)
+lbfgs 16 111 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 7: 16 its, error_2 19.9752 mHa, E_gap 3.91540, Lambda 285.759, lambda_eff 47.1422, y 1.048 0.086 rho 16.0 (21 s)
+lbfgs 52 153 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 8: 52 its, error_2 19.9921 mHa, E_gap 3.91539, Lambda 285.743, lambda_eff 47.1409, y 0.971 0.061 rho 16.0 (22 s)
+lbfgs 131 311 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 9: 131 its, error_2 19.9720 mHa, E_gap 3.91540, Lambda 285.736, lambda_eff 47.1404, y 1.165 0.118 rho 16.0 (24 s)
+lbfgs 85 248 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 10: 85 its, error_2 19.9652 mHa, E_gap 3.91541, Lambda 285.730, lambda_eff 47.1400, y 1.036 0.104 rho 16.0 (25 s)
+lbfgs 14 93 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 11: 14 its, error_2 19.9717 mHa, E_gap 3.91540, Lambda 285.727, lambda_eff 47.1396, y 0.799 0.000 rho 16.0 (26 s)
+lbfgs 339 653 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 12: 339 its, error_2 19.9970 mHa, E_gap 3.91540, Lambda 285.685, lambda_eff 47.1361, y 0.667 0.039 rho 16.0 (30 s)
+lbfgs 53 156 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 13: 53 its, error_2 19.9899 mHa, E_gap 3.91540, Lambda 285.683, lambda_eff 47.1360, y 0.938 0.084 rho 16.0 (31 s)
+lbfgs 41 156 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 14: 41 its, error_2 19.9822 mHa, E_gap 3.91539, Lambda 285.685, lambda_eff 47.1360, y 1.096 0.032 rho 16.0 (32 s)
+lbfgs 72 244 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 15: 72 its, error_2 19.9724 mHa, E_gap 3.91540, Lambda 285.688, lambda_eff 47.1363, y 1.132 0.089 rho 16.0 (34 s)
+lbfgs 41 137 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 16: 41 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.682, lambda_eff 47.1358, y 1.010 0.102 rho 16.0 (34 s)
+lbfgs 59 200 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 17: 59 its, error_2 19.9787 mHa, E_gap 3.91540, Lambda 285.681, lambda_eff 47.1357, y 0.988 0.114 rho 16.0 (35 s)
+lbfgs 225 485 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 18: 225 its, error_2 19.9764 mHa, E_gap 3.91540, Lambda 285.673, lambda_eff 47.1351, y 0.967 0.090 rho 16.0 (39 s)
+lbfgs 17 99 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 19: 17 its, error_2 19.9757 mHa, E_gap 3.91540, Lambda 285.673, lambda_eff 47.1351, y 0.909 0.119 rho 16.0 (39 s)
+lbfgs 19 38 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 20: 19 its, error_2 19.9772 mHa, E_gap 3.91540, Lambda 285.672, lambda_eff 47.1350, y 0.840 0.098 rho 16.0 (39 s)
+lbfgs 68 169 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 21: 68 its, error_2 19.9854 mHa, E_gap 3.91540, Lambda 285.665, lambda_eff 47.1344, y 0.795 0.124 rho 16.0 (40 s)
+lbfgs 52 142 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 22: 52 its, error_2 19.9806 mHa, E_gap 3.91540, Lambda 285.666, lambda_eff 47.1345, y 0.881 0.096 rho 16.0 (41 s)
+lbfgs 42 117 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 23: 42 its, error_2 19.9825 mHa, E_gap 3.91540, Lambda 285.665, lambda_eff 47.1344, y 0.891 0.073 rho 16.0 (42 s)
+lbfgs 59 137 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 24: 59 its, error_2 19.9781 mHa, E_gap 3.91540, Lambda 285.666, lambda_eff 47.1345, y 0.931 0.112 rho 16.0 (43 s)
+lbfgs 56 110 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 25: 56 its, error_2 19.9821 mHa, E_gap 3.91540, Lambda 285.663, lambda_eff 47.1343, y 0.900 0.126 rho 16.0 (43 s)
+lbfgs 53 145 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 26: 53 its, error_2 19.9796 mHa, E_gap 3.91540, Lambda 285.664, lambda_eff 47.1343, y 0.933 0.133 rho 16.0 (44 s)
+lbfgs 32 85 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 27: 32 its, error_2 19.9797 mHa, E_gap 3.91540, Lambda 285.663, lambda_eff 47.1343, y 0.926 0.122 rho 16.0 (45 s)
+lbfgs 60 239 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 28: 60 its, error_2 19.9814 mHa, E_gap 3.91540, Lambda 285.662, lambda_eff 47.1342, y 0.922 0.126 rho 16.0 (46 s)
+lbfgs 13 100 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 29: 13 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.662, lambda_eff 47.1342, y 0.944 0.093 rho 16.0 (46 s)
+lbfgs 34 99 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 30: 34 its, error_2 19.9797 mHa, E_gap 3.91539, Lambda 285.662, lambda_eff 47.1341, y 0.949 0.048 rho 16.0 (47 s)
+lbfgs 10 92 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 31: 10 its, error_2 19.9793 mHa, E_gap 3.91540, Lambda 285.662, lambda_eff 47.1342, y 0.945 0.127 rho 16.0 (47 s)
+lbfgs 99 253 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 32: 99 its, error_2 19.9789 mHa, E_gap 3.91540, Lambda 285.662, lambda_eff 47.1341, y 0.933 0.108 rho 16.0 (49 s)
+lbfgs 255 471 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 33: 255 its, error_2 20.0005 mHa, E_gap 3.91540, Lambda 285.619, lambda_eff 47.1306, y 0.916 0.123 rho 16.0 (52 s)
+lbfgs 36 175 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 34: 36 its, error_2 19.9748 mHa, E_gap 3.91540, Lambda 285.610, lambda_eff 47.1298, y 1.244 0.093 rho 32.0 (53 s)
+lbfgs 23 84 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 35: 23 its, error_2 19.9802 mHa, E_gap 3.91540, Lambda 285.606, lambda_eff 47.1295, y 1.076 0.012 rho 32.0 (54 s)
+lbfgs 38 112 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 36: 38 its, error_2 19.9737 mHa, E_gap 3.91540, Lambda 285.607, lambda_eff 47.1296, y 1.083 0.069 rho 32.0 (54 s)
+lbfgs 47 179 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 37: 47 its, error_2 19.9813 mHa, E_gap 3.91540, Lambda 285.601, lambda_eff 47.1291, y 0.882 0.092 rho 32.0 (55 s)
+lbfgs 299 591 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 38: 299 its, error_2 19.9857 mHa, E_gap 3.91540, Lambda 285.585, lambda_eff 47.1278, y 0.924 0.077 rho 32.0 (60 s)
+lbfgs 202 436 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 39: 202 its, error_2 19.9745 mHa, E_gap 3.91540, Lambda 285.587, lambda_eff 47.1279, y 1.105 0.041 rho 32.0 (62 s)
+lbfgs 24 86 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 40: 24 its, error_2 19.9766 mHa, E_gap 3.91540, Lambda 285.585, lambda_eff 47.1278, y 0.929 0.099 rho 32.0 (63 s)
+lbfgs 44 120 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 41: 44 its, error_2 19.9794 mHa, E_gap 3.91540, Lambda 285.583, lambda_eff 47.1276, y 0.820 0.084 rho 32.0 (64 s)
+lbfgs 9 23 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 42: 9 its, error_2 19.9794 mHa, E_gap 3.91540, Lambda 285.583, lambda_eff 47.1276, y 0.802 0.075 rho 32.0 (64 s)
+lbfgs 47 138 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 43: 47 its, error_2 19.9868 mHa, E_gap 3.91540, Lambda 285.578, lambda_eff 47.1272, y 0.784 0.123 rho 32.0 (65 s)
+lbfgs 24 82 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 44: 24 its, error_2 19.9838 mHa, E_gap 3.91540, Lambda 285.579, lambda_eff 47.1273, y 1.001 0.090 rho 32.0 (65 s)
+lbfgs 21 113 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 45: 21 its, error_2 19.9838 mHa, E_gap 3.91540, Lambda 285.579, lambda_eff 47.1273, y 1.123 0.086 rho 32.0 (66 s)
+lbfgs 18 86 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 46: 18 its, error_2 19.9821 mHa, E_gap 3.91540, Lambda 285.580, lambda_eff 47.1273, y 1.244 0.099 rho 32.0 (66 s)
+lbfgs 174 347 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 47: 174 its, error_2 19.9721 mHa, E_gap 3.91540, Lambda 285.584, lambda_eff 47.1277, y 1.312 0.093 rho 32.0 (68 s)
+lbfgs 32 58 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 48: 32 its, error_2 19.9773 mHa, E_gap 3.91540, Lambda 285.581, lambda_eff 47.1274, y 1.060 0.122 rho 32.0 (69 s)
+lbfgs 12 111 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 49: 12 its, error_2 19.9762 mHa, E_gap 3.91540, Lambda 285.581, lambda_eff 47.1275, y 0.975 0.127 rho 32.0 (69 s)
+lbfgs 72 173 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 50: 72 its, error_2 19.9866 mHa, E_gap 3.91540, Lambda 285.574, lambda_eff 47.1269, y 0.854 0.059 rho 32.0 (70 s)
+lbfgs 131 415 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 51: 131 its, error_2 19.9785 mHa, E_gap 3.91540, Lambda 285.577, lambda_eff 47.1271, y 1.065 0.116 rho 32.0 (73 s)
+lbfgs 21 98 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 52: 21 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1270, y 1.018 0.095 rho 32.0 (73 s)
+lbfgs 23 90 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 53: 23 its, error_2 19.9798 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1270, y 1.031 0.092 rho 32.0 (74 s)
+lbfgs 17 63 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 54: 17 its, error_2 19.9790 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1271, y 1.025 0.119 rho 32.0 (74 s)
+lbfgs 43 95 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 55: 43 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1270, y 0.993 0.068 rho 32.0 (75 s)
+lbfgs 5 16 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 56: 5 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1270, y 0.978 0.124 rho 32.0 (75 s)
+lbfgs 13 105 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 57: 13 its, error_2 19.9797 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1270, y 0.963 0.124 rho 32.0 (75 s)
+lbfgs 3 6 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 58: 3 its, error_2 19.9797 mHa, E_gap 3.91540, Lambda 285.576, lambda_eff 47.1270, y 0.953 0.111 rho 32.0 (75 s)
+lbfgs 179 398 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 59: 179 its, error_2 19.9893 mHa, E_gap 3.91540, Lambda 285.564, lambda_eff 47.1261, y 0.942 0.126 rho 32.0 (78 s)
+lbfgs 99 235 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 60: 99 its, error_2 19.9777 mHa, E_gap 3.91540, Lambda 285.569, lambda_eff 47.1265, y 1.240 0.087 rho 32.0 (80 s)
+lbfgs 12 77 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 61: 12 its, error_2 19.9810 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.167 0.100 rho 32.0 (80 s)
+lbfgs 15 100 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 62: 15 its, error_2 19.9812 mHa, E_gap 3.91540, Lambda 285.565, lambda_eff 47.1261, y 1.198 0.085 rho 32.0 (80 s)
+lbfgs 15 59 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 63: 15 its, error_2 19.9799 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.238 0.113 rho 32.0 (81 s)
+lbfgs 18 98 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 64: 18 its, error_2 19.9802 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.233 0.125 rho 32.0 (81 s)
+lbfgs 27 152 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 65: 27 its, error_2 19.9780 mHa, E_gap 3.91540, Lambda 285.567, lambda_eff 47.1263, y 1.240 0.107 rho 32.0 (82 s)
+lbfgs 8 57 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 66: 8 its, error_2 19.9787 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.175 0.121 rho 32.0 (82 s)
+lbfgs 22 80 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 67: 22 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.134 0.036 rho 32.0 (83 s)
+lbfgs 21 73 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 68: 21 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.117 0.108 rho 32.0 (83 s)
+lbfgs 8 26 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 69: 8 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.566, lambda_eff 47.1262, y 1.071 0.094 rho 32.0 (83 s)
+lbfgs 209 493 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 70: 209 its, error_2 19.9815 mHa, E_gap 3.91540, Lambda 285.562, lambda_eff 47.1259, y 1.025 0.123 rho 32.0 (86 s)
+lbfgs 42 118 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 71: 42 its, error_2 19.9800 mHa, E_gap 3.91540, Lambda 285.563, lambda_eff 47.1259, y 1.073 0.112 rho 32.0 (87 s)
+lbfgs 1 12 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 72: 1 its, error_2 19.9800 mHa, E_gap 3.91540, Lambda 285.563, lambda_eff 47.1259, y 1.073 0.118 rho 32.0 (87 s)
+lbfgs 33 122 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 73: 33 its, error_2 19.9798 mHa, E_gap 3.91540, Lambda 285.563, lambda_eff 47.1259, y 1.073 0.124 rho 32.0 (88 s)
+lbfgs 32 160 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 74: 32 its, error_2 19.9799 mHa, E_gap 3.91540, Lambda 285.562, lambda_eff 47.1259, y 1.067 0.118 rho 32.0 (88 s)
+lbfgs 122 305 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 75: 122 its, error_2 19.9816 mHa, E_gap 3.91540, Lambda 285.561, lambda_eff 47.1258, y 1.065 0.126 rho 32.0 (90 s)
+lbfgs 24 112 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 76: 24 its, error_2 19.9808 mHa, E_gap 3.91540, Lambda 285.561, lambda_eff 47.1258, y 1.116 0.117 rho 32.0 (91 s)
+lbfgs 19 144 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 77: 19 its, error_2 19.9809 mHa, E_gap 3.91540, Lambda 285.561, lambda_eff 47.1258, y 1.141 0.129 rho 32.0 (92 s)
+lbfgs 20 84 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 78: 20 its, error_2 19.9810 mHa, E_gap 3.91540, Lambda 285.561, lambda_eff 47.1258, y 1.169 0.051 rho 32.0 (92 s)
+lbfgs 16 63 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 79: 16 its, error_2 19.9806 mHa, E_gap 3.91540, Lambda 285.561, lambda_eff 47.1258, y 1.201 0.090 rho 32.0 (92 s)
+lbfgs 58 172 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 80: 58 its, error_2 19.9790 mHa, E_gap 3.91540, Lambda 285.562, lambda_eff 47.1258, y 1.219 0.062 rho 32.0 (93 s)
+lbfgs 80 206 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 81: 80 its, error_2 19.9784 mHa, E_gap 3.91540, Lambda 285.562, lambda_eff 47.1258, y 1.186 0.109 rho 32.0 (95 s)
+lbfgs 32 125 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 82: 32 its, error_2 19.9783 mHa, E_gap 3.91540, Lambda 285.562, lambda_eff 47.1258, y 1.135 0.123 rho 32.0 (95 s)
+lbfgs 30 85 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 83: 30 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.561, lambda_eff 47.1258, y 1.082 0.091 rho 32.0 (96 s)
+lbfgs 101 233 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 84: 101 its, error_2 19.9816 mHa, E_gap 3.91540, Lambda 285.559, lambda_eff 47.1256, y 1.037 0.115 rho 32.0 (97 s)
+lbfgs 44 131 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 85: 44 its, error_2 19.9797 mHa, E_gap 3.91540, Lambda 285.559, lambda_eff 47.1257, y 1.090 0.122 rho 32.0 (98 s)
+lbfgs 34 139 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 86: 34 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.559, lambda_eff 47.1256, y 1.079 0.106 rho 32.0 (99 s)
+lbfgs 20 89 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 87: 20 its, error_2 19.9800 mHa, E_gap 3.91540, Lambda 285.559, lambda_eff 47.1256, y 1.092 0.124 rho 32.0 (99 s)
+lbfgs 153 337 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 88: 153 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.558, lambda_eff 47.1256, y 1.091 0.109 rho 32.0 (101 s)
+lbfgs 104 234 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 89: 104 its, error_2 19.9790 mHa, E_gap 3.91540, Lambda 285.558, lambda_eff 47.1255, y 1.075 0.118 rho 32.0 (103 s)
+lbfgs 41 122 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 90: 41 its, error_2 19.9802 mHa, E_gap 3.91540, Lambda 285.557, lambda_eff 47.1254, y 1.044 0.126 rho 32.0 (104 s)
+lbfgs 138 352 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 91: 138 its, error_2 19.9787 mHa, E_gap 3.91540, Lambda 285.556, lambda_eff 47.1254, y 1.049 0.116 rho 32.0 (106 s)
+lbfgs 94 218 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 92: 94 its, error_2 19.9799 mHa, E_gap 3.91540, Lambda 285.555, lambda_eff 47.1253, y 1.008 0.125 rho 32.0 (107 s)
+lbfgs 2 15 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 93: 2 its, error_2 19.9799 mHa, E_gap 3.91540, Lambda 285.555, lambda_eff 47.1253, y 1.005 0.125 rho 32.0 (107 s)
+lbfgs 231 597 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 94: 231 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.554, lambda_eff 47.1252, y 1.003 0.126 rho 32.0 (111 s)
+lbfgs 164 379 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 95: 164 its, error_2 19.9810 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.015 0.125 rho 32.0 (113 s)
+lbfgs 98 274 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 96: 98 its, error_2 19.9802 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.047 0.131 rho 32.0 (115 s)
+lbfgs 55 175 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 97: 55 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.053 0.119 rho 32.0 (116 s)
+lbfgs 40 127 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 98: 40 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.064 0.117 rho 32.0 (117 s)
+lbfgs 13 93 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 99: 13 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.073 0.108 rho 32.0 (117 s)
+lbfgs 12 51 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 100: 12 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.082 0.126 rho 32.0 (117 s)
+lbfgs 25 74 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 101: 25 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.090 0.122 rho 32.0 (118 s)
+lbfgs 8 55 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 102: 8 its, error_2 19.9802 mHa, E_gap 3.91540, Lambda 285.553, lambda_eff 47.1251, y 1.099 0.125 rho 32.0 (118 s)
+lbfgs 331 701 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 103: 331 its, error_2 19.9870 mHa, E_gap 3.91540, Lambda 285.534, lambda_eff 47.1236, y 1.107 0.119 rho 32.0 (123 s)
+lbfgs 122 306 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 104: 122 its, error_2 19.9690 mHa, E_gap 3.91540, Lambda 285.536, lambda_eff 47.1237, y 1.332 0.026 rho 32.0 (125 s)
+lbfgs 9 112 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 105: 9 its, error_2 19.9722 mHa, E_gap 3.91540, Lambda 285.533, lambda_eff 47.1235, y 0.979 0.119 rho 32.0 (125 s)
+lbfgs 18 85 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 106: 18 its, error_2 19.9853 mHa, E_gap 3.91539, Lambda 285.526, lambda_eff 47.1229, y 0.731 0.000 rho 32.0 (126 s)
+lbfgs 130 407 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 107: 130 its, error_2 19.9773 mHa, E_gap 3.91540, Lambda 285.521, lambda_eff 47.1225, y 0.900 0.106 rho 32.0 (128 s)
+lbfgs 14 100 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 108: 14 its, error_2 19.9789 mHa, E_gap 3.91540, Lambda 285.520, lambda_eff 47.1224, y 0.813 0.096 rho 32.0 (129 s)
+lbfgs 15 101 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 109: 15 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.519, lambda_eff 47.1223, y 0.776 0.000 rho 32.0 (129 s)
+lbfgs 68 138 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 110: 68 its, error_2 19.9864 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 0.786 0.060 rho 32.0 (130 s)
+lbfgs 54 186 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 111: 54 its, error_2 19.9806 mHa, E_gap 3.91540, Lambda 285.516, lambda_eff 47.1220, y 0.991 0.137 rho 32.0 (131 s)
+lbfgs 73 189 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 112: 73 its, error_2 19.9829 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 1.010 0.088 rho 32.0 (132 s)
+lbfgs 55 154 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 113: 55 its, error_2 19.9784 mHa, E_gap 3.91540, Lambda 285.516, lambda_eff 47.1220, y 1.102 0.120 rho 32.0 (133 s)
+lbfgs 20 87 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 114: 20 its, error_2 19.9792 mHa, E_gap 3.91540, Lambda 285.515, lambda_eff 47.1220, y 1.051 0.103 rho 32.0 (133 s)
+lbfgs 8 77 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 115: 8 its, error_2 19.9788 mHa, E_gap 3.91540, Lambda 285.516, lambda_eff 47.1220, y 1.025 0.119 rho 32.0 (134 s)
+lbfgs 36 123 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 116: 36 its, error_2 19.9807 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 0.988 0.114 rho 32.0 (134 s)
+lbfgs 11 92 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 117: 11 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 1.010 0.120 rho 32.0 (135 s)
+lbfgs 3 44 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 118: 3 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 1.019 0.107 rho 32.0 (135 s)
+lbfgs 50 161 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 119: 50 its, error_2 19.9800 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 1.028 0.126 rho 32.0 (136 s)
+lbfgs 71 257 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 120: 71 its, error_2 19.9797 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 1.028 0.087 rho 32.0 (137 s)
+lbfgs 22 80 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 121: 22 its, error_2 19.9798 mHa, E_gap 3.91540, Lambda 285.514, lambda_eff 47.1219, y 1.020 0.099 rho 32.0 (138 s)
+lbfgs 125 257 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 122: 125 its, error_2 19.9818 mHa, E_gap 3.91540, Lambda 285.511, lambda_eff 47.1216, y 1.013 0.115 rho 32.0 (139 s)
+lbfgs 15 69 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 123: 15 its, error_2 19.9831 mHa, E_gap 3.91540, Lambda 285.510, lambda_eff 47.1216, y 1.072 0.116 rho 32.0 (140 s)
+lbfgs 23 96 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 124: 23 its, error_2 19.9811 mHa, E_gap 3.91540, Lambda 285.511, lambda_eff 47.1216, y 1.172 0.117 rho 32.0 (140 s)
+lbfgs 17 103 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 125: 17 its, error_2 19.9813 mHa, E_gap 3.91540, Lambda 285.511, lambda_eff 47.1216, y 1.209 0.124 rho 32.0 (141 s)
+lbfgs 205 522 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 126: 205 its, error_2 19.9748 mHa, E_gap 3.91540, Lambda 285.511, lambda_eff 47.1217, y 1.250 0.098 rho 32.0 (144 s)
+lbfgs 41 155 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 127: 41 its, error_2 19.9790 mHa, E_gap 3.91540, Lambda 285.509, lambda_eff 47.1214, y 1.083 0.107 rho 32.0 (145 s)
+lbfgs 15 74 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 128: 15 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.509, lambda_eff 47.1214, y 1.051 0.077 rho 32.0 (145 s)
+lbfgs 9 32 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 129: 9 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.509, lambda_eff 47.1214, y 1.008 0.061 rho 32.0 (145 s)
+lbfgs 64 178 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 130: 64 its, error_2 19.9784 mHa, E_gap 3.91540, Lambda 285.508, lambda_eff 47.1214, y 0.964 0.122 rho 32.0 (146 s)
+lbfgs 27 113 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 131: 27 its, error_2 19.9794 mHa, E_gap 3.91540, Lambda 285.507, lambda_eff 47.1213, y 0.913 0.113 rho 32.0 (147 s)
+lbfgs 68 210 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 132: 68 its, error_2 19.9834 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 0.893 0.117 rho 32.0 (148 s)
+lbfgs 48 238 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 133: 48 its, error_2 19.9819 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.002 0.096 rho 32.0 (149 s)
+lbfgs 3 15 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 134: 3 its, error_2 19.9819 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.062 0.095 rho 32.0 (149 s)
+lbfgs 3 9 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 135: 3 its, error_2 19.9819 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.122 0.126 rho 32.0 (149 s)
+lbfgs 16 72 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 136: 16 its, error_2 19.9814 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.181 0.125 rho 32.0 (150 s)
+lbfgs 42 130 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 137: 42 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.506, lambda_eff 47.1212, y 1.225 0.053 rho 32.0 (150 s)
+lbfgs 21 82 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 138: 21 its, error_2 19.9789 mHa, E_gap 3.91540, Lambda 285.506, lambda_eff 47.1212, y 1.211 0.108 rho 32.0 (151 s)
+lbfgs 15 98 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 139: 15 its, error_2 19.9796 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1212, y 1.177 0.123 rho 32.0 (151 s)
+lbfgs 35 99 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 140: 35 its, error_2 19.9794 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.163 0.096 rho 32.0 (152 s)
+lbfgs 76 225 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 141: 76 its, error_2 19.9791 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.144 0.120 rho 32.0 (153 s)
+lbfgs 15 52 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 142: 15 its, error_2 19.9793 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.115 0.120 rho 32.0 (153 s)
+lbfgs 80 263 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 143: 80 its, error_2 19.9793 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.092 0.121 rho 32.0 (155 s)
+lbfgs 10 39 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 144: 10 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.071 0.102 rho 32.0 (155 s)
+lbfgs 10 96 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 145: 10 its, error_2 19.9793 mHa, E_gap 3.91540, Lambda 285.505, lambda_eff 47.1211, y 1.055 0.128 rho 32.0 (156 s)
+lbfgs 48 159 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 146: 48 its, error_2 19.9794 mHa, E_gap 3.91540, Lambda 285.504, lambda_eff 47.1211, y 1.033 0.120 rho 32.0 (156 s)
+lbfgs 7 58 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 147: 7 its, error_2 19.9795 mHa, E_gap 3.91540, Lambda 285.504, lambda_eff 47.1211, y 1.014 0.127 rho 32.0 (157 s)
+lbfgs 37 104 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 148: 37 its, error_2 19.9800 mHa, E_gap 3.91540, Lambda 285.504, lambda_eff 47.1210, y 0.997 0.111 rho 32.0 (157 s)
+lbfgs 49 136 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 149: 49 its, error_2 19.9799 mHa, E_gap 3.91540, Lambda 285.504, lambda_eff 47.1210, y 0.998 0.114 rho 32.0 (158 s)
+lbfgs 28 84 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 150: 28 its, error_2 19.9801 mHa, E_gap 3.91540, Lambda 285.504, lambda_eff 47.1210, y 0.995 0.122 rho 32.0 (159 s)
+lbfgs 50 133 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 151: 50 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.000 0.126 rho 32.0 (159 s)
+lbfgs 90 211 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 152: 90 its, error_2 19.9810 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.012 0.121 rho 32.0 (161 s)
+lbfgs 16 114 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 153: 16 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.044 0.128 rho 32.0 (161 s)
+lbfgs 2 10 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 154: 2 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.058 0.126 rho 32.0 (161 s)
+lbfgs 1 5 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 155: 1 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.072 0.126 rho 32.0 (161 s)
+lbfgs 97 278 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 156: 97 its, error_2 19.9804 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.086 0.125 rho 32.0 (163 s)
+lbfgs 36 118 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 157: 36 its, error_2 19.9803 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.098 0.120 rho 32.0 (164 s)
+lbfgs 215 519 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 158: 215 its, error_2 19.9755 mHa, E_gap 3.91540, Lambda 285.503, lambda_eff 47.1210, y 1.108 0.113 rho 32.0 (167 s)
+lbfgs 14 101 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 159: 14 its, error_2 19.9773 mHa, E_gap 3.91540, Lambda 285.502, lambda_eff 47.1209, y 0.963 0.106 rho 32.0 (167 s)
+lbfgs 44 163 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 160: 44 its, error_2 19.9821 mHa, E_gap 3.91540, Lambda 285.497, lambda_eff 47.1205, y 0.875 0.062 rho 32.0 (168 s)
+lbfgs 22 106 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 161: 22 its, error_2 19.9777 mHa, E_gap 3.91540, Lambda 285.499, lambda_eff 47.1206, y 0.943 0.096 rho 32.0 (169 s)
+lbfgs 20 50 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 162: 20 its, error_2 19.9813 mHa, E_gap 3.91540, Lambda 285.496, lambda_eff 47.1204, y 0.870 0.089 rho 32.0 (169 s)
+lbfgs 77 201 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 163: 77 its, error_2 19.9833 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 0.911 0.126 rho 32.0 (170 s)
+lbfgs 22 103 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 164: 22 its, error_2 19.9827 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.017 0.109 rho 32.0 (171 s)
+lbfgs 25 89 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 165: 25 its, error_2 19.9830 mHa, E_gap 3.91540, Lambda 285.493, lambda_eff 47.1202, y 1.104 0.081 rho 32.0 (171 s)
+lbfgs 54 212 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 166: 54 its, error_2 19.9816 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.199 0.101 rho 32.0 (172 s)
+lbfgs 42 97 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 167: 42 its, error_2 19.9812 mHa, E_gap 3.91540, Lambda 285.493, lambda_eff 47.1202, y 1.249 0.113 rho 32.0 (173 s)
+lbfgs 88 235 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 168: 88 its, error_2 19.9796 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.287 0.130 rho 32.0 (174 s)
+lbfgs 37 141 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 169: 37 its, error_2 19.9792 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.274 0.122 rho 32.0 (175 s)
+lbfgs 46 126 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 170: 46 its, error_2 19.9792 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.250 0.084 rho 32.0 (176 s)
+lbfgs 26 80 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 171: 26 its, error_2 19.9792 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.223 0.111 rho 32.0 (176 s)
+lbfgs 178 384 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 172: 178 its, error_2 19.9778 mHa, E_gap 3.91540, Lambda 285.494, lambda_eff 47.1202, y 1.196 0.126 rho 32.0 (179 s)
+lbfgs 104 223 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 173: 104 its, error_2 19.9783 mHa, E_gap 3.91540, Lambda 285.491, lambda_eff 47.1200, y 1.127 0.116 rho 32.0 (180 s)
+lbfgs 46 154 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 174: 46 its, error_2 19.9811 mHa, E_gap 3.91540, Lambda 285.489, lambda_eff 47.1198, y 1.072 0.121 rho 32.0 (181 s)
+lbfgs 149 380 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 175: 149 its, error_2 19.9786 mHa, E_gap 3.91540, Lambda 285.489, lambda_eff 47.1198, y 1.107 0.111 rho 32.0 (183 s)
+lbfgs 62 174 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 176: 62 its, error_2 19.9787 mHa, E_gap 3.91540, Lambda 285.489, lambda_eff 47.1198, y 1.063 0.106 rho 32.0 (184 s)
+lbfgs 2 43 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 177: 2 its, error_2 19.9787 mHa, E_gap 3.91540, Lambda 285.489, lambda_eff 47.1198, y 1.022 0.115 rho 32.0 (185 s)
+lbfgs 202 458 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 178: 202 its, error_2 19.9892 mHa, E_gap 3.91540, Lambda 285.480, lambda_eff 47.1191, y 0.981 0.126 rho 32.0 (188 s)
+lbfgs 106 223 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 179: 106 its, error_2 19.9849 mHa, E_gap 3.91540, Lambda 285.482, lambda_eff 47.1192, y 1.277 0.080 rho 32.0 (189 s)
+lbfgs 136 371 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 180: 136 its, error_2 19.9783 mHa, E_gap 3.91540, Lambda 285.486, lambda_eff 47.1195, y 1.434 0.104 rho 32.0 (191 s)
+lbfgs 84 205 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 181: 84 its, error_2 19.9780 mHa, E_gap 3.91540, Lambda 285.485, lambda_eff 47.1195, y 1.380 0.115 rho 32.0 (193 s)
+lbfgs 25 79 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 182: 25 its, error_2 19.9779 mHa, E_gap 3.91540, Lambda 285.485, lambda_eff 47.1195, y 1.316 0.114 rho 32.0 (193 s)
+lbfgs 106 374 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 183: 106 its, error_2 19.9778 mHa, E_gap 3.91540, Lambda 285.485, lambda_eff 47.1195, y 1.250 0.127 rho 32.0 (195 s)
+lbfgs 86 201 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 184: 86 its, error_2 19.9785 mHa, E_gap 3.91540, Lambda 285.484, lambda_eff 47.1194, y 1.180 0.126 rho 32.0 (196 s)
+lbfgs 56 167 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 185: 56 its, error_2 19.9785 mHa, E_gap 3.91540, Lambda 285.484, lambda_eff 47.1194, y 1.132 0.114 rho 32.0 (197 s)
+lbfgs 299 614 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 186: 299 its, error_2 19.9888 mHa, E_gap 3.91540, Lambda 285.475, lambda_eff 47.1186, y 1.084 0.093 rho 32.0 (202 s)
+lbfgs 142 401 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 187: 142 its, error_2 19.9756 mHa, E_gap 3.91540, Lambda 285.480, lambda_eff 47.1191, y 1.366 0.120 rho 32.0 (204 s)
+lbfgs 38 118 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 188: 38 its, error_2 19.9753 mHa, E_gap 3.91540, Lambda 285.480, lambda_eff 47.1191, y 1.226 0.105 rho 32.0 (205 s)
+lbfgs 17 86 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 189: 17 its, error_2 19.9754 mHa, E_gap 3.91540, Lambda 285.480, lambda_eff 47.1191, y 1.074 0.127 rho 32.0 (205 s)
+lbfgs 18 100 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 190: 18 its, error_2 19.9790 mHa, E_gap 3.91540, Lambda 285.478, lambda_eff 47.1189, y 0.925 0.083 rho 32.0 (205 s)
+lbfgs 55 187 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 191: 55 its, error_2 19.9777 mHa, E_gap 3.91540, Lambda 285.478, lambda_eff 47.1189, y 0.895 0.122 rho 32.0 (206 s)
+lbfgs 6 11 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 192: 6 its, error_2 19.9777 mHa, E_gap 3.91540, Lambda 285.478, lambda_eff 47.1189, y 0.821 0.107 rho 32.0 (207 s)
+lbfgs 24 182 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 193: 24 its, error_2 19.9829 mHa, E_gap 3.91540, Lambda 285.475, lambda_eff 47.1187, y 0.747 0.123 rho 32.0 (207 s)
+lbfgs 181 437 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 194: 181 its, error_2 19.9830 mHa, E_gap 3.91540, Lambda 285.474, lambda_eff 47.1185, y 0.842 0.101 rho 32.0 (210 s)
+lbfgs 67 236 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 195: 67 its, error_2 19.9829 mHa, E_gap 3.91540, Lambda 285.473, lambda_eff 47.1185, y 0.939 0.126 rho 32.0 (211 s)
+lbfgs 156 334 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 196: 156 its, error_2 19.9819 mHa, E_gap 3.91540, Lambda 285.473, lambda_eff 47.1185, y 1.032 0.126 rho 32.0 (214 s)
+lbfgs 60 158 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 197: 60 its, error_2 19.9820 mHa, E_gap 3.91540, Lambda 285.473, lambda_eff 47.1185, y 1.092 0.126 rho 32.0 (215 s)
+lbfgs 2 20 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 198: 2 its, error_2 19.9820 mHa, E_gap 3.91540, Lambda 285.473, lambda_eff 47.1185, y 1.154 0.121 rho 32.0 (215 s)
+lbfgs 130 290 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+outer 199: 130 its, error_2 19.9792 mHa, E_gap 3.91540, Lambda 285.474, lambda_eff 47.1186, y 1.217 0.125 rho 32.0 (217 s)
+moves 0 {"error_1": 0.013199617500564583, "error_2": 0.01997915141418136, "Lambda": 285.472258868396, "E_gap": 3.915397375360044, "lambda_eff": 47.11840754541547}
+moves 1 {"error_1": 0.01310803874118248, "error_2": 0.019979151414190537, "Lambda": 285.4717475165281, "E_gap": 3.915397375345492, "lambda_eff": 47.11836505351335}
+moves 2 {"error_1": 0.013292211186011848, "error_2": 0.01997915141419982, "Lambda": 285.4715328453713, "E_gap": 3.915397375316388, "lambda_eff": 47.11834721479512}
+RESULT {"error_1": 0.013292211186011848, "error_2": 0.01997915141419982, "Lambda": 285.4715328453713, "E_gap": 3.915397375316388, "lambda_eff": 47.11834721479512}

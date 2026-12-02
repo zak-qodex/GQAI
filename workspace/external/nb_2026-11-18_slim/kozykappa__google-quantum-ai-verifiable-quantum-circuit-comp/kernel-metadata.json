@@ -1,0 +1,33 @@
+{
+  "id": "kozykappa/google-quantum-ai-verifiable-quantum-circuit-comp",
+  "id_no": 140375981,
+  "title": "Google Quantum AI: Verifiable Quantum Circuit Comp",
+  "code_file": "google-quantum-ai-verifiable-quantum-circuit-comp.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "busyaprime/33-qcc-v8-members",
+    "manwithacat/kickmix-fork-wheels",
+    "yoyobar/qcc-2298-submission-20261030",
+    "yoyobar/qcc-chem-v44-20261030",
+    "heliosli/qcc-circuits-live",
+    "somejoint/qcc-ladder-parts",
+    "samanyu1808/vqcc-credited-public-circuits-syed",
+    "dmitriigluzdov/vqcc-femoco-public-factorization",
+    "syed3000/vqcc-own-circuit-portfolio",
+    "ahmedberatozer/vqcc-v14-psd-projective-portfolio",
+    "ahmedberatozer/vqcc-v23-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

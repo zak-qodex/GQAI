@@ -1,0 +1,25 @@
+{
+  "id": "rishabhbafnaiiitd/frontier-quantum-circuit-compilation",
+  "id_no": 145802718,
+  "title": "Frontier Quantum Circuit Compilation",
+  "code_file": "frontier-quantum-circuit-compilation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "junmiaotiao/qcc-frontier-20261118w",
+    "ghazarosbarseghyan91/vqcc-combo-candidates",
+    "manwithacat/vqcc-hedge-wizardry"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

@@ -1,0 +1,253 @@
+# ---- [markdown]
+# QCC: Gap-3 Residue Repair and C43 Native Compiler
+
+## Joint C43 refinement and cheaper repaired DQI
+
+This update lowers chemistry cost to **332,967,475.8315**, at unchanged
+16,532 Toffolis / 428 qubits, using joint weight/offset refinement and an
+active-L1 LP/Cayley coefficient gauge. The repaired decoder saves 70 static
+Toffolis versus V1, retaining the generic gap-three completion and node5/node7
+protections. Precommitted local composite estimates are **23.282823 / 23.282832**.
+These are local estimates, not new observed competition scores. V1 scored23.27202.
+
+Chemistry and all15loaders plus DQI are rebuilt from pinned sources. Both changed
+tasks receive fresh full official checks, with two precommitted conditions each;
+all39selected DQI regression fixtures are replayed. The unchanged Ehan inverse's
+complete200540928shot V1/run364220077 hosted result is reused by exact binary hash,
+explicitly distinguished from fresh execution. All three tasks have full evidence.
+The output is an18member submission ZIP and scoped audit. No automatic submission.
+
+# ---- [code] (3480 chars)
+import gc,hashlib,importlib.util,json,math,os,pathlib,shutil,subprocess,sys,tempfile,time,zipfile
+import numpy as np
+import pandas as pd
+from IPython.display import display
+INPUT=pathlib.Path('/kaggle/input');WORK=pathlib.Path('/kaggle/working')
+COMP=next(p.parents[2] for p in INPUT.rglob('verify_submission_invsqrt.py') if p.parents[2].name=='google-verifiable-quantum-circuit-compilation')
+sys.path[:0]=[str(COMP/'kickmix'),str(COMP/'verifiers')]
+import kickmix as km
+def sha256(p):
+    with open(p,'rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+SUB=pathlib.Path(tempfile.mkdtemp(prefix='qcc-gap3-submission-'))
+SRC=pathlib.Path(tempfile.mkdtemp(prefix='qcc-gap3-source-'))
+EXPECTED_MEMBERS={'dfthcsos/angle_k_0.kmb': '6d1e8a1e6fa7b4d3cb45278334c763b284f3c929cbcf7601ef5c0ca71e7f7c3f', 'dfthcsos/angle_k_1.kmb': '595f2f05c97b3db3f388590b9998b98dc15dcdb769180c82f66ad40d175b3310', 'dfthcsos/angle_k_10.kmb': 'e397a89d34c613f7a9ac8c34b76e5851ea4483235cd6895a728b91930c34f080', 'dfthcsos/angle_k_11.kmb': 'a58b71a609dc9e59b1c5cf0a27d40eea0a6373566e13d8dd231af5e319cf61bf', 'dfthcsos/angle_k_12.kmb': '14d4bb2c23d5385e8f38a60e3d9fc9f8d6960efb8e0eaaf8d8b6812a9841e70b', 'dfthcsos/angle_k_13.kmb': '24a7c562d83a65d55c8eaa2443261e3f0b48271923faaff1cbc27d29e81f67f0', 'dfthcsos/angle_k_14.kmb': 'b79c6361f06517f45a789e53eec45c04d94110546b0d30a1400a92b6a5c2c487', 'dfthcsos/angle_k_2.kmb': 'ab09b568fa5da577e4ebedc9c3bc78fa808fee53d643a5604c68d48d61b500c3', 'dfthcsos/angle_k_3.kmb': '46c6fc19e9dbf9d17646e57ac00423e55d732808958cc4d9164d9f78b894c85a', 'dfthcsos/angle_k_4.kmb': 'f158bfdc27946abb53592765ae53e3602bd4a011d7b7bd88b81dc083dae1cdde', 'dfthcsos/angle_k_5.kmb': '42181bf105d347179b66c151c4062ca6e4440d380730078f6e8719edcd136853', 'dfthcsos/angle_k_6.kmb': '48de7556bad5e49b90386172f2c1dd328ec2dc59eef4e11f7318fa006d68be78', 'dfthcsos/angle_k_7.kmb': 'dacdd8890523e3663f5a380cf000f1f1dbcd38a1770beeba22eebcf3fa79feb7', 'dfthcsos/angle_k_8.kmb': '856998caf7bb4e1753c2e653d65683f17a3419ac023e1a461d01c05192214f1b', 'dfthcsos/angle_k_9.kmb': 'aaa58e8c6155513b8fc9e9edc951689d379904841a28312b22ebf8569d662e06', 'dfthcsos/submission.npz': '464d89ec49a05c0d2f53d24e3392494238cf64fcf65ba9902c131da1b1b39b21', 'dqi.kmb': '3d0aecffedb1f32179e8bb0126bcea622b5c7ee9169c68fbf660e49a0ad1ef7a', 'invsqrt.kmb': 'bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47'}
+SOURCE_MANIFEST_SHA='bd4223e9ff83a1559a563ca8c7f7bf0cb4932c7e393eb46a4b7a2ea3e4334dfc'
+
+MANIFEST={'files':[{'file':n,'sha256':h} for n,h in EXPECTED_MEMBERS.items()]}
+matches=[p for p in INPUT.rglob('qcc_joint_c43_release_manifest.json') if sha256(p)==SOURCE_MANIFEST_SHA]
+assert len(matches)==1,'Attach the exact QCC C43 and Gap3 Reproducible Research Inputs dataset'
+source_manifest=matches[0];bundle=json.loads(source_manifest.read_text())
+assert bundle['expected_submission_members']==EXPECTED_MEMBERS
+for name,digest in bundle['files'].items():
+    q=pathlib.PurePosixPath(name);assert not q.is_absolute() and '..' not in q.parts
+    source=source_manifest.parent/name;assert sha256(source)==digest,name
+    target=SRC/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
+assert not any(n.endswith('.kmb') and not n.startswith('inherited_inverse/') for n in bundle['files'])
+shutil.copyfile(SRC/'inherited_inverse/invsqrt.kmb',SUB/'invsqrt.kmb')
+print('Authenticated',len(bundle['files']),'input files. Only the inherited inverse is compiled input.',flush=True)
+
+# ---- [markdown]
+## Source reproduction and measured changes
+
+Marculera supplies the R9/B143/C43/8bit dictionary/factor lineage. Our recovered
+product certificates and lifetime allocator still emit all15loaders at128qubits,
+4763ANDs per traversal. This update changes the derived coefficients, not that
+AND count: lambda_eff47.0712009639->47.0579114523, error1=19.8244295582mHa,
+error2=19.9947110864mHa. Both official limits are20mHa. Ahmed Berat Ozer's
+QR residual, implicit-gap and barrier mechanisms are credited; our guarded
+adaptation and active-L1 LP/Cayley implementation reduce the exact objective.
+Full training sources/seeds/reports are included; portable replay does not
+retrain the Hamiltonian and includes no gated molecular target data.
+
+SomeJoint supplies the decoder architecture/arithmetic. Our generic completion,
+node5/node7 policy, zero-word SWAP elimination and forward zero-predicate reuse
+give891qubits/491874staticT. The reverse converter remains intact. All18member
+hashes must match the independently verified local candidate after source builds.
+
+# ---- [code] (852 chars)
+env={**os.environ,'PYTHONPATH':os.pathsep.join([str(COMP/'kickmix'),str(COMP/'verifiers')]),'PYTHONNOUSERSITE':'1','PYTHONDONTWRITEBYTECODE':'1'}
+build_times={}
+for name,folder in [('chemistry','chemistry'),('dqi','dqi')]:
+    start=time.monotonic();print('Building',name,'from pinned source',flush=True)
+    subprocess.run([sys.executable,str(SRC/folder/'rebuild_native.py'),'--out',str(SRC/(name+'-build'))],env=env,check=True)
+    build_times[name]=time.monotonic()-start
+shutil.copytree(SRC/'chemistry-build',SUB/'dfthcsos')
+shutil.copyfile(SRC/'dqi-build/dqi.kmb',SUB/'dqi.kmb')
+assert {p.relative_to(SUB).as_posix() for p in SUB.rglob('*') if p.is_file()}==set(EXPECTED_MEMBERS)
+for n,h in EXPECTED_MEMBERS.items():assert sha256(SUB/n)==h,n
+print('All18generated/inherited member hashes match the independently checked local hybrid.',flush=True)
+
+# ---- [code] (20332 chars)
+# Unchanged public Google Quantum AI metric source (Apache-2.0).
+# https://www.kaggle.com/code/metric/google-quantum-ai-metric
+METRIC_SOURCE = '"""Kaggle metric for 161954: verifiable quantum circuit compilation benchmarks.\n\nA submission is an archive holding one entry per benchmark, with every circuit in either the text\n(.kmx) or the binary (.kmb) kickmix format:\n\n    invsqrt.kmx or invsqrt.kmb   Benchmark I: phasing by beta / sqrt(x), at n_p = 10.\n    dqi.kmx or dqi.kmb           Benchmark II: the DQI Reed-Solomon decoder, RS(4095, 4025) over GF(2^12).\n    dfthcsos/                    Benchmark III: the DFTHC-SOS block encoding of FeMoCo76o113e, as the\n                                 ANGLE_k circuits angle_k_0 ... angle_k_<n-1>, each .kmx or .kmb,\n                                 and submission.npz, holding the factorization and the Givens tree.\n\nEach benchmark is checked by its verifier, from the competition data, which simulates the circuits on many test inputs,\nrejects the submission if any test fails, and otherwise returns its cost (lower is better). Each\nleaderboard split seeds the simulations with its own secret salt, so every benchmark is verified once\nper split. A split\'s score is the geometric mean over the benchmarks of `baseline_cost / cost`: the\nhosts\' reference submissions score 1.0, and halving every benchmark\'s cost scores 2.0.\n\nThe verifiers and kickmix come from the competition data itself, attached to the metric, so it scores\nwith exactly the files participants download: verifiers/ and kickmix/, built by the 161954 prep\npipeline from pinned commits of the hosts\' code and Qualtran. kickmix.so is compiled for that\nbuild\'s Kaggle image, so the metric must run in that same image. To run the metric locally instead,\ninstall kickmix and the verifiers; local installs take precedence over the competition data.\n"""\n\nimport json\nimport math\nimport pathlib\nimport random\nimport stat\nimport sys\nimport time\nimport tokenize\nimport zipfile\nimport zlib\nfrom collections.abc import Callable, Mapping\nfrom typing import Any\n\nimport numpy as np\nimport pandas as pd\n\n# kickmix/ and verifiers/ in the competition data, at the 161954 prep pipeline\'s COMPETITION_DATA_MOUNT.\nKICKMIX_DIR = \'/kaggle/input/competitions/google-verifiable-quantum-circuit-compilation/kickmix\'\nVERIFIERS_DIR = \'/kaggle/input/competitions/google-verifiable-quantum-circuit-compilation/verifiers\'\n# Where the orchestrator, and run_metric_locally, put the solution and metadata files.\nEVAL_INPUTS_DIR = pathlib.Path(\'/kaggle/input/competition_evaluation\')\n\n# Every kickmix instruction, as named by Circuit.operation_statistics. Listing them rejects any\n# instruction a future Qualtran adds until it is reviewed. INFO_TAG is a no-op in simulation;\n# kickmix\'s CircuitBuilder emits it around every iadd and isub. DEBUG_PRINT is a no-op too, as every\n# verifier\'s simulator ignores it, but its qubit and bit ids still count toward the 
+...[truncated]...
+e\')\n    details = {\n        benchmark: {\'cost\': cost, \'improvement_over_baseline\': baseline_cost / cost, \'seconds\': run_seconds}\n        for benchmark, cost, baseline_cost, run_seconds in zip(\n            merged[\'benchmark\'], merged[\'cost\'], merged[\'baseline_cost\'], merged[\'seconds\'], strict=True\n        )\n    }\n    ratios = [benchmark_details[\'improvement_over_baseline\'] for benchmark_details in details.values()]\n    return math.prod(ratios) ** (1 / len(ratios)), details\n'
+
+import importlib.util, gc
+import numpy as np
+import pandas as pd
+from IPython.display import display
+metric_path = WORK / 'official_metric_readers.py'
+metric_path.write_text(METRIC_SOURCE, encoding='utf-8')
+spec = importlib.util.spec_from_file_location('official_metric', metric_path)
+metric = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(metric)
+npz_spec = {'U': ('f', ('R', 'B', 76)), 'W': ('f', ('R', 'B', 'C')),
+            'H2_I': ('f', ('R', 'C')), 'H1_I': ('f', ()),
+            'Hsym_lower': ('f', (2926,)), 'tree_edges': ('iu', (75, 2))}
+params = metric.read_npz(SUB / 'dfthcsos/submission.npz', npz_spec)
+reader_rows = []
+for item in MANIFEST['files']:
+    name = item['file']
+    if not name.endswith('.kmb'):
+        continue
+    cap = 1 if name == 'invsqrt.kmb' else 4165 if name == 'dqi.kmb' else 128
+    circ = metric.read_circuit(SUB / name, cap)
+    reader_rows.append({'file': name, 'qubits': int(circ.num_qubits),
+                        'static_Toffoli': int(circ.operation_statistics().num_toffoli_like),
+                        'sha256': item['sha256']})
+    del circ
+    gc.collect()
+assert len(reader_rows) == 17 and len(MANIFEST['files']) == 18
+assert {r['file'] for r in reader_rows if r['file'].startswith('dfthcsos/')} == {
+    f'dfthcsos/angle_k_{i}.kmb' for i in range(15)}
+print('Official input readers: PASS; factor shapes', {k: list(v.shape) for k,v in params.items()})
+pd.DataFrame(reader_rows).to_csv(WORK / 'member_hashes.csv', index=False)
+
+# ---- [markdown]
+## Fresh changed-task checks and explicit inverse evidence reuse
+
+Official verifier sources, penalties and full shot counts are unchanged.
+Chemistry runs87232shots at each of two precommitted conditions. DQI runs102400
+per condition and must equal the complete local-stock result in every field.
+The unchanged inverse's200540928shot PASS is imported from the authenticated
+V1/run364220077 audit only after binary hash and verifier hash equality checks.
+It is not claimed as a fresh inverse run. These are public precommitted seeds,
+not the hidden competition salt. Failures are never dropped or penalties changed.
+
+# ---- [code] (5618 chars)
+EXPECTED_VERIFIERS={'dqi': 'f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65', 'invsqrt': 'ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a', 'dfthcsos': '0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d'}
+LOCAL_DQI={'A': {'status': 'PASS', 'score': 402977080084.2551, 'm': 4095, 'n': 70, 'degree': 12, 'r': 2016, 'verified_shots': 102400, 'value_errors': 0, 'phase_errors': 0, 'empirical_error_rate': 0.0, 'effective_error_rate': 0.0008660587301657926, 'log2_delta': -128.0, 'repetition_factor': 1.1912604648115832, 'mean_error_weight': 31.046737331746634, 'toffoli_count': 426106.54875, 'max_toffoli_count': 491874, 'reaction_depth': 70202, 'num_ops': 63255853, 'shot_operation_counts': {'NEG': 22581944, 'BIT_INVERT': 166570635341, 'BIT_STORE0': 23174756488, 'BIT_STORE1': 4644715511, 'X': 25792462668, 'Z': 2974892622, 'R': 5871034486, 'HMR': 9025361242, 'CX': 5504815173282, 'CZ': 45480819692, 'SWAP': 165143518118, 'CSWAP': 1513267200, 'CCX': 41969383998, 'CCZ': 150659394, 'INFO_TAG': 1927782400, 'POP_CONDITION': 12005478400, 'PUSH_CONDITION': 12005478400}, 'num_qubits': 891, 'num_bits': 104268, 'circuit_sha256': '3d0aecffedb1f32179e8bb0126bcea622b5c7ee9169c68fbf660e49a0ad1ef7a'}, 'B': {'status': 'PASS', 'score': 402976590314.46124, 'm': 4095, 'n': 70, 'degree': 12, 'r': 2016, 'verified_shots': 102400, 'value_errors': 0, 'phase_errors': 0, 'empirical_error_rate': 0.0, 'effective_error_rate': 0.0008660587301657926, 'log2_delta': -128.0, 'repetition_factor': 1.1912604648115832, 'mean_error_weight': 31.046737331746634, 'toffoli_count': 426106.03086914064, 'max_toffoli_count': 491874, 'reaction_depth': 70202, 'num_ops': 63255853, 'shot_operation_counts': {'NEG': 22577755, 'BIT_INVERT': 166569288613, 'BIT_STORE0': 23174755352, 'BIT_STORE1': 4644606984, 'X': 25792333844, 'Z': 2974984665, 'R': 5870981270, 'HMR': 9025308044, 'CX': 5504815016527, 'CZ': 45481382797, 'SWAP': 165143493993, 'CSWAP': 1513267200, 'CCX': 41969330818, 'CCZ': 150659543, 'INFO_TAG': 1927782400, 'POP_CONDITION': 12005478400, 'PUSH_CONDITION': 12005478400}, 'num_qubits': 891, 'num_bits': 104268, 'circuit_sha256': '3d0aecffedb1f32179e8bb0126bcea622b5c7ee9169c68fbf660e49a0ad1ef7a'}}
+for task,name in [('dqi','dqi/verify_submission_dqi.py'),('invsqrt','invsqrt/verify_submission_invsqrt.py'),('dfthcsos','dfthcsos/verify.py')]:
+    assert sha256(COMP/'verifiers'/name)==EXPECTED_VERIFIERS[task],('Official verifier changed',task)
+from dfthcsos import verify as vdft
+from dqi import verify_submission_dqi as DQI
+results={};timings={};SALT='notebook-verification'
+for task in ['dfthcsos','dqi']:
+    start=time.monotonic();print('Starting FULL',task,flush=True)
+    if task=='dfthcsos':r=vdft.verify(str(SUB/'dfthcsos'),salt=SALT,seed=20261029173)
+    else:
+        c=km.Circuit.from_file(SUB/(task+'.kmb'),format='kmb')
+        r=DQI.verify(c,DQI.ProblemSpecDQI.benchmark_instance(),salt=SALT,seed=2026102801)
+        del c;gc.collect()
+    assert r['status']=='PASS' and r['verified_shots']=={'dfthcsos':87232,'dqi':102400,'invsqrt':200540928}[task]
+    results[task]=r;timings[task]=time.monotonic()-start
+    (WORK/(task+'_full_result.json')).write_text(json.dumps(r,indent=2))
+    print(task,'FULL PASS cost',r['score'],'seconds',timings[task],flush=True)
+prior_audit=json.loads((SRC/'prior_evidence/hosted_v1_audit.json').read_text())
+inverse_result=prior_audit['task_results']['invsqrt']
+assert inverse_result['status']=='PASS' and inverse_result['verified_shots']==200540928
+assert prior_audit['verifier_hashes']['invsqrt']==EXPECTED_VERIFIERS['invsqrt']
+assert inverse_result['circuit_sha256']==sha256(SUB/'invsqrt.kmb')==EXPECTED_MEMBERS['invsqrt.kmb']
+results['invsqrt']=inverse_result;timings['invsqrt']=None
+print('Unchanged inverse: FULL V1 evidence REUSED by exact hash; not fresh.',flush=True)
+assert results['dqi']==LOCAL_DQI['A'],'Full local-stock / Kaggle DQI result mismatch'
+assert results['invsqrt']['circuit_sha256']==EXPECTED_MEMBERS['invsqrt.kmb']
+assert results['dfthcsos']['num_qubits']==428 and results['dfthcsos']['toffoli_count']==16532
+assert math.isclose(results['dfthcsos']['score'],332967475.83147526,rel_tol=2e-12)
+c=km.Circuit.from_file(SUB/'dqi.kmb',format='kmb');start=time.monotonic()
+condition_B=DQI.verify(c,DQI.ProblemSpecDQI.benchmark_instance(),salt='c43-hybrid-precommitted-confirmation-20261031',seed=2026103102)
+assert condition_B==LOCAL_DQI['B'],'Full conditionB local-stock / Kaggle mismatch'
+del c;gc.collect();timings['dqi_B']=time.monotonic()-start
+(WORK/'dqi_B_full_result.json').write_text(json.dumps(condition_B,indent=2))
+start=time.monotonic()
+chemistry_B=vdft.verify(str(SUB/'dfthcsos'),salt='refresh-after-408-precommitted-independent-20261029',seed=20261029174)
+assert chemistry_B['status']=='PASS' and chemistry_B['verified_shots']==87232
+assert math.isclose(chemistry_B['score'],results['dfthcsos']['score'],rel_tol=2e-12)
+timings['chemistry_B']=time.monotonic()-start
+(WORK/'chemistry_B_full_result.json').write_text(json.dumps(chemistry_B,indent=2))
+print('Second fresh full chemistry condition PASS.',flush=True)
+REF={'invsqrt':2076774.233715282,'dqi':24439463583672.93,'dfthcsos':3355599588.3155375}
+gms=[(REF['invsqrt']/results['invsqrt']['score']*REF['dfthcsos']/results['dfthcsos']['score']*REF['dqi']/r['score'])**(1/3) for r in [results['dqi'],condition_B]]
+print('Measured GM A/B (inverse full evidence reused):',gms,'; not observed public scores',flush=True)
+display(pd.DataFrame([dict(task=t,cost=r['score'],Q=r['num_qubits'],T=r.get('toffoli_count'),shots=r['verified_shots']) for t,r in results.items()]))
+
+# ---- [markdown]
+## Why the pole was a misleading clue
+
+The captured weight31case and a clean control both have a terminal external16pole.
+Native extraction matches34scalarheads and synthesis gives the correct ratio with
+locator D·x⁴. The failure appears in residue conversion: a degree5→2 Euclid gap
+falls outside the inherited solver's supported1/2gap charts.
+
+For F=x²F3 of degree5 and G=a·x², adding1toF changes only the two-dimensional
+nullspace block of the Bezout matrix by a·[[0,1],[1,0]]. Compatible payloads are
+divisible byx², so their meaningful solution stays unchanged. Formal degree5
+reciprocal reversal conjugates the completed matrix by coefficient reversal and
+reduces the leading gap to2. All guards, permutations and the completion bit are
+undone. One quantum predicate is retained across forward and reverse conversion.
+
+Our exact scalar audit checked4096coefficient cases/8192compatible right-hand sides.
+The native implementation fixed512/512failures, retained all39fixtures, and passed
+all49141basis-mask probes at each of two measurement seeds on the captured syndrome.
+These last rows are historical local evidence. The following39fixture replay is
+fresh on this host. Other large degree gaps remain outside a universal proof.
+
+# ---- [code] (1372 chars)
+def probe_case(c,case,seed):
+    spec=DQI.ProblemSpecDQI.benchmark_instance();s,m,a=DQI.validate_registers(c,spec)
+    syn=np.tile(np.asarray(case['syndromes'],np.int64),(256,1));mask=np.tile(np.asarray(case['mbuc_masks'],np.int64),(256,1))
+    sim=km.Simulator(batch_size=256,debug_print=False,seed=seed);sim.use_same_registers_as(c)
+    bits=DQI.to_bits(syn,12);sim.write_across_shots(km.array(s),bits);sim.write_across_shots(km.array(m),DQI.to_bits(mask,12));sim.do(c)
+    diff=sim.read_across_shots(km.array(s))^bits;junk=sim.read_across_shots(km.array(a))
+    val=diff.any(0)|junk.any(0);phase=(sim.read_phase_flipped_across_shots()^bool(case['expected_phase_flip']))&~val
+    return dict(replicas=256,value_errors=int(val.sum()),phase_errors=int(phase.sum()))
+cases=[json.loads(x) for x in (SRC/'dqi/regression_cases.jsonl').read_text().splitlines() if x.strip()]
+assert len(cases)==39;c=km.Circuit.from_file(SUB/'dqi.kmb',format='kmb');diagnostics=[]
+for i,case in enumerate(cases):
+    for seed in [2026102801,2026102802]:diagnostics.append(dict(case=i,measurement_seed=seed,**probe_case(c,case,seed)))
+del c;gc.collect()
+assert len(diagnostics)==78 and all(x['value_errors']==x['phase_errors']==0 for x in diagnostics)
+(WORK/'regression39.json').write_text(json.dumps(diagnostics,indent=2));print('39fixtures,19968fresh hosted replicas, zero errors.',flush=True)
+
+# ---- [markdown]
+## Attribution and output
+
+Marculera supplies the C43 chemistry family; our compiler adaptation and offset
+integration preserve it, with Kirill exact-pair polish credited. Ahmed Berat Ozer QR/implicit-gap/barrier mechanisms and the augmented-gauge lineage are credited for this update; our active-L1/Cayley implementation and guarded adaptation are derived contributions. SomeJoint V22
+supplies the decoder architecture, arithmetic and source lineage. Our contribution
+is the node5/node7 policy transfer, exact failure diagnosis, guarded common-x²
+completion and paired-predicate implementation, zero-word SWAP removal and forward guard/solver zero-predicate reuse. The62Qinverse is Ehan's credited
+twoAND improvement, acquired byte-exact from Alex V71 on the yoyobar/Ahmed/
+busyaprime/mrmeows lineage. Independent inverse source generation is not claimed.
+All component notices/licenses remain in the attached bundle.
+
+Sources: [SomeJoint](https://www.kaggle.com/code/somejoint/quantum-circuits-23-17-local-gm-889-qubit-dqi),
+[Marculera](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian),
+[Alex](https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio).
+The archive is ready only when every source, native reader, full verification,
+regression and ZIP member gate below has passed. No automatic competition entry.
+
+# ---- [code] (1939 chars)
+member_hashes={p.relative_to(SUB).as_posix():sha256(p) for p in SUB.rglob('*') if p.is_file()}
+assert member_hashes==EXPECTED_MEMBERS
+archive=WORK/'submission.zip'
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for name in sorted(member_hashes):z.write(SUB/name,name)
+with zipfile.ZipFile(archive) as z:
+    assert len(z.namelist())==18 and set(z.namelist())==set(member_hashes)
+    for name,digest in member_hashes.items():
+        with z.open(name) as f:assert hashlib.file_digest(f,'sha256').hexdigest()==digest
+audit=dict(status='FRESH_HOSTED_CHANGED_TASKS_AND39CASE_PASS_WITH_EXACT_INVERSE_REUSE',member_hashes=member_hashes,zip_sha256=sha256(archive),source_manifest_sha256=SOURCE_MANIFEST_SHA,
+           fresh_all_tasks_pass=False,all_tasks_have_full_pass_evidence=True,task_results=results,full_task_results=results,dqi_condition_B=condition_B,chemistry_condition_B=chemistry_B,
+           fresh_task_results={k:results[k] for k in ['dfthcsos','dqi']},reused_inverse_evidence={**bundle['reused_inverse_evidence'],'result':results['invsqrt']},
+           local_composite_estimates=gms,full_local_stock_host_dqi_A_exact=results['dqi']==LOCAL_DQI['A'],full_local_stock_host_dqi_B_exact=condition_B==LOCAL_DQI['B'],
+           source_build_times=build_times,verification_times=timings,fixed_case_diagnostics=diagnostics,universal_dqi_correctness_proven=False,
+           observed_new_public_score=None,submitted_automatically=False,verifier_hashes=EXPECTED_VERIFIERS)
+(WORK/'reproduction_audit.json').write_text(json.dumps(audit,indent=2))
+with zipfile.ZipFile(WORK/'source_bundle.zip','w',zipfile.ZIP_DEFLATED) as z:
+    for name in sorted(bundle['files']):
+        if not name.endswith('.kmb'):z.write(SRC/name,name)
+    z.write(source_manifest,'qcc_joint_c43_release_manifest.json')
+print('READY submission.zip',audit['zip_sha256'],';18members exact. Nothing submitted automatically.',flush=True)

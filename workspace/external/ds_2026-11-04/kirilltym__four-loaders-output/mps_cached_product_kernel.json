@@ -1,0 +1,31 @@
+{
+  "device": "mps",
+  "status": "PASS",
+  "cases": 80,
+  "preconditions": "Initial scratch q844/q848/q853 zero; start product a*b equals end product c*d. Both outcomes of the one added HMR, arbitrary accumulator/phase target, all four controls covered.",
+  "old_kernel": [
+    "CCX q885 q889 q881",
+    "CCZ q886 q850 q840"
+  ],
+  "new_kernel": [
+    "CCX q885 q889 q844",
+    "CX q844 q881",
+    "SWAP q844 q848",
+    "SWAP q848 q844",
+    "SWAP q844 q848",
+    "SWAP q848 q853",
+    "CZ q853 q840",
+    "HMR q853 b101621",
+    "CZ q886 q850 if b101621"
+  ],
+  "values": "PASS",
+  "phase": "PASS",
+  "scratch": "PASS",
+  "negative_control": {
+    "remove": "final CZ if b101621",
+    "value_failures": 0,
+    "phase_failures": 4,
+    "expected": "FAIL"
+  },
+  "scope": "Exhaustive coupled start/end product kernel under stated equality, complementary to a separate global symbolic cache/lifetime audit; not a whole-DQI proof or a new native verifier run."
+}

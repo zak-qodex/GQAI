@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "full_unchanged_official_verifier": true,
+  "shots_per_address": 64,
+  "source_pins_checked_before_and_after": true,
+  "submission_bytes_unchanged_during_verification": true,
+  "protected_raw_NPY_sha256": {
+    "H1_I.npy": "7d330c793cc3f69fa3e8fde6fb92fb0beb228b988263c87a129b482d1b5cc6e5",
+    "Hsym_lower.npy": "36ccc4a1c76660ca82a2ba2c6dc6802e8f26b8bf5dbcbc610479e9ba8279f11b",
+    "tree_edges.npy": "e5715b7e43e456271a966711075f6f18f80f4f1a64d49de8e2c536c0f17ebb26"
+  },
+  "circuit_and_NPZ_byte_identical_rebuild": true,
+  "exact_arbitrary_target_all_HMR_proofs": true,
+  "official_score": 392199879.9076627,
+  "reference_cost": 3355599588.3155365,
+  "chemistry_ratio": 8.555840427859284,
+  "elapsed_seconds": 41.96090858399839
+}

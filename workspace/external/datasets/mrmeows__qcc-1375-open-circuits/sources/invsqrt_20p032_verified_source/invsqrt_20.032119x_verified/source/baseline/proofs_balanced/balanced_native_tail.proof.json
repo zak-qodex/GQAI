@@ -1,0 +1,63 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "900aa6423fedd920f47966a20caeed1c858db0f3ee0675be6d38b59fd5a726cc",
+  "output_sha256": "58e4edb392882e6016efb9814be2691d4033e7d72ad57ad19a7b75e982a4a0c9",
+  "reference_sha256": "bab22ebebaf88727b555beaf065a4e908177a4c17343ab3dc85d8cdc47f652e4",
+  "reference_interval": [
+    19206,
+    19213
+  ],
+  "start": 19243,
+  "stop": 19250,
+  "structural_candidates": [
+    19243,
+    31990
+  ],
+  "sampled_function_matches": [
+    19243,
+    31990
+  ],
+  "selected_only_above63": true,
+  "physical_mapping": {
+    "14": 14,
+    "56": 61,
+    "35": 35,
+    "36": 47,
+    "21": 36,
+    "52": 60,
+    "18": 18,
+    "19": 19
+  },
+  "old_gates": [
+    "CCX q14 q61 q35",
+    "CX q47 q36",
+    "CCX q35 q60 q47",
+    "CX q47 q36",
+    "CX q35 q60",
+    "HMR q35 b0",
+    "CZ q14 q61 if b0"
+  ],
+  "new_gates": [
+    "CX q47 q36",
+    "CX q18 q19",
+    "CCX q14 q19 q47",
+    "CX q18 q19",
+    "CX q47 q36",
+    "CCX q14 q61 q60"
+  ],
+  "all_control_functions_match_reference": true,
+  "product_identity_checked_on_every_input": true,
+  "all_endpoint_functions_equal": true,
+  "all_independent_measurement_phase_coefficients_equal": true,
+  "removed_measurement_phase_cancels_exactly": true,
+  "removed_b0_dead_before_unconditional_overwrite": true,
+  "added_toffolis": 0,
+  "new_measurements": 0,
+  "static_toffolis": 1483,
+  "peak_live": 64,
+  "kmb_sha256": "ae4f4150ceac2249c2c1bb7eb4b2b4588d466d276e49828b20e14a1703b08c0a",
+  "Q": 64,
+  "T": 1,
+  "fine": 44
+}

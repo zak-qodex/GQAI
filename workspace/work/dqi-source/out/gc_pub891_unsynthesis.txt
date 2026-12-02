@@ -1,0 +1,72 @@
+﻿group  tof
+    0     514
+    1     664
+    2     718
+    3     718
+    4     718
+    5     718
+    6     718
+    7     718
+    8     718
+    9     730
+   10     799
+   11     799
+   12     799
+   13     799
+   14     799
+   15     799
+   16   27730
+   17    1098
+total 40556
+   g 0 inverse12 norm                       41
+   g 0 inverse12 products                   75
+   g 0 inverse12 scalar                     54
+   g 1 inverse12 norm                        4
+   g 2 inverse12 norm                       15
+   g 2 inverse12 products                   25
+   g 2 inverse12 scalar                     18
+   g 3 inverse12 norm                       15
+   g 3 inverse12 products                   25
+   g 3 inverse12 scalar                     18
+   g 4 inverse12 norm                       15
+   g 4 inverse12 products                   25
+   g 4 inverse12 scalar                     18
+   g 5 inverse12 norm                       15
+   g 5 inverse12 products                   25
+   g 5 inverse12 scalar                     18
+   g 6 inverse12 norm                       15
+   g 6 inverse12 products                   25
+   g 6 inverse12 scalar                     18
+   g 7 inverse12 norm                       15
+   g 7 inverse12 products                   25
+   g 7 inverse12 scalar                     18
+   g 8 inverse12 norm                       15
+   g 8 inverse12 products                   25
+   g 8 inverse12 scalar                     18
+   g 9 inverse12 norm                       15
+   g 9 inverse12 products                   25
+   g 9 inverse12 scalar                     18
+   g10 inverse12 norm                       30
+   g10 inverse12 products                   50
+   g10 inverse12 scalar                     36
+   g11 inverse12 norm                       30
+   g11 inverse12 products                   50
+   g11 inverse12 scalar                     36
+   g12 inverse12 norm                       30
+   g12 inverse12 products                   50
+   g12 inverse12 scalar                     36
+   g13 inverse12 norm                       30
+   g13 inverse12 products                   50
+   g13 inverse12 scalar                     36
+   g14 inverse12 norm                       30
+   g14 inverse12 products                   50
+   g14 inverse12 scalar                     36
+   g15 inverse12 norm                       30
+   g15 inverse12 products                   50
+   g15 inverse12 scalar                     36
+   g16 inverse12 norm                      165
+   g16 inverse12 products                  275
+   g16 inverse12 scalar                    198
+   g17 inverse12 norm                       30
+   g17 inverse12 products                   50
+   g17 inverse12 scalar                     36

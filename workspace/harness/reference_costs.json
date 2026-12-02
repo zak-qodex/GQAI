@@ -1,0 +1,10 @@
+{
+  "_note": "Reference costs from our runs of the shipped verifiers on sample_submission/ with the bundled kickmix.so, empty salt, default shot schedules, 2026-11-03 (WSL2 Ubuntu 26.04, Python 3.13.18, numpy 2.5.4, scipy 1.18.1). They match the brief's figures 2,076,774 / 2.443946e13 / 3,355,599,588.3.",
+  "invsqrt": {"cost": 2076774.233715282, "num_qubits": 260, "toffoli_count": 7735.0, "t_count": 1.0, "rotation_count": 37.0,
+              "circuit_sha256": "e2bf8eb64350a4460a271fc7f1d591ef125b1e276377e9a0f64b96ab3ca321e1", "wall_clock_seconds": 92},
+  "dqi": {"cost": 24439463583672.93, "num_qubits": 1893, "toffoli_count": 5725108.382109375, "effective_error_rate": 0.0008660587301657926,
+          "repetition_factor": 1.1912604648115832, "circuit_sha256": "959471d05a26373b4f14ca0cae2d8639ea25f18170d9f6532139aa51ccc04995",
+          "wall_clock_seconds": 64, "max_rss_gb": 9.3},
+  "dfthcsos": {"cost": 3355599588.3155365, "lambda_eff": 49.30136925057438, "toffoli_count": 93237.0, "num_qubits": 730,
+               "submission_sha256": "276d464ff14da828b6b33e8487d99975494cbdf0c3cb2bd37dd3c3ddc4002695", "wall_clock_seconds": 31}
+}

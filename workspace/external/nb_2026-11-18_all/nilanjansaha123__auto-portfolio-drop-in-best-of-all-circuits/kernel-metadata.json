@@ -1,0 +1,42 @@
+{
+  "id": "nilanjansaha123/auto-portfolio-drop-in-best-of-all-circuits",
+  "id_no": 141320733,
+  "title": "Auto-Portfolio: Drop-In Best-of-All Circuits",
+  "code_file": "auto-portfolio-drop-in-best-of-all-circuits.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "heliosli/qcc-circuits-live"
+  ],
+  "kernel_sources": [
+    "lightningv08/bezout-schur-5-word-qrom",
+    "avazaku/c60-gauge-descent-full-xor-qrom",
+    "evgendvorkin/google-quantum-ai-deep-eda-with-analogies",
+    "leoprovorov/full-xor-chemistry-no-borrowed-bits",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "kawh1111/qcomp-harvest-v32",
+    "busyaprime/lb-25-33133-grimoire-33-every-gate-a-pixel",
+    "avazaku/free-gap-sqp-889-qubit-dqi",
+    "avazaku/epigraph-rank-scales-889-qubit-dqi",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "seshurajup/quantum-circuits-3-tasks-lb-27-2900",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit",
+    "manwithacat/the-real-150k-was-the-friends-we-made",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "heliosli/quantum-ai-v1",
+    "alexchilton/24-94-lb-verified-three-task-portfolio",
+    "sigmaborov/22-85569-lb-exact-gauge-search"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "xianyu3/vqcc-v27-reproducible-portfolio-20261114",
+  "id_no": 144926515,
+  "title": "vqcc-v27-reproducible-portfolio-20261114",
+  "code_file": "vqcc-v27-reproducible-portfolio-20261114.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "physics",
+    "optimization"
+  ],
+  "dataset_sources": [
+    "maoxin123/qcc-chemistry-4038-toffoli-loaders",
+    "ahoirg/qcc-portfolio-gm-27-28999"
+  ],
+  "kernel_sources": [
+    "maoxin123/qcc-v27-a-44-qubit-invsqrt-on-the-28-09-frontier"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

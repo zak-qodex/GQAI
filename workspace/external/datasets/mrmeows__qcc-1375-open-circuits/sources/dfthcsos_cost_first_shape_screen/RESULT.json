@@ -1,0 +1,26 @@
+{
+  "status": "OFFICIAL_PASS",
+  "ratio": 8.539035218878453,
+  "cost": 392971747.07709813,
+  "T": 19484.0,
+  "Q": 423,
+  "lambda_eff": 47.68072379411247,
+  "metrics": {
+    "error_1": 0.019985098452011008,
+    "error_2": 0.019830493429974356,
+    "Lambda": 292.3152281583812,
+    "E_SOS": -22144.188264025826,
+    "E_gap": 3.9149140258268744,
+    "lambda_eff": 47.68072379411247,
+    "gap_in_domain": true
+  },
+  "margins": {
+    "error_1_Ha": 1.4901547988992181e-05,
+    "error_2_Ha": 0.00016950657002564457,
+    "gap_Ha": 1.602582687443288e-05
+  },
+  "comparison_cost": 395271006.94,
+  "cost_reduction": 0.00581692009414414,
+  "change": "Compatible combination only: saved 8.533391 lookup circuits + saved 8.489364 NPZ; no new shape fit",
+  "fallback_preserved": "/mnt/data/dfthcsos_8p483753_submission.zip"
+}

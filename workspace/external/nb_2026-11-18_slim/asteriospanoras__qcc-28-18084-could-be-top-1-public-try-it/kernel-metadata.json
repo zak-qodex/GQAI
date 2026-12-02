@@ -1,0 +1,25 @@
+{
+  "id": "asteriospanoras/qcc-28-18084-could-be-top-1-public-try-it",
+  "id_no": 145004535,
+  "title": "QCC 28.18084? | Could Be Top 1 public | Try It",
+  "code_file": "qcc-28-18084-could-be-top-1-public-try-it.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "asteriospanoras/qcc-circuit-atlas",
+    "atakanaldemir/qcc-shared-4022-loaders-and-own703-weights",
+    "grantprater/vqcc-dqi-61c8348d-merged-closings"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

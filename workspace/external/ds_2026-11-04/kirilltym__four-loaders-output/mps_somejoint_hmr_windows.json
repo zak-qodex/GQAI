@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "device": "mps",
+  "fallback": false,
+  "cases": 4096,
+  "records": [
+    {
+      "window": 0,
+      "old_slice": [
+        21512,
+        21534
+      ],
+      "new_slice": [
+        21512,
+        21535
+      ],
+      "wires": [
+        8,
+        9,
+        14,
+        18,
+        19,
+        20,
+        25,
+        26,
+        34,
+        53
+      ],
+      "cases": 2048,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "measurement_input_failures": 0,
+      "old_ccx": 3,
+      "new_ccx": 2
+    },
+    {
+      "window": 1,
+      "old_slice": [
+        25533,
+        25555
+      ],
+      "new_slice": [
+        25534,
+        25557
+      ],
+      "wires": [
+        0,
+        1,
+        15,
+        21,
+        22,
+        28,
+        29,
+        40,
+        41,
+        50
+      ],
+      "cases": 2048,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "measurement_input_failures": 0,
+      "old_ccx": 3,
+      "new_ccx": 2
+    }
+  ],
+  "negative_control": {
+    "status": "EXPECTED_FAIL",
+    "cases": 2048,
+    "removed": "CX q14 q19",
+    "value_failures": 512,
+    "phase_failures": 0,
+    "measurement_input_failures": 0
+  },
+  "seconds": 0.3536986669059843,
+  "old_text_sha256": "4e98dd0060b319d294e879507c91ffff7d590be3aaa50b71f4469575d6112692",
+  "new_text_sha256": "03252c118d26593c85f45cf664356d0d7bb1c8b36282b3c42107a5a6afe5330f",
+  "attribution": "Two HMR-crossing windows are SomeJoint/Agniv Banerjee's public V32 work; this is our independent audit.",
+  "scope": "Exhaustive values and relative phase on all 1024 dirty ten-wire basis states and both HMR outcomes per window; identical wire input at measurement. Full gate stream differs only by these two replacements. This proves local branch equivalence by linearity, including entangled dirty inputs. It is not a whole-inverse reachable-history proof, native SDK parity, or original full native verifier result."
+}

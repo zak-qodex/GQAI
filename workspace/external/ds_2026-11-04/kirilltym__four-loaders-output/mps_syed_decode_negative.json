@@ -1,0 +1,30 @@
+{
+  "status": "EXPECTED_FAIL",
+  "registration": {
+    "rule": "Remove first CCX in the transplanted public Syed decode span",
+    "removed": "CCX q14 q40 q50",
+    "slice_line0": 345,
+    "streams": [
+      0,
+      1
+    ],
+    "selected_before_running": true,
+    "device": "mps",
+    "fallback": false
+  },
+  "rows": [
+    {
+      "stream": 0,
+      "restoration_failure": "input not restored",
+      "phase_failures": null
+    },
+    {
+      "stream": 1,
+      "restoration_failure": "input not restored",
+      "phase_failures": null
+    }
+  ],
+  "seconds": 3.260499582858756,
+  "native_calls": 0,
+  "scope": "Negative-control comparison on all promised inputs and2 deterministic HMR streams; not official error counts."
+}

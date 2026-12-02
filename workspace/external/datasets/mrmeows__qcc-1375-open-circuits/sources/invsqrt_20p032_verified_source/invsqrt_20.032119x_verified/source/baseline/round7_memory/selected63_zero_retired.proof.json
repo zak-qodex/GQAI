@@ -1,0 +1,2065 @@
+{
+  "status": "EXACT_FULL_DOMAIN_ZERO_LIFETIME_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "fa1cbc80efd5e71744344d74ed6f30797dbc0a190819f10d7704209a0de8fe88",
+  "output_sha256": "e28f81a91e56d7cfbd07a043dab383c2088fdbc522412b14127c3e6a1f10df9c",
+  "original_instructions_preserved_in_order": true,
+  "original_operand_function_checks": 79815,
+  "all_added_measurement_parents_exactly_zero": true,
+  "all_added_measurements_unconditional_input_independent": true,
+  "all_added_measurement_phase_coefficients_zero": true,
+  "fresh_classical_bit": 483,
+  "fresh_bit_has_no_readers": true,
+  "conditional_basis_blocks_verified_closed": 121,
+  "added_hmr_count": 60,
+  "added_toffolis": 0,
+  "unchanged_rotations": true,
+  "static_toffolis": 1488,
+  "T": 1,
+  "fine_rotations": 44,
+  "physical_qubits_before_recolor": 63,
+  "old_lifetime_peak": 63,
+  "new_lifetime_peak": 63,
+  "actual_nonzero_function_peak": 63,
+  "nonzero_plus_gate_operands_peak": 63,
+  "original_peak_interval_audit": [
+    {
+      "start": 3028,
+      "stop": 3312,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q62",
+      "last": "HMR q58 b482"
+    },
+    {
+      "start": 3422,
+      "stop": 3714,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q58",
+      "last": "HMR q57 b482"
+    },
+    {
+      "start": 3854,
+      "stop": 4168,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q57",
+      "last": "HMR q56 b482"
+    },
+    {
+      "start": 4304,
+      "stop": 4610,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q56",
+      "last": "HMR q55 b482"
+    },
+    {
+      "start": 4747,
+      "stop": 5029,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q55",
+      "last": "HMR q54 b482"
+    },
+    {
+      "start": 5135,
+      "stop": 5435,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q18 q54",
+      "last": "HMR q53 b482"
+    },
+    {
+      "start": 5556,
+      "stop": 5870,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q53",
+      "last": "HMR q52 b482"
+    },
+    {
+      "start": 5986,
+      "stop": 6283,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q52",
+      "last": "HMR q51 b482"
+    },
+    {
+      "start": 6390,
+      "stop": 6688,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q51",
+      "last": "HMR q50 b482"
+    },
+    {
+      "start": 6774,
+      "stop": 7055,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q50",
+      "last": "HMR q49 b482"
+    },
+    {
+      "start": 7165,
+      "stop": 7468,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q49",
+      "last": "HMR q48 b482"
+    },
+    {
+      "start": 7577,
+      "stop": 7971,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q18 q48",
+      "last": "HMR q47 b482"
+    },
+    {
+      "start": 8075,
+      "stop": 8443,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q47",
+      "last": "HMR q46 b482"
+    },
+    {
+      "start": 8537,
+      "stop": 8915,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q46",
+      "last": "HMR q45 b482"
+    },
+    {
+      "start": 9027,
+      "stop": 9383,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q45",
+      "last": "HMR q44 b482"
+    },
+    {
+      "start": 9485,
+      "stop": 9847,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q44",
+      "last": "HMR q43 b482"
+    },
+    {
+      "start": 9938,
+      "stop": 10290,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q43",
+      "last": "HMR q42 b482"
+    },
+    {
+      "start": 10384,
+      "stop": 10743,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q19 q42",
+      "last": "HMR q40 b482"
+    },
+    {
+      "start": 10830,
+      "stop": 11223,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q40",
+      "last": "HMR q39 b482"
+    },
+    {
+      "start": 11335,
+      "stop": 11746,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q39",
+      "last": "HMR q38 b482"
+    },
+    {
+      "start": 11817,
+      "stop": 12177,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q17 q38",
+      "last": "HMR q37 b482"
+    },
+    {
+      "start": 12249,
+      "stop": 12630,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q19 q37",
+      "last": "HMR q36 b482"
+    },
+    {
+      "start": 12726,
+      "stop": 13112,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q18 q36",
+      "last": "HMR q35 b482"
+    },
+    {
+      "start": 13211,
+      "stop": 13582,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q35",
+      "last": "HMR q34 b482"
+    },
+    {
+      "start": 13662,
+      "stop": 14039,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q17 q34",
+      "last": "HMR q33 b482"
+    },
+    {
+      "start": 14117,
+      "stop": 14489,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q15 q33",
+      "last": "HMR q32 b482"
+    },
+    {
+      "start": 14560,
+      "stop": 14916,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q18 q32",
+      "last": "HMR q31 b482"
+    },
+    {
+      "start": 14989,
+      "stop": 15367,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q18 q31",
+      "last": "HMR q30 b482"
+    },
+    {
+      "start": 15441,
+      "stop": 15833,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q17 q30",
+      "last": "HMR q29 b482"
+    },
+    {
+      "start": 15895,
+      "stop": 16250,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q29",
+      "last": "HMR q28 b482"
+    },
+    {
+      "start": 16307,
+      "stop": 16682,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q19 q28",
+      "last": "HMR q27 b482"
+    },
+    {
+      "start": 16745,
+      "stop": 17155,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q16 q27",
+      "last": "HMR q26 b482"
+    },
+    {
+      "start": 17233,
+      "stop": 17458,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 61,
+      "nonzero_plus_gate_operands_peak": 61,
+      "retired_static_peak": 61,
+      "first": "SWAP q62 q26",
+      "last": "HMR q20 b326"
+    },
+    {
+      "start": 17460,
+      "stop": 17462,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 61,
+      "nonzero_plus_gate_operands_peak": 61,
+      "retired_static_peak": 61,
+      "first": "CCX q22 q2 q21",
+      "last": "HMR q22 b328"
+    },
+    {
+      "start": 17468,
+      "stop": 17483,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 62,
+      "nonzero_plus_gate_operands_peak": 62,
+      "retired_static_peak": 62,
+      "first": "CCX q21 q0 q22",
+      "last": "HMR q52 b388"
+    },
+    {
+      "start": 17484,
+      "stop": 17491,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 62,
+      "nonzero_plus_gate_operands_peak": 62,
+      "retired_static_peak": 62,
+      "first": "CX q48 q52",
+      "last": "HMR q52 b389"
+    },
+    {
+      "start": 17492,
+      "stop": 17499,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 62,
+      "nonzero_plus_gate_operands_peak": 62,
+      "retired_static_peak": 62,
+      "first": "CX q35 q52",
+      "last": "HMR q52 b390"
+    },
+    {
+      "start": 17500,
+      "stop": 17507,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 62,
+      "nonzero_plus_gate_operands_peak": 62,
+      "retired_static_peak": 62,
+      "first": "CX q56 q52",
+      "last": "HMR q52 b391"
+    },
+    {
+      "start": 17508,
+      "stop": 17516,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 62,
+      "nonzero_plus_gate_operands_peak": 62,
+      "retired_static_peak": 62,
+      "first": "CX q36 q52",
+      "last": "HMR q52 b392"
+    },
+    {
+      "start": 17517,
+      "stop": 17525,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 62,
+      "nonzero_plus_gate_operands_peak": 62,
+      "retired_static_peak": 62,
+      "first": "CX q40 q52",
+      "last": "HMR q52 b393"
+    },
+    {
+      "start": 17526,
+      "stop": 17588,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CX q49 q52",
+      "last": "HMR q57 b403"
+    },
+    {
+      "start": 17666,
+      "stop": 17765,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q41 q20 q57",
+      "last": "HMR q52 b407"
+    },
+    {
+      "start": 18144,
+      "stop": 18176,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q47 q17 q57",
+      "last": "HMR q48 b330"
+    },
+    {
+      "start": 18204,
+      "stop": 19019,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q19 q48",
+      "last": "HMR q18 b335"
+    },
+    {
+      "start": 19023,
+      "stop": 19072,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q49 q19 q18",
+      "last": "HMR q35 b337"
+    },
+    {
+      "start": 19083,
+      "stop": 19091,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q40 q48 q35",
+      "last": "HMR q35 b276"
+    },
+    {
+      "start": 19115,
+      "stop": 19119,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q14 q17 q35",
+      "last": "HMR q14 b0"
+    },
+    {
+      "start": 19125,
+      "stop": 19134,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q35 q49 q14",
+      "last": "HMR q14 b0"
+    },
+    {
+      "start": 19164,
+      "stop": 19169,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q40 q17 q35",
+      "last": "HMR q40 b12"
+    },
+    {
+      "start": 22221,
+      "stop": 22225,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q57 q17 q61",
+      "last": "HMR q61 b0"
+    },
+    {
+      "start": 22417,
+      "stop": 22421,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q56 q17 q61",
+      "last": "HMR q61 b0"
+    },
+    {
+      "start": 22578,
+      "stop": 22584,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q60 q45 q61",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 22608,
+      "stop": 22612,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q56 q17 q57",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 22784,
+      "stop": 22789,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "X q61",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 22953,
+      "stop": 22957,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q52 q16 q57",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 23093,
+      "stop": 23099,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q19 q44 q57",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 23114,
+      "stop": 23118,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q52 q16 q56",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 23261,
+      "stop": 23266,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "X q57",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 23399,
+      "stop": 23403,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q44 q56",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 23527,
+      "stop": 23531,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q44 q56",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 23629,
+      "stop": 23635,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "X q56",
+      "last": "HMR q52 b341"
+    },
+    {
+      "start": 23728,
+      "stop": 23732,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q49 q43 q52",
+      "last": "HMR q52 b341"
+    },
+    {
+      "start": 23836,
+      "stop": 23840,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q43 q52",
+      "last": "HMR q52 b341"
+    },
+    {
+      "start": 23924,
+      "stop": 23928,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q43 q52",
+      "last": "HMR q52 b341"
+    },
+    {
+      "start": 24010,
+      "stop": 24014,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q43 q52",
+      "last": "HMR q52 b341"
+    },
+    {
+      "start": 24055,
+      "stop": 24060,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q56 q26 q52",
+      "last": "HMR q49 b341"
+    },
+    {
+      "start": 24065,
+      "stop": 24073,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q40 q44 q49",
+      "last": "HMR q40 b457"
+    },
+    {
+      "start": 24080,
+      "stop": 24100,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q16 q40",
+      "last": "HMR q40 b341"
+    },
+    {
+      "start": 24101,
+      "stop": 24113,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "X q40",
+      "last": "HMR q49 b341"
+    },
+    {
+      "start": 24114,
+      "stop": 24119,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q58 q52 q49",
+      "last": "HMR q49 b472"
+    },
+    {
+      "start": 25293,
+      "stop": 25299,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q56 q26 q52",
+      "last": "HMR q49 b341"
+    },
+    {
+      "start": 25304,
+      "stop": 25312,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q40 q44 q49",
+      "last": "HMR q40 b458"
+    },
+    {
+      "start": 25319,
+      "stop": 25339,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q16 q40",
+      "last": "HMR q40 b341"
+    },
+    {
+      "start": 25340,
+      "stop": 25352,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "X q40",
+      "last": "HMR q49 b341"
+    },
+    {
+      "start": 25353,
+      "stop": 25358,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q58 q52 q49",
+      "last": "HMR q49 b473"
+    },
+    {
+      "start": 25472,
+      "stop": 25476,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q52 q43 q56",
+      "last": "HMR q56 b341"
+    },
+    {
+      "start": 25622,
+      "stop": 25626,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q52 q43 q56",
+      "last": "HMR q56 b341"
+    },
+    {
+      "start": 25763,
+      "stop": 25767,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q52 q43 q56",
+      "last": "HMR q56 b341"
+    },
+    {
+      "start": 25920,
+      "stop": 25924,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q52 q43 q56",
+      "last": "HMR q56 b341"
+    },
+    {
+      "start": 26059,
+      "stop": 26065,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q19 q43 q56",
+      "last": "HMR q56 b341"
+    },
+    {
+      "start": 26252,
+      "stop": 26256,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q44 q56",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 26486,
+      "stop": 26490,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q48 q44 q56",
+      "last": "HMR q56 b0"
+    },
+    {
+      "start": 26719,
+      "stop": 26726,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q19 q58 q57",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 26978,
+      "stop": 26982,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q56 q16 q57",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 27276,
+      "stop": 27280,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q56 q16 q57",
+      "last": "HMR q57 b0"
+    },
+    {
+      "start": 27564,
+      "stop": 27577,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q60 q55 q61",
+      "last": "HMR q61 b0"
+    },
+    {
+      "start": 27871,
+      "stop": 27875,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q57 q17 q61",
+      "last": "HMR q61 b0"
+    },
+    {
+      "start": 28223,
+      "stop": 28227,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q57 q17 q61",
+      "last": "HMR q61 b0"
+    },
+    {
+      "start": 28566,
+      "stop": 28570,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q57 q17 q61",
+      "last": "HMR q61 b0"
+    },
+    {
+      "start": 29354,
+      "stop": 30537,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q23 q25 q61",
+      "last": "HMR q14 b339"
+    },
+    {
+      "start": 30781,
+      "stop": 31376,
+      "original_static_peak": 63,
+      "actual_nonzero_function_peak": 63,
+      "nonzero_plus_gate_operands_peak": 63,
+      "retired_static_peak": 63,
+      "first": "CCX q57 q61 q40",
+      "last": "HMR q21 b339"
+    }
+  ],
+  "remaining_intervals_above_cap": [
+    [
+      3028,
+      3312
+    ],
+    [
+      3422,
+      3714
+    ],
+    [
+      3854,
+      4168
+    ],
+    [
+      4304,
+      4610
+    ],
+    [
+      4747,
+      5029
+    ],
+    [
+      5135,
+      5435
+    ],
+    [
+      5556,
+      5870
+    ],
+    [
+      5986,
+      6283
+    ],
+    [
+      6390,
+      6688
+    ],
+    [
+      6774,
+      7055
+    ],
+    [
+      7165,
+      7468
+    ],
+    [
+      7577,
+      7971
+    ],
+    [
+      8075,
+      8443
+    ],
+    [
+      8537,
+      8915
+    ],
+    [
+      9027,
+      9383
+    ],
+    [
+      9485,
+      9847
+    ],
+    [
+      9938,
+      10290
+    ],
+    [
+      10384,
+      10743
+    ],
+    [
+      10830,
+      11223
+    ],
+    [
+      11335,
+      11746
+    ],
+    [
+      11817,
+      12177
+    ],
+    [
+      12249,
+      12630
+    ],
+    [
+      12726,
+      13112
+    ],
+    [
+      13211,
+      13582
+    ],
+    [
+      13662,
+      14039
+    ],
+    [
+      14117,
+      14489
+    ],
+    [
+      14560,
+      14916
+    ],
+    [
+      14989,
+      15367
+    ],
+    [
+      15441,
+      15833
+    ],
+    [
+      15895,
+      16250
+    ],
+    [
+      16307,
+      16682
+    ],
+    [
+      16745,
+      17155
+    ],
+    [
+      17544,
+      17596
+    ],
+    [
+      17708,
+      17774
+    ],
+    [
+      18153,
+      18185
+    ],
+    [
+      18213,
+      19028
+    ],
+    [
+      19032,
+      19081
+    ],
+    [
+      19092,
+      19100
+    ],
+    [
+      19124,
+      19128
+    ],
+    [
+      19134,
+      19143
+    ],
+    [
+      19173,
+      19178
+    ],
+    [
+      22231,
+      22235
+    ],
+    [
+      22427,
+      22431
+    ],
+    [
+      22588,
+      22594
+    ],
+    [
+      22618,
+      22622
+    ],
+    [
+      22794,
+      22799
+    ],
+    [
+      22963,
+      22967
+    ],
+    [
+      23103,
+      23109
+    ],
+    [
+      23124,
+      23128
+    ],
+    [
+      23271,
+      23276
+    ],
+    [
+      23409,
+      23413
+    ],
+    [
+      23537,
+      23541
+    ],
+    [
+      23639,
+      23645
+    ],
+    [
+      23738,
+      23742
+    ],
+    [
+      23846,
+      23850
+    ],
+    [
+      23934,
+      23938
+    ],
+    [
+      24020,
+      24024
+    ],
+    [
+      24065,
+      24070
+    ],
+    [
+      24075,
+      24083
+    ],
+    [
+      24090,
+      24110
+    ],
+    [
+      24111,
+      24123
+    ],
+    [
+      24124,
+      24129
+    ],
+    [
+      25303,
+      25309
+    ],
+    [
+      25314,
+      25322
+    ],
+    [
+      25329,
+      25349
+    ],
+    [
+      25350,
+      25362
+    ],
+    [
+      25363,
+      25368
+    ],
+    [
+      25482,
+      25486
+    ],
+    [
+      25632,
+      25636
+    ],
+    [
+      25773,
+      25777
+    ],
+    [
+      25930,
+      25934
+    ],
+    [
+      26069,
+      26075
+    ],
+    [
+      26262,
+      26266
+    ],
+    [
+      26496,
+      26500
+    ],
+    [
+      26729,
+      26736
+    ],
+    [
+      26990,
+      26994
+    ],
+    [
+      27288,
+      27292
+    ],
+    [
+      27576,
+      27589
+    ],
+    [
+      27885,
+      27889
+    ],
+    [
+      28237,
+      28241
+    ],
+    [
+      28580,
+      28584
+    ],
+    [
+      29368,
+      30551
+    ],
+    [
+      30795,
+      31390
+    ]
+  ],
+  "cap": 62,
+  "high_phase": {
+    "address_hmr": 17457,
+    "high_phase_stop": 17924,
+    "old_static_peak": 63,
+    "new_static_peak": 63,
+    "actual_nonzero_function_peak": 63,
+    "nonzero_plus_gate_operands_peak": 63,
+    "post_high_phase_static_peak": 63
+  },
+  "retirements": [
+    {
+      "after_original_instruction": 17230,
+      "previous_wire_use": 17230,
+      "next_original_wire_use": 17259,
+      "wire": 59,
+      "idle_instructions": 28,
+      "marker": "HMR q59 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17231,
+      "previous_wire_use": 17231,
+      "next_original_wire_use": 17260,
+      "wire": 60,
+      "idle_instructions": 28,
+      "marker": "HMR q60 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17232,
+      "previous_wire_use": 17232,
+      "next_original_wire_use": 17261,
+      "wire": 61,
+      "idle_instructions": 28,
+      "marker": "HMR q61 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17233,
+      "previous_wire_use": 17233,
+      "next_original_wire_use": 17262,
+      "wire": 62,
+      "idle_instructions": 28,
+      "marker": "HMR q62 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17259,
+      "previous_wire_use": 17259,
+      "next_original_wire_use": 17476,
+      "wire": 52,
+      "idle_instructions": 216,
+      "marker": "HMR q52 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17260,
+      "previous_wire_use": 17260,
+      "next_original_wire_use": 17452,
+      "wire": 40,
+      "idle_instructions": 191,
+      "marker": "HMR q40 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17261,
+      "previous_wire_use": 17261,
+      "next_original_wire_use": 17536,
+      "wire": 57,
+      "idle_instructions": 274,
+      "marker": "HMR q57 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17262,
+      "previous_wire_use": 17262,
+      "next_original_wire_use": 17455,
+      "wire": 49,
+      "idle_instructions": 192,
+      "marker": "HMR q49 b483",
+      "before_marker_active": 60,
+      "after_marker_active": 59,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 17591,
+      "previous_wire_use": 17591,
+      "next_original_wire_use": 17699,
+      "wire": 52,
+      "idle_instructions": 107,
+      "marker": "HMR q52 b483",
+      "before_marker_active": 62,
+      "after_marker_active": 61,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 20231,
+      "previous_wire_use": 20231,
+      "next_original_wire_use": 20293,
+      "wire": 16,
+      "idle_instructions": 61,
+      "marker": "HMR q16 b483",
+      "before_marker_active": 53,
+      "after_marker_active": 52,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 26829,
+      "previous_wire_use": 26829,
+      "next_original_wire_use": 26888,
+      "wire": 40,
+      "idle_instructions": 58,
+      "marker": "HMR q40 b483",
+      "before_marker_active": 57,
+      "after_marker_active": 56,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 26835,
+      "previous_wire_use": 26835,
+      "next_original_wire_use": 26837,
+      "wire": 21,
+      "idle_instructions": 1,
+      "marker": "HMR q21 b483",
+      "before_marker_active": 55,
+      "after_marker_active": 54,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 27702,
+      "previous_wire_use": 27702,
+      "next_original_wire_use": 27763,
+      "wire": 40,
+      "idle_instructions": 60,
+      "marker": "HMR q40 b483",
+      "before_marker_active": 56,
+      "after_marker_active": 55,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 27708,
+      "previous_wire_use": 27708,
+      "next_original_wire_use": 27710,
+      "wire": 21,
+      "idle_instructions": 1,
+      "marker": "HMR q21 b483",
+      "before_marker_active": 54,
+      "after_marker_active": 53,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 40702,
+      "previous_wire_use": 40702,
+      "next_original_wire_use": 41345,
+      "wire": 37,
+      "idle_instructions": 642,
+      "marker": "HMR q37 b483",
+      "before_marker_active": 25,
+      "after_marker_active": 24,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41305,
+      "previous_wire_use": 41305,
+      "next_original_wire_use": 41318,
+      "wire": 52,
+      "idle_instructions": 12,
+      "marker": "HMR q52 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41306,
+      "previous_wire_use": 41306,
+      "next_original_wire_use": 41317,
+      "wire": 57,
+      "idle_instructions": 10,
+      "marker": "HMR q57 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41307,
+      "previous_wire_use": 41307,
+      "next_original_wire_use": 41312,
+      "wire": 61,
+      "idle_instructions": 4,
+      "marker": "HMR q61 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41308,
+      "previous_wire_use": 41308,
+      "next_original_wire_use": 41321,
+      "wire": 56,
+      "idle_instructions": 12,
+      "marker": "HMR q56 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41309,
+      "previous_wire_use": 41309,
+      "next_original_wire_use": 41312,
+      "wire": 47,
+      "idle_instructions": 2,
+      "marker": "HMR q47 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41310,
+      "previous_wire_use": 41310,
+      "next_original_wire_use": 41323,
+      "wire": 48,
+      "idle_instructions": 12,
+      "marker": "HMR q48 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41311,
+      "previous_wire_use": 41311,
+      "next_original_wire_use": 41324,
+      "wire": 49,
+      "idle_instructions": 12,
+      "marker": "HMR q49 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41312,
+      "previous_wire_use": 41312,
+      "next_original_wire_use": 41320,
+      "wire": 61,
+      "idle_instructions": 7,
+      "marker": "HMR q61 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41313,
+      "previous_wire_use": 41313,
+      "next_original_wire_use": 41315,
+      "wire": 16,
+      "idle_instructions": 1,
+      "marker": "HMR q16 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41315,
+      "previous_wire_use": 41315,
+      "next_original_wire_use": 41322,
+      "wire": 47,
+      "idle_instructions": 6,
+      "marker": "HMR q47 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41317,
+      "previous_wire_use": 41317,
+      "next_original_wire_use": 41344,
+      "wire": 21,
+      "idle_instructions": 26,
+      "marker": "HMR q21 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41317,
+      "previous_wire_use": 41317,
+      "next_original_wire_use": 41328,
+      "wire": 57,
+      "idle_instructions": 10,
+      "marker": "HMR q57 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41318,
+      "previous_wire_use": 41318,
+      "next_original_wire_use": 41345,
+      "wire": 22,
+      "idle_instructions": 26,
+      "marker": "HMR q22 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41318,
+      "previous_wire_use": 41318,
+      "next_original_wire_use": 41329,
+      "wire": 52,
+      "idle_instructions": 10,
+      "marker": "HMR q52 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41319,
+      "previous_wire_use": 41319,
+      "next_original_wire_use": 41326,
+      "wire": 40,
+      "idle_instructions": 6,
+      "marker": "HMR q40 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41320,
+      "previous_wire_use": 41320,
+      "next_original_wire_use": 41345,
+      "wire": 24,
+      "idle_instructions": 24,
+      "marker": "HMR q24 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41320,
+      "previous_wire_use": 41320,
+      "next_original_wire_use": 41331,
+      "wire": 61,
+      "idle_instructions": 10,
+      "marker": "HMR q61 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41321,
+      "previous_wire_use": 41321,
+      "next_original_wire_use": 41345,
+      "wire": 25,
+      "idle_instructions": 23,
+      "marker": "HMR q25 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41321,
+      "previous_wire_use": 41321,
+      "next_original_wire_use": 41332,
+      "wire": 56,
+      "idle_instructions": 10,
+      "marker": "HMR q56 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41322,
+      "previous_wire_use": 41322,
+      "next_original_wire_use": 41345,
+      "wire": 26,
+      "idle_instructions": 22,
+      "marker": "HMR q26 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41322,
+      "previous_wire_use": 41322,
+      "next_original_wire_use": 41333,
+      "wire": 47,
+      "idle_instructions": 10,
+      "marker": "HMR q47 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41323,
+      "previous_wire_use": 41323,
+      "next_original_wire_use": 41345,
+      "wire": 27,
+      "idle_instructions": 21,
+      "marker": "HMR q27 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41323,
+      "previous_wire_use": 41323,
+      "next_original_wire_use": 41334,
+      "wire": 48,
+      "idle_instructions": 10,
+      "marker": "HMR q48 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41324,
+      "previous_wire_use": 41324,
+      "next_original_wire_use": 41345,
+      "wire": 28,
+      "idle_instructions": 20,
+      "marker": "HMR q28 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41324,
+      "previous_wire_use": 41324,
+      "next_original_wire_use": 41335,
+      "wire": 49,
+      "idle_instructions": 10,
+      "marker": "HMR q49 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41325,
+      "previous_wire_use": 41325,
+      "next_original_wire_use": 41327,
+      "wire": 20,
+      "idle_instructions": 1,
+      "marker": "HMR q20 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41326,
+      "previous_wire_use": 41326,
+      "next_original_wire_use": 41345,
+      "wire": 23,
+      "idle_instructions": 18,
+      "marker": "HMR q23 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41327,
+      "previous_wire_use": 41327,
+      "next_original_wire_use": 41345,
+      "wire": 29,
+      "idle_instructions": 17,
+      "marker": "HMR q29 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41328,
+      "previous_wire_use": 41328,
+      "next_original_wire_use": 41345,
+      "wire": 30,
+      "idle_instructions": 16,
+      "marker": "HMR q30 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41328,
+      "previous_wire_use": 41328,
+      "next_original_wire_use": 41345,
+      "wire": 57,
+      "idle_instructions": 16,
+      "marker": "HMR q57 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41329,
+      "previous_wire_use": 41329,
+      "next_original_wire_use": 41345,
+      "wire": 31,
+      "idle_instructions": 15,
+      "marker": "HMR q31 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41329,
+      "previous_wire_use": 41329,
+      "next_original_wire_use": 41345,
+      "wire": 52,
+      "idle_instructions": 15,
+      "marker": "HMR q52 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41330,
+      "previous_wire_use": 41330,
+      "next_original_wire_use": 41345,
+      "wire": 40,
+      "idle_instructions": 14,
+      "marker": "HMR q40 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41331,
+      "previous_wire_use": 41331,
+      "next_original_wire_use": 41345,
+      "wire": 33,
+      "idle_instructions": 13,
+      "marker": "HMR q33 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41331,
+      "previous_wire_use": 41331,
+      "next_original_wire_use": 41345,
+      "wire": 61,
+      "idle_instructions": 13,
+      "marker": "HMR q61 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41332,
+      "previous_wire_use": 41332,
+      "next_original_wire_use": 41345,
+      "wire": 34,
+      "idle_instructions": 12,
+      "marker": "HMR q34 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41332,
+      "previous_wire_use": 41332,
+      "next_original_wire_use": 41345,
+      "wire": 56,
+      "idle_instructions": 12,
+      "marker": "HMR q56 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41333,
+      "previous_wire_use": 41333,
+      "next_original_wire_use": 41345,
+      "wire": 35,
+      "idle_instructions": 11,
+      "marker": "HMR q35 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41333,
+      "previous_wire_use": 41333,
+      "next_original_wire_use": 41345,
+      "wire": 47,
+      "idle_instructions": 11,
+      "marker": "HMR q47 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41334,
+      "previous_wire_use": 41334,
+      "next_original_wire_use": 41345,
+      "wire": 36,
+      "idle_instructions": 10,
+      "marker": "HMR q36 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41334,
+      "previous_wire_use": 41334,
+      "next_original_wire_use": 41345,
+      "wire": 48,
+      "idle_instructions": 10,
+      "marker": "HMR q48 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41335,
+      "previous_wire_use": 41335,
+      "next_original_wire_use": 41345,
+      "wire": 38,
+      "idle_instructions": 9,
+      "marker": "HMR q38 b483",
+      "before_marker_active": 24,
+      "after_marker_active": 23,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41335,
+      "previous_wire_use": 41335,
+      "next_original_wire_use": 41345,
+      "wire": 49,
+      "idle_instructions": 9,
+      "marker": "HMR q49 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41336,
+      "previous_wire_use": 41336,
+      "next_original_wire_use": 41343,
+      "wire": 20,
+      "idle_instructions": 6,
+      "marker": "HMR q20 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    },
+    {
+      "after_original_instruction": 41343,
+      "previous_wire_use": 41343,
+      "next_original_wire_use": 41345,
+      "wire": 32,
+      "idle_instructions": 1,
+      "marker": "HMR q32 b483",
+      "before_marker_active": 23,
+      "after_marker_active": 22,
+      "zero_on_all_legal_inputs": true,
+      "unconditional": true,
+      "added_measurement_phase_coefficient": 0
+    }
+  ],
+  "whole_submission_resource_improvement_claimed": false,
+  "official_verification": false
+}

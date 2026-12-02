@@ -1,0 +1,38 @@
+{
+  "id": "areebbb/qai-fewer-toffolis-same-qubits-lb-28-06015",
+  "id_no": 144563339,
+  "title": "QAI | Fewer Toffolis, Same Qubits | LB 28.06015",
+  "code_file": "qai-fewer-toffolis-same-qubits-lb-28-06015.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "prvsiyan/vqcc-verified-best-of-circuits-1106a",
+    "heliosli/qcc-circuits-live",
+    "maoxin123/qcc-dqi-392k-toffoli-decoder",
+    "syed3000/vqcc-own-circuit-portfolio",
+    "manwithacat/vqcc-apache-public-circuits"
+  ],
+  "kernel_sources": [
+    "maoxin123/qcc-v25-coded-word-chemistry",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "asteriospanoras/qcc-28-18084-could-be-top-1-public-try-it",
+    "leotang09/vqcc-t7421-submission",
+    "maoxin123/qcc-v27-a-44-qubit-invsqrt-on-the-28-09-frontier",
+    "areebbb/qai-fewer-toffolis-same-qubits-lb-28-06015",
+    "boristown/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "atakanaldemir/qcc-terminal-readout-and-phase-folds",
+    "mizeroluckygall/quantum-circuits-28-06-stack-4028-chemistry"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "reference_cost": 3355599588.3155365,
+  "ratio": 8.555840427859284,
+  "elapsed_seconds": 41.43640215400228,
+  "physical_identity": {
+    "H1_I": {
+      "shape": [],
+      "dtype": "<f4",
+      "sha256": "b1480fa93b70900bc613596cf676b4234ef8111deebf6517a772127bdd85c20c"
+    },
+    "Hsym_lower": {
+      "shape": [
+        2926
+      ],
+      "dtype": "<f4",
+      "sha256": "57e9c7d9cb56f823975bab9f56d986e4c9bd166324ffb281068a3c5646f38cdd"
+    },
+    "tree_edges": {
+      "shape": [
+        75,
+        2
+      ],
+      "dtype": "<i8",
+      "sha256": "aebe8c9214f8da2733f06c17a571d26f4cdb892f04d7a8951edc1e044590349c"
+    }
+  },
+  "runtime_lock": {
+    "purpose": "Require the unchanged audited organizer verifier and physical inputs; no metric or Hamiltonian substitution.",
+    "files": {
+      "dfthcsos/verify.py": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+      "dfthcsos/scoreinfra/reference.py": "a2d5a63191d655729e29f0fde1e85fe4630bf896a91a63bb894d8d7daf71ed39",
+      "dfthcsos/scoreinfra/dfthc_math.py": "ae82898d47a7a86b96378fb906e0f8a9f46003065cf19c7c09952a123b5b5af8",
+      "dfthcsos/scoreinfra/circuits.py": "fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c",
+      "dfthcsos/scoreinfra/costs_prepare.py": "7f1e190c42fc5325f3e6689fbbef51f95b0cb12f1c828cda92b6c088e72206da",
+      "dfthcsos/__init__.py": "81915e324cc0cade67f52a54b7a51991fd96abaea94d1f8a4d423dae20e57348",
+      "dfthcsos/scoreinfra/__init__.py": "be90e0d503d5c20dcac0102af638b9a4ccad0341daa5baa5d49216a259e4516f",
+      "dfthcsos/FeMoCo76o113e.fcidump": "e5a48af746fd075026dec9e8f5df2d363802a121e8c53af9a0b984bde695e1bd",
+      "dfthcsos/FeMoCo76o113e.fixed_shifts.npz": "7b7facf63fe35a9d9d3d00787ffdb700c863fa845fe4724d7f7c54778151cd87"
+    },
+    "native_kickmix_file": "runtime/kickmix/kickmix.cpython-312-x86_64-linux-gnu.so",
+    "native_kickmix_sha256": "a4cfa552b242d6625239f2a1d03b92c9cff54efcfa019ac7af3eba75d8064a7d"
+  },
+  "candidate_sha256": {
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/submission.npz": "0d74e281b4d510ee4567bf8e5a476bd64f1d351e3f269f44173b6965f90bd9c6",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_0.kmb": "595d3d0ff7cd4f5b60944e37132830cde073a7f4955625ae07da72e72b1c74f6",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_1.kmb": "eeddb8bd7227f80b5e35b40aa63b4eabf1426dc6896205d8235c8aa67d203634",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_10.kmb": "7973d29fa2bf795d38fc11f89c0a89869afbf925c6f1d8d48e6ac326a2d1f211",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_11.kmb": "ca4ef3bb6c4f7c3847d7f25e1010330b9a37140a467554f566a9bac6f4e24e89",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_12.kmb": "80c3362a2d5b3718e7717e7d0e9c3aa2064df88d42161084a938b0a69f439d10",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_13.kmb": "899b028e4eb98db21874ccfc8a95571837c916962ff2ea4a61e9d31ef876a48f",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_14.kmb": "64202f242641933dea38fdd367d7d2be99fceb5a30f3ebdbe0810ed8005ce59f",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_15.kmb": "0a04d430ad118e8a604d94528daa89151a3143eb21b9b4b1d5636a97af5f666d",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_16.kmb": "0ed2f2518fd43ff99b6d9fc937ff903a9c361e8c9dfc72e34007ee48018127bb",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_17.kmb": "f90b8c5ceb8fa41671fe6bbc1aed1b84234b58f7ae7b4bd801927874dc603c0c",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_18.kmb": "4707667c903b838a61f527af792d0de2022582f1d19ec33a09634f3ec45e85f5",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_2.kmb": "0620829abdeddaf583dc1ae23d3a198e140f540ee052a44aa9be860b8bf7bda1",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_3.kmb": "b9be1d2fe89cfbc8ad2aa5a39b2caf3d24cceb9cda89937bb0d095eb6a0be4d3",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_4.kmb": "848c687f72a6f5e96cb07092f0bcd41a2a58277a2e1fa0e165a21b80fa29ae94",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_5.kmb": "6e8f7c7bfe84c359e4d309f38261298a24f1e52ce6ee27ffa2549f248381a1d7",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_6.kmb": "c288f50a9fe5ff18485cddd94e76ece54e3b46eb604748950c25d74d59e0cc89",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_7.kmb": "377f627dfef7c44cd40d8c4b8435eb4e7d31e6318ffb9945f3d26d272db54f33",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_8.kmb": "a87d63e102110bb865e4b38996fc5484f74f3344eefffe8cf80d21ea50802704",
+    "/workspace/scratch/ecd69bdd0355/chem_project/work/continuation_compiler2/tuned_route_a_triple_family/dfthcsos/angle_k_9.kmb": "504f00445b04485066acae7f1920ee46baf3201272ba4cd5a868f9a384d116c8"
+  },
+  "candidate_unchanged_during_verification": true,
+  "official_parameters": {
+    "shots_per_address": 64,
+    "salt": "",
+    "seed": null
+  }
+}

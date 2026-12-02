@@ -1,0 +1,299 @@
+{
+ "file": "/home/zbradshaw/dqi-source/pub891.kmx",
+ "shots": 2048,
+ "seed": 11,
+ "mean_total": 396921.1162109375,
+ "value_errors": 0,
+ "phase_errors": 0,
+ "rows": [
+  {
+   "stage": "mask_projection",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "initial",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "extract",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "extract/inverse24 norm",
+   "static": 1218,
+   "mean": 1218.0,
+   "segments": 29
+  },
+  {
+   "stage": "extract/(gap)",
+   "static": 53361,
+   "mean": 53361.0,
+   "segments": 105
+  },
+  {
+   "stage": "extract/inverse24 scalar",
+   "static": 1682,
+   "mean": 1682.0,
+   "segments": 29
+  },
+  {
+   "stage": "extract/inverse24 products",
+   "static": 2030,
+   "mean": 2030.0,
+   "segments": 29
+  },
+  {
+   "stage": "extract/multiply v",
+   "static": 1188,
+   "mean": 1188.0,
+   "segments": 12
+  },
+  {
+   "stage": "extract/inverse12 norm",
+   "static": 30,
+   "mean": 30.0,
+   "segments": 2
+  },
+  {
+   "stage": "extract/inverse12 scalar",
+   "static": 36,
+   "mean": 36.0,
+   "segments": 2
+  },
+  {
+   "stage": "extract/inverse12 products",
+   "static": 50,
+   "mean": 50.0,
+   "segments": 2
+  },
+  {
+   "stage": "synthesis",
+   "static": 2856,
+   "mean": 2856.0,
+   "segments": 1
+  },
+  {
+   "stage": "synthesis/inverse12 norm",
+   "static": 30,
+   "mean": 30.0,
+   "segments": 2
+  },
+  {
+   "stage": "synthesis/(gap)",
+   "static": 28665,
+   "mean": 28665.0,
+   "segments": 6
+  },
+  {
+   "stage": "synthesis/inverse12 scalar",
+   "static": 36,
+   "mean": 36.0,
+   "segments": 2
+  },
+  {
+   "stage": "synthesis/inverse12 products",
+   "static": 50,
+   "mean": 50.0,
+   "segments": 2
+  },
+  {
+   "stage": "convert",
+   "static": 1451,
+   "mean": 1451.0,
+   "segments": 1
+  },
+  {
+   "stage": "convert/inverse12 norm",
+   "static": 735,
+   "mean": 735.0,
+   "segments": 49
+  },
+  {
+   "stage": "convert/(gap)",
+   "static": 52879,
+   "mean": 52879.0,
+   "segments": 176
+  },
+  {
+   "stage": "convert/inverse12 scalar",
+   "static": 882,
+   "mean": 882.0,
+   "segments": 49
+  },
+  {
+   "stage": "convert/inverse12 products",
+   "static": 1225,
+   "mean": 1225.0,
+   "segments": 49
+  },
+  {
+   "stage": "convert/aligned_route",
+   "static": 3120,
+   "mean": 3120.0,
+   "segments": 26
+  },
+  {
+   "stage": "convert/full_head_product",
+   "static": 504,
+   "mean": 504.0,
+   "segments": 3
+  },
+  {
+   "stage": "scan",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "scan/gf_iadd",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 8050
+  },
+  {
+   "stage": "scan/(gap)",
+   "static": 44275,
+   "mean": 44275.0,
+   "segments": 8050
+  },
+  {
+   "stage": "unconvert",
+   "static": 6152,
+   "mean": 6152.0,
+   "segments": 1
+  },
+  {
+   "stage": "unconvert/inverse12 norm",
+   "static": 735,
+   "mean": 735.0,
+   "segments": 49
+  },
+  {
+   "stage": "unconvert/(gap)",
+   "static": 49679,
+   "mean": 49599.3125,
+   "segments": 203
+  },
+  {
+   "stage": "unconvert/inverse12 scalar",
+   "static": 882,
+   "mean": 882.0,
+   "segments": 49
+  },
+  {
+   "stage": "unconvert/inverse12 products",
+   "static": 1225,
+   "mean": 1225.0,
+   "segments": 49
+  },
+  {
+   "stage": "unconvert/aligned_route",
+   "static": 3120,
+   "mean": 3120.0,
+   "segments": 26
+  },
+  {
+   "stage": "unconvert/full_head_product",
+   "static": 504,
+   "mean": 504.0,
+   "segments": 3
+  },
+  {
+   "stage": "unconvert/head_phase",
+   "static": 126,
+   "mean": 126.0,
+   "segments": 3
+  },
+  {
+   "stage": "unconvert/head_pivot",
+   "static": 288,
+   "mean": 288.0,
+   "segments": 24
+  },
+  {
+   "stage": "unsynthesis",
+   "static": 141,
+   "mean": 141.0,
+   "segments": 1
+  },
+  {
+   "stage": "unsynthesis/inverse12 norm",
+   "static": 540,
+   "mean": 540.0,
+   "segments": 36
+  },
+  {
+   "stage": "unsynthesis/(gap)",
+   "static": 38327,
+   "mean": 38327.0,
+   "segments": 108
+  },
+  {
+   "stage": "unsynthesis/inverse12 scalar",
+   "static": 648,
+   "mean": 648.0,
+   "segments": 36
+  },
+  {
+   "stage": "unsynthesis/inverse12 products",
+   "static": 900,
+   "mean": 900.0,
+   "segments": 36
+  },
+  {
+   "stage": "unextract",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "unextract/inverse12 norm",
+   "static": 30,
+   "mean": 30.0,
+   "segments": 2
+  },
+  {
+   "stage": "unextract/(gap)",
+   "static": 97508,
+   "mean": 97314.8037109375,
+   "segments": 192
+  },
+  {
+   "stage": "unextract/inverse12 scalar",
+   "static": 36,
+   "mean": 36.0,
+   "segments": 2
+  },
+  {
+   "stage": "unextract/inverse12 products",
+   "static": 50,
+   "mean": 50.0,
+   "segments": 2
+  },
+  {
+   "stage": "unextract/gf_iadd",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 186
+  },
+  {
+   "stage": "uninitial",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "restore_masks",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  }
+ ],
+ "seconds": 32.86734461784363
+}

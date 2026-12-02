@@ -1,0 +1,26 @@
+﻿group  tof
+    0    1025
+    1    3428
+    2    4730
+    3    4562
+    4    4394
+    5    4226
+    6    4058
+    7    3890
+    8    3722
+    9    3554
+   10    3386
+   11    3218
+   12    3050
+   13    2882
+   14    2714
+   15    2546
+   16    2363
+   17     813
+total 58561
+   g 0 inverse12 norm                       30
+   g 0 inverse12 products                   50
+   g 0 inverse12 scalar                     35
+   g17 inverse12 norm                       15
+   g17 inverse12 products                   25
+   g17 inverse12 scalar                     18

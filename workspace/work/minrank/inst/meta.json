@@ -1,0 +1,352 @@
+[
+ {
+  "g": 32,
+  "t": 55,
+  "r": 4,
+  "clean": false,
+  "n": 40,
+  "ker": 560,
+  "rank0": 8,
+  "first_line": 1820
+ },
+ {
+  "g": 33,
+  "t": 56,
+  "r": 4,
+  "clean": false,
+  "n": 42,
+  "ker": 645,
+  "rank0": 8,
+  "first_line": 2135
+ },
+ {
+  "g": 34,
+  "t": 57,
+  "r": 4,
+  "clean": true,
+  "n": 43,
+  "ker": 687,
+  "rank0": 8,
+  "first_line": 2467
+ },
+ {
+  "g": 35,
+  "t": 58,
+  "r": 4,
+  "clean": false,
+  "n": 44,
+  "ker": 732,
+  "rank0": 8,
+  "first_line": 2818
+ },
+ {
+  "g": 36,
+  "t": 59,
+  "r": 4,
+  "clean": false,
+  "n": 45,
+  "ker": 778,
+  "rank0": 8,
+  "first_line": 3130
+ },
+ {
+  "g": 37,
+  "t": 60,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 8,
+  "first_line": 3491
+ },
+ {
+  "g": 38,
+  "t": 51,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 8,
+  "first_line": 3876
+ },
+ {
+  "g": 39,
+  "t": 45,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 821,
+  "rank0": 8,
+  "first_line": 4220
+ },
+ {
+  "g": 40,
+  "t": 42,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 4571
+ },
+ {
+  "g": 41,
+  "t": 61,
+  "r": 3,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 6,
+  "first_line": 4952
+ },
+ {
+  "g": 42,
+  "t": 25,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 821,
+  "rank0": 8,
+  "first_line": 5233
+ },
+ {
+  "g": 43,
+  "t": 32,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 8,
+  "first_line": 5590
+ },
+ {
+  "g": 44,
+  "t": 44,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 5938
+ },
+ {
+  "g": 45,
+  "t": 27,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 6261
+ },
+ {
+  "g": 46,
+  "t": 22,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 821,
+  "rank0": 8,
+  "first_line": 6593
+ },
+ {
+  "g": 47,
+  "t": 54,
+  "r": 3,
+  "clean": false,
+  "n": 46,
+  "ker": 821,
+  "rank0": 6,
+  "first_line": 6962
+ },
+ {
+  "g": 48,
+  "t": 53,
+  "r": 3,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 6,
+  "first_line": 7249
+ },
+ {
+  "g": 49,
+  "t": 38,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 821,
+  "rank0": 8,
+  "first_line": 7525
+ },
+ {
+  "g": 50,
+  "t": 33,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 7888
+ },
+ {
+  "g": 51,
+  "t": 52,
+  "r": 3,
+  "clean": false,
+  "n": 46,
+  "ker": 824,
+  "rank0": 6,
+  "first_line": 8227
+ },
+ {
+  "g": 52,
+  "t": 37,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 821,
+  "rank0": 8,
+  "first_line": 8496
+ },
+ {
+  "g": 53,
+  "t": 39,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 8,
+  "first_line": 8878
+ },
+ {
+  "g": 54,
+  "t": 49,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 820,
+  "rank0": 8,
+  "first_line": 9288
+ },
+ {
+  "g": 55,
+  "t": 24,
+  "r": 4,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 8,
+  "first_line": 9646
+ },
+ {
+  "g": 56,
+  "t": 46,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 10007
+ },
+ {
+  "g": 57,
+  "t": 50,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 10380
+ },
+ {
+  "g": 58,
+  "t": 48,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 10753
+ },
+ {
+  "g": 59,
+  "t": 31,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 11166
+ },
+ {
+  "g": 60,
+  "t": 29,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 11550
+ },
+ {
+  "g": 61,
+  "t": 26,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 11933
+ },
+ {
+  "g": 62,
+  "t": 28,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 824,
+  "rank0": 8,
+  "first_line": 12293
+ },
+ {
+  "g": 63,
+  "t": 30,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 821,
+  "rank0": 8,
+  "first_line": 12653
+ },
+ {
+  "g": 64,
+  "t": 47,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 822,
+  "rank0": 8,
+  "first_line": 12986
+ },
+ {
+  "g": 65,
+  "t": 36,
+  "r": 5,
+  "clean": false,
+  "n": 46,
+  "ker": 823,
+  "rank0": 10,
+  "first_line": 13359
+ },
+ {
+  "g": 66,
+  "t": 43,
+  "r": 4,
+  "clean": true,
+  "n": 46,
+  "ker": 823,
+  "rank0": 8,
+  "first_line": 13804
+ }
+]

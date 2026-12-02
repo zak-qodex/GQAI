@@ -1,0 +1,33 @@
+{
+  "id": "adityaravi2/qcc-28-18965-lb-guarded-invsqrt-phase-refit",
+  "id_no": 145742255,
+  "title": "QCC 28.18965 LB | guarded invsqrt phase refit",
+  "code_file": "qcc-28-18965-lb-guarded-invsqrt-phase-refit.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "marculera/dfthc-c44-build",
+    "atakanaldemir/qcc-c44-five-helper-release-sources",
+    "hayatohikawa/qcc-c8-milestone-portfolio",
+    "maoxin123/qcc-chemistry-4028-toffoli-loaders",
+    "maoxin123/qcc-chemistry-4030-toffoli-loaders",
+    "maoxin123/qcc-chemistry-4033-toffoli-loaders",
+    "heliosli/qcc-circuits-live",
+    "atakanaldemir/qcc-repaired-dqi-native-cache",
+    "balramsrinivasan/vqcc-28-10-norm-preserving-dqi-closings",
+    "grantprater/vqcc-dqi-61c8348d-merged-closings",
+    "syed3000/vqcc-own-circuit-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,655 @@
+{
+  "status": "EXACT_ALL_LEGAL_RETENTION_INTERFACE_NOT_COMPLETE_CIRCUIT",
+  "official_verifier": false,
+  "source": "/workspace/scratch/250710674cb0/decoder_round10/partial3_front38_phase_clean.kmx",
+  "source_sha256": "be0bf8f08d711ecad786af614174301c1f45842975913871d1b16b698fae629b",
+  "full_legal_inputs": 3133452,
+  "old_phase_interval": [
+    37382,
+    44788
+  ],
+  "remove_HMR_source_lines": [
+    37362,
+    37364,
+    37366,
+    37368,
+    37370,
+    37372,
+    37374,
+    37376,
+    37378,
+    37380
+  ],
+  "retained_derivative_seeds": [
+    {
+      "wire": 45,
+      "source_HMR_line": 37362,
+      "source_classical_bit": "b53",
+      "truth": "0xc1da90a577cf2a7d77caa5f1b358cd7d0f7a12c9a38534397bb197be796107da",
+      "source_capture": {
+        "line": 37362,
+        "wire": 45,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q45",
+        "peak_to_phase": 45,
+        "conservative_extra_slots": 18
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 27,
+      "source_HMR_line": 37364,
+      "source_classical_bit": "b54",
+      "truth": "0x4928cf36722d55eef8280ea053dc2bca699f381c2286581064b9653ab642c0a9",
+      "source_capture": {
+        "line": 37364,
+        "wire": 27,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q27",
+        "peak_to_phase": 44,
+        "conservative_extra_slots": 19
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 28,
+      "source_HMR_line": 37366,
+      "source_classical_bit": "b55",
+      "truth": "0xffc1730b427f445f554913f3b3cd87d535a4b127054b53395b030638e34deaeb",
+      "source_capture": {
+        "line": 37366,
+        "wire": 28,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q28",
+        "peak_to_phase": 43,
+        "conservative_extra_slots": 20
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 29,
+      "source_HMR_line": 37368,
+      "source_classical_bit": "b56",
+      "truth": "0xd085de11a0385f59ffeec77826931304166860bde884eb4fa4e434f5729ea649",
+      "source_capture": {
+        "line": 37368,
+        "wire": 29,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q29",
+        "peak_to_phase": 42,
+        "conservative_extra_slots": 21
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 50,
+      "source_HMR_line": 37370,
+      "source_classical_bit": "b57",
+      "truth": "0x6056340a1410e24f77612364f7d392ec0d4feac34fa82cd0bd174fb76073f844",
+      "source_capture": {
+        "line": 37370,
+        "wire": 50,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q50",
+        "peak_to_phase": 41,
+        "conservative_extra_slots": 22
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 30,
+      "source_HMR_line": 37372,
+      "source_classical_bit": "b58",
+      "truth": "0x2a980d53f2a02bba7265eb3d193e553afcdab300dacfe56069f27d326bdeeead",
+      "source_capture": {
+        "line": 37372,
+        "wire": 30,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q30",
+        "peak_to_phase": 40,
+        "conservative_extra_slots": 23
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 31,
+      "source_HMR_line": 37374,
+      "source_classical_bit": "b59",
+      "truth": "0x19b55663f1954c06db9cb3160a0bc744a96cc3ffc65ab67fe4a47c9b9961b1b3",
+      "source_capture": {
+        "line": 37374,
+        "wire": 31,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q31",
+        "peak_to_phase": 39,
+        "conservative_extra_slots": 24
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 32,
+      "source_HMR_line": 37376,
+      "source_classical_bit": "b60",
+      "truth": "0xf87332d6a5267001c956c30d53f96728318f03ffc1c66d2ab6c78389527f953f",
+      "source_capture": {
+        "line": 37376,
+        "wire": 32,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q32",
+        "peak_to_phase": 38,
+        "conservative_extra_slots": 25
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 33,
+      "source_HMR_line": 37378,
+      "source_classical_bit": "b61",
+      "truth": "0xad5a5b64c6387fffc732565663f8d24f6b5aa9556a94b64cc707ff8736d5263f",
+      "source_capture": {
+        "line": 37378,
+        "wire": 33,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q33",
+        "peak_to_phase": 37,
+        "conservative_extra_slots": 26
+      },
+      "all_legal_identity_proved": true
+    },
+    {
+      "wire": 34,
+      "source_HMR_line": 37380,
+      "source_classical_bit": "b62",
+      "truth": "0x64c936d252952aaa95a49b987c07ceda18c66733264d92da52ad552a5b66383f",
+      "source_capture": {
+        "line": 37380,
+        "wire": 34,
+        "kind": "live_value_one_CNOT_capture",
+        "gate": "CX q13 q34",
+        "peak_to_phase": 36,
+        "conservative_extra_slots": 27
+      },
+      "all_legal_identity_proved": true
+    }
+  ],
+  "ground_seed_wires": [
+    59,
+    51,
+    40,
+    61,
+    55,
+    46,
+    47,
+    48,
+    21,
+    52,
+    15,
+    53,
+    49,
+    22,
+    24,
+    41,
+    42,
+    25,
+    62
+  ],
+  "ground_seed_truth": [
+    "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "0xcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "0xf0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+    "0xff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00",
+    "0xffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000",
+    "0xffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000",
+    "0xffffffffffffffff0000000000000000ffffffffffffffff0000000000000000",
+    "0xffffffffffffffffffffffffffffffff00000000000000000000000000000000",
+    "0xffff000000000000ffff000000000000ffff000000000000ffff000000000000",
+    "0xffff0000ffff00000000000000000000ffff0000ffff00000000000000000000",
+    "0xffffffff000000000000000000000000ffffffff000000000000000000000000",
+    "0xffff0000000000000000000000000000ffff0000000000000000000000000000",
+    "0xffff0000ffff0000ffff0000ffff000000000000000000000000000000000000",
+    "0xffffffff00000000ffffffff0000000000000000000000000000000000000000",
+    "0xffff000000000000ffff00000000000000000000000000000000000000000000",
+    "0xffffffffffffffff000000000000000000000000000000000000000000000000",
+    "0xffff0000ffff0000000000000000000000000000000000000000000000000000",
+    "0xffffffff00000000000000000000000000000000000000000000000000000000",
+    "0xffff000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "address_input_truth": {
+    "59": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "51": "0xcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "40": "0xf0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+    "61": "0xff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00",
+    "55": "0xffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000",
+    "46": "0xffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000",
+    "47": "0xffffffffffffffff0000000000000000ffffffffffffffff0000000000000000",
+    "48": "0xffffffffffffffffffffffffffffffff00000000000000000000000000000000",
+    "21": "0xffff000000000000ffff000000000000ffff000000000000ffff000000000000",
+    "52": "0xffff0000ffff00000000000000000000ffff0000ffff00000000000000000000",
+    "15": "0xffffffff000000000000000000000000ffffffff000000000000000000000000",
+    "53": "0xffff0000000000000000000000000000ffff0000000000000000000000000000",
+    "49": "0xffff0000ffff0000ffff0000ffff000000000000000000000000000000000000",
+    "22": "0xffffffff00000000ffffffff0000000000000000000000000000000000000000",
+    "24": "0xffff000000000000ffff00000000000000000000000000000000000000000000",
+    "41": "0xffffffffffffffff000000000000000000000000000000000000000000000000",
+    "42": "0xffff0000ffff0000000000000000000000000000000000000000000000000000",
+    "25": "0xffffffff00000000000000000000000000000000000000000000000000000000",
+    "62": "0xffff000000000000000000000000000000000000000000000000000000000000",
+    "45": "0xc1da90a577cf2a7d77caa5f1b358cd7d0f7a12c9a38534397bb197be796107da",
+    "27": "0x4928cf36722d55eef8280ea053dc2bca699f381c2286581064b9653ab642c0a9",
+    "28": "0xffc1730b427f445f554913f3b3cd87d535a4b127054b53395b030638e34deaeb",
+    "29": "0xd085de11a0385f59ffeec77826931304166860bde884eb4fa4e434f5729ea649",
+    "50": "0x6056340a1410e24f77612364f7d392ec0d4feac34fa82cd0bd174fb76073f844",
+    "30": "0x2a980d53f2a02bba7265eb3d193e553afcdab300dacfe56069f27d326bdeeead",
+    "31": "0x19b55663f1954c06db9cb3160a0bc744a96cc3ffc65ab67fe4a47c9b9961b1b3",
+    "32": "0xf87332d6a5267001c956c30d53f96728318f03ffc1c66d2ab6c78389527f953f",
+    "33": "0xad5a5b64c6387fffc732565663f8d24f6b5aa9556a94b64cc707ff8736d5263f",
+    "34": "0x64c936d252952aaa95a49b987c07ceda18c66733264d92da52ad552a5b66383f"
+  },
+  "raw_wires": [
+    59,
+    51,
+    40,
+    61,
+    55,
+    46,
+    47,
+    48
+  ],
+  "clean_pool": [
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    26,
+    35,
+    36,
+    37,
+    38,
+    39,
+    43,
+    44,
+    54,
+    57,
+    58,
+    60
+  ],
+  "other_live_wires": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    23,
+    56
+  ],
+  "live_at_new_phase_entry": 45,
+  "peak_prefix": 63,
+  "with_seven_clean_helpers_peak_bound": 52,
+  "available_clean_helpers": 18,
+  "phase_functions": [
+    {
+      "selector": [
+        "b1"
+      ],
+      "truth": "0xe39c6319cce66666cc9b24925a52b5550f0f1e3c71e31c738c6733199b326c92"
+    },
+    {
+      "selector": [
+        "b13"
+      ],
+      "truth": "0xffffff0000ffffff00ffff00ff00001f0ff0ffffffff0fb0f000ff0000ff00"
+    },
+    {
+      "selector": [
+        "b14"
+      ],
+      "truth": "0xf00fc3c33c3c33cc6699965aaaaa66c300ff0ff03c3f0f3c73cccc66965a55a5"
+    },
+    {
+      "selector": [
+        "b15"
+      ],
+      "truth": "0xfffc03f03fc0fc3e1878e3999992da90000fff003ff00fc0fc3c3e18e39cc93"
+    },
+    {
+      "selector": [
+        "b16"
+      ],
+      "truth": "0x3fff0003ffc01f807e0787871c67fffffff00000fffc003fc01f81f83c70"
+    },
+    {
+      "selector": [
+        "b17"
+      ],
+      "truth": "0xffffffc0007ffe007f80fc1ffffffff000000003ffffc0007ff803f0"
+    },
+    {
+      "selector": [
+        "b18"
+      ],
+      "truth": "0xffffffffffffffc0000001ffff8003ff0000000fffffffffffffc0000007fff0"
+    },
+    {
+      "selector": [
+        "b19"
+      ],
+      "truth": "0x3fffffffffff800000000000000000000000003ffffffffff0"
+    },
+    {
+      "selector": [
+        "b2"
+      ],
+      "truth": "0x1f83e0f83c1e1e1e3c78e38e39ce733300ff01fc0fe0fc0f83e0f0f878f1e38e"
+    },
+    {
+      "selector": [
+        "b20"
+      ],
+      "truth": "0x7fffff0000000000000000000000000000000f"
+    },
+    {
+      "selector": [
+        "b21"
+      ],
+      "truth": "0xffff00000000ffff0000ff00ffffffff000000ff0000ff000000ff00ff00ffff"
+    },
+    {
+      "selector": [
+        "b22"
+      ],
+      "truth": "0xffffffffffff000000ffffffff0000000000fff000ff0fffff0000ffff00"
+    },
+    {
+      "selector": [
+        "b222"
+      ],
+      "truth": "0x880000661111888800000000003000030000008800110011"
+    },
+    {
+      "selector": [
+        "b223"
+      ],
+      "truth": "0xc000000300c06880813496966bef000000f00030000000c0c0688116c39e"
+    },
+    {
+      "selector": [
+        "b23"
+      ],
+      "truth": "0xffffffffffff00ff0000000000000000000000ffffffff00"
+    },
+    {
+      "selector": [
+        "b24"
+      ],
+      "truth": "0xffff000000000000000000000000000000ff"
+    },
+    {
+      "selector": [
+        "b25"
+      ],
+      "truth": "0xffffff0000ffffff00ffff00ff00001f0ff0ffffffff0fb0f000ff0000ff00"
+    },
+    {
+      "selector": [
+        "b26"
+      ],
+      "truth": "0xf00fc3c33c3c33cc6699965aaaaa66c300ff0ff03c3f0f3c73cccc66965a55a5"
+    },
+    {
+      "selector": [
+        "b27"
+      ],
+      "truth": "0xfffc03f03fc0fc3e1878e3999992da90000fff003ff00fc0fc3c3e18e39cc93"
+    },
+    {
+      "selector": [
+        "b28"
+      ],
+      "truth": "0x3fff0003ffc01f807e0787871c67fffffff00000fffc003fc01f81f83c70"
+    },
+    {
+      "selector": [
+        "b29"
+      ],
+      "truth": "0xffffffc0007ffe007f80fc1ffffffff000000003ffffc0007ff803f0"
+    },
+    {
+      "selector": [
+        "b3"
+      ],
+      "truth": "0xff801ff803fe01fe03f81f81f83e0f0f0000fffc001ffc007fe00ff807f01f81"
+    },
+    {
+      "selector": [
+        "b30"
+      ],
+      "truth": "0xffffffffffffffc0000001ffff8003ff0000000fffffffffffffc0000007fff0"
+    },
+    {
+      "selector": [
+        "b31"
+      ],
+      "truth": "0x3fffffffffff800000000000000000000000003ffffffffff0"
+    },
+    {
+      "selector": [
+        "b32"
+      ],
+      "truth": "0x7fffff0000000000000000000000000000000f"
+    },
+    {
+      "selector": [
+        "b33"
+      ],
+      "truth": "0xd942d5ed05404d75f5646d0b9c41926b8e300078bdf34f1f2acb6b86e2ebb480"
+    },
+    {
+      "selector": [
+        "b34"
+      ],
+      "truth": "0xe3c9766b8e1b1b9109622d0eaae1eae77065fb06020af4a69b9df20c707932fa"
+    },
+    {
+      "selector": [
+        "b35"
+      ],
+      "truth": "0x56004e21308e1f9b96074a798759983838c20529fbf7b327d0541f5f6c05b70"
+    },
+    {
+      "selector": [
+        "b36"
+      ],
+      "truth": "0x40e6010d137ea30c00196c97cdc2ac3f7ccd46ee840e84eb7c6c20e73172f6e8"
+    },
+    {
+      "selector": [
+        "b37"
+      ],
+      "truth": "0xba248cf4eeebc7f754d9a6517bdb59843ccf51666a00b94571f92ec9dfa817ef"
+    },
+    {
+      "selector": [
+        "b38"
+      ],
+      "truth": "0xb6cb1de74a2148eaee1243fbd29a9790e4d4fa0816d2060569b3b5c3f2e14a1d"
+    },
+    {
+      "selector": [
+        "b39"
+      ],
+      "truth": "0x4c2a5412b574e16faecc8558df6d80eeaac25a46e79b033a567144705948716"
+    },
+    {
+      "selector": [
+        "b4"
+      ],
+      "truth": "0x7ffff80001fffe0007ff8007fe00ff00000003fffffc00001ffff8000fff80"
+    },
+    {
+      "selector": [
+        "b40"
+      ],
+      "truth": "0xb41cc14e48ba575d5006280d5f507211e4ba716292e8632f50e92596f4475b06"
+    },
+    {
+      "selector": [
+        "b41"
+      ],
+      "truth": "0x9ad965cadc4f7ac8adfc7825993dd39c845dae4b0a6b279f227cc4d5f0edfc93"
+    },
+    {
+      "selector": [
+        "b413"
+      ],
+      "truth": "0x2008008084080002009202180002125000010001020000108100050800841c0"
+    },
+    {
+      "selector": [
+        "b419"
+      ],
+      "truth": "0xfffffffffffff8000000000007fffffffffffffffffffffffffffffe00000000"
+    },
+    {
+      "selector": [
+        "b42"
+      ],
+      "truth": "0x8b3094005ce2963aed9b0d4129a2590426143526adc9fce68da1513a6b5c8c9b"
+    },
+    {
+      "selector": [
+        "b420"
+      ],
+      "truth": "0x7ffffffffffffffffff000000000000000000000001ffffffff"
+    },
+    {
+      "selector": [
+        "b43"
+      ],
+      "truth": "0xb5936848d4a34e064cf1c2b0d9c1446cab80f5780311248f7434cca16e0f619c"
+    },
+    {
+      "selector": [
+        "b44"
+      ],
+      "truth": "0xc8fe38abbffa0d32ea391dd14600e23a8ef7b13bbb70001360f5a5f3fdb45eca"
+    },
+    {
+      "selector": [
+        "b45"
+      ],
+      "truth": "0xfaf410490847d21f344fd8d7f33318dd64f2cc46c675e85e684e41b4924a0c20"
+    },
+    {
+      "selector": [
+        "b46"
+      ],
+      "truth": "0xacf2a022057e9ea14285cf9221e1db8de25b032b01261a9ecfd7d667a17bd2ee"
+    },
+    {
+      "selector": [
+        "b47"
+      ],
+      "truth": "0xcf0e6ab3fcd4e19581a9c51140bf66f9e1c955b3ff12ace1da9832b86a7961b1"
+    },
+    {
+      "selector": [
+        "b48"
+      ],
+      "truth": "0xf001e6695698ff8caace3cba7f9581ae1fc7336955a4cf0039b55b3fe6d27f95"
+    },
+    {
+      "selector": [
+        "b49"
+      ],
+      "truth": "0x55554b4d98e0ff8399a556dc7f8caacf003f0f18cc925aaaad2663c01e36d526"
+    },
+    {
+      "selector": [
+        "b5"
+      ],
+      "truth": "0xfffffff800000001ffffff800001ffff00000000000003fffffffff80000007f"
+    },
+    {
+      "selector": [
+        "b50"
+      ],
+      "truth": "0x6666738e1f00ff807863324ad529330f5555aa5296db6cccce387c0001f1cc92"
+    },
+    {
+      "selector": [
+        "b51"
+      ],
+      "truth": "0x2d2d295ab555aad552b5a4936631c3f0333366c9b24925a5a56ad555555a96db"
+    },
+    {
+      "selector": [
+        "b52"
+      ],
+      "truth": "0x808420402a002a0508492488c61c0000000004002400101081002aa8042124"
+    },
+    {
+      "selector": [
+        "b6"
+      ],
+      "truth": "0xfffffff8000000000000007fffffffff000000000000000000000007ffffffff"
+    },
+    {
+      "selector": [
+        "b64"
+      ],
+      "truth": "0xe1c78e39c633999993649694aaaab5b607c1f0f0f1e38e38c673333649252b55"
+    },
+    {
+      "selector": [
+        "b65"
+      ],
+      "truth": "0x1fc07e07c1f0787870e38e739999936d003ff00ff01f81f83e0f0f0e38e318cc"
+    },
+    {
+      "selector": [
+        "b66"
+      ],
+      "truth": "0xffc001ffc00ff807f01f81f0787870e300000ffff0007ff801ff00fe07e0f83c"
+    },
+    {
+      "selector": [
+        "b67"
+      ],
+      "truth": "0xffc000003ffff8000fff800ff807f01f000000000ffffff80000fffe001ff803"
+    },
+    {
+      "selector": [
+        "b68"
+      ],
+      "truth": "0x3ffffffffff80000007ffff8000fff0000000000000007fffffffe000007ff"
+    },
+    {
+      "selector": [
+        "b7"
+      ],
+      "truth": "0x7ffffffffffffffffffffffff00000000000000000000000000000000"
+    },
+    {
+      "selector": [
+        "b8"
+      ],
+      "truth": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ],
+  "removed_old_phase_functions": 10,
+  "all_removed_outcomes_have_exactly_their_retained_seed_as_phase_coefficient": true,
+  "all_removed_outcomes_dead_after_replacement": true,
+  "required_phase_exit": "Preserve raw8 and other_live_wires; all21 helper inputs (11 old caches and10 retained seeds), plus all new helpers, must be clean. New HMR outcomes require exact Clifford phase repairs.",
+  "measurement_retirement_not_synthesized_here": true
+}

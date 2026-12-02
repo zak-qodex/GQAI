@@ -1,0 +1,25 @@
+{
+  "id": "ozertuu/24-871-sota-multi-task-quantum-frontier",
+  "id_no": 142929190,
+  "title": "24.871+ SOTA | Multi-Task Quantum Frontier",
+  "code_file": "24-871-sota-multi-task-quantum-frontier.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "atakanaldemir/qcc-c44-five-helper-release-sources",
+    "isabe11am00re/qcc-v67a11-circuits",
+    "syed3000/vqcc-own-circuit-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dcarrieri73/quantum-circuit-compilation-from-source-6-74x",
+  "id_no": 140639565,
+  "title": "Quantum Circuit Compilation from Source (6.74x)",
+  "code_file": "quantum-circuit-compilation-from-source-6-74x.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "dmitriigluzdov/vqcc-femoco-public-factorization"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

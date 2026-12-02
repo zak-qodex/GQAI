@@ -1,0 +1,64 @@
+{
+  "status": "UNIVERSAL_EXACT_PHASE_FREE_IDENTITY_PASS",
+  "proof_scope": "All 32 arbitrary computational-basis states of each five-wire block; linearity gives equality on all quantum states.",
+  "replacements": [
+    {
+      "source_line_zero_based": 27939,
+      "wires": {
+        "a": 46,
+        "b": 17,
+        "c": 18,
+        "dirty": 0,
+        "target": 35
+      },
+      "old": [
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q18"
+      ],
+      "new": [
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q35"
+      ],
+      "basis_assignments_checked": 32,
+      "arbitrary_dirty_and_target_values": true,
+      "extra_phase": 0
+    },
+    {
+      "source_line_zero_based": 29213,
+      "wires": {
+        "a": 46,
+        "b": 17,
+        "c": 18,
+        "dirty": 0,
+        "target": 35
+      },
+      "old": [
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CCX q46 q17 q18"
+      ],
+      "new": [
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q18",
+        "CCX q46 q17 q0",
+        "CCX q0 q18 q35",
+        "CX q0 q35"
+      ],
+      "basis_assignments_checked": 32,
+      "arbitrary_dirty_and_target_values": true,
+      "extra_phase": 0
+    }
+  ]
+}

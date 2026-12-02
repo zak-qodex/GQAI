@@ -1,0 +1,50 @@
+[{"stream_name":"stderr","time":8.905462117999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.905540782,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.905547138,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.905550341,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.681032411,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.681082943,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.681130296,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.681136253,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.846159855,"data":"Exact 18-member assembly and original SDK inverse roundtrip: PASS\n"}
+,{"stream_name":"stdout","time":32.297375317,"data":"Chemistry full accuracy metrics: {'error_1': 0.010191103186424058, 'error_2': 0.01999999978000008, 'Lambda': 284.3434463273984, 'E_SOS': -22144.188251374268, 'E_gap': 3.9149013742680836, 'lambda_eff': 47.02155510839964, 'gap_in_domain': True}\n"}
+,{"stream_name":"stdout","time":32.297416009,"data":"DQI value / phase errors: 0 0\n"}
+,{"stream_name":"stdout","time":32.297421631,"data":"DQI repetition factor: 1.1912604648115832\n"}
+,{"stream_name":"stdout","time":32.373966284,"data":"Local candidate GM (not official): 24.551639305056227\n"}
+,{"stream_name":"stdout","time":32.374004169,"data":"Observed public leaders at study checkpoint: Syed Own V2 / orecord V10, official24.53786\n"}
+,{"stream_name":"stdout","time":38.002142389,"data":"{\n"}
+,{"stream_name":"stdout","time":38.002181961,"data":"  \"archive_sha256\": \"153f943621a9df7e56ebfc0bf5f4f4a6e8614f40c9b0aabed4b01a0a70ae5b93\",\n"}
+,{"stream_name":"stdout","time":38.002188434,"data":"  \"members\": {\n"}
+,{"stream_name":"stdout","time":38.002192346,"data":"    \"dfthcsos/angle_k_0.kmb\": \"956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e\",\n"}
+,{"stream_name":"stdout","time":38.002196806,"data":"    \"dfthcsos/angle_k_1.kmb\": \"cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c\",\n"}
+,{"stream_name":"stdout","time":38.002200761,"data":"    \"dfthcsos/angle_k_10.kmb\": \"8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9\",\n"}
+,{"stream_name":"stdout","time":38.002205011,"data":"    \"dfthcsos/angle_k_11.kmb\": \"402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310\",\n"}
+,{"stream_name":"stdout","time":38.002209594,"data":"    \"dfthcsos/angle_k_12.kmb\": \"7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c\",\n"}
+,{"stream_name":"stdout","time":38.002213837,"data":"    \"dfthcsos/angle_k_13.kmb\": \"451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39\",\n"}
+,{"stream_name":"stdout","time":38.002217985,"data":"    \"dfthcsos/angle_k_14.kmb\": \"c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217\",\n"}
+,{"stream_name":"stdout","time":38.002222052,"data":"    \"dfthcsos/angle_k_2.kmb\": \"7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557\",\n"}
+,{"stream_name":"stdout","time":38.002226125,"data":"    \"dfthcsos/angle_k_3.kmb\": \"9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681\",\n"}
+,{"stream_name":"stdout","time":38.002230602,"data":"    \"dfthcsos/angle_k_4.kmb\": \"063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb\",\n"}
+,{"stream_name":"stdout","time":38.002251932,"data":"    \"dfthcsos/angle_k_5.kmb\": \"b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99\",\n"}
+,{"stream_name":"stdout","time":38.002256408,"data":"    \"dfthcsos/angle_k_6.kmb\": \"6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c\",\n"}
+,{"stream_name":"stdout","time":38.002260623,"data":"    \"dfthcsos/angle_k_7.kmb\": \"2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8\",\n"}
+,{"stream_name":"stdout","time":38.002265023,"data":"    \"dfthcsos/angle_k_8.kmb\": \"5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e\",\n"}
+,{"stream_name":"stdout","time":38.00226905,"data":"    \"dfthcsos/angle_k_9.kmb\": \"f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1\",\n"}
+,{"stream_name":"stdout","time":38.00227303,"data":"    \"dfthcsos/submission.npz\": \"65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036\",\n"}
+,{"stream_name":"stdout","time":38.002277231,"data":"    \"invsqrt.kmb\": \"abd508c76b9b6ec084c9b32e753c216f4387e86962b43cb8278ca211783d03a4\",\n"}
+,{"stream_name":"stdout","time":38.002281261,"data":"    \"dqi.kmb\": \"06aa8ca205096f5305d89318a3f335516686726377950143ce232e4beb3c7374\"\n"}
+,{"stream_name":"stdout","time":38.002285574,"data":"  },\n"}
+,{"stream_name":"stdout","time":38.002289451,"data":"  \"local_gm\": 24.551639305056227,\n"}
+,{"stream_name":"stdout","time":38.002293709,"data":"  \"official_public_score\": null\n"}
+,{"stream_name":"stdout","time":38.002297908,"data":"}\n"}
+,{"stream_name":"stderr","time":41.508293377,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":41.508349801,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":41.71674681,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":41.716789795,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":42.668785719,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":42.778643846,"data":"[NbConvertApp] Writing 295008 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":45.904185028,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":47.103049434,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":47.103120417,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":47.103438075,"data":"[NbConvertApp] Writing 797584 bytes to __results__.html\n"}
+]

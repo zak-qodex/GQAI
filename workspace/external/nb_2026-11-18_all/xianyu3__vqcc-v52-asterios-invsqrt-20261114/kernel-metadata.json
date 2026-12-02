@@ -1,0 +1,29 @@
+{
+  "id": "xianyu3/vqcc-v52-asterios-invsqrt-20261114",
+  "id_no": 144997870,
+  "title": "vqcc-v52-asterios-invsqrt-20261114",
+  "code_file": "vqcc-v52-asterios-invsqrt-20261114.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "physics",
+    "optimization"
+  ],
+  "dataset_sources": [
+    "xianyu3/vqcc-v52-asterios-invsqrt-source-20261114"
+  ],
+  "kernel_sources": [
+    "asteriospanoras/qcc-27-30-public-frontier-free-cz-fix-in-invsq",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

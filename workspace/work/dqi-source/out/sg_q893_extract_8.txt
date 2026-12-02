@@ -1,0 +1,56 @@
+  4007963 T  192 csw  0 ccz  0 hmr_before3227 head  1 words[2, 32]..[32, 34] 
+  4021319 T  182 csw  0 ccz  0 hmr_before  0 head  2 words[4, 5]..[34, 35] 
+  4031541 T  192 csw  0 ccz  0 hmr_before  0 head  3 words[6, 32]..[32, 34] 
+  4045051 T  182 csw  0 ccz  0 hmr_before  0 head  4 words[8, 9]..[34, 35] 
+  4055165 T  192 csw  0 ccz  0 hmr_before  0 head  5 words[10, 32]..[32, 34] 
+  4068567 T  182 csw  0 ccz  0 hmr_before  0 head  6 words[12, 13]..[34, 35] 
+  4078730 T  192 csw  0 ccz  0 hmr_before  0 head  7 words[14, 32]..[32, 34] 
+  4092195 T  182 csw  0 ccz  0 hmr_before  0 head  8 words[16, 17]..[34, 35] 
+  4102376 T  192 csw  0 ccz  0 hmr_before  0 head  9 words[18, 32]..[32, 34] 
+  4115919 T  182 csw  0 ccz  0 hmr_before  0 head 10 words[20, 21]..[34, 35] 
+  4126161 T  192 csw  0 ccz  0 hmr_before  0 head 11 words[22, 32]..[32, 34] 
+  4139667 T  182 csw  0 ccz  0 hmr_before  0 head 12 words[24, 25]..[34, 35] 
+  4149878 T  192 csw  0 ccz  0 hmr_before  0 head 13 words[26, 32]..[32, 34] 
+  4163261 T  182 csw  0 ccz  0 hmr_before  0 head 14 words[28, 29]..[34, 35] 
+  4173484 T  192 csw  0 ccz  0 hmr_before  0 head 15 words[30, 32]..[32, 34] 
+  4186944 T   23 csw  0 ccz  0 hmr_before  0 head  p words[]..[] 
+  4187057 T   24 csw 24 ccz  0 hmr_before 22 head 16 words[32, 33]..[32, 33] 
+  4187257 T   11 csw  0 ccz  0 hmr_before  0 head  p words[]..[] 
+  4187313 T   12 csw 12 ccz  0 hmr_before 11 head  p words[]..[] 
+  4187390 T   15 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse12 norm
+  4187631 T   13 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse12 scalar
+  4187967 T    4 csw  0 ccz  0 hmr_before  1 head  p words[]..[] inverse12 scalar
+  4188526 T   25 csw  0 ccz  0 hmr_before 10 head  p words[]..[] inverse12 products
+  4189579 T   42 csw  0 ccz  0 hmr_before 18 head  p words[]..[] 
+  4190930 T   12 csw 12 ccz  0 hmr_before 12 head 16 words[32, 33]..[32, 33] 
+  4190942 T   12 csw 12 ccz  0 hmr_before  0 head 17 words[34, 35]..[34, 35] 
+  4190965 T   42 csw  0 ccz  0 hmr_before  0 head 16 words[32, 33]..[32, 33] 
+  4192303 T   42 csw  0 ccz  0 hmr_before  0 head 17 words[34, 35]..[34, 35] 
+  4193641 T   42 csw  0 ccz  0 hmr_before  0 head 16 words[33]..[33] 
+  4195003 T   42 csw  0 ccz  0 hmr_before 12 head 17 words[35]..[35] 
+  4196419 T   15 csw  0 ccz  0 hmr_before 12 head  p words[]..[] inverse12 norm
+  4196660 T   13 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse12 scalar
+  4196996 T    4 csw  0 ccz  0 hmr_before  1 head  p words[]..[] inverse12 scalar
+  4197555 T   25 csw  0 ccz  0 hmr_before 10 head  p words[]..[] inverse12 products
+  4199742 T   42 csw  0 ccz  0 hmr_before 18 head  p words[]..[] 
+  4201215 T   15 csw  0 ccz  0 hmr_before 12 head  p words[]..[] inverse12 norm
+  4201456 T   13 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse12 scalar
+  4201792 T    4 csw  0 ccz  0 hmr_before  1 head  p words[]..[] inverse12 scalar
+  4202351 T   25 csw  0 ccz  0 hmr_before 10 head  p words[]..[] inverse12 products
+  4203404 T   42 csw  0 ccz  0 hmr_before 18 head 16 words[32]..[32] 
+  4204766 T   42 csw  0 ccz  0 hmr_before 12 head 17 words[34]..[34] 
+  4206182 T   15 csw  0 ccz  0 hmr_before 12 head  p words[]..[] inverse12 norm
+  4206423 T   13 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse12 scalar
+  4206759 T    4 csw  0 ccz  0 hmr_before  1 head  p words[]..[] inverse12 scalar
+  4207318 T   25 csw  0 ccz  0 hmr_before 10 head  p words[]..[] inverse12 products
+  4209099 T   42 csw  0 ccz  0 hmr_before 18 head 16 words[32, 33]..[32, 33] 
+  4210449 T   42 csw  0 ccz  0 hmr_before  0 head 17 words[34, 35]..[34, 35] 
+  4212485 T   42 csw  0 ccz  0 hmr_before 26 head 17 words[34, 35]..[34, 35] inverse24 norm
+  4214664 T   15 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse24 scalar/inverse12 norm
+  4214916 T   15 csw  0 ccz  0 hmr_before  0 head  p words[]..[] inverse24 scalar/inverse12 scalar
+  4215239 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] inverse24 scalar/inverse12 scalar
+  4215279 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] inverse24 scalar/inverse12 scalar
+  4215357 T    1 csw  0 ccz  0 hmr_before  2 head  p words[]..[] inverse24 scalar/inverse12 scalar
+  4215885 T   25 csw  0 ccz  0 hmr_before  6 head  p words[]..[] inverse24 scalar/inverse12 products
+  4217907 T   70 csw  0 ccz  0 hmr_before  6 head 17 words[34, 35]..[34, 35] inverse24 products
+total 3722

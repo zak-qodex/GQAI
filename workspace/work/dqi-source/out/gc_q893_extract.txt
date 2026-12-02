@@ -1,0 +1,112 @@
+group  tof
+    0     170
+    1     708
+    2    1246
+    3    1784
+    4    2322
+    5    2860
+    6    2974
+    7    3348
+    8    3722
+    9    4096
+   10    4470
+   11    4844
+   12    5218
+   13    5592
+   14    5966
+   15    6340
+   16    6714
+   17    3005
+total 65379
+   g 0 inverse24 norm                       42
+   g 0 inverse24 products                   70
+   g 0 inverse24 scalar                     58
+   g 1 inverse24 norm                      126
+   g 1 inverse24 products                  210
+   g 1 inverse24 scalar                    174
+   g 1 multiply v                          198
+   g 2 inverse24 norm                      210
+   g 2 inverse24 products                  350
+   g 2 inverse24 scalar                    290
+   g 2 multiply v                          396
+   g 3 inverse24 norm                      294
+   g 3 inverse24 products                  490
+   g 3 inverse24 scalar                    406
+   g 3 multiply v                          594
+   g 4 inverse24 norm                      378
+   g 4 inverse24 products                  630
+   g 4 inverse24 scalar                    522
+   g 4 multiply v                          792
+   g 5 inverse24 norm                      462
+   g 5 inverse24 products                  770
+   g 5 inverse24 scalar                    638
+   g 5 multiply v                          990
+   g 6 inverse12 norm                       60
+   g 6 inverse12 products                  100
+   g 6 inverse12 scalar                     68
+   g 6 inverse24 norm                       42
+   g 6 inverse24 products                   70
+   g 6 inverse24 scalar                     58
+   g 7 inverse12 norm                       60
+   g 7 inverse12 products                  100
+   g 7 inverse12 scalar                     68
+   g 7 inverse24 norm                       42
+   g 7 inverse24 products                   70
+   g 7 inverse24 scalar                     58
+   g 8 inverse12 norm                       60
+   g 8 inverse12 products                  100
+   g 8 inverse12 scalar                     68
+   g 8 inverse24 norm                       42
+   g 8 inverse24 products                   70
+   g 8 inverse24 scalar                     58
+   g 9 inverse12 norm                       60
+   g 9 inverse12 products                  100
+   g 9 inverse12 scalar                     68
+   g 9 inverse24 norm                       42
+   g 9 inverse24 products                   70
+   g 9 inverse24 scalar                     58
+   g10 inverse12 norm                       60
+   g10 inverse12 products                  100
+   g10 inverse12 scalar                     68
+   g10 inverse24 norm                       42
+   g10 inverse24 products                   70
+   g10 inverse24 scalar                     58
+   g11 inverse12 norm                       60
+   g11 inverse12 products                  100
+   g11 inverse12 scalar                     68
+   g11 inverse24 norm                       42
+   g11 inverse24 products                   70
+   g11 inverse24 scalar                     58
+   g12 inverse12 norm                       60
+   g12 inverse12 products                  100
+   g12 inverse12 scalar                     68
+   g12 inverse24 norm                       42
+   g12 inverse24 products                   70
+   g12 inverse24 scalar                     58
+   g13 inverse12 norm                       60
+   g13 inverse12 products                  100
+   g13 inverse12 scalar                     68
+   g13 inverse24 norm                       42
+   g13 inverse24 products                   70
+   g13 inverse24 scalar                     58
+   g14 inverse12 norm                       60
+   g14 inverse12 products                  100
+   g14 inverse12 scalar                     68
+   g14 inverse24 norm                       42
+   g14 inverse24 products                   70
+   g14 inverse24 scalar                     58
+   g15 inverse12 norm                       60
+   g15 inverse12 products                  100
+   g15 inverse12 scalar                     68
+   g15 inverse24 norm                       42
+   g15 inverse24 products                   70
+   g15 inverse24 scalar                     58
+   g16 inverse12 norm                       60
+   g16 inverse12 products                  100
+   g16 inverse12 scalar                     68
+   g16 inverse24 norm                       42
+   g16 inverse24 products                   70
+   g16 inverse24 scalar                     58
+   g17 inverse12 norm                       30
+   g17 inverse12 products                   50
+   g17 inverse12 scalar                     34

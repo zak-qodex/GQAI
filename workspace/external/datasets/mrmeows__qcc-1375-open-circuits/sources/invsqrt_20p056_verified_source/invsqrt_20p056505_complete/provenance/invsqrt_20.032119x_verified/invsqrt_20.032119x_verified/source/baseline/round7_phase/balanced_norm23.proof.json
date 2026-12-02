@@ -1,0 +1,96 @@
+{
+  "status": "EXACT_FULL_DOMAIN_COMPONENT_PASS",
+  "source_sha256": "b11af0565ae32c9b9386aecd96b7c17fcbf51a5b3a323788182d45fc9609f91d",
+  "full_domain_inputs": 3133452,
+  "whole_submission": false,
+  "official_verifier": false,
+  "interface": {
+    "original_normalization_end": 234,
+    "original_lookup_start": 253,
+    "replace_original_prefix_range": [
+      0,
+      253
+    ],
+    "retained_G": true,
+    "removed_hmr_pairs": [
+      {
+        "wire": 22,
+        "index": 144,
+        "old_gates": [
+          "HMR q22 b0",
+          "CZ q21 q20 if b0"
+        ]
+      },
+      {
+        "wire": 24,
+        "index": 140,
+        "old_gates": [
+          "HMR q24 b0",
+          "CZ q23 q18 if b0"
+        ]
+      }
+    ],
+    "old_clean_normalization_toffolis": 72,
+    "encoder_toffolis": 1,
+    "packed_functions": {
+      "F": 22,
+      "low_markers": {
+        "q0": "m0 XOR b1",
+        "q1": "m1 XOR (b2 XOR b3)",
+        "q2": "m2 XOR (b0 AND G)",
+        "q3": "m3 XOR b3"
+      },
+      "clean_address": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "bits": {
+      "g_encoder": 483,
+      "old_exponent": [
+        484,
+        485,
+        486,
+        487
+      ],
+      "decode_or": 488,
+      "old_F": 489,
+      "zero_transfer": 490,
+      "g_unpark": 491
+    }
+  },
+  "packed_checkpoint": 244,
+  "decode_end": 261,
+  "packed_live_qubits": 23,
+  "packed_encoding_injective": true,
+  "packed_clean_address_exact": true,
+  "phase_proof": {
+    "full_domain_inputs": 3133452,
+    "independent_measurements": 28,
+    "all_measurement_phase_coefficients_zero": true,
+    "all_measurements_unconditional": true,
+    "classical_conditions_used_only_by_diagonal_phase_gates": true
+  },
+  "component_output": "Original clean normalized word and exponent flags",
+  "decoder_peak_without_coefficients": 25,
+  "complete_bridge_peak_without_coefficients": 26,
+  "Q": 47,
+  "static_toffolis": 79,
+  "expected_mean_toffolis": 79,
+  "T": 0,
+  "fine": 0,
+  "normalization_toffolis": 72,
+  "encoder_toffolis": 1,
+  "decoder_toffolis": 3,
+  "unpark_toffolis": 3,
+  "all_measurement_repairs_clifford": true,
+  "no_additional_fine_angles": true,
+  "output_sha256": "3066d25087e4bdeb34887e3c28b83380cac199abff034def5978de22d810b13f",
+  "kmb_sha256": "8f3fb791b3f34ee2bedb6943799338ce0e524fbe7bd768f173479551332fdc9e"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "INDEPENDENT_READ_ONLY_REVIEW_PASS",
+  "package": "/workspace/scratch/ecd69bdd0355/chem_project/deliverables/dfthcsos_verified_8p555840",
+  "pins_verified": 61,
+  "all_packaged_and_rebuilt_candidate_bytes_match_official_execution_audit": true,
+  "raw_protected_NPY_bytes_match_reference": true,
+  "NPZ_bytes_equal_actual_tuned_RouteA": true,
+  "official_report_equals_new_salt_reproduction": true,
+  "mandatory_official_shots_per_address": 64,
+  "full_verifier_not_rerun_by_reviewer": true,
+  "score": 392199879.9076627,
+  "chemistry_ratio": 8.555840427859284,
+  "lambda_eff": 47.49930723991187,
+  "T": 19520.0,
+  "Q": 423,
+  "metrics": {
+    "error_1": 0.014446781727437368,
+    "error_2": 0.01998518393045668,
+    "Lambda": 290.11106017273374,
+    "E_SOS": -22144.18824834264,
+    "E_gap": 3.9148983426421182,
+    "lambda_eff": 47.49930723991187,
+    "gap_in_domain": true
+  },
+  "compiler_component_T_histogram": {
+    "274": 1,
+    "275": 18
+  },
+  "reproducer_sha256": "e5b805abedc9b916a71a5b3c065e16b4b2b656f82560aff6d5239d2afdb5979e",
+  "manifest_sha256": "8efa253733f6b60676b5847a69db5873e8e0fae6b7d80aaba20cb8878683a866",
+  "identity_sha256": "09053f9888cf57c9e6e46b84d26ef94245b8c7e4774d18a6b4a82be6252ddd59",
+  "source_execution_audit_sha256": "7a1507af4cb28aeae403affa68f54ab7f5baaf8f49c159b9ff0b8315ca91cc11",
+  "new_salt_reproduction_report_sha256": "2b514224250d552a844e72e2764803ac486050115d8615bc7bccfa8c9f2ae0d8",
+  "reviewer_changed_package": false
+}

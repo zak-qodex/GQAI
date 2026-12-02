@@ -1,0 +1,17 @@
+{
+  "source_kmx_sha256": "77302e018eff451da70fc521f28630c27881ea83741a958618c81a9ea0f90bc5",
+  "selected_kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+  "selected_kmb_sha256": "3ed5f7fb321dec6a174c2e736dbe64b436b798f3021f02cacaa7961f636e090f",
+  "official_verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "official_kickmix_sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+  "reference_score": 2076774.233715282,
+  "threshold_20x": 103838.71168576411,
+  "frozen_front_block_sha256": "85a0174df11d41c1f85c94f496ec2f2d879057eb5d89ad8d1b84a38fc38f157f",
+  "frozen_new_data_sha256": {
+    "retained_derivative_phase_interface.json": "43a0edb81a6750803ff2c0c686f66064c30ba2e39cd9431724dfbc245028c3d2",
+    "retained_seed7_cleanup.json": "df33b9aa6ef39a103c42270ba31448b635fc6a52d6affdaf0ac1722f6d9c1747",
+    "selected_physical_model.json": "34a437e54e426fe1d9ede1d46e1db91dcf63b1c8c4daf41efdbc2376b78482c4",
+    "selected_physical_model_phase_tail3.json": "92ef86c036c11bff2ef968d594c0ae0213fe06baec0e42c8c6c2042d4059ba0f",
+    "f15_guard_exponent_recode.json": "2a41dc804ba41129811c5c4bdc427aa4d04d55e9643c77191ab39d667e4efc1d"
+  }
+}

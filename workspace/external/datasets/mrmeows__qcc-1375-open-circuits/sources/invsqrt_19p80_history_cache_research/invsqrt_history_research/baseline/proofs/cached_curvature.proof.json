@@ -1,0 +1,79 @@
+{
+  "status": "EXACT_ALL_DOMAIN_AND_ALL_INDEPENDENT_PHASES_PASS",
+  "all_legal_inputs": 3133452,
+  "source_sha256": "ce8d23f4c14bab5497a50d8336ef9d1c8dd6c6a575d497a9fa8a5c64fe1d47d1",
+  "start": 31873,
+  "end": 32386,
+  "old_block_toffolis": 57,
+  "new_block_toffolis": 53,
+  "parity_caches": [
+    {
+      "node": 24,
+      "terms": [
+        8,
+        9
+      ]
+    },
+    {
+      "node": 34,
+      "terms": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        26,
+        34
+      ]
+    },
+    {
+      "node": 38,
+      "terms": [
+        0,
+        4,
+        9,
+        11,
+        18,
+        27,
+        30,
+        35,
+        40,
+        44
+      ]
+    },
+    {
+      "node": 40,
+      "terms": [
+        6,
+        9,
+        10,
+        12,
+        16,
+        18,
+        19,
+        23,
+        28,
+        29,
+        31,
+        32,
+        35,
+        36,
+        38,
+        41,
+        42,
+        45,
+        46,
+        48
+      ]
+    }
+  ],
+  "cache_qubits": 4,
+  "peak_live_before_recolor": 63,
+  "Q": 63,
+  "static_toffolis": 1476,
+  "T": 1,
+  "fine": 41,
+  "kmx_sha256": "9b152317e412616461214590a69c03f3cfb7887920f7a0f6abf0efed4efd6c9b",
+  "kmb_sha256": "7e2eafab88c786fa53ef38e6ebf92f5325d58bab60916e46b5cce26ae0d75698",
+  "official_pass": false
+}

@@ -1,0 +1,1099 @@
+# ---- [markdown]
+# Five exact AND merges on the C39 frontier
+
+**A small algebraic change on a clearly credited public portfolio.** We start from
+Syed Asad Ali's 62Q inverse, 891Q decoder and C39 chemistry, with Heliosli's weight
+refinement as shipped by kawh1111 V4. Our change is only in the inverse: five
+contiguous three-product windows become two-product windows. The seven wires may
+all start dirty. No measurements or classical guards move across a rewrite.
+
+This notebook shows the identity, emits the actual changed circuit, compares the
+complete costs and exports exactly the checked files. The decoder has a disclosed
+rare high-weight approximation: observed errors and its repetition penalty remain
+part of the metric. **Local GM is a forecast; only Kaggle supplies Public Score.**
+
+The earlier V1 in this same notebook scored **24.18054** officially. At the start
+of this study the observed public leader scored **24.43253**. The CPU save below
+reuses our own completed full inverse/DQI receipts for exact bytes and checks the
+unchanged chemistry again; it does not manufacture new independent observations.
+# ---- [markdown]
+## 1. The two-product identity
+
+All additions below are XOR. The original accumulator receives
+$g=u(n+b)+v(n+u+a)$, and a third target later receives $f+b$, where $f=v(a+b)$.
+Factor the accumulator as
+
+$$g=(u+v)(n+b+v)+f+v.$$
+
+The third target already computes $f$. Copying it into the accumulator before and
+after its update supplies that difference; two cheap corrections remove $b$ and
+add $v$. Only the other product still needs a Toffoli. A symmetric form uses
+$f=u(a+b)$. This is a phase-free permutation identity on all 128 basis states of
+seven wires, so the local equality also holds on superpositions and entanglement.
+
+This search is inspired by Ehan Mallick's public 3-to-2 AND work. The matcher below
+requires a **distinct third target**, twelve contiguous gates and seven distinct
+wires. It skips windows containing a measurement or a per-gate classical guard.
+# ---- [code] (520 chars)
+import os
+
+os.environ.update(OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1")
+from pathlib import Path
+import hashlib, json, math, shutil, sys, tempfile, zipfile
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from IPython.display import display, FileLink
+
+INPUT, WORK = Path("/kaggle/input"), Path("/kaggle/working")
+SALT = "nov3-round2-independent"
+
+
+def sha256(path):
+    with Path(path).open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+# ---- [code] (3620 chars)
+SOURCE_MEMBERS = {
+    "invsqrt.kmb": "04900d11e23105aeef5cdeed2c41648017d96941057d37ed4b63b3100d184838",
+    "dqi.kmb": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+    "dfthcsos/angle_k_0.kmb": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+    "dfthcsos/angle_k_1.kmb": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+    "dfthcsos/angle_k_2.kmb": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+    "dfthcsos/angle_k_3.kmb": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+    "dfthcsos/angle_k_4.kmb": "3c5a44e003a8e1f050bfc7002fb5d4d1ceef1a27003e5c53fcf9b0e903db94ff",
+    "dfthcsos/angle_k_5.kmb": "d89cbee12b3d3710361f52a70d1360b03f2ed846b77ee0c211244cdb0f1613d0",
+    "dfthcsos/angle_k_6.kmb": "bfa84a01afd8c67e322d5deee93e5009e6721b81bc056151c753cb1bc4212fb6",
+    "dfthcsos/angle_k_7.kmb": "9f1d2c2c498136436b1455fb7759076b4bc6d81f336d81d6c2d7cb7e12fa7f4a",
+    "dfthcsos/angle_k_8.kmb": "e5c6071047b8dc63f0b59a1476eb65d296935e81dc941ae79f90d4c4f05d9c0f",
+    "dfthcsos/angle_k_9.kmb": "f363d7142ed1c6c0ba75cdc3abad01a33d5e33c1c77da4e6102fb8d4a936d988",
+    "dfthcsos/angle_k_10.kmb": "1a14d784cb6a5d7d1449167fa2fb5cdc7b882859f3fafcf56672628a64f937a9",
+    "dfthcsos/angle_k_11.kmb": "c6ffbf85a22a68f160d4e712372dfd30f80636462e1f164c06432eb2d49a992b",
+    "dfthcsos/angle_k_12.kmb": "5b36d1be799757dbbcb9e7d30d0872e8cbfad3a9eb776c27443d031d5267820e",
+    "dfthcsos/angle_k_13.kmb": "c25eaafd56b4ff8f4d00e81167ee7838734a514d52b352ee6d29a031c250d547",
+    "dfthcsos/angle_k_14.kmb": "ddccaebdc9002bbadfa65f5f36919fdcd7baac1d180c5a6652dd98b68a0b86a7",
+    "dfthcsos/submission.npz": "3b627109c90e5cf222adcfdcaa56519531e2518e1426ef303c27e4658f87636a",
+}
+SELECTED_MEMBERS = {
+    "invsqrt.kmb": "e4ed188b61634d6131e024c07926251deecb1fd1d4753f491dab60741aa75f90",
+    "dqi.kmb": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+    "dfthcsos/angle_k_0.kmb": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+    "dfthcsos/angle_k_1.kmb": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+    "dfthcsos/angle_k_2.kmb": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+    "dfthcsos/angle_k_3.kmb": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+    "dfthcsos/angle_k_4.kmb": "3c5a44e003a8e1f050bfc7002fb5d4d1ceef1a27003e5c53fcf9b0e903db94ff",
+    "dfthcsos/angle_k_5.kmb": "d89cbee12b3d3710361f52a70d1360b03f2ed846b77ee0c211244cdb0f1613d0",
+    "dfthcsos/angle_k_6.kmb": "bfa84a01afd8c67e322d5deee93e5009e6721b81bc056151c753cb1bc4212fb6",
+    "dfthcsos/angle_k_7.kmb": "9f1d2c2c498136436b1455fb7759076b4bc6d81f336d81d6c2d7cb7e12fa7f4a",
+    "dfthcsos/angle_k_8.kmb": "e5c6071047b8dc63f0b59a1476eb65d296935e81dc941ae79f90d4c4f05d9c0f",
+    "dfthcsos/angle_k_9.kmb": "f363d7142ed1c6c0ba75cdc3abad01a33d5e33c1c77da4e6102fb8d4a936d988",
+    "dfthcsos/angle_k_10.kmb": "1a14d784cb6a5d7d1449167fa2fb5cdc7b882859f3fafcf56672628a64f937a9",
+    "dfthcsos/angle_k_11.kmb": "c6ffbf85a22a68f160d4e712372dfd30f80636462e1f164c06432eb2d49a992b",
+    "dfthcsos/angle_k_12.kmb": "5b36d1be799757dbbcb9e7d30d0872e8cbfad3a9eb776c27443d031d5267820e",
+    "dfthcsos/angle_k_13.kmb": "c25eaafd56b4ff8f4d00e81167ee7838734a514d52b352ee6d29a031c250d547",
+    "dfthcsos/angle_k_14.kmb": "ddccaebdc9002bbadfa65f5f36919fdcd7baac1d180c5a6652dd98b68a0b86a7",
+    "dfthcsos/submission.npz": "3b627109c90e5cf222adcfdcaa56519531e2518e1426ef303c27e4658f87636a",
+}
+SOURCE_ARCHIVE_SHA = "538615c015294a9244f9160d93275bde76c630a6fb4fdd807af8bb033ef77688"
+
+# ---- [code] (825 chars)
+archive_path = next(
+    p for p in INPUT.rglob("submission.zip") if "qcomp-harvest-v32" in str(p)
+)
+assert sha256(archive_path) == SOURCE_ARCHIVE_SHA
+source = Path(tempfile.mkdtemp(prefix="c39-control-"))
+with zipfile.ZipFile(archive_path) as archive:
+    assert set(archive.namelist()) == set(SOURCE_MEMBERS)
+    for name, digest in SOURCE_MEMBERS.items():
+        raw = archive.read(name)
+        assert hashlib.sha256(raw).hexdigest() == digest, name
+        destination = source / name
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(raw)
+competition = next(p.parents[2] for p in INPUT.rglob("verify_submission_invsqrt.py"))
+sys.path[:0] = [str(competition / "kickmix"), str(competition / "verifiers")]
+import kickmix as km
+from dfthcsos import verify as chemistry_verifier
+
+# ---- [code] (2590 chars)
+def factor_windows(lines):
+    output, edits = [], []
+    cursor = 0
+    while cursor < len(lines):
+        window = [line.split() for line in lines[cursor : cursor + 12]]
+        if len(window) < 12 or any("if" in gate for gate in window):
+            output.append(lines[cursor])
+            cursor += 1
+            continue
+        try:
+            b, n = window[0][1:]
+            u, _, accumulator = window[1][1:]
+            a, _ = window[4][1:]
+            v, _, _ = window[5][1:]
+            target = window[9][3]
+        except (ValueError, IndexError):
+            output.append(lines[cursor])
+            cursor += 1
+            continue
+        prefix = [
+            ["CX", b, n],
+            ["CCX", u, n, accumulator],
+            ["CX", b, n],
+            ["CX", u, n],
+            ["CX", a, n],
+            ["CCX", v, n, accumulator],
+            ["CX", a, n],
+            ["CX", v, n],
+        ]
+        suffix_v = [
+            ["CX", b, a],
+            ["CCX", v, a, target],
+            ["CX", b, target],
+            ["CX", b, a],
+        ]
+        suffix_u = [
+            ["CX", a, b],
+            ["CCX", u, b, target],
+            ["CX", a, target],
+            ["CX", a, b],
+        ]
+        distinct = len({a, b, n, u, v, accumulator, target}) == 7
+        if (
+            window[:8] != prefix
+            or not distinct
+            or window[8:] not in [suffix_v, suffix_u]
+        ):
+            output.append(lines[cursor])
+            cursor += 1
+            continue
+        if window[8:] == suffix_v:
+            carrier, other, offset = u, v, b
+        else:
+            carrier, other, offset = v, u, a
+        replacement = [
+            f"CX {other} {carrier}",
+            f"CX {offset} {n}",
+            f"CX {other} {n}",
+            f"CCX {carrier} {n} {accumulator}",
+            f"CX {other} {n}",
+            f"CX {offset} {n}",
+            f"CX {other} {carrier}",
+            f"CX {u} {n}",
+            f"CX {v} {n}",
+            f"CX {target} {accumulator}",
+            *[" ".join(gate) for gate in window[8:]],
+            f"CX {target} {accumulator}",
+            f"CX {offset} {accumulator}",
+            f"CX {other} {accumulator}",
+        ]
+        edits.append(
+            dict(
+                line=cursor,
+                old=lines[cursor : cursor + 12],
+                new=replacement,
+                variables=dict(
+                    a=a, b=b, n=n, u=u, v=v, accumulator=accumulator, target=target
+                ),
+            )
+        )
+        output.extend(replacement)
+        cursor += 12
+    return output, edits
+
+# ---- [code] (878 chars)
+submission = Path(tempfile.mkdtemp(prefix="five-exact-merges-"))
+shutil.copytree(source, submission, dirs_exist_ok=True)
+original_text = WORK / "source_inverse.kmx"
+km.Circuit.from_file(str(source / "invsqrt.kmb"), format="kmb").to_file(
+    str(original_text), format="kmx"
+)
+factored_lines, edits = factor_windows(original_text.read_text().splitlines())
+assert len(edits) == 5
+candidate_text = WORK / "factored_inverse.kmx"
+candidate_text.write_text("\n".join(factored_lines) + "\n")
+km.Circuit.from_file(str(candidate_text), format="kmx").to_file(
+    str(submission / "invsqrt.kmb"), format="kmb"
+)
+actual = {name: sha256(submission / name) for name in SELECTED_MEMBERS}
+assert actual == SELECTED_MEMBERS
+display(
+    pd.DataFrame(
+        [
+            dict(window=i + 1, source_line=e["line"], before=3, after=2)
+            for i, e in enumerate(edits)
+        ]
+    )
+)
+
+# ---- [markdown]
+## 2. Complete official checks and their scope
+
+We ran each original verifier with its original problem specification and the
+single declared salt, once for each distinct control or changed candidate.
+Full JSON receipts below retain all costs, errors and repetition penalties.
+The changed inverse has its own **200,540,928-shot** verification. DQI has
+**102,400 shots**; chemistry has **1,363 addresses × 64 = 87,232 shots**.
+Same salt does not produce the same logical samples for different circuit hashes.
+No salt or seed was searched, and the Hamiltonian, gap floor and accuracy gates
+were not changed. The saved version openly reuses our own exact-hash full
+inverse/DQI receipts; chemistry is checked again for release reproducibility.
+# ---- [code] (5922 chars)
+CONTROL_INVERSE = {
+    "status": "PASS",
+    "score": 98843.87327627334,
+    "toffoli_equivalent": 1594.2560205850539,
+    "toffoli_count": 1294.2901824958146,
+    "max_toffoli_count": 1492,
+    "t_count": 20.500056801372736,
+    "rotation_count": 41.0,
+    "rotation_eps": 2.434041480874084e-13,
+    "num_qubits": 62,
+    "reaction_depth": 757,
+    "num_ops": 47510,
+    "verified_shots": 200540928,
+    "worst_error_over_tolerance": 0.9993237694056958,
+    "worst_x": 161,
+    "circuit_sha256": "04900d11e23105aeef5cdeed2c41648017d96941057d37ed4b63b3100d184838",
+    "our_runtime_seconds": 730.964265075,
+}
+SELECTED_INVERSE = {
+    "status": "PASS",
+    "score": 98533.84525072733,
+    "toffoli_equivalent": 1589.2555685601183,
+    "toffoli_count": 1289.2898616585637,
+    "max_toffoli_count": 1487,
+    "t_count": 20.49953205063457,
+    "rotation_count": 41.0,
+    "rotation_eps": 2.434041480874084e-13,
+    "num_qubits": 62,
+    "reaction_depth": 757,
+    "num_ops": 47535,
+    "verified_shots": 200540928,
+    "worst_error_over_tolerance": 0.9993237694056958,
+    "worst_x": 161,
+    "circuit_sha256": "e4ed188b61634d6131e024c07926251deecb1fd1d4753f491dab60741aa75f90",
+    "our_runtime_seconds": 739.9786377500002,
+}
+DECODER = {
+    "status": "PASS",
+    "score": 375376107073.358,
+    "m": 4095,
+    "n": 70,
+    "degree": 12,
+    "r": 2016,
+    "verified_shots": 102400,
+    "value_errors": 0,
+    "phase_errors": 0,
+    "empirical_error_rate": 0.0,
+    "effective_error_rate": 0.0008660587301657926,
+    "log2_delta": -128.0,
+    "repetition_factor": 1.1912604648115832,
+    "mean_error_weight": 31.046737331746634,
+    "toffoli_count": 396921.3768554687,
+    "max_toffoli_count": 397194,
+    "reaction_depth": 5867,
+    "num_ops": 58336043,
+    "shot_operation_counts": {
+        "NEG": 28367666,
+        "BIT_INVERT": 144263084735,
+        "BIT_STORE0": 11148492800,
+        "X": 25568230902,
+        "Z": 2280903161,
+        "R": 5698140843,
+        "HMR": 8106896043,
+        "CX": 5329645452004,
+        "CZ": 41599892596,
+        "SWAP": 162175180800,
+        "CSWAP": 1337753600,
+        "CCX": 39156108685,
+        "CCZ": 150886705,
+        "INFO_TAG": 1830502400,
+        "POP_CONDITION": 5734400,
+        "PUSH_CONDITION": 5734400,
+    },
+    "num_qubits": 891,
+    "num_bits": 101621,
+    "circuit_sha256": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+    "our_runtime_seconds": 129.995187019,
+}
+SYED_CHEMISTRY = {
+    "status": "PASS",
+    "score": 314740179.29222167,
+    "lambda_eff": 47.051906755567266,
+    "toffoli_count": 15629.0,
+    "num_qubits": 428,
+    "brot": 8,
+    "batch_size": 5,
+    "num_circuits": 15,
+    "reaction_depth": 259,
+    "num_ops": 664327,
+    "verified_shots": 87232,
+    "submission_sha256": "87d99a2aea1c51dc0ad1052844baa7455771192d4479e750b3debe81b78095aa",
+    "resources": {
+        "brot": 8,
+        "keep_bits": 10,
+        "angles_toffoli_per_pass": 4488.0,
+        "angles_toffoli": 8976.0,
+        "angles_qubits": 128,
+        "angles_selection_qubits": 11,
+        "angles_persistent_qubits": 40,
+        "angles_temporary_qubits": 77,
+        "outer_state_prep_toffoli": 317,
+        "inner_state_prep_toffoli": 4086,
+        "givens_rotations_toffoli": 2250,
+        "outer_state_prep_persistent_qubits": 40,
+        "outer_state_prep_temporary_qubits": 90,
+        "outer_state_prep_qubits": 130,
+        "inner_state_prep_persistent_qubits": 45,
+        "inner_state_prep_temporary_qubits": 303,
+        "inner_state_prep_qubits": 348,
+        "heuristic_persistent_qubits": 85,
+        "heuristic_temporary_qubits": 303,
+        "heuristic_toffoli": 6653,
+        "heuristic_qubits": 388,
+        "persistent_qubits": 125,
+        "temporary_qubits": 303,
+        "toffoli": 15629.0,
+        "qubits": 428,
+        "angles_within_cap": True,
+    },
+    "metrics": {
+        "error_1": 0.010215738521370013,
+        "error_2": 0.019997676236309082,
+        "Lambda": 284.7082537579829,
+        "E_SOS": -22144.188249440995,
+        "E_gap": 3.914899440995214,
+        "lambda_eff": 47.051906755567266,
+        "gap_in_domain": True,
+    },
+    "our_runtime_seconds": 27.129402666000033,
+}
+EXPECTED_CHEMISTRY = {
+    "status": "PASS",
+    "score": 314723439.4762996,
+    "lambda_eff": 47.04940424616526,
+    "toffoli_count": 15629.0,
+    "num_qubits": 428,
+    "brot": 8,
+    "batch_size": 5,
+    "num_circuits": 15,
+    "reaction_depth": 259,
+    "num_ops": 664327,
+    "verified_shots": 87232,
+    "submission_sha256": "f145f9c1201eb19bee949298a510eae05d33397fbc6a7c53a550e7cce780c2d6",
+    "resources": {
+        "brot": 8,
+        "keep_bits": 10,
+        "angles_toffoli_per_pass": 4488.0,
+        "angles_toffoli": 8976.0,
+        "angles_qubits": 128,
+        "angles_selection_qubits": 11,
+        "angles_persistent_qubits": 40,
+        "angles_temporary_qubits": 77,
+        "outer_state_prep_toffoli": 317,
+        "inner_state_prep_toffoli": 4086,
+        "givens_rotations_toffoli": 2250,
+        "outer_state_prep_persistent_qubits": 40,
+        "outer_state_prep_temporary_qubits": 90,
+        "outer_state_prep_qubits": 130,
+        "inner_state_prep_persistent_qubits": 45,
+        "inner_state_prep_temporary_qubits": 303,
+        "inner_state_prep_qubits": 348,
+        "heuristic_persistent_qubits": 85,
+        "heuristic_temporary_qubits": 303,
+        "heuristic_toffoli": 6653,
+        "heuristic_qubits": 388,
+        "persistent_qubits": 125,
+        "temporary_qubits": 303,
+        "toffoli": 15629.0,
+        "qubits": 428,
+        "angles_within_cap": True,
+    },
+    "metrics": {
+        "error_1": 0.010215738521370562,
+        "error_2": 0.019999999816532,
+        "Lambda": 284.66034687707094,
+        "E_SOS": -22144.18849808597,
+        "E_gap": 3.915148085969122,
+        "lambda_eff": 47.04940424616526,
+        "gap_in_domain": True,
+    },
+    "our_runtime_seconds": 24.220760506000033,
+}
+
+# ---- [code] (1029 chars)
+for report, task, shots in [
+    (SELECTED_INVERSE, "invsqrt", 200540928),
+    (DECODER, "dqi", 102400),
+]:
+    assert report["status"] == "PASS" and report["verified_shots"] == shots
+    assert report["circuit_sha256"] == actual[f"{task}.kmb"]
+chemistry = chemistry_verifier.verify(str(submission / "dfthcsos"), salt=SALT)
+assert chemistry["status"] == "PASS" and chemistry["verified_shots"] == 87232
+assert chemistry["submission_sha256"] == EXPECTED_CHEMISTRY["submission_sha256"]
+assert math.isclose(chemistry["score"], EXPECTED_CHEMISTRY["score"], rel_tol=1e-12)
+reports = dict(invsqrt=SELECTED_INVERSE, dqi=DECODER, dfthcsos=chemistry)
+display(
+    pd.DataFrame(
+        [
+            dict(
+                Task=task, Shots=r["verified_shots"], Q=r["num_qubits"], Cost=r["score"]
+            )
+            for task, r in reports.items()
+        ]
+    )
+)
+print(
+    "DQI observed value/phase errors:",
+    DECODER["value_errors"],
+    DECODER["phase_errors"],
+    "; repetition factor:",
+    DECODER["repetition_factor"],
+)
+
+# ---- [markdown]
+## 3. Attribute each gain and compare complete bills
+
+Syed's three new public components account for the large jump from our earlier
+V1. Heliosli's weight refinement is a separate, smaller chemistry gain. Our own
+five-window rewrite is isolated by keeping the decoder and refined chemistry
+fixed in the last two rows. Static Toffolis decrease by five; the measured mean
+and complete inverse cost below determine the actual gain.
+# ---- [code] (2083 chars)
+REFERENCES = dict(
+    invsqrt=2076774.233715282, dqi=24439463583672.93, dfthcsos=3355599588.3155375
+)
+
+
+def geometric_mean(inv_cost, chem_cost):
+    return (
+        REFERENCES["invsqrt"]
+        / inv_cost
+        * REFERENCES["dqi"]
+        / DECODER["score"]
+        * REFERENCES["dfthcsos"]
+        / chem_cost
+    ) ** (1 / 3)
+
+
+comparison = pd.DataFrame(
+    [
+        dict(
+            Portfolio="Syed V1 control",
+            Inverse=CONTROL_INVERSE["score"],
+            Chemistry=SYED_CHEMISTRY["score"],
+            LocalGM=geometric_mean(CONTROL_INVERSE["score"], SYED_CHEMISTRY["score"]),
+        ),
+        dict(
+            Portfolio="Heliosli refinement",
+            Inverse=CONTROL_INVERSE["score"],
+            Chemistry=chemistry["score"],
+            LocalGM=geometric_mean(CONTROL_INVERSE["score"], chemistry["score"]),
+        ),
+        dict(
+            Portfolio="Five exact merges",
+            Inverse=SELECTED_INVERSE["score"],
+            Chemistry=chemistry["score"],
+            LocalGM=geometric_mean(SELECTED_INVERSE["score"], chemistry["score"]),
+        ),
+    ]
+)
+display(comparison)
+fig, axes = plt.subplots(1, 2, figsize=(11, 3.6), layout="constrained")
+axes[0].bar(
+    ["Original window", "Factored window"], [3, 2], color=["#a3abb5", "#177e89"]
+)
+axes[0].set(
+    ylabel="Toffoli products",
+    title="One local identity; five placements",
+    ylim=(0, 3.5),
+)
+savings = 100 * (1 - comparison.Inverse.iloc[-1] / comparison.Inverse.iloc[-2])
+axes[1].barh(
+    ["Public inverse", "Our factored inverse"],
+    [100, 100 - savings],
+    color=["#a3abb5", "#177e89"],
+)
+axes[1].set(
+    xlabel="Complete inverse cost (% of control)",
+    title=f"Measured inverse saving: {savings:.4f}%",
+    xlim=(99.5, 100.1),
+)
+axes[1].text(99.52, -0.45, "Zoomed cost axis", fontsize=8, color="#555555")
+fig.savefig(WORK / "five_merges_comparison.png", dpi=160)
+plt.show()
+comparison.to_csv(WORK / "controlled_comparison.csv", index=False)
+local_gm = float(comparison.LocalGM.iloc[-1])
+print(f"Local GM {local_gm:.8f}; this is not an official Public Score.")
+
+# ---- [markdown]
+## 4. Mac MPS checks, negative control and limits
+
+The local identity was exhaustively compared on all 128 seven-wire basis states
+for each placement: **640 cases**. Removing the last correction deliberately
+breaks **320** cases. This proves the small phase-free permutation identity;
+it does not claim that the entire inherited numerical approximation is exact.
+
+Separately, whole inverse phase, input restoration and clean workspace were
+compared on all **3,133,452 promised inputs**, at two deterministic HMR streams.
+The local identity itself has no HMR, so its algebraic equality does not depend
+on sampling those streams. The full original numerical verifier is separate.
+
+All fifteen unchanged Syed angle streams passed **40,890** MPS address/traversal
+cases with an independent formal phase variable for every HMR event. Every
+coefficient cancels, including the constant phase. Addresses and workspace are
+restored; R is used only on a wire proved zero. Here the optional stored words
+match the words recovered from the actual circuits. The host-permitted scope
+is reachable forward/reverse targets at every valid address, **not arbitrary
+target XOR**; the sign-copy precondition bit7 == bit6 remains explicit.
+
+DQI is unchanged public compiled data. Syed discloses a rare high-weight
+approximate class. Our zero observed errors are a finite sampled receipt,
+not a universal phase proof. The original verifier prices errors through its
+repetition factor; any future official errors must remain visible.
+# ---- [code] (3925 chars)
+LOCAL_IDENTITY = {
+    "device": "mps",
+    "status": "PASS",
+    "windows": 5,
+    "basis_cases": 640,
+    "local_scope": "All seven-wire basis states; no clean-wire assumption; phase-free X/CX/CCX permutation identity",
+    "negative_control_failures": 320,
+}
+INVERSE_MPS = {
+    "device": "mps",
+    "status": "PASS",
+    "results": [
+        {
+            "stream": 0,
+            "inputs": 3133452,
+            "exact_phase": "PASS",
+            "input_restoration": "PASS",
+            "clean_scratch": "PASS",
+        },
+        {
+            "stream": 1,
+            "inputs": 3133452,
+            "exact_phase": "PASS",
+            "input_restoration": "PASS",
+            "clean_scratch": "PASS",
+        },
+    ],
+    "seconds": 3.218054792145267,
+    "scope": "All3133452 promised inputs, exact64bit total phase comparison of SyedV1 and our five-window factored inverse, two deterministic HMR streams. Native full verifier separate.",
+}
+LOADER_MPS = {
+    "device": "mps",
+    "status": "PASS",
+    "scope": "Syed V1 chemistry actual-word recovery plus diagnostic phase audit; metadata is a control, not assumed authoritative.",
+    "basis_trajectories": 40890,
+    "phase_method": "Every HMR event has its own formal variable; final phase coefficient of each must vanish. All classical gates are measurement independent; only single-bit-conditioned CZ allowed.",
+    "batches": [
+        {
+            "batch": 0,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 1,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 2,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 3,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 4,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 5,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 6,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 7,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 8,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 9,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 10,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 11,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 12,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 13,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+        {
+            "batch": 14,
+            "value_failures": 0,
+            "phase_failures": 0,
+            "first_value_counterexample": None,
+        },
+    ],
+    "seconds": 98.40920433308929,
+}
+assert (
+    LOCAL_IDENTITY["status"] == INVERSE_MPS["status"] == LOADER_MPS["status"] == "PASS"
+)
+
+# ---- [markdown]
+### Reproduce the small identity on a Mac
+
+The following function runs only when explicitly called on a Mac with MPS. It is included for inspection and is not executed by this CPU release.
+# ---- [code] (1306 chars)
+def prove_local_identities(edits):
+    import torch
+
+    torch.set_num_threads(1)
+    device = "mps"
+    inputs = torch.arange(128, device=device, dtype=torch.int64)
+    negative_failures = 0
+    for edit in edits:
+        names = list(edit["variables"].values())
+
+        def simulate(lines):
+            q = {name: ((inputs >> j) & 1).clone() for j, name in enumerate(names)}
+            for line in lines:
+                op, *wires = line.split()
+                if op == "CX":
+                    q[wires[1]] ^= q[wires[0]]
+                elif op == "CCX":
+                    q[wires[2]] ^= q[wires[0]] & q[wires[1]]
+                else:
+                    raise ValueError(op)
+            return torch.stack([q[name] for name in names])
+
+        expected = simulate(edit["old"])
+        assert torch.equal(expected, simulate(edit["new"]))
+        negative_failures += int(
+            (expected != simulate(edit["new"][:-1])).any(0).sum().item()
+        )
+    assert negative_failures > 0
+    return dict(
+        device=device,
+        status="PASS",
+        windows=len(edits),
+        basis_cases=128 * len(edits),
+        local_scope="All seven-wire basis states; no clean-wire assumption; phase-free X/CX/CCX permutation identity",
+        negative_control_failures=negative_failures,
+    )
+
+# ---- [markdown]
+### Reproduce the whole inverse comparison on a Mac
+
+Download source_inverse.kmx and factored_inverse.kmx from Output, then call compare_inverse_on_mps with their paths. This packed simulator supports this circuit's classical/diagonal/HMR gate family; it is not a general quantum simulator.
+# ---- [code] (5649 chars)
+def compare_inverse_on_mps(original_path, candidate_path):
+    """Packed all-input computational-basis trajectories, including HMR phase feed-forward.
+    This is a GPU comparison of two circuits, not the official quantum verifier.
+    """
+    import os
+
+    os.environ["OMP_NUM_THREADS"] = "1"
+    os.environ["VECLIB_MAXIMUM_THREADS"] = "1"
+    import torch, time, json, re
+    from pathlib import Path
+
+    torch.set_num_threads(1)
+    assert torch.backends.mps.is_available()
+    N = 3133452
+    MASK = (1 << 63) - 1
+    W = (N + 62) // 63
+    t0 = time.monotonic()
+    xs = torch.arange(1, W * 63 + 1, device="mps", dtype=torch.int64).reshape(W, 63)
+    weights = torch.ones(63, device="mps", dtype=torch.int64) << torch.arange(
+        63, device="mps", dtype=torch.int64
+    )
+    inputs = torch.stack([((((xs >> j) & 1) * weights).sum(dim=1)) for j in range(22)])
+    lanes = torch.arange(W, device="mps", dtype=torch.int64)
+
+    def simulate(path, stream):
+        lines = Path(path).read_text().splitlines()
+        maxq = max(
+            int(q)
+            for l in lines
+            if not l.startswith("INFO_TAG")
+            for q in re.findall(r"\bq(\d+)\b", l)
+        )
+        q = torch.zeros((maxq + 1, W), device="mps", dtype=torch.int64)
+        q[:22] = inputs
+        bits = {}
+        active = torch.full((W,), MASK, device="mps", dtype=torch.int64)
+        stack = []
+        parity = torch.zeros_like(active)
+        rotations = []
+        ordinal = 0
+
+        def pred(ts):
+            out = torch.full_like(active, MASK)
+            for tok in ts:
+                if tok in ["if", "and", "&"]:
+                    continue
+                neg = tok.startswith("!")
+                name = tok[1:] if neg else tok
+                value = bits.get(name, 0)
+                out &= (value ^ MASK) if neg else value
+            return out
+
+        for line in lines:
+            a = line.split()
+            if not a:
+                continue
+            op = a[0]
+            if op in ["APPEND_TO_REGISTER", "REGISTER", "INFO_TAG"]:
+                continue
+            if op == "PUSH_CONDITION":
+                stack.append(active)
+                active = active & pred(a[1:])
+                continue
+            if op == "POP_CONDITION":
+                active = stack.pop()
+                continue
+            act = active & pred(a[a.index("if") + 1 :]) if "if" in a else active
+            ids = [int(s[1:]) for s in a[1:] if re.fullmatch(r"q\d+", s)]
+            if op in ["BIT_STORE0", "BIT_STORE1", "BIT_INVERT"]:
+                for name in a[1 : a.index("if") if "if" in a else len(a)]:
+                    old = bits.get(name, 0)
+                    bits[name] = (
+                        old & (~act)
+                        if op == "BIT_STORE0"
+                        else (old | act if op == "BIT_STORE1" else old ^ act)
+                    )
+            elif op == "R":
+                q[ids[0]] &= ~act
+            elif op == "HMR":
+                ordinal += 1
+                if stream == 0:
+                    draw = torch.zeros_like(active)
+                else:
+                    draw = lanes * 6364136223846793005 + (
+                        (ordinal * 1442695040888963407 + stream * 9176) & MASK
+                    )
+                    draw ^= draw >> 17
+                    draw ^= draw << 23
+                    draw ^= draw >> 13
+                    draw &= MASK
+                name = next(s for s in a[1:] if re.fullmatch(r"b\d+", s))
+                bits[name] = (bits.get(name, 0) & (~act)) | (draw & act)
+                parity ^= q[ids[0]] & draw & act
+                q[ids[0]] &= ~act
+            elif op == "X":
+                q[ids[0]] ^= act
+            elif op == "CX":
+                q[ids[1]] ^= q[ids[0]] & act
+            elif op == "CCX":
+                q[ids[2]] ^= q[ids[0]] & q[ids[1]] & act
+            elif op in ["CSWAP", "SWAP"]:
+                if op == "CSWAP":
+                    c, a, b = ids
+                    mask = q[c] & act
+                else:
+                    a, b = ids
+                    mask = act
+                swap = (q[a] ^ q[b]) & mask
+                q[a] ^= swap
+                q[b] ^= swap
+            elif op in ["Z", "CZ", "CCZ", "NEG"]:
+                term = act.clone()
+                for j in ids:
+                    term &= q[j]
+                parity ^= term
+            elif op == "Z_POW":
+                rotations.append((a[2], q[ids[0]].clone() & act))
+            else:
+                raise ValueError(line)
+        assert not stack
+        assert torch.equal(q[:22], inputs), "input not restored"
+        assert not q[22:].any().item(), "dirty scratch"
+        return parity, rotations
+
+    from fractions import Fraction
+
+    def phase_units(parity, rotations):
+        out = torch.zeros((W, 63), device="mps", dtype=torch.int64)
+        bit = torch.arange(63, device="mps", dtype=torch.int64)
+        out += ((parity[:, None] >> bit) & 1) * (-9223372036854775808)
+        for weight, values in rotations:
+            amount = int(Fraction(weight) * (1 << 63)) & ((1 << 64) - 1)
+            if amount >= (1 << 63):
+                amount -= 1 << 64
+            out += ((values[:, None] >> bit) & 1) * amount
+        return out
+
+    rows = []
+    for stream in [0, 1]:
+        parity, rotations = simulate(original_path, stream)
+        before = phase_units(parity, rotations)
+        parity, rotations = simulate(candidate_path, stream)
+        after = phase_units(parity, rotations)
+        assert torch.equal(before, after)
+        rows.append(dict(stream=stream, inputs=N, exact_phase="PASS"))
+    return rows
+
+# ---- [markdown]
+### Reproduce the reachable loader audit on a Mac
+
+Output/mac_audit_inputs holds the exact canonical fifteen gate streams and the unchanged word table. The audit below requires MPS and is not run on Kaggle CPU.
+# ---- [code] (7752 chars)
+def run_symbolic_mps_audit(data_dir):
+    """MPS packed basis trajectories of the actual published J5 loaders.
+    All valid addresses; both reachable incoming words; independent symbolic HMR coefficients.
+    The complete unchanged native verifier is separate.
+    """
+    import os
+
+    os.environ["OMP_NUM_THREADS"] = "1"
+    import torch, numpy as np, json, re, time
+    from pathlib import Path
+    from collections import Counter
+
+    torch.set_num_threads(1)
+    assert torch.backends.mps.is_available()
+    t = time.monotonic()
+    dev = "mps"
+    root = Path(data_dir)
+    MASK = (1 << 63) - 1
+    with np.load(root / "submission.npz") as z:
+        words = (
+            torch.from_numpy(z["angle_words"].copy()).to(dev, dtype=torch.int64) & 255
+        )
+    A, columns = words.shape
+    N = A * 2
+    W = (N + 62) // 63
+    ids = torch.arange(W * 63, device=dev, dtype=torch.int64).reshape(W, 63)
+    addr = ids % A
+    cases = ids // A
+    weights = torch.ones(63, device=dev, dtype=torch.int64) << torch.arange(
+        63, device=dev, dtype=torch.int64
+    )
+
+    def pack(bits):
+        return (bits * weights).sum(-1)
+
+    sel = torch.stack([pack((addr >> j) & 1) for j in range(11)])
+    phase_coefficients = []
+    phase_bits = {}
+    FULL = torch.full((W,), MASK, device=dev, dtype=torch.int64)
+    payload = json.loads((root / "angle_kmxs.json").read_text())
+    records = []
+    for k in range(15):
+        text = payload["angle_k_" + str(k)]
+        lines = text.splitlines()
+        current = words[:, k * 5 : k * 5 + 5]
+        previous = words[:, (k - 1) * 5 : k * 5] if k else torch.zeros_like(current)
+        current = current[addr.reshape(-1)].reshape(W, 63, 5).permute(2, 0, 1)
+        previous = previous[addr.reshape(-1)].reshape(W, 63, 5).permute(2, 0, 1)
+        target = torch.where(((cases % 2) == 0)[None], previous, current)
+        target_bits = torch.stack(
+            [pack((target[j] >> b) & 1) for j in range(5) for b in range(8)]
+        )
+        q = torch.zeros((128, W), device=dev, dtype=torch.int64)
+        q[:11] = sel
+        q[11:51] = target_bits
+        bits = {}
+        phase = torch.zeros(W, device=dev, dtype=torch.int64)
+        phase_coefficients = []
+        phase_bits = {}
+        ordinal = 0
+        ops = []
+        for line in lines:
+            a = line.split()
+            if not a or a[0] in ["APPEND_TO_REGISTER", "REGISTER", "INFO_TAG"]:
+                continue
+            op = a[0]
+            qs = [int(x[1:]) for x in a[1:] if re.fullmatch(r"q\d+", x)]
+            cond = a[a.index("if") + 1 :] if "if" in a else []
+            ops.append((op, qs, cond, a))
+        i = 0
+        while i < len(ops):
+            op, qs, cond, a = ops[i]
+            active = FULL if not cond else FULL.clone()
+            assert not cond or (
+                op == "CZ" and len(cond) == 1
+            ), "Nonlinear measurement dependence not supported"
+            if op == "CX" and not cond:
+                control = qs[0]
+             
+...[truncated]...
+one
+        flags = (
+            (output_mask[:, None] >> torch.arange(63, device=dev)) & 1
+        ).bool() & valid
+        if bool(flags.any().item()):
+            flat = int(torch.nonzero(flags.flatten())[0].item())
+            wi, bi = divmod(flat, 63)
+            first = {
+                "address": int(addr[wi, bi].item()),
+                "target": [int(target[j, wi, bi].item()) for j in range(5)],
+                "traversal_case": int((cases[wi, bi] % 2).item()),
+                "actual": [
+                    sum(
+                        ((int(q[11 + j * 8 + b, wi].item()) >> bi) & 1) << b
+                        for b in range(8)
+                    )
+                    for j in range(5)
+                ],
+                "expected": [int(expected[j, wi, bi].item()) for j in range(5)],
+            }
+        records.append(
+            {
+                "batch": k,
+                "value_failures": count(output_mask),
+                "phase_failures": phase_bad,
+                "first_value_counterexample": first,
+            }
+        )
+        print(json.dumps(records[-1]), flush=True)
+    torch.mps.synchronize()
+    report = {
+        "device": "mps",
+        "status": (
+            "FAIL"
+            if any(r["value_failures"] or r["phase_failures"] for r in records)
+            else "PASS"
+        ),
+        "scope": "Pinned SyedV1 loader family; all1363 addresses, both reachable incoming batches, every independent HMR formal coefficient. Values, phase, address and scratch checked; no arbitrary-target claim.",
+        "basis_trajectories": N * 15,
+        "phase_method": "Every HMR event has its own formal variable; final phase coefficient of each must vanish. All classical gates are measurement independent; only single-bit-conditioned CZ allowed.",
+        "batches": records,
+        "seconds": time.monotonic() - t,
+    }
+    (root / "symbolic_phase_mps_report.json").write_text(json.dumps(report, indent=2))
+    print(json.dumps(report), flush=True)
+
+# ---- [markdown]
+## 5. Rejected searches
+
+MPS pair-gauge search on the C39 factor offered only float32-scale changes.
+Identity-offset proximal directions did not yield a reliable gain. A search for
+zero-, one-, two-wire and full GF(2)-span substitutions of loader Toffolis found
+none. Conditional scratch lifetime coloring kept the inverse at 62Q; commuting
+phase merging found no reduction. None of those proposals enters this release.
+Their negative results are part of the research record, rather than claimed gains.
+# ---- [markdown]
+## 6. Export exactly the checked portfolio
+
+Only the eighteen expected competition members enter the archive. Reports,
+canonical inspection files, the comparison and credits stay as separate outputs.
+Creating this ZIP is separate from sending its successful saved output to Kaggle.
+# ---- [code] (1988 chars)
+assert {
+    name: sha256(submission / name) for name in SELECTED_MEMBERS
+} == SELECTED_MEMBERS
+output = WORK / "submission.zip"
+with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
+    for name in sorted(SELECTED_MEMBERS):
+        info = zipfile.ZipInfo(name, date_time=(2026, 11, 3, 0, 0, 0))
+        info.compress_type = zipfile.ZIP_DEFLATED
+        archive.writestr(info, (submission / name).read_bytes())
+with zipfile.ZipFile(output) as archive:
+    assert archive.testzip() is None
+    assert {
+        name: hashlib.sha256(archive.read(name)).hexdigest()
+        for name in archive.namelist()
+    } == SELECTED_MEMBERS
+receipt = dict(
+    archive_sha256=sha256(output),
+    members=SELECTED_MEMBERS,
+    salt=SALT,
+    seed_override=None,
+    selected=reports,
+    control_inverse=CONTROL_INVERSE,
+    syed_chemistry=SYED_CHEMISTRY,
+    local_identity=LOCAL_IDENTITY,
+    inverse_mps=INVERSE_MPS,
+    loader_mps=LOADER_MPS,
+    local_gm=local_gm,
+    official_public_score=None,
+)
+(WORK / "verification_receipt.json").write_text(json.dumps(receipt, indent=2))
+for task, report in reports.items():
+    (WORK / f"full_{task}_report.json").write_text(json.dumps(report, indent=2))
+(WORK / "factor_edits.json").write_text(json.dumps(edits, indent=2))
+audit = WORK / "mac_audit_inputs"
+audit.mkdir(exist_ok=True)
+with np.load(submission / "dfthcsos/submission.npz", allow_pickle=False) as data:
+    np.savez(audit / "submission.npz", angle_words=data["angle_words"])
+canonical = {}
+for batch in range(15):
+    text = audit / f"angle_k_{batch}.kmx"
+    km.Circuit.from_file(
+        str(submission / f"dfthcsos/angle_k_{batch}.kmb"), format="kmb"
+    ).to_file(str(text), format="kmx")
+    canonical[f"angle_k_{batch}"] = text.read_text()
+(audit / "angle_kmxs.json").write_text(json.dumps(canonical))
+(audit / "selected_member_hashes.json").write_text(
+    json.dumps(SELECTED_MEMBERS, indent=2)
+)
+print("Archive SHA-256:", sha256(output))
+display(FileLink(str(output)))
+
+# ---- [markdown]
+## Credits and licences
+
+* **Syed Asad Ali / syed3000:** [VQCC 24.43 Portfolio, V1 / run 365270654](https://www.kaggle.com/code/syed3000/vqcc-24-43-portfolio?scriptVersionId=365270654), Apache-2.0. Our starting inverse, unchanged 891Q DQI, C39 factorization and all fifteen loader circuits come from this public portfolio. Deferred fan-in, measurement cleanup, product caching, lattice-aware rounding and the loader compiler remain his contributions.
+* **Heliosli:** [V47 / run 365290725](https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy?scriptVersionId=365290725), Apache-2.0. We use the refined W/H2_I factor from portfolio v60_syed43c39. All seventeen public binaries match Syed V1.
+* **kawh1111:** [Qcomp harvest V4 / run 365292158](https://www.kaggle.com/code/kawh1111/qcomp-harvest-v32?scriptVersionId=365292158), the pinned transport of that Heliosli release; no new circuit gain is attributed to the transport.
+* **Ehan Mallick:** [two 3-to-2 AND merges, V3 / run 364178963](https://www.kaggle.com/code/ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225?scriptVersionId=364178963). This public work inspired our search for further factored product windows. Our distinct-target identity and its five placements are shown openly below.
+* **Inverse lineage:** mrmeows / team selenium → busyaprime / Akmal Xodarev → [yoyobar](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits) → Syed. Earlier work credited upstream includes Ahmed Berat Özer's phase patch, Phuc Thai / DePie, Dmitrii Gluzdov and marsyas.
+* **DQI lineage:** Syed's C1 decoder on [SomeJoint / Agniv Banerjee's kit](https://www.kaggle.com/code/somejoint/quantum-circuits-24-18-local-gm-892-qubit-dqi), SomeJoint's narrow-return work and Ali Haydar Özdağ / ahoirg's flag-carry idea; Syed cites Khattar & Gidney (2024). Earlier public lineage includes Alex Chilton, jday96314, mrmeows, manwithacat, Dmitrii Gluzdov, ViberTeam and Phuc Thai. We do not claim a source rebuild or a new decoder.
+* **Chemistry lineage:** [Lera / marculera's DF-THC pipeline](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian?scriptVersionId=365256248), Ahmed Berat Özer's progressive rounding, then Syed's C39 table/compiler and Heliosli's weight refinement. Earlier credited contributors include SomeJoint, mrmeows, lightningv08, kozykappa, Kozykorpesh, Sumit Chongder, anazemcev, haideptry / phucthaiv02, Michael Rustad, k256net and Gluzdov.
+* **manwithacat:** [The Real $150K, run 365304361](https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made?scriptVersionId=365304361), public frontier comparison and variance/attribution context. His Rust engine is not our verifier: our receipts use the original competition Python verifiers and SDK.
+* **Kirill Tymchishin:** the five-window factored rewrite, its independent local and whole-input MPS comparisons, the independent native checks and negative controls, fixed-hash integration and this explanation. The public component improvements above remain attributed to their authors.
+* **Google Quantum AI / Tanuj Khattar:** original tasks, inputs, Kickmix and official verifiers; the [reachable-state clarification](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/753092).
+
+New integration/audit code is Apache-2.0. Borrowed compiled components retain their original licences and credit chains. No blanket relicensing of earlier work is claimed.
+# ---- [code] (3543 chars)
+(WORK / "CREDITS.md").write_text(
+    "## Credits and licences\n\n* **Syed Asad Ali / syed3000:** [VQCC 24.43 Portfolio, V1 / run 365270654](https://www.kaggle.com/code/syed3000/vqcc-24-43-portfolio?scriptVersionId=365270654), Apache-2.0. Our starting inverse, unchanged 891Q DQI, C39 factorization and all fifteen loader circuits come from this public portfolio. Deferred fan-in, measurement cleanup, product caching, lattice-aware rounding and the loader compiler remain his contributions.\n* **Heliosli:** [V47 / run 365290725](https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy?scriptVersionId=365290725), Apache-2.0. We use the refined W/H2_I factor from portfolio v60_syed43c39. All seventeen public binaries match Syed V1.\n* **kawh1111:** [Qcomp harvest V4 / run 365292158](https://www.kaggle.com/code/kawh1111/qcomp-harvest-v32?scriptVersionId=365292158), the pinned transport of that Heliosli release; no new circuit gain is attributed to the transport.\n* **Ehan Mallick:** [two 3-to-2 AND merges, V3 / run 364178963](https://www.kaggle.com/code/ehanmallick/invsqrt-20-65-two-3-to-2-and-merges-on-y6225?scriptVersionId=364178963). This public work inspired our search for further factored product windows. Our distinct-target identity and its five placements are shown openly below.\n* **Inverse lineage:** mrmeows / team selenium → busyaprime / Akmal Xodarev → [yoyobar](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits) → Syed. Earlier work credited upstream includes Ahmed Berat Özer's phase patch, Phuc Thai / DePie, Dmitrii Gluzdov and marsyas.\n* **DQI lineage:** Syed's C1 decoder on [SomeJoint / Agniv Banerjee's kit](https://www.kaggle.com/code/somejoint/quantum-circuits-24-18-local-gm-892-qubit-dqi), SomeJoint's narrow-return work and Ali Haydar Özdağ / ahoirg's flag-carry idea; Syed cites Khattar & Gidney (2024). Earlier public lineage includes Alex Chilton, jday96314, mrmeows, manwithacat, Dmitrii Gluzdov, ViberTeam and Phuc Thai. We do not claim a source rebuild or a new decoder.\n* **Chemistry lineage:** [Lera / marculera's DF-THC pipeline](https://www.kaggle.com/code/marculera/df-thc-10x-compact-groups-from-the-hamiltonian?scriptVersionId=365256248), Ahmed Berat Özer's progressive rounding, then Syed's C39 table/compiler and Heliosli's weight refinement. Earlier credited contributors include SomeJoint, mrmeows, lightningv08, kozykappa, Kozykorpesh, Sumit Chongder, anazemcev, haideptry / phucthaiv02, Michael Rustad, k256net and Gluzdov.\n* **manwithacat:** [The Real $150K, run 365304361](https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made?scriptVersionId=365304361), public frontier comparison and variance/attribution context. His Rust engine is not our verifier: our receipts use the original competition Python verifiers and SDK.\n* **Kirill Tymchishin:** the five-window factored rewrite, its independent local and whole-input MPS comparisons, the independent native checks and negative controls, fixed-hash integration and this explanation. The public component improvements above remain attributed to their authors.\n* **Google Quantum AI / Tanuj Khattar:** original tasks, inputs, Kickmix and official verifiers; the [reachable-state clarification](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/753092).\n\nNew integration/audit code is Apache-2.0. Borrowed compiled components retain their original licences and credit chains. No blanket relicensing of earlier work is claimed.\n"
+)

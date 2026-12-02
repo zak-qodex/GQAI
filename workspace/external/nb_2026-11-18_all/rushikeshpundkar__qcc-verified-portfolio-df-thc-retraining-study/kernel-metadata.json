@@ -1,0 +1,27 @@
+{
+  "id": "rushikeshpundkar/qcc-verified-portfolio-df-thc-retraining-study",
+  "id_no": 140761590,
+  "title": "QCC | Verified Portfolio + DF-THC Retraining Study",
+  "code_file": "qcc-verified-portfolio-df-thc-retraining-study.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "phucthaiv02/qcc-best-circuits",
+    "phucthaiv02/qcc-best-dqi",
+    "phucthaiv02/qcc-best-invsqrt-circuit"
+  ],
+  "kernel_sources": [
+    ""
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,285 @@
+FACTOR {'high_phase_index': 8, 'target_popcount': 34, 'target_max_input': 63, 'left': [36], 'right': [24, 25], 'linear': [16, 20, 21, 23, 24, 28, 35, 38, 39, 45, 46, 48, 54, 56, 58], 'literal_count': 18}
+FACTOR {'high_phase_index': 9, 'target_popcount': 21, 'target_max_input': 62, 'left': [20, 45], 'right': [18, 19, 21, 26, 27, 29, 31, 33], 'linear': [16, 24, 25, 27, 28, 30, 35, 36, 37, 39, 42, 43, 48, 51, 54], 'literal_count': 25}
+FACTOR {'high_phase_index': 10, 'target_popcount': 8, 'target_max_input': 60, 'left': [20, 40], 'right': [16, 21, 23, 24, 26, 29, 32, 33, 38], 'linear': [16, 20, 21, 24, 30, 31, 34, 36, 40, 44, 45, 47, 48, 49, 51, 52, 53, 58, 59], 'literal_count': 30}
+FACTOR {'high_phase_index': 11, 'target_popcount': 3, 'target_max_input': 37, 'left': [20, 23], 'right': [17, 19, 24, 25, 28, 30, 31, 33, 36], 'linear': [-1, 19, 20, 25, 28, 33, 34, 44, 54, 55], 'literal_count': 21}
+{
+  "status": "EXACT_FULL_DOMAIN_CORRECTION_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "77302e018eff451da70fc521f28630c27881ea83741a958618c81a9ea0f90bc5",
+  "sha256": "202457e7b4cbc7615b4865284d62071a86d75fb72b4a45690e18f26bd65680ec",
+  "Q": 63,
+  "static_toffolis": 1483,
+  "T": 1,
+  "fine": 41,
+  "corrections": [
+    {
+      "high_phase_index": 8,
+      "target_popcount": 34,
+      "target_max_input": 63,
+      "left": [
+        36
+      ],
+      "right": [
+        24,
+        25
+      ],
+      "linear": [
+        16,
+        20,
+        21,
+        23,
+        24,
+        28,
+        35,
+        38,
+        39,
+        45,
+        46,
+        48,
+        54,
+        56,
+        58
+      ],
+      "literal_count": 18
+    },
+    {
+      "high_phase_index": 9,
+      "target_popcount": 21,
+      "target_max_input": 62,
+      "left": [
+        20,
+        45
+      ],
+      "right": [
+        18,
+        19,
+        21,
+        26,
+        27,
+        29,
+        31,
+        33
+      ],
+      "linear": [
+        16,
+        24,
+        25,
+        27,
+        28,
+        30,
+        35,
+        36,
+        37,
+        39,
+        42,
+        43,
+        48,
+        51,
+        54
+      ],
+      "literal_count": 25
+    },
+    {
+      "high_phase_index": 10,
+      "target_popcount": 8,
+      "target_max_input": 60,
+      "left": [
+        20,
+        40
+      ],
+      "right": [
+        16,
+        21,
+        23,
+        24,
+        26,
+        29,
+        32,
+        33,
+        38
+      ],
+      "linear": [
+        16,
+        20,
+        21,
+        24,
+        30,
+        31,
+        34,
+        36,
+        40,
+        44,
+        45,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53,
+        58,
+        59
+      ],
+      "literal_count": 30
+    },
+    {
+      "high_phase_index": 11,
+      "target_popcount": 3,
+      "target_max_input": 37,
+      "left": [
+        20,
+        23
+      ],
+      "right": [
+        17,
+        19,
+        24,
+        25,
+        28,
+        30,
+        31,
+        33,
+        36
+      ],
+      "linear": [
+        -1,
+        19,
+        20,
+        25,
+        28,
+        33,
+        34,
+        44,
+        54,
+        55
+      ],
+      "literal_count": 21
+    }
+  ],
+  "all_high_block_quantum_endpoints_equal": true,
+  "all_high_block_independent_measurement_phases_equal": true,
+  "official_full_verifier": false
+}
+{
+  "status": "EXACT_FULL_DOMAIN_TAIL_REPLACEMENT_PASS",
+  "full_domain_inputs": 3133452,
+  "source_sha256": "ebe720e6f2fa2caba4c518fee87967bafc0a5b11a21b785a9443c405e108a2c8",
+  "sha256": "187077bf0deea23c48ca1213828d8a86486d463a961cf3c9a45010ed8a61d9d8",
+  "interval": [
+    24782,
+    25668
+  ],
+  "old_tail_toffolis": 6,
+  "new_tail_toffolis": 3,
+  "new_measurements": [
+    610,
+    611,
+    612
+  ],
+  "new_phase_fixups": [
+    [
+      25510,
+      "b610"
+    ],
+    [
+      25589,
+      "b611"
+    ],
+    [
+      25589,
+      "b612"
+    ]
+  ],
+  "removed_old_clifford_repairs": 8,
+  "all_quantum_endpoints_equal": true,
+  "all_independent_phase_coefficients_equal": true,
+  "Q": 63,
+  "static_toffolis": 1480,
+  "T": 1,
+  "fine": 41,
+  "official_full_verifier": false
+}
+{
+  "status": "EXACT_ALL_DOMAIN_AND_ALL_INDEPENDENT_PHASES_PASS",
+  "all_legal_inputs": 3133452,
+  "source_sha256": "ce8d23f4c14bab5497a50d8336ef9d1c8dd6c6a575d497a9fa8a5c64fe1d47d1",
+  "start": 31873,
+  "end": 32386,
+  "old_block_toffolis": 57,
+  "new_block_toffolis": 53,
+  "parity_caches": [
+    {
+      "node": 24,
+      "terms": [
+        8,
+        9
+      ]
+    },
+    {
+      "node": 34,
+      "terms": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        26,
+        34
+      ]
+    },
+    {
+      "node": 38,
+      "terms": [
+        0,
+        4,
+        9,
+        11,
+        18,
+        27,
+        30,
+        35,
+        40,
+        44
+      ]
+    },
+    {
+      "node": 40,
+      "terms": [
+        6,
+        9,
+        10,
+        12,
+        16,
+        18,
+        19,
+        23,
+        28,
+        29,
+        31,
+        32,
+        35,
+        36,
+        38,
+        41,
+        42,
+        45,
+        46,
+        48
+      ]
+    }
+  ],
+  "cache_qubits": 4,
+  "peak_live_before_recolor": 63,
+  "Q": 63,
+  "static_toffolis": 1476,
+  "T": 1,
+  "fine": 41,
+  "kmx_sha256": "9b152317e412616461214590a69c03f3cfb7887920f7a0f6abf0efed4efd6c9b",
+  "kmb_sha256": "7e2eafab88c786fa53ef38e6ebf92f5325d58bab60916e46b5cce26ae0d75698",
+  "official_pass": false
+}
+{
+  "status": "BYTE_FOR_BYTE_REPRODUCTION_PASS",
+  "kmb_sha256": "7e2eafab88c786fa53ef38e6ebf92f5325d58bab60916e46b5cce26ae0d75698",
+  "kmx_sha256": "9b152317e412616461214590a69c03f3cfb7887920f7a0f6abf0efed4efd6c9b",
+  "component_inputs": 3133452
+}

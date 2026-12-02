@@ -1,0 +1,184 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/pr2.kmb",
+ "sha256": "e4a093681c43224b4784e3b95aaa44d9a50eb5b82ba44f074747556737132ad6",
+ "guard": 892,
+ "patches": [
+  "work/dqi-source/patches/prefix2.py",
+  "work/dqi-source/patches/prefix2rev.py",
+  "work/dqi-source/patches/carry6.py",
+  "work/dqi-source/patches/normcopy.py"
+ ],
+ "changed_files": [
+  "blocks/dqi/pro-q18-900/source/exp/new/a01/companion.py",
+  "blocks/dqi/pro-q18-900/source/exp/r-main/narrow240/frozen_chart.py",
+  "portable_builder/transform.py"
+ ],
+ "Q": 892,
+ "ops": 63080127,
+ "static_toffoli": 481093,
+ "bank": 6,
+ "seconds": 145.72168996400433,
+ "peak_rss_mib": 3360.9765625,
+ "alloc_hist_top": {
+  "887": 66,
+  "888": 1404,
+  "889": 181,
+  "890": 223,
+  "891": 11,
+  "892": 55
+ },
+ "stage_max_alloc": {},
+ "fn_counts": [],
+ "fn_max_alloc": [],
+ "live_at_peak": [
+  {
+   "alloc": 892,
+   "trigger": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:paired_source:87",
+   "live": [
+    [
+     "",
+     828
+    ],
+    [
+     "<hybrid6-q18>:external_node_chain:22 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58",
+     24
+    ],
+    [
+     "<hybrid6-q18>:external_node_chain:24 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58",
+     24
+    ],
+    [
+     "common.py:reclaim:99 < decode_virtual_leader.py:absorb_virtual_one:64 < decode_virtual_leader.py:choose:79 < decode_virtual_leader.py:undo:20",
+     12
+    ],
+    [
+     "frozen_chart.py:and_flag:209 < adaptive_zero.py:predicate:58 < adaptive_zero.py:zero_flag24:67 < frozen_chart.py:external_node_chain:190",
+     1
+    ],
+    [
+     "decode_partial_divide.py:normalize_first_half:15 < <hybrid6-q18>:external_node_chain:39 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14",
+     1
+    ],
+    [
+     "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:source:126",
+     1
+    ],
+    [
+     "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:paired_source:87",
+     1
+    ]
+   ]
+  },
+  {
+   "alloc": 892,
+   "trigger": "decode_inverse20_12.py:retained_prefix:39 < decode_inverse20_12.py:inverse6_consume20_12:81 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16",
+   "live": [
+    [
+     "",
+     828
+    ],
+    [
+     "<hybrid6-q18>:external_node_chain:24 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58",
+     24
+    ],
+    [
+     "common.py:reclaim:99 < decode_virtual_leader.py:absorb_virtual_one:64 < decode_virtual_leader.py:choose:79 < decode_virtual_leader.py:undo:20",
+     12
+    ],
+    [
+     "<hybrid6-q18>:external_node_chain:22 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58",
+     12
+    ],
+    [
+     "retained_core_safe27.py:linear_inverse_character:26 < finish_character.py:finish_partial_chart:18 < <hybrid6-q18>:external_node_chain:41 < decode_nine_character.py:use_chart_owner:18",
+     6
+    ],
+    [
+     "decode_inverse20_12.py:retained_prefix:39 < decode_inverse20_12.py:inverse6_consume20_12:81 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16",
+     6
+    ],
+    [
+     "norm_cache.py:keep:34 < retained_core_safe27.py:linear_inverse_character:27 < finish_character.py:finish_partial_chart:18 < <hybrid6-q18>:external_node_chain:41",
+     2
+    ],
+    [
+     "frozen_chart.py:and_flag:209 < adaptive_zero.py:predicate:58 < adaptive_zero.py:zero_flag24:67 < frozen_chart.py:external_node_chain:190",
+     1
+    ],
+    [
+     "decode_partial_divide.py:normalize_first_half:15 < <hybrid6-q18>:external_node_chain:39 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14",
+     1
+    ]
+   ]
+  },
+  {
+   "alloc": 892,
+   "trigger": "decode_inverse20_12.py:inverse6_consume20_12:82 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16 < nonzero_consume16.py:stream_nonzero:72",
+   "live": [
+    [
+     "",
+     828
+    ],
+    [
+     "<hybrid6-q18>:external_node_chain:24 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58",
+     24
+    ],
+    [
+     "common.py:reclaim:99 < decode_virtual_leader.py:absorb_virtual_one:64 < decode_virtual_leader.py:choose:79 < decode_virtual_leader.py:undo:20",
+     12
+    ],
+    [
+     "<hybrid6-q18>:external_node_chain:22 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58",
+     12
+    ],
+    [
+     "retained_core_safe27.py:linear_inverse_character:26 < finish_character.py:finish_partial_chart:18 < <hybrid6-q18>:external_node_chain:41 < decode_nine_character.py:use_chart_owner:18",
+     6
+    ],
+    [
+     "decode_inverse20_12.py:retained_prefix:39 < decode_inverse20_12.py:inverse6_consume20_12:81 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16",
+     6
+    ],
+    [
+     "norm_cache.py:keep:34 < retained_core_safe27.py:linear_inverse_character:27 < finish_character.py:finish_partial_chart:18 < <hybrid6-q18>:external_node_chain:41",
+     2
+    ],
+    [
+     "frozen_chart.py:and_flag:209 < adaptive_zero.py:predicate:58 < adaptive_zero.py:zero_flag24:67 < frozen_chart.py:external_node_chain:190",
+     1
+    ],
+    [
+     "decode_partial_divide.py:normalize_first_half:15 < <hybrid6-q18>:external_node_chain:39 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14",
+     1
+    ]
+   ]
+  }
+ ],
+ "mark_sites": [],
+ "peak_sites": [
+  {
+   "alloc": 892,
+   "n": 6,
+   "count": 22,
+   "stack": "decode_inverse20_12.py:retained_prefix:39 < decode_inverse20_12.py:inverse6_consume20_12:81 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16 < nonzero_consume16.py:stream_nonzero:72 < decode_nonzero19_stream.py:chosen:23 < decode_stream12_cached.py:stream:14"
+  },
+  {
+   "alloc": 892,
+   "n": 0,
+   "count": 22,
+   "stack": "decode_inverse20_12.py:inverse6_consume20_12:82 < decode_inverse20_12.py:chosen:117 < preserve_streams.py:chosen:16 < nonzero_consume16.py:stream_nonzero:72 < decode_nonzero19_stream.py:chosen:23 < decode_stream12_cached.py:stream:14 < retained_core_safe27.py:linear_inverse_character:28"
+  },
+  {
+   "alloc": 891,
+   "n": 1,
+   "count": 11,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58 < decode.py:decode:271"
+  },
+  {
+   "alloc": 892,
+   "n": 1,
+   "count": 11,
+   "stack": "lowclean_norm5log7.py:paired_source:86 < lowclean_norm5log7.py:paired_source:87 < lowclean_norm5log7.py:source:126 < decode_partial_divide.py:normalize_first_half:16 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:14 < decode_trailing_normcache.py:extraction_companion:58"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "INDEPENDENT_FULL_DOMAIN_PREFIX_PHASE_PASS",
+  "full_domain_inputs": 3133452,
+  "old_source_sha256": "a2f1270a735f8ab208cc0a323a8eb692a4dc1723b6a287868fed0ab98eec6070",
+  "new_source_sha256": "392d294e7b9552e16db59625836d632353d42597b81410be9c07255748c81053",
+  "old_prefix_stop": 17561,
+  "new_prefix_stop": 17573,
+  "all_wire_functions_equal": true,
+  "surviving_old_measurement_phase_coefficients_equal": true,
+  "new_outcome_coefficients_all_zero": true,
+  "old_prefix_measurements": 62,
+  "new_prefix_measurements": 65,
+  "unchanged_deferred_phase_functions": [
+    {
+      "bit": 326,
+      "write_ordinal": 1,
+      "nonzero_inputs": 1048575,
+      "function_sha256": "e03eac2358669fdc45a98a61a4f96ffd64cb5a2f9893d345fd48e1cb5db9f6dc"
+    },
+    {
+      "bit": 327,
+      "write_ordinal": 1,
+      "nonzero_inputs": 1398101,
+      "function_sha256": "59eda2bd864ce425e8eb8faaae7f2e6d21840113f40d08ced1679c987b6561ef"
+    }
+  ],
+  "audit_scope": "Pre-recolor physical source through first high-phase rotation; no circuit modifications."
+}

@@ -1,0 +1,255 @@
+{
+  "status": "EXACT_ALL_DOMAIN_ALL_RANDOM_NORM_BRANCHES_AND_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "source": "/workspace/scratch/250710674cb0/deliverables/invsqrt_verified_front38/compiler/partial3_cached_pass12.kmx",
+  "source_sha256": "84cde375a34686d887a1a2968cba2be7df2f509516510a42b5e7aea7c2ea35cc",
+  "candidate_kmx_sha256": "a0bfeaf07676c5a8fd407a89b3aa95b9d3268b2487c5f8716e494cbf15d165d4",
+  "candidate_kmb_sha256": "8233989943672908a385bcc7c45b5808ad2ecc28ea7bc9f6f8d91a149ff5d780",
+  "full_legal_inputs": 3133452,
+  "norm_outcome_assignments": 32,
+  "all_other_HMR_outcomes": "independent symbolic variables",
+  "Q": 63,
+  "static_toffolis": 1447,
+  "T": 1,
+  "fine_rotations": 41,
+  "exact_expected_toffoli_saving": 3.09375,
+  "source_interval": [
+    41437,
+    42037
+  ],
+  "fixed_cache_slots": [
+    32,
+    33,
+    34
+  ],
+  "conditional_lifetime_warning": "Do not run a linear HMR lifetime recolorer after this physical edit.",
+  "all_new_helper_and_cache_HMR_fixups_Clifford": true,
+  "normalization_measurement_basis_is_adaptive": true,
+  "branches": [
+    {
+      "original_random_norm_assignment": 0,
+      "old_toffoli": 56,
+      "new_toffoli": 57,
+      "saving": -1,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 1,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 2,
+      "old_toffoli": 73,
+      "new_toffoli": 70,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 3,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 4,
+      "old_toffoli": 73,
+      "new_toffoli": 63,
+      "saving": 10,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 5,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 6,
+      "old_toffoli": 71,
+      "new_toffoli": 68,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 7,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 8,
+      "old_toffoli": 69,
+      "new_toffoli": 60,
+      "saving": 9,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 9,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 10,
+      "old_toffoli": 73,
+      "new_toffoli": 70,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 11,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 12,
+      "old_toffoli": 73,
+      "new_toffoli": 66,
+      "saving": 7,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 13,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 14,
+      "old_toffoli": 71,
+      "new_toffoli": 68,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 15,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 16,
+      "old_toffoli": 69,
+      "new_toffoli": 64,
+      "saving": 5,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 17,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 18,
+      "old_toffoli": 73,
+      "new_toffoli": 70,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 19,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 20,
+      "old_toffoli": 73,
+      "new_toffoli": 70,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 21,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 22,
+      "old_toffoli": 71,
+      "new_toffoli": 68,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 23,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 24,
+      "old_toffoli": 61,
+      "new_toffoli": 67,
+      "saving": -6,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 25,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 26,
+      "old_toffoli": 73,
+      "new_toffoli": 70,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 27,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 28,
+      "old_toffoli": 73,
+      "new_toffoli": 73,
+      "saving": 0,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 29,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 30,
+      "old_toffoli": 71,
+      "new_toffoli": 68,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    },
+    {
+      "original_random_norm_assignment": 31,
+      "old_toffoli": 74,
+      "new_toffoli": 71,
+      "saving": 3,
+      "every_other_independent_HMR_phase_zero": true
+    }
+  ],
+  "seconds": 4.976920229997631
+}

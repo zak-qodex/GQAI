@@ -31,3 +31,4 @@ only a baseline, and no verifier reads it. To make an equivalent one, run
 - `verifiers/invsqrt`, `verifiers/dqi`, `verifiers/dfthcsos`: the verifier for each benchmark, plus a reference circuit
 - `sample_submission/`: example submission layout (`invsqrt.kmb`, `dfthcsos/`)
 - `public_portfolio/`: other competitors' public circuits behind the ~24.4 geometric-mean portfolio (not part of the Kaggle download; see its README)
+- `workspace/`: the full local working directory: all public third-party material (`external/`), our own experiments (`work/`), best certified circuits (`best/`), team notes and logs (`team/`), and the harness. Read `workspace/REPO_NOTES.md` first; large files there are xz-compressed.

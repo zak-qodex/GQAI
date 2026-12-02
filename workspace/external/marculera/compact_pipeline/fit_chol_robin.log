@@ -1,0 +1,7 @@
+seed (9, 143, 46) (chol_robin.npz): error_2 1104.974 mHa  D   51.20
+   1000: error_2   68.240 mHa  D   99.19  (335 s)
+   2000: error_2   53.040 mHa  D   66.68  (674 s)
+   3000: error_2   46.344 mHa  D   51.74  (1015 s)
+   4000: error_2   42.542 mHa  D   43.12  (1357 s)
+   5000: error_2   40.132 mHa  D   38.05  (3473 s)
+wrote fit_chol_robin.npz

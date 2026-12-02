@@ -1,0 +1,331 @@
+{
+  "source_sha256": "c2ca51c9561b08460e8e325bea519ac642d899a341af93324109c6f4513a325d",
+  "circuit_sha256": "8b8793e1b721d5306a3cad354bba4c8e1ff8da20475d5316d8ec1fd40df6cb4e",
+  "Q": 65,
+  "static_toffolis": 1520,
+  "T": 1,
+  "fine_rotations": 44,
+  "full_domain_inputs": 3133452,
+  "quadratic_stride": 8,
+  "window": 0,
+  "checkpoints": 1407,
+  "changed": 4,
+  "seconds": 23.198512338996807,
+  "replacements": [
+    {
+      "first": 13054,
+      "stop": 13080,
+      "cost": 2,
+      "proof": {
+        "full_domain_basis_identity": true,
+        "cancelled_internal_outcomes": 1,
+        "internal_classical_bits": [
+          450
+        ],
+        "external_phase_terms": 1,
+        "preserved_random_outcomes": true,
+        "classical_replay": [
+          "HMR q27 b450"
+        ]
+      },
+      "bit": 419,
+      "checkpoint": 16203,
+      "terms": [
+        [
+          30
+        ],
+        [
+          36
+        ]
+      ],
+      "fresh_bit": 451,
+      "quadratic": false
+    },
+    {
+      "first": 13037,
+      "stop": 13052,
+      "cost": 1,
+      "proof": {
+        "full_domain_basis_identity": true,
+        "cancelled_internal_outcomes": 0,
+        "internal_classical_bits": [],
+        "external_phase_terms": 1,
+        "preserved_random_outcomes": false,
+        "classical_replay": []
+      },
+      "bit": 420,
+      "checkpoint": 16211,
+      "terms": [
+        [
+          37
+        ],
+        [
+          45
+        ]
+      ],
+      "fresh_bit": 452,
+      "quadratic": false
+    },
+    {
+      "first": 12550,
+      "stop": 12576,
+      "cost": 2,
+      "proof": {
+        "full_domain_basis_identity": true,
+        "cancelled_internal_outcomes": 1,
+        "internal_classical_bits": [
+          450
+        ],
+        "external_phase_terms": 1,
+        "preserved_random_outcomes": true,
+        "classical_replay": [
+          "HMR q26 b450"
+        ]
+      },
+      "bit": 415,
+      "checkpoint": 17006,
+      "terms": [
+        [
+          30
+        ],
+        [
+          36
+        ]
+      ],
+      "fresh_bit": 453,
+      "quadratic": false
+    },
+    {
+      "first": 12533,
+      "stop": 12548,
+      "cost": 1,
+      "proof": {
+        "full_domain_basis_identity": true,
+        "cancelled_internal_outcomes": 0,
+        "internal_classical_bits": [],
+        "external_phase_terms": 1,
+        "preserved_random_outcomes": false,
+        "classical_replay": []
+      },
+      "bit": 416,
+      "checkpoint": 17014,
+      "terms": [
+        [
+          37
+        ],
+        [
+          38
+        ]
+      ],
+      "fresh_bit": 454,
+      "quadratic": false
+    }
+  ],
+  "unresolved": [
+    {
+      "first": 14938,
+      "stop": 14947,
+      "cost": 1
+    },
+    {
+      "first": 14949,
+      "stop": 14969,
+      "cost": 2
+    },
+    {
+      "first": 15072,
+      "stop": 15098,
+      "cost": 2
+    },
+    {
+      "first": 15220,
+      "stop": 15235,
+      "cost": 1
+    },
+    {
+      "first": 15353,
+      "stop": 15368,
+      "cost": 1
+    },
+    {
+      "first": 15786,
+      "stop": 15801,
+      "cost": 1
+    },
+    {
+      "first": 15803,
+      "stop": 15829,
+      "cost": 2
+    },
+    {
+      "first": 15836,
+      "stop": 15851,
+      "cost": 1
+    },
+    {
+      "first": 16012,
+      "stop": 16027,
+      "cost": 1
+    },
+    {
+      "first": 16029,
+      "stop": 16055,
+      "cost": 2
+    },
+    {
+      "first": 16062,
+      "stop": 16077,
+      "cost": 1
+    },
+    {
+      "first": 16248,
+      "stop": 16274,
+      "cost": 2
+    },
+    {
+      "first": 16281,
+      "stop": 16296,
+      "cost": 1
+    },
+    {
+      "first": 16486,
+      "stop": 16512,
+      "cost": 2
+    },
+    {
+      "first": 16514,
+      "stop": 16540,
+      "cost": 2
+    },
+    {
+      "first": 16547,
+      "stop": 16573,
+      "cost": 2
+    },
+    {
+      "first": 16772,
+      "stop": 16798,
+      "cost": 2
+    },
+    {
+      "first": 16800,
+      "stop": 16826,
+      "cost": 2
+    },
+    {
+      "first": 16833,
+      "stop": 16859,
+      "cost": 2
+    },
+    {
+      "first": 17069,
+      "stop": 17095,
+      "cost": 2
+    },
+    {
+      "first": 17102,
+      "stop": 17128,
+      "cost": 2
+    },
+    {
+      "first": 17352,
+      "stop": 17367,
+      "cost": 1
+    },
+    {
+      "first": 17369,
+      "stop": 17395,
+      "cost": 2
+    },
+    {
+      "first": 17397,
+      "stop": 17423,
+      "cost": 2
+    },
+    {
+      "first": 17430,
+      "stop": 17467,
+      "cost": 3
+    },
+    {
+      "first": 17695,
+      "stop": 17710,
+      "cost": 1
+    },
+    {
+      "first": 17712,
+      "stop": 17738,
+      "cost": 2
+    },
+    {
+      "first": 17740,
+      "stop": 17766,
+      "cost": 2
+    },
+    {
+      "first": 17773,
+      "stop": 17810,
+      "cost": 3
+    },
+    {
+      "first": 18034,
+      "stop": 18049,
+      "cost": 1
+    },
+    {
+      "first": 18051,
+      "stop": 18077,
+      "cost": 2
+    },
+    {
+      "first": 18079,
+      "stop": 18105,
+      "cost": 2
+    },
+    {
+      "first": 18112,
+      "stop": 18132,
+      "cost": 2
+    },
+    {
+      "first": 20957,
+      "stop": 20974,
+      "cost": 2
+    },
+    {
+      "first": 21084,
+      "stop": 21106,
+      "cost": 2
+    },
+    {
+      "first": 21220,
+      "stop": 21246,
+      "cost": 2
+    },
+    {
+      "first": 21365,
+      "stop": 21391,
+      "cost": 2
+    },
+    {
+      "first": 21515,
+      "stop": 21541,
+      "cost": 2
+    },
+    {
+      "first": 21671,
+      "stop": 21697,
+      "cost": 2
+    },
+    {
+      "first": 21829,
+      "stop": 21855,
+      "cost": 2
+    },
+    {
+      "first": 21986,
+      "stop": 21995,
+      "cost": 1
+    }
+  ]
+}

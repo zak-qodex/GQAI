@@ -1,0 +1,23 @@
+{
+  "id": "alexahern/vqcc-v50-reproduction-k-6-27-29699-gm",
+  "id_no": 145114497,
+  "title": "VQCC v50 reproduction: K=6, 27.29699 GM",
+  "code_file": "vqcc-v50-reproduction-k-6-27-29699-gm.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "alexahern/vqcc-v50-k6-parts-20261114"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

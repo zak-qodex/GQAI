@@ -1,0 +1,76 @@
+{
+  "status": "EXACT_ALL_LEGAL_INPUTS_AND_ALL_INDEPENDENT_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "all_legal_inputs": 3133452,
+  "source_sha256": "84cde375a34686d887a1a2968cba2be7df2f509516510a42b5e7aea7c2ea35cc",
+  "source_interval": [
+    32079,
+    32700
+  ],
+  "original_product_gates": [
+    32079,
+    32362
+  ],
+  "additional_qubits": 0,
+  "additional_HMR": 0,
+  "combined_control_affine_parity": [
+    -1,
+    15,
+    16,
+    19,
+    35,
+    41,
+    44,
+    46,
+    58,
+    60
+  ],
+  "combined_control_other_wire": 40,
+  "all_previous_history_caches_preserved": true,
+  "Clifford_only_cache_fixups": true,
+  "final_function_mapping": {
+    "47": 46,
+    "48": 47,
+    "17": 35,
+    "26": 54,
+    "62": 61
+  },
+  "factor_cache_repair": [
+    [
+      62
+    ],
+    [
+      47
+    ],
+    [
+      62,
+      48
+    ],
+    [
+      62,
+      17
+    ],
+    [
+      62,
+      26
+    ],
+    [
+      47,
+      48
+    ],
+    [
+      47,
+      26
+    ]
+  ],
+  "unconditional_Toffoli_saving": 1,
+  "source_path": "/workspace/scratch/250710674cb0/deliverables/invsqrt_verified_front38/compiler/partial3_cached_pass12.kmx",
+  "kmx_sha256": "7587be4ef697cd861d85e4c17176a625395c3069dea8421613483bb81680d505",
+  "kmb_sha256": "ef5cc1928322e947649f9c1933e8100e0811815295c923e61692f5224bbd208f",
+  "Q": 63,
+  "static_toffolis": 1456,
+  "T": 1,
+  "fine": 41,
+  "existing_normalization_tail_bytes_preserved": true,
+  "seconds": 5.759418221001397
+}

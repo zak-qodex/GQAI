@@ -1,0 +1,758 @@
+{
+  "scope": "ALL_LEGAL_INTEGER_NUMERIC_SCREEN_NOT_OFFICIAL",
+  "screen": [
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.209927192667034e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.209927192667034e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.209927192657375e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.209927192652043e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.2091699611395606e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.209169961137786e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.2091699611346614e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 3.2091699611255487e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.5958349884838085e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.595834988476065e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.595834988464113e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.5958349884636686e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.5958349884622796e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.595834988461421e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [],
+        "Toffoli": 0
+      },
+      "subset_lp_margin_turns": 2.595834988461163e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.5958349884601757e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.5958349884555664e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.5958349884555664e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 2.595834988441308e-12
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 7.120260520310641e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 7.120260520288178e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 7.120260520285126e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e2",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": 7.12026052025193e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333995890994e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333995892045e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333995901257e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333995901421e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333995908371e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333995921249e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.48733399596616e-13
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 1,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "subset_lp_margin_turns": -8.487333996016127e-13
+    }
+  ],
+  "records": [
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e4"
+        ],
+        "Toffoli": 1
+      },
+      "status": "ALL_LEGAL_INTEGER_PHASE_SCREEN_PASS",
+      "official_verifier": false,
+      "all_legal_inputs": 3133452,
+      "rotation_count": 41,
+      "min_margin_units64": 58597850,
+      "worst_error_over_tolerance": 0.999323769417236,
+      "worst_x": 161,
+      "synth_C": 294.840823888896,
+      "estimated_C_change": -0.6719636028479954,
+      "angles_turn_units64": [
+        70368756733047,
+        140737476060423,
+        281474947001283,
+        562949968008568,
+        1125899837208364,
+        2251799758010846,
+        4503599640653413,
+        9007199277996499,
+        18014398286634550,
+        36028796739336753,
+        72057593661383277,
+        144115186462487281,
+        288230378997987233,
+        576460736343536965,
+        1152921521175205561,
+        266193503,
+        541668472,
+        1068829837,
+        2145998496,
+        4293018399,
+        8599345351,
+        17185732307,
+        34360057920,
+        68711410994,
+        137440338989,
+        274862822947,
+        549755474813,
+        1099519975088,
+        2199021672046,
+        4398040870961,
+        8796096324429,
+        17592213103754,
+        35184392857335,
+        70368796342953,
+        140737527821033,
+        281475047161009,
+        562950429637224,
+        1125901838565646,
+        2251800115160265,
+        4503610178871235,
+        9007168114498982
+      ],
+      "steps": [
+        {
+          "iteration": 0,
+          "margin_turns": 2.112992310907415e-12,
+          "lp_margin_turns": 3.209927192667034e-12
+        },
+        {
+          "iteration": 1,
+          "margin_turns": 3.1765959578842624e-12,
+          "lp_margin_turns": 3.17659595791373e-12
+        }
+      ],
+      "seconds": 48.86666970399892
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e4",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "status": "ALL_LEGAL_INTEGER_PHASE_SCREEN_PASS",
+      "official_verifier": false,
+      "all_legal_inputs": 3133452,
+      "rotation_count": 41,
+      "min_margin_units64": 58597850,
+      "worst_error_over_tolerance": 0.999323769417236,
+      "worst_x": 161,
+      "synth_C": 294.840823888896,
+      "estimated_C_change": -0.6719636028479954,
+      "angles_turn_units64": [
+        70368756733047,
+        140737476060423,
+        281474947001283,
+        562949968008568,
+        1125899837208364,
+        2251799758010846,
+        4503599640653413,
+        9007199277996499,
+        18014398286634550,
+        36028796739336753,
+        72057593661383277,
+        144115186462487281,
+        288230378997987233,
+        576460736343536966,
+        1152921521175205561,
+        266193503,
+        541668472,
+        1068829837,
+        2145998496,
+        4293018399,
+        8599345351,
+        17185732307,
+        34360057920,
+        68711410994,
+        137440338989,
+        274862822947,
+        549755474813,
+        1099519975088,
+        2199021672046,
+        4398040870961,
+        8796096324429,
+        17592213103754,
+        35184392857335,
+        70368796342953,
+        140737527821033,
+        281475047161009,
+        562950429637224,
+        1125901838565646,
+        2251800115160265,
+        4503610178871235,
+        9007168114498982
+      ],
+      "steps": [
+        {
+          "iteration": 0,
+          "margin_turns": 2.112992310907415e-12,
+          "lp_margin_turns": 3.209927192667034e-12
+        },
+        {
+          "iteration": 1,
+          "margin_turns": 3.1765959578963858e-12,
+          "lp_margin_turns": 3.176595957911908e-12
+        }
+      ],
+      "seconds": 55.66571962699891
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2"
+        ],
+        "Toffoli": 1
+      },
+      "status": "ALL_LEGAL_INTEGER_PHASE_SCREEN_PASS",
+      "official_verifier": false,
+      "all_legal_inputs": 3133452,
+      "rotation_count": 41,
+      "min_margin_units64": 58597850,
+      "worst_error_over_tolerance": 0.9993237694056958,
+      "worst_x": 161,
+      "synth_C": 294.840823888896,
+      "estimated_C_change": -0.6719636028479954,
+      "angles_turn_units64": [
+        70368756733047,
+        140737476060423,
+        281474947001283,
+        562949968008568,
+        1125899837208364,
+        2251799758010846,
+        4503599640653413,
+        9007199277996499,
+        18014398286634550,
+        36028796739336753,
+        72057593661383277,
+        144115186728680784,
+        288230379264180736,
+        576460736343536965,
+        1152921521441399065,
+        266193503,
+        541668472,
+        1068829837,
+        2145998496,
+        4293018399,
+        8599345351,
+        17185732307,
+        34360057920,
+        68711410994,
+        137440338989,
+        274862822947,
+        549755474813,
+        1099519975088,
+        2199021672046,
+        4398040870961,
+        8796096324429,
+        17592213103754,
+        35184392857335,
+        70368796342953,
+        140737527821033,
+        281475047161009,
+        562950429637224,
+        1125901572372143,
+        2251800115160265,
+        4503609912677732,
+        9007168114498982
+      ],
+      "steps": [
+        {
+          "iteration": 0,
+          "margin_turns": 2.112992311135355e-12,
+          "lp_margin_turns": 3.209927192657375e-12
+        },
+        {
+          "iteration": 1,
+          "margin_turns": 3.176595957769491e-12,
+          "lp_margin_turns": 3.1765959579124015e-12
+        }
+      ],
+      "seconds": 61.996159731999796
+    },
+    {
+      "feature": {
+        "target": "F15",
+        "kind": "xor_guard_affine_product",
+        "guard_complement": 0,
+        "parity_complement": 0,
+        "parity_inputs": [
+          "e1",
+          "e2",
+          "e8"
+        ],
+        "Toffoli": 1
+      },
+      "status": "ALL_LEGAL_INTEGER_PHASE_SCREEN_PASS",
+      "official_verifier": false,
+      "all_legal_inputs": 3133452,
+      "rotation_count": 41,
+      "min_margin_units64": 58597850,
+      "worst_error_over_tolerance": 0.9993237694056958,
+      "worst_x": 161,
+      "synth_C": 294.840823888896,
+      "estimated_C_change": -0.6719636028479954,
+      "angles_turn_units64": [
+        70368756733047,
+        140737476060423,
+        281474947001283,
+        562949968008568,
+        1125899837208364,
+        2251799758010846,
+        4503599640653413,
+        9007199277996499,
+        18014398286634550,
+        36028796739336753,
+        72057593661383277,
+        144115186728680784,
+        288230379264180736,
+        576460736343536966,
+        1152921521441399065,
+        266193503,
+        541668472,
+        1068829837,
+        2145998496,
+        4293018399,
+        8599345351,
+        17185732307,
+        34360057920,
+        68711410994,
+        137440338989,
+        274862822947,
+        549755474813,
+        1099519975088,
+        2199021672046,
+        4398040870961,
+        8796096324429,
+        17592213103754,
+        35184392857335,
+        70368796342953,
+        140737527821033,
+        281475047161009,
+        562950429637224,
+        1125901572372143,
+        2251800115160265,
+        4503609912677732,
+        9007168114498982
+      ],
+      "steps": [
+        {
+          "iteration": 0,
+          "margin_turns": 2.1129923111117805e-12,
+          "lp_margin_turns": 3.209927192652043e-12
+        },
+        {
+          "iteration": 1,
+          "margin_turns": 3.1765959578902595e-12,
+          "lp_margin_turns": 3.1765959579117464e-12
+        }
+      ],
+      "seconds": 68.1421793010013
+    }
+  ]
+}

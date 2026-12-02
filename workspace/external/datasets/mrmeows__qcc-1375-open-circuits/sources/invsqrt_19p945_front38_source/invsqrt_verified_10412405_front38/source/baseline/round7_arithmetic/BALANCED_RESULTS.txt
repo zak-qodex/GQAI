@@ -1,0 +1,88 @@
+BALANCED NORMALIZATION IN THE COMPLETE 63-QUBIT CIRCUIT
+
+Frozen selected build boundary
+------------------------------
+Final cleanup output: round7_root/balanced63_joint16_clean.kmb
+SHA256: 6cc13199244541497d811db88c1069941088e3e69897f62d873738e910cfa6d6
+Actual SDK resources: Q=63, static Toffolis=1482, T=1, fine rotations=44.
+Root supplies the separate official verifier report; this note makes no
+claim about a full verifier run still in progress when the note was written.
+
+The complete deterministic suffix, with all source/dependency hashes and
+commands, is in BALANCED_ADDON.json. It starts from the reproduced native
+64-qubit circuit after the frozen nine-Toffoli overlap parking and contains
+seven stages. No synthesis search or numerical fit is required during replay.
+
+What changes
+------------
+The ordinary normalized word has known zero low bits when its pair exponent
+is large. The balanced encoding stores exponent markers in those positions
+while keeping the eight lookup address bits unchanged. It occupies 23 live
+qubits across the coefficient lookup, allowing the existing cheaper 40-wire
+lookup network to fit in the final 63-qubit budget.
+
+The flags are decoded and the marker bits removed before the first existing
+high-phase rotation. Every original quantum wire is restored exactly at that
+interface, so the arithmetic, numerical coefficients and all rotation angles
+retain their prior semantics.
+
+The source normalization ladder already computes G=[e>=2] in q24. Keeping it
+through normalization avoids constructing it again. Its random HMR outcome
+is repaired with only Z/CZ gates on the original exponent flags. The new
+balanced exponent measurements are likewise random, input-independent HMR
+outcomes whose phase corrections are applied after the flags are decoded.
+
+The unchanged lookup initially left some proven-zero scratch lifetimes open.
+The zero-retirement stage inserts unconditional HMR(|0>) markers with unused
+fresh outcomes, allowing register coloring to release those slots. Curvature
+aliases, an exact short carry identity, and two standard MAJ/UMA trades then
+close the remaining real 64-qubit overlaps. The frozen shared decoder restores
+the final address and split-overlap seed together in 62 Toffolis.
+
+The final marker simplification
+-------------------------------
+At the new encoder marker, the coherent flags are
+
+    F=q22=[e>0], G=q24=[e>=2], b0=q41=e mod2.
+
+They satisfy F=G OR b0. Over GF(2), OR is XOR plus the product, hence
+
+    G*b0 = F XOR G XOR b0.
+
+Therefore the marker instruction
+
+    CCX q41 q24 q2
+
+is exactly replaced by
+
+    CX q22 q2
+    CX q24 q2
+    CX q41 q2
+
+This saves one unconditional Toffoli. The target and every other wire have
+the same value, and no measurement or phase gate changes. Both the generic
+exact cleanup and the separate balanced_marker_affine.proof.json check the
+identity on all 3,133,452 legal inputs. The raw balanced component is preserved.
+
+Verification evidence
+---------------------
+integrate_balanced.py checks the entire modified normalization prefix,
+unchanged coefficient lookup, and decoder together. Every physical endpoint
+and every independent residual measurement-phase coefficient equals the
+original immediately before the first high-phase rotation. The surviving
+b326/b327 phase obligations remain identical; every new outcome coefficient
+is zero. The suffix after that interface is byte-identical.
+
+The phase agent independently repeated this check using a different
+measurement-symbol ledger in balanced_phase_audit.py. Its result is saved in
+round7_phase/balanced_native_independent.proof.json.
+
+Every subsequent alias, carry and shared-decoder stage separately checks all
+legal inputs, all endpoint functions, all removed measurement phases, and the
+relevant classical-bit lifetime guards. No input-dependent measurement is
+used for classical branching. The final official score and worst-error ratio
+must be read from root's unchanged official report.
+
+Compared with the previous selected joint16 circuit, this emitted circuit
+uses the same 63 qubits and 44 fine rotations with six fewer unconditional
+Toffolis. No tolerance budget is spent by these changes.

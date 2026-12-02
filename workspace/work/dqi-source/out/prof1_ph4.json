@@ -1,0 +1,77 @@
+{
+ "file": "/home/zbradshaw/dqi-source/ph4.kmx",
+ "shots": 2048,
+ "seed": 11,
+ "mean_total": 404764.82470703125,
+ "value_errors": 0,
+ "phase_errors": 0,
+ "rows": [
+  {
+   "stage": "mask_projection",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "initial",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "extract",
+   "static": 62942,
+   "mean": 62942.0,
+   "segments": 1
+  },
+  {
+   "stage": "synthesis",
+   "static": 32267,
+   "mean": 32267.0,
+   "segments": 1
+  },
+  {
+   "stage": "convert",
+   "static": 60980,
+   "mean": 60847.99853515625,
+   "segments": 1
+  },
+  {
+   "stage": "scan",
+   "static": 44275,
+   "mean": 44264.18798828125,
+   "segments": 1
+  },
+  {
+   "stage": "unconvert",
+   "static": 77415,
+   "mean": 62362.53076171875,
+   "segments": 1
+  },
+  {
+   "stage": "unsynthesis",
+   "static": 58561,
+   "mean": 42079.03515625,
+   "segments": 1
+  },
+  {
+   "stage": "unextract",
+   "static": 144878,
+   "mean": 100002.072265625,
+   "segments": 1
+  },
+  {
+   "stage": "uninitial",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "restore_masks",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  }
+ ],
+ "seconds": 6.1174914836883545
+}

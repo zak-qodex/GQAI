@@ -1,0 +1,62 @@
+== round: quantize.py /Users/marculera/dev/kaggle-comp/notebooks/dfthc-refit/runs/r10/colab_r9_out/k5/9x143x46.npz runs/r10/finish_9x143x46/rounded.npz --brot 8 --x64 --lbfgs-until 0.1 --lbfgs-iters 6000 --stage-steps 3000 --final-steps 8000 --kappa 5e-05 --free 0.9995,0.999,0.9975,0.995,0.99,0.98,0.965,0.95,0.925,0.9,0.86,0.82,0.77,0.72,0.66,0.6,0.54,0.48,0.42,0.36,0.3,0.25,0.2,0.16,0.12,0.09,0.065,0.045,0.03,0.02,0.012,0.006,0.0
+stage  0: frozen 0.0005  error_2  46.992 ->  13.749 mHa  D    5.76  L-BFGS (1458 s)
+stage  1: frozen 0.0010  error_2  46.992 ->  14.107 mHa  D    5.74  L-BFGS (3175 s)
+stage  2: frozen 0.0025  error_2  67.042 ->  14.760 mHa  D    5.84  L-BFGS (4772 s)
+stage  3: frozen 0.0050  error_2  68.075 ->  15.245 mHa  D    5.88  L-BFGS (6307 s)
+stage  4: frozen 0.0100  error_2  75.786 ->  16.175 mHa  D    5.89  L-BFGS (7831 s)
+stage  5: frozen 0.0200  error_2  78.500 ->  17.361 mHa  D    5.96  L-BFGS (9356 s)
+stage  6: frozen 0.0350  error_2  71.373 ->  18.408 mHa  D    5.95  L-BFGS (10879 s)
+stage  7: frozen 0.0500  error_2  57.239 ->  19.026 mHa  D    5.93  L-BFGS (12405 s)
+stage  8: frozen 0.0750  error_2  50.888 ->  19.648 mHa  D    5.84  L-BFGS (13930 s)
+stage  9: frozen 0.1000  error_2  41.627 ->  20.006 mHa  D    5.82  L-BFGS (15454 s)
+stage 10: frozen 0.1400  error_2  36.937 ->  19.585 mHa  D    5.97  (16164 s)
+stage 11: frozen 0.1800  error_2  31.169 ->  19.789 mHa  D    6.04  (16874 s)
+stage 12: frozen 0.2300  error_2  26.518 ->  19.959 mHa  D    6.07  (17584 s)
+stage 13: frozen 0.2800  error_2  23.812 ->  20.077 mHa  D    6.07  (18294 s)
+stage 14: frozen 0.3400  error_2  22.338 ->  20.162 mHa  D    6.06  (19005 s)
+stage 15: frozen 0.4000  error_2  21.420 ->  20.217 mHa  D    6.06  (19716 s)
+stage 16: frozen 0.4600  error_2  20.929 ->  20.257 mHa  D    6.06  (20426 s)
+stage 17: frozen 0.5200  error_2  20.681 ->  20.287 mHa  D    6.06  (21136 s)
+stage 18: frozen 0.5800  error_2  20.532 ->  20.309 mHa  D    6.06  (21845 s)
+stage 19: frozen 0.6400  error_2  20.445 ->  20.325 mHa  D    6.06  (22556 s)
+stage 20: frozen 0.7000  error_2  20.403 ->  20.337 mHa  D    6.06  (23266 s)
+stage 21: frozen 0.7500  error_2  20.376 ->  20.345 mHa  D    6.06  (23975 s)
+stage 22: frozen 0.8000  error_2  20.366 ->  20.351 mHa  D    6.07  (24684 s)
+stage 23: frozen 0.8400  error_2  20.362 ->  20.354 mHa  D    6.07  (25393 s)
+stage 24: frozen 0.8800  error_2  20.360 ->  20.357 mHa  D    6.07  (26102 s)
+stage 25: frozen 0.9100  error_2  20.359 ->  20.358 mHa  D    6.08  (26811 s)
+stage 26: frozen 0.9350  error_2  20.359 ->  20.359 mHa  D    6.08  (27521 s)
+stage 27: frozen 0.9550  error_2  20.359 ->  20.359 mHa  D    6.08  (28229 s)
+stage 28: frozen 0.9700  error_2  20.359 ->  20.359 mHa  D    6.08  (28954 s)
+stage 29: frozen 0.9800  error_2  20.359 ->  20.359 mHa  D    6.08  (29697 s)
+stage 30: frozen 0.9880  error_2  20.359 ->  20.359 mHa  D    6.08  (30434 s)
+stage 31: frozen 0.9940  error_2  20.359 ->  20.359 mHa  D    6.08  (31165 s)
+stage 32: frozen 1.0000  error_2  20.359 ->  20.359 mHa  D    6.08  (31847 s)
+stage 33: frozen 1.0000  error_2  20.359 ->  20.359 mHa  D    6.08  (33733 s)
+saved runs/r10/finish_9x143x46/rounded.npz
+== refine: refine.py runs/r10/finish_9x143x46/rounded.npz runs/r10/finish_9x143x46/refined.npz --brot 8 --margin 0.0005 --rounds 6
+initial {"error_1": 0.17978722284674523, "error_2": 0.02035897114118548, "Lambda": 369.94419147493875, "E_gap": 174.67325191002237, "lambda_eff": 314.210065032107}
+round 0 {"error_1": 0.01106727111544834, "error_2": 0.02035897114117134, "Lambda": 287.7529525168993, "E_gap": 4.09955418939353, "lambda_eff": 48.39949689253237}
+round 1 {"error_1": 0.01106727146733364, "error_2": 0.020358971141160014, "Lambda": 287.7276178601664, "E_gap": 4.099554183550936, "lambda_eff": 48.39735090415291}
+round 2 {"error_1": 0.011067271467385434, "error_2": 0.020358971141151427, "Lambda": 287.72230522668866, "E_gap": 4.099554183510918, "lambda_eff": 48.39690088899714}
+round 3 {"error_1": 0.011067271467424134, "error_2": 0.02035897114114171, "Lambda": 287.71914817342457, "E_gap": 4.099554183467262, "lambda_eff": 48.396633463628596}
+round 4 {"error_1": 0.01106727146751045, "error_2": 0.02035897114113276, "Lambda": 287.7168645394346, "E_gap": 4.0995541834236064, "lambda_eff": 48.39644002223199}
+round 5 {"error_1": 0.011067271467548366, "error_2": 0.020358971141125906, "Lambda": 287.7148375571523, "E_gap": 4.099554183387227, "lambda_eff": 48.39626832057893}
+RESULT {"error_1": 0.011067271467548366, "error_2": 0.020358971141125906, "Lambda": 287.7148375571523, "E_gap": 4.099554183387227, "lambda_eff": 48.39626832057893}
+saved runs/r10/finish_9x143x46/refined.npz
+== refit: refit_weights.py runs/r10/finish_9x143x46/refined.npz runs/r10/finish_9x143x46/refit.npz --target 19.98 --margin 0.0005
+start: official error_2 20.3590 mHa, this formula 20.3590; lambda_eff 48.3963
+L-BFGS stopped after 1669 iterations (error_2 on its target): error_2 20.3099 mHa, E_gap 4.0438, lambda_eff 48.2447
+moves 0 {"error_1": 0.00983444064702826, "error_2": 0.020309863963714564, "Lambda": 289.2673993515902, "E_gap": 4.043803637290694, "lambda_eff": 48.198846204428946}
+moves 1 {"error_1": 0.009834440647312311, "error_2": 0.020309863963724854, "Lambda": 289.239005528796, "E_gap": 4.043803637236124, "lambda_eff": 48.19646395036969}
+moves 2 {"error_1": 0.0098344406475746, "error_2": 0.02030986396373511, "Lambda": 289.22423966521274, "E_gap": 4.043803637181554, "lambda_eff": 48.195225041309136}
+no improvement within the error target: the input is passed through unchanged
+RESULT {"error_1": 0.011067271467548366, "error_2": 0.020358971141125906, "Lambda": 287.7148375571523, "E_gap": 4.099554183387227, "lambda_eff": 48.39626832057893}
+saved runs/r10/finish_9x143x46/refit.npz
+== build: build.py runs/r10/finish_9x143x46/refit.npz runs/r10/finish_9x143x46/submission --brot 8 --qrom tensor --shots 64 --json runs/r10/finish_9x143x46/result.json
+{
+ "brot": 8,
+ "error": "error_2 = 20.3590 mHa > 20 mHa; an ANGLE_k circuit uses 140 qubits > 128"
+}
+rejected: error_2 = 20.3590 mHa > 20 mHa; an ANGLE_k circuit uses 140 qubits > 128
+== build failed; earlier results are kept, rerun to resume

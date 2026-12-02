@@ -1,0 +1,490 @@
+﻿ 60080874 T   24 csw  0 ccz  0 hmr_before11033 head 16 words[32, 33]..[32, 33] 
+ 60081018 T   22 csw  0 ccz  0 hmr_before 24 head  p words[]..[] 
+ 60190756 T   42 csw  0 ccz  0 hmr_before 46 head 17 words[34, 35]..[34, 35] 
+ 60192171 T   28 csw  0 ccz  0 hmr_before  0 head  p words[]..[] 
+ 60192686 T    4 csw  0 ccz  0 hmr_before  1 head  p words[]..[] 
+ 60192859 T   30 csw  0 ccz  0 hmr_before  6 head  p words[]..[] 
+ 60193350 T   42 csw  0 ccz  0 hmr_before  0 head 17 words[35]..[35] 
+ 60195063 T   42 csw  0 ccz  0 hmr_before 12 head 17 words[34, 35]..[34, 35] 
+ 60197296 T    4 csw  0 ccz  0 hmr_before 30 head  p words[]..[] 
+ 60197450 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60197614 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60197776 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60197944 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60198113 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60198275 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60198437 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60198598 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60198765 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60198936 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60199110 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60199282 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60199449 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60199610 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60199772 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60199938 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60200109 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60200271 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60200445 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60200622 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60200791 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60200960 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60201134 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60201303 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60201472 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60201647 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60201816 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60201991 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60202158 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60202323 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60202485 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60202653 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60202819 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60202991 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60203173 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60203347 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60203523 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60203694 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60203871 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60204048 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60204216 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60204378 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60204551 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60204727 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60204902 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60205072 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60205251 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60205421 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60205595 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60205769 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60205950 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60206122 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60206289 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60206458 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60206630 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60206803 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60206971 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60207141 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60207313 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60207484 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60207644 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60207814 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] 
+ 60209516 T  192 csw  0 ccz  0 hmr_before 22 head 15 words[30, 32]..[32, 34] 
+ 60222973 T  182 csw  0 ccz  0 hmr_before  0 head 14 words[28, 29]..[34, 35] 
+ 60233128 T  192 csw  0 ccz  0 hmr_before  0 head 13 words[26, 32]..[32, 34] 
+ 60246455 T  182 csw  0 ccz  0 hmr_before  0 head 12 words[24, 25]..[34, 35] 
+ 60256713 T  192 csw  0 ccz  0 hmr_before  0 head 11 words[22, 32]..[32, 34] 
+ 60270235 T  182 csw  0 ccz  0 hmr_before  0 head 10 words[20, 21]..[34, 35] 
+ 60280416 T  192 csw  0 ccz  0 hmr_before  0 head  9 words[18, 32]..[32, 34] 
+ 60293959 T  182 csw  0 ccz  0 hmr_before  0 head  8 words[16, 17]..[34, 35] 
+ 60304198 T  192 csw  0 ccz  0 hmr_before  0 head  7 words[14, 32]..[32, 34] 
+ 60317739 T  182 csw  0 ccz  0 hmr_before  0 head  6 words[12, 13]..[34, 35] 
+ 60327793 T  192 csw  0 ccz  0 hmr_before  0 head  5 words[10, 32]..[32, 34] 
+ 60341135 T  182 csw  0 ccz  0 hmr_before  0 head  4 words[8, 9]..[34, 35] 
+ 60351325 T  192 csw  0 ccz  0 hmr_before  0 head  3 words[6, 32]..[32, 34] 
+ 60364803 T  182 csw  0 ccz  0 hmr_before  0 head  2 words[4, 5]..[34, 35] 
+ 60375031 T  192 csw  0 ccz  0 hmr_before  0 head  1 words[2, 32]..[32, 34] 
+ 60388454 T  286 csw 39 ccz  0 hmr_before  0 head  p words[]..[] companion_normalize
+ 60390215 T  155 csw 24 ccz  0 hmr_before  0 head 16 words[32, 33]..[32, 33] companion_normalize
+ 60392293 T    5 csw  0 ccz  0 hmr_before  0 head  p words[]..[] companion_normalize
+ 60392332 T   33 csw  3 ccz  0 hmr_before  0 head 16 words[33]..[33] companion_normalize
+ 60392534 T    5 csw  0 ccz  0 hmr_before  0 head  p words[]..[] companion_normalize
+ 60392610 T   15 csw  0 ccz  0 hmr_before  0 head 16 words[33]..[33] companion_normalize
+ 60392866 T   75 csw  9 ccz  0 hmr_before  0 head  p words[]..[] companion_normalize
+ 60393396 T   42 csw  0 ccz  0 hmr_before 12 head  p words[]..[] companion_fused_chart
+ 60394891 T   24 csw  0 ccz  0 hmr_before 12 head  p words[]..[] companion_fused_chart
+ 60395159 T    6 csw  0 ccz  0 hmr_before  3 head  p words[]..[] companion_fused_chart
+ 60395196 T    6 csw  0 ccz  0 hmr_before  3 head  p words[]..[] companion_fused_chart
+ 60395382 T   15 csw  0 ccz  0 hmr_before  6 head  p words[]..[] companion_fused_chart
+ 60395569 T   15 csw  0 ccz  0 hmr_before  6 head  p words[]..[] companion_fused_chart
+ 60395992 T   42 csw  0 ccz  0 hmr_before 12 head 16 words[32]..[32] companion_fused_chart
+ 60397431 T   21 csw  0 ccz  0 hmr_before 12 head  p words[]..[] companion_fused_chart
+ 60397691 T    6 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60397870 T    2 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60397927 T    2 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60397961 T    2 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60398048 T    1 csw  0 ccz  0 hmr_before  2 head  p words[]..[] companion_fused_chart
+ 60398103 T    1 csw  0 ccz  0 hmr_before  3 head  p words[]..[] companion_fused_chart
+ 60398410 T  360 csw  0 ccz360 hmr_before  3 head 16 words[32]..[32] companion_fused_chart
+ 60412679 T   16 csw  0 ccz  0 hmr_before  6 head  p words[]..[] companion_fused_chart
+ 60413011 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60413175 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60413337 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60413505 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60413674 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60413836 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60413998 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60414159 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60414326 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60414497 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60414671 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60414843 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60415010 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60415171 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60415333 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60415499 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60415670 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60415832 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60416006 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60416183 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60416352 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60416521 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60416695 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60416864 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60417033 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60417208 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60417377 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60417552 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60417719 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60417884 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60418046 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60418214 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60418380 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60418552 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60418734 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60418908 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60419084 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60419255 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60419432 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60419609 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60419777 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60419939 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60420112 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60420288 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60420463 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60420633 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60420812 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60420982 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60421156 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60421330 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60421511 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60421683 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60421850 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60422019 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60422191 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60422364 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60422532 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60422702 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60422874 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60423045 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60423205 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60423375 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60424101 T   42 csw  0 ccz  0 hmr_before 22 head  p words[]..[] companion_fused_chart
+ 60425683 T   54 csw 12 ccz  0 hmr_before 12 head 16 words[32, 33]..[32, 33] companion_fused_chart
+ 60427033 T   54 csw 12 ccz  0 hmr_before  0 head 17 words[34, 35]..[34, 35] companion_fused_chart
+ 60428394 T   42 csw  0 ccz  0 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60429756 T   42 csw  0 ccz  0 hmr_before 12 head 17 words[35]..[35] companion_fused_chart
+ 60431219 T   21 csw  0 ccz  0 hmr_before 12 head  p words[]..[] companion_fused_chart
+ 60431479 T    6 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60431658 T    2 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60431715 T    2 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60431749 T    2 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60431836 T    1 csw  0 ccz  0 hmr_before  2 head  p words[]..[] companion_fused_chart
+ 60431891 T    1 csw  0 ccz  0 hmr_before  3 head  p words[]..[] companion_fused_chart
+ 60432370 T   12 csw  0 ccz 12 hmr_before  3 head 16 words[33]..[33] companion_fused_chart
+ 60432958 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60433875 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60434463 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60435396 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60435984 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60436896 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60437484 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60438419 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60439007 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60439955 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60440543 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60441508 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60442096 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60443046 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60443634 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60444564 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60445152 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60446030 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60446618 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60447557 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60448145 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60449093 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60449681 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60450646 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60451234 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60452149 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60452737 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60453680 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60454268 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60455214 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60455802 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60456720 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60457308 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60458185 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60458773 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60459748 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60460336 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60461269 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60461857 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60462794 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60463382 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60464317 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60464905 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60465801 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60466389 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60467329 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60467917 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60468877 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60469465 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60470398 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60470986 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60471950 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60472538 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60473466 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60474054 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60475005 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60475593 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60476485 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60477073 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60477677 T   16 csw  0 ccz  0 hmr_before  6 head  p words[]..[] companion_fused_chart
+ 60478009 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60478173 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60478335 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60478503 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60478672 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60478834 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60478996 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60479157 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60479324 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60479495 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60479669 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60479841 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60480008 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60480169 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60480331 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60480497 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60480668 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60480830 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60481004 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60481181 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60481350 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60481519 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60481693 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60481862 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60482031 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60482206 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60482375 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60482550 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60482717 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60482882 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60483044 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60483212 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60483378 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60483550 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60483732 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60483906 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60484082 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60484253 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60484430 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60484607 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60484775 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60484937 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60485110 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60485286 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60485461 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60485631 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60485810 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60485980 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60486154 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60486328 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60486509 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60486681 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60486848 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60487017 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60487189 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60487362 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60487530 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60487700 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60487872 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60488043 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60488203 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60488373 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60489115 T   42 csw  0 ccz  0 hmr_before 22 head 16 words[32]..[32] companion_fused_chart
+ 60490477 T   42 csw  0 ccz  0 hmr_before 12 head 17 words[34]..[34] companion_fused_chart
+ 60491853 T   42 csw  0 ccz  0 hmr_before 12 head 16 words[32, 33]..[32, 33] companion_fused_chart
+ 60493203 T   42 csw  0 ccz  0 hmr_before  0 head 17 words[34, 35]..[34, 35] companion_fused_chart
+ 60494553 T   42 csw  0 ccz  0 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60495992 T   25 csw  0 ccz  0 hmr_before 12 head  p words[]..[] companion_fused_chart
+ 60496494 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60496567 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60496631 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60496691 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60496761 T    1 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60496874 T    1 csw  0 ccz  0 hmr_before  3 head  p words[]..[] companion_fused_chart
+ 60496989 T    1 csw  0 ccz  0 hmr_before  3 head  p words[]..[] companion_fused_chart
+ 60497712 T   12 csw  0 ccz 12 hmr_before  6 head 16 words[33]..[33] companion_fused_chart
+ 60498588 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60499464 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60500827 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60501703 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60502579 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60503964 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60504840 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60505716 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60507068 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60507944 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60508820 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60510208 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60511084 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60511960 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60513369 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60514245 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60515121 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60516554 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60517430 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60518306 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60519718 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60520594 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60521470 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60522852 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60523728 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60524604 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60525909 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60526785 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60527661 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60529055 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60529931 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60530807 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60532211 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60533087 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60533963 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60535395 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60536271 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60537147 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60538507 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60539383 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60540259 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60541660 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60542536 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60543412 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60544819 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60545695 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60546571 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60547934 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60548810 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60549686 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60550987 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60551863 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60552739 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60554184 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60555060 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60555936 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60557322 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60558198 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60559074 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60560466 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60561342 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60562218 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60563605 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60564481 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60565357 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60566689 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60567565 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60568441 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60569837 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60570713 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60571589 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60573016 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60573892 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60574768 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60576153 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60577029 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60577905 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60579334 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60580210 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60581086 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60582462 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60583338 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60584214 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60585627 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60586503 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60587379 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60588705 T   12 csw  0 ccz 12 hmr_before  0 head 16 words[33]..[33] companion_fused_chart
+ 60589581 T   12 csw  0 ccz 12 hmr_before  0 head 17 words[35]..[35] companion_fused_chart
+ 60590457 T   12 csw  0 ccz 12 hmr_before  0 head  p words[]..[] companion_fused_chart
+ 60591352 T    4 csw  0 ccz  0 hmr_before  6 head  p words[]..[] companion_fused_chart
+ 60591506 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60591670 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60591832 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592000 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592169 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592331 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592493 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592654 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592821 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60592992 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60593166 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60593338 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60593505 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60593666 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60593828 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60593994 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60594165 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60594327 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60594501 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60594678 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60594847 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60595016 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60595190 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60595359 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60595528 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60595703 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60595872 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60596047 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60596214 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60596379 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60596541 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60596709 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60596875 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60597047 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60597229 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60597403 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60597579 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60597750 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60597927 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60598104 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60598272 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60598434 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60598607 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60598783 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60598958 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60599128 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60599307 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60599477 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60599651 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60599825 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60600006 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60600178 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60600345 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60600514 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60600686 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60600859 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60601027 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60601197 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60601369 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60601540 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60601700 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60601870 T    4 csw  0 ccz  0 hmr_before  4 head  p words[]..[] companion_fused_chart
+ 60602226 T   12 csw 12 ccz  0 hmr_before 10 head  p words[]..[] companion_fused_chart
+ 60602253 T   10 csw  0 ccz  0 hmr_before  1 head  p words[]..[] companion_fused_chart
+ 60602319 T   24 csw 24 ccz  0 hmr_before 10 head 16 words[32, 33]..[32, 33] 
+ 60602826 T   99 csw  0 ccz  0 hmr_before 46 head 15 words[30, 32]..[30, 32] companion_return
+ 60609459 T   99 csw  0 ccz  0 hmr_before  0 head 14 words[28, 32]..[28, 32] companion_return
+ 60616076 T   99 csw  0 ccz  0 hmr_before  0 head 13 words[26, 32]..[26, 32] companion_return
+ 60622693 T   99 csw  0 ccz  0 hmr_before  0 head 12 words[24, 32]..[24, 32] companion_return
+ 60629360 T   99 csw  0 ccz  0 hmr_before  0 head 11 words[22, 32]..[22, 32] companion_return
+ 60636027 T   99 csw  0 ccz  0 hmr_before  0 head 10 words[20, 32]..[20, 32] companion_return
+ 60642658 T   99 csw  0 ccz  0 hmr_before  0 head  9 words[18, 32]..[18, 32] companion_return
+ 60649289 T   99 csw  0 ccz  0 hmr_before  0 head  8 words[16, 32]..[16, 32] companion_return
+ 60655950 T   99 csw  0 ccz  0 hmr_before  0 head  7 words[14, 32]..[14, 32] companion_return
+ 60662611 T   99 csw  0 ccz  0 hmr_before  0 head  6 words[12, 32]..[12, 32] companion_return
+ 60669176 T   99 csw  0 ccz  0 hmr_before  0 head  5 words[10, 32]..[10, 32] companion_return
+ 60675741 T   99 csw  0 ccz  0 hmr_before  0 head  4 words[8, 32]..[8, 32] companion_return
+ 60682378 T   99 csw  0 ccz  0 hmr_before  0 head  3 words[6, 32]..[6, 32] companion_return
+ 60689015 T   99 csw  0 ccz  0 hmr_before  0 head  2 words[4, 32]..[4, 32] companion_return
+total 8938

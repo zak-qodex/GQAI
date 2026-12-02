@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "device": "mps",
+  "fallback": false,
+  "inputs": 3133452,
+  "measurement_streams": 2,
+  "controls": 2,
+  "rows": [
+    {
+      "stream": 0,
+      "inputs": 3133452,
+      "control": "research/nov4/somejoint365444796/somejoint_v32.kmx",
+      "phase": "PASS",
+      "restored_input": "PASS",
+      "clean_scratch": "PASS"
+    },
+    {
+      "stream": 0,
+      "inputs": 3133452,
+      "control": "research/nov4/combined_inverse.kmx",
+      "phase": "PASS",
+      "restored_input": "PASS",
+      "clean_scratch": "PASS"
+    },
+    {
+      "stream": 1,
+      "inputs": 3133452,
+      "control": "research/nov4/somejoint365444796/somejoint_v32.kmx",
+      "phase": "PASS",
+      "restored_input": "PASS",
+      "clean_scratch": "PASS"
+    },
+    {
+      "stream": 1,
+      "inputs": 3133452,
+      "control": "research/nov4/combined_inverse.kmx",
+      "phase": "PASS",
+      "restored_input": "PASS",
+      "clean_scratch": "PASS"
+    }
+  ],
+  "seconds": 4.951369042042643,
+  "input_text_hashes": {
+    "research/nov4/syed_decode_on_somejoint1511.kmx": "2b954f97f1ed80e346838adf0351ba62b19b2ea078186274713796099b658cdc",
+    "research/nov4/somejoint365444796/somejoint_v32.kmx": "03252c118d26593c85f45cf664356d0d7bb1c8b36282b3c42107a5a6afe5330f",
+    "research/nov4/combined_inverse.kmx": "5f1306c4bbb0cfda5c13d4917e8cc4b9f58be32d0b730fc3f60b1f776afeb587"
+  },
+  "scope": "All3133452 promised inputs at2 deterministic HMR streams, 64bit phase, restored input/clean scratch. Includes Syed public5-to4 decode on SomeJoint1511. Not all-HMR-history proof, arbitrary-boundary proof, or original full native verifier."
+}

@@ -1,0 +1,50 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "records": [
+    {
+      "start": 24783,
+      "stop": 24805,
+      "parked_wire": 40,
+      "reused_lifetime_wire": 64,
+      "parents": [
+        4,
+        52,
+        56,
+        58
+      ],
+      "fresh_random_bit": 457,
+      "full_domain_inputs": 3133452,
+      "exact_reconstruction_identity": true,
+      "exact_all_wire_endpoint": true,
+      "all_independent_measurement_phase_coefficients_zero": true,
+      "original_measurement_and_repair_preserved": true,
+      "added_unconditional_toffolis": 2
+    },
+    {
+      "start": 26024,
+      "stop": 26046,
+      "parked_wire": 40,
+      "reused_lifetime_wire": 64,
+      "parents": [
+        4,
+        52,
+        56,
+        58
+      ],
+      "fresh_random_bit": 458,
+      "full_domain_inputs": 3133452,
+      "exact_reconstruction_identity": true,
+      "exact_all_wire_endpoint": true,
+      "all_independent_measurement_phase_coefficients_zero": true,
+      "original_measurement_and_repair_preserved": true,
+      "added_unconditional_toffolis": 2
+    }
+  ],
+  "source_sha256": "bbf283ec8be5892e957e5935a3d0c9edf4d520c38b286d0c9291f128815d7e69",
+  "output_sha256": "19f04c6af655e7529e9795af72df9c8055fae992fe7f1a33bb1c8b29d445c747",
+  "added_unconditional_toffolis": 4,
+  "old_static_toffolis": 1500,
+  "new_static_toffolis": 1504,
+  "old_peak": 66,
+  "new_peak": 66
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dishantvaswani/google-quantum-compilation-starter-notebook",
+  "id_no": 141790029,
+  "title": "Google Quantum Compilation Starter Notebook",
+  "code_file": "google-quantum-compilation-starter-notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "busyaprime/33-qcc-v8-members",
+    "manwithacat/kickmix-fork-wheels",
+    "yoyobar/qcc-2298-submission-20261030",
+    "yoyobar/qcc-chem-v44-20261030",
+    "heliosli/qcc-circuits-live",
+    "dmitriigluzdov/vqcc-femoco-public-factorization",
+    "ahmedberatozer/vqcc-v14-psd-projective-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

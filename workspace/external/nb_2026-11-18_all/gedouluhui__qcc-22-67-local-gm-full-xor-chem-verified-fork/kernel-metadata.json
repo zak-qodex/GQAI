@@ -1,0 +1,26 @@
+{
+  "id": "gedouluhui/qcc-22-67-local-gm-full-xor-chem-verified-fork",
+  "id_no": 141369982,
+  "title": "QCC 22.67 local GM full-XOR chem (verified fork)",
+  "code_file": "qcc-22-67-local-gm-full-xor-chem-verified-fork.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "busyaprime/33-qcc-v8-members",
+    "somejoint/qcc-our-chemistry-b143-c60-xor2"
+  ],
+  "kernel_sources": [
+    "heliosli/quantum-ai-v1"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

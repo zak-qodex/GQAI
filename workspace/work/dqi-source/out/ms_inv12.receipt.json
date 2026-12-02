@@ -1,0 +1,80 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/ms_inv12.kmb",
+ "sha256": null,
+ "guard": null,
+ "patches": [],
+ "changed_files": [],
+ "Q": 893,
+ "ops": 63176209,
+ "static_toffoli": 482802,
+ "bank": 7,
+ "seconds": 102.07263860100647,
+ "peak_rss_mib": 3340.43359375,
+ "alloc_hist_top": {
+  "888": 181,
+  "889": 1504,
+  "890": 37,
+  "891": 93,
+  "892": 11,
+  "893": 54
+ },
+ "mark_sites": [
+  {
+   "count": 30,
+   "stack": "pro_jet.py:cached_inverse:183 < pro_jet.py:cached_inverse:187 < pro_jet.py:inverse24:229 < pro_jet.py:forward_canonical:20 < pro_jet.py:jet_forward:158 < decode.py:external_ordinary_node:345 < decode_retimed.py:external_extraction:7 < decode.py:extraction:236 < replay_erase.py:extraction:2"
+  },
+  {
+   "count": 17,
+   "stack": "pro_jet.py:cached_inverse:183 < pro_jet.py:cached_inverse:187 < decode_local_forward_sheared.py:inverse24_forward_partial:10 < decode_retimed.py:external_extraction:8 < decode.py:extraction:236 < replay_erase.py:extraction:2 < decode_trailing_normcache.py:extraction_companion:3 < decode.py:decode:265 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 11,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_stream12_cached.py:stream:15 < frozen_chart.py:normalize:72 < frozen_chart.py:external_node_chain:156 < retained_core_safe27.py:external_node_chain:2 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:7 < decode.py:extraction:236 < replay_erase.py:extraction:2"
+  },
+  {
+   "count": 11,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_stream12_cached.py:stream:15 < frozen_chart.py:normalize:77 < frozen_chart.py:external_node_chain:156 < retained_core_safe27.py:external_node_chain:2 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:7 < decode.py:extraction:236 < replay_erase.py:extraction:2"
+  },
+  {
+   "count": 11,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_stream12_cached.py:stream:15 < frozen_chart.py:normalize:84 < frozen_chart.py:external_node_chain:156 < retained_core_safe27.py:external_node_chain:2 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:7 < decode.py:extraction:236 < replay_erase.py:extraction:2"
+  },
+  {
+   "count": 11,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_stream12_cached.py:stream:15 < frozen_chart.py:normalize:86 < frozen_chart.py:external_node_chain:156 < retained_core_safe27.py:external_node_chain:2 < decode_nine_character.py:use_chart_owner:18 < decode_retimed.py:external_extraction:7 < decode.py:extraction:236 < replay_erase.py:extraction:2"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_flagfree_cached.py:inverse_initialized_flagfree12:94 < decode.py:normal_form:227 < decode.py:extraction:240 < replay_erase.py:extraction:2 < decode_trailing_normcache.py:extraction_companion:3 < decode.py:decode:265 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_flagfree_cached.py:inverse_initialized_flagfree12:94 < decode.py:controlled_inverse:97 < decode.py:extraction:240 < replay_erase.py:extraction:2 < decode_trailing_normcache.py:extraction_companion:3 < decode.py:decode:265 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_cached12.py:inverse_zero_cached12:34 < kernel.py:inverse_apply_safe:63 < converter.py:inverse_apply:56 < decode.py:tail_inplace:148 < decode_virtual_leader.py:synthesize:9 < decode.py:decode:266 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_cached12.py:inverse_zero_cached12:34 < decode.py:tail_finish:122 < decode.py:tail_inplace:154 < decode_virtual_leader.py:synthesize:9 < decode.py:decode:266 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_cached12.py:inverse_zero_cached12:34 < decode.py:tail_finish:122 < decode.py:tail_inplace:156 < decode_virtual_leader.py:undo:21 < decode.py:decode:270 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_flagfree_cached.py:inverse_initialized_flagfree12:94 < decode.py:tail_inplace:161 < decode_virtual_leader.py:undo:21 < decode.py:decode:270 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_cached12.py:inverse_zero_cached12:34 < kernel.py:inverse_apply_safe:63 < converter.py:inverse_apply:56 < decode.py:tail_inplace:166 < decode_virtual_leader.py:undo:21 < decode.py:decode:270 < decode_norm5log7_character.py:decode:24"
+  },
+  {
+   "count": 1,
+   "stack": "pro_jet.py:cached_inverse:183 < decode_flagfree_cached.py:inverse_initialized_flagfree12:94 < decode.py:controlled_inverse:97 < decode_trailing_normcache.py:extraction_companion:7 < decode.py:decode:271 < decode_norm5log7_character.py:decode:24"
+  }
+ ],
+ "peak_sites": []
+}

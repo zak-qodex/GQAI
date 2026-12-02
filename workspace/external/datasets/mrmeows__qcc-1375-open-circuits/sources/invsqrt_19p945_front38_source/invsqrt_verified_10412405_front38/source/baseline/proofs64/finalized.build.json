@@ -1,0 +1,7665 @@
+{
+  "summary": {
+    "Q": 64,
+    "static_toffolis": 1498,
+    "T": 1,
+    "fine_rotations": 44,
+    "circuit_sha256": "95d9887a58d10b324335b0dd7ebe3962754f45a37b2d15342874809baaf00db4",
+    "source_sha256": "4ebcec61995fdaf464e18dc733ae36f029b9d24de1cf7c9d198158c5969c6208"
+  },
+  "phase": {
+    "source_text_sha256": "4ebcec61995fdaf464e18dc733ae36f029b9d24de1cf7c9d198158c5969c6208",
+    "inserted_clean_markers": 0,
+    "phase_scratch": [
+      {
+        "start": 19809,
+        "stop": 19818,
+        "target": 16,
+        "controls": [
+          49,
+          29
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                51,
+                56
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 23321,
+        "stop": 23330,
+        "target": 40,
+        "controls": [
+          38,
+          58
+        ],
+        "affine": [
+          4503599627370496
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                39,
+                44
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 23347,
+        "stop": 23356,
+        "target": 48,
+        "controls": [
+          63,
+          25
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                26,
+                59
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 23893,
+        "stop": 23902,
+        "target": 48,
+        "controls": [
+          38,
+          43
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                25,
+                39
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26091,
+        "stop": 26098,
+        "target": 49,
+        "controls": [
+          43,
+          25
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                26,
+                56
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 7,
+        "new_ops": 4,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26228,
+        "stop": 26235,
+        "target": 47,
+        "controls": [
+          18,
+          50
+        ],
+        "affine": [
+          562949953421312
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                23
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 7,
+        "new_ops": 2,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26252,
+        "stop": 26261,
+        "target": 48,
+        "controls": [
+          39,
+          15
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                54,
+                61
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26412,
+        "stop": 26421,
+        "target": 47,
+        "controls": [
+          38,
+          15
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                39,
+                54
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26568,
+        "stop": 26577,
+        "target": 47,
+        "controls": [
+          59,
+          15
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                38,
+                54
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26740,
+        "stop": 26749,
+        "target": 21,
+        "controls": [
+          37,
+          53
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                15,
+                63
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 26894,
+        "stop": 26903,
+        "target": 21,
+        "controls": [
+          34,
+          53
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                15,
+                37
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27088,
+        "stop": 27097,
+        "target": 48,
+        "controls": [
+          61,
+          43
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                18,
+                25
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27120,
+        "stop": 27129,
+        "target": 48,
+        "controls": [
+          59,
+          23
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                24,
+                38
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27151,
+        "stop": 27160,
+        "target": 21,
+        "controls": [
+          33,
+          53
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                15,
+                34
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27348,
+        "stop": 27357,
+        "target": 48,
+        "controls": [
+          39,
+          43
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                25,
+                61
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27380,
+        "stop": 27389,
+        "target": 48,
+        "controls": [
+          63,
+          23
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                24,
+                59
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27411,
+        "stop": 27420,
+        "target": 21,
+        "controls": [
+          32,
+          53
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                15,
+                33
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27618,
+        "stop": 27627,
+        "target": 48,
+        "controls": [
+          37,
+          23
+        ],
+        "affine": [
+          140737488355328
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                24,
+                63
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27649,
+        "stop": 27658,
+        "target": 21,
+        "controls": [
+          31,
+          53
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                15,
+                32
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27877,
+        "stop": 27886,
+        "target": 40,
+        "controls": [
+          61,
+          58
+        ],
+        "affine": [
+          4503599627370496
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                18,
+                44
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27903,
+        "stop": 27912,
+        "target": 48,
+        "controls": [
+          38,
+          25
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                26,
+                39
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27935,
+        "stop": 27944,
+        "target": 48,
+        "controls": [
+          37,
+          24
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                42,
+                63
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 27972,
+        "stop": 27981,
+        "target": 40,
+        "controls": [
+          31,
+          15
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                32,
+                54
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28208,
+        "stop": 28217,
+        "target": 40,
+        "controls": [
+          39,
+          58
+        ],
+        "affine": [
+          4503599627370496
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                44,
+                61
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28234,
+        "stop": 28243,
+        "target": 48,
+        "controls": [
+          59,
+          25
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                26,
+                38
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28266,
+        "stop": 28275,
+        "target": 48,
+        "controls": [
+          34,
+          24
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                37,
+                42
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28303,
+        "stop": 28312,
+        "target": 40,
+        "controls": [
+          30,
+          15
+        ],
+        "affine": [
+          2097152
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                31,
+                54
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28554,
+        "stop": 28563,
+        "target": 48,
+        "controls": [
+          33,
+          24
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                34,
+                42
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28591,
+        "stop": 28600,
+        "target": 40,
+        "controls": [
+          51,
+          15
+        ],
+        "affine": [
+          2097152
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                30,
+                54
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28864,
+        "stop": 28873,
+        "target": 47,
+        "controls": [
+          39,
+          55
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                45,
+                61
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28896,
+        "stop": 28905,
+        "target": 47,
+        "controls": [
+          63,
+          26
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                58,
+                59
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28928,
+        "stop": 28937,
+        "target": 47,
+        "controls": [
+          33,
+          42
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                34,
+                43
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 28971,
+        "stop": 28980,
+        "target": 47,
+        "controls": [
+          51,
+          54
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                30,
+                50
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29254,
+        "stop": 29263,
+        "target": 47,
+        "controls": [
+          38,
+          55
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                39,
+                45
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29286,
+        "stop": 29295,
+        "target": 47,
+        "controls": [
+          37,
+          26
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                58,
+                63
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29318,
+        "stop": 29327,
+        "target": 47,
+        "controls": [
+          32,
+          42
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                33,
+                43
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29361,
+        "stop": 29370,
+        "target": 47,
+        "controls": [
+          29,
+          54
+        ],
+        "affine": [
+          1099511627776
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                50,
+                51
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29639,
+        "stop": 29648,
+        "target": 47,
+        "controls": [
+          63,
+          44
+        ],
+        "affine": [
+          2097152
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                55,
+                59
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29671,
+        "stop": 29680,
+        "target": 47,
+        "controls": [
+          33,
+          25
+        ],
+        "affine": [
+          2097152
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                26,
+                34
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b456",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29703,
+        "stop": 29712,
+        "target": 47,
+        "controls": [
+          30,
+          24
+        ],
+        "affine": [
+          2097152
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                31,
+                42
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b306",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 29737,
+        "stop": 29746,
+        "target": 21,
+        "controls": [
+          27,
+          15
+        ],
+        "affine": [
+          16384
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                28,
+                54
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 32816,
+        "stop": 32821,
+        "target": 17,
+        "controls": [
+          16,
+          27
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                28
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 5,
+        "new_ops": 1,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 32960,
+        "stop": 32967,
+        "target": 17,
+        "controls": [
+          18,
+          27
+        ],
+        "affine": [
+          65536
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                28
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 7,
+        "new_ops": 2,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 33112,
+        "stop": 33121,
+        "target": 17,
+        "controls": [
+          26,
+          27
+        ],
+        "affine": [
+          65536
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                18,
+                28
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 33271,
+        "stop": 33280,
+        "target": 17,
+        "controls": [
+          35,
+          27
+        ],
+        "affine": [
+          65536
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                26,
+                28
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 33435,
+        "stop": 33444,
+        "target": 17,
+        "controls": [
+          37,
+          27
+        ],
+        "affine": [
+          65536
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                28,
+                35
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 33605,
+        "stop": 33614,
+        "target": 17,
+        "controls": [
+          36,
+          27
+        ],
+        "affine": [
+          65536
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                28,
+                37
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 33777,
+        "stop": 33786,
+        "target": 17,
+        "controls": [
+          24,
+          27
+        ],
+        "affine": [
+          65536
+        ],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                28,
+                36
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 9,
+        "new_ops": 6,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 33939,
+        "stop": 33946,
+        "target": 15,
+        "controls": [
+          21,
+          46
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                null
+              ],
+              "quantum_third_parity": [
+                23,
+                27
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 7,
+        "new_ops": 4,
+        "measurement": "b0",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 41645,
+        "stop": 41651,
+        "target": 33,
+        "controls": [
+          32,
+          2
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                318
+              ],
+              "quantum_third_parity": [
+                1
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 6,
+        "new_ops": 2,
+        "measurement": "b323",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 41786,
+        "stop": 41792,
+        "target": 32,
+        "controls": [
+          31,
+          3
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                320
+              ],
+              "quantum_third_parity": [
+                2
+              ],
+              "conditional_probability": 1.0
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 6,
+        "new_ops": 2,
+        "measurement": "b323",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 41918,
+        "stop": 41924,
+        "target": 30,
+        "controls": [
+          29,
+          5
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                319
+              ],
+              "quantum_third_parity": [
+                4
+              ],
+              "conditional_probability": null
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 6,
+        "new_ops": 2,
+        "measurement": "b323",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 42038,
+        "stop": 42044,
+        "target": 28,
+        "controls": [
+          27,
+          7
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                322
+              ],
+              "quantum_third_parity": [
+                6
+              ],
+              "conditional_probability": null
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 6,
+        "new_ops": 2,
+        "measurement": "b323",
+        "conditional_scope": "preserved"
+      },
+      {
+        "start": 42122,
+        "stop": 42128,
+        "target": 20,
+        "controls": [
+          19,
+          52
+        ],
+        "affine": [],
+        "old_toffolis": 1,
+        "new_toffolis": 1,
+        "expected_conditional_mean": 1.0,
+        "joint": {
+          "rank": 1,
+          "products": [
+            {
+              "classical_parity": [
+                321
+              ],
+              "quantum_third_parity": [
+                57
+              ],
+              "conditional_probability": null
+            }
+          ],
+          "mean_upper_bound": 1.0
+        },
+        "old_ops": 6,
+        "new_ops": 2,
+        "measurement": "b323",
+        "conditional_scope": "preserved"
+      }
+    ],
+    "quadratic_phase": {
+      "full_domain_inputs": 3133452,
+      "phase_checks": [
+        {
+          "rank": 1261,
+          "witness_samples": 8182,
+          "full_domain_match": true,
+          "terms": 244,
+          "line": 19813,
+          "old": "CCZ q49 q29 q51",
+          "changed": true,
+          "new": [
+            "NEG",
+            "Z q49",
+            "Z q51",
+            "Z q13",
+            "Z q14",
+            "Z q15",
+            "Z q18",
+            "Z q21",
+            "Z q31",
+            "Z q33",
+            "Z q36",
+            "Z q38",
+            "Z q42",
+            "Z q43",
+            "Z q44",
+            "Z q45",
+            "Z q47",
+            "Z q50",
+            "Z q53",
+            "Z q56",
+            "Z q58",
+            "Z q59",
+            "CZ q49 q29",
+            "CZ q49 q51",
+            "CZ q49 q13",
+            "CZ q29 q13",
+            "CZ q29 q14",
+            "CZ q51 q14",
+            "CZ q29 q15",
+            "CZ q51 q15",
+            "CZ q14 q15",
+            "CZ q49 q18",
+            "CZ q51 q18",
+            "CZ q13 q18",
+            "CZ q14 q18",
+            "CZ q14 q21",
+            "CZ q49 q23",
+            "CZ q15 q23",
+            "CZ q18 q23",
+            "CZ q51 q24",
+            "CZ q14 q24",
+            "CZ q15 q24",
+            "CZ q21 q24",
+            "CZ q23 q24",
+            "CZ q29 q25",
+            "CZ q18 q25",
+            "CZ q49 q26",
+            "CZ q51 q26",
+            "CZ q13 q26",
+            "CZ q21 q26",
+            "CZ q23 q26",
+            "CZ q25 q26",
+            "CZ q49 q27",
+            "CZ q51 q27",
+            "CZ q14 q27",
+            "CZ q15 q27",
+            "CZ q21 q27",
+            "CZ q24 q27",
+            "CZ q26 q27",
+            "CZ q49 q28",
+            "CZ q29 q28",
+            "CZ q23 q28",
+            "CZ q25 q28",
+            "CZ q49 q30",
+            "CZ q14 q30",
+            "CZ q15 q30",
+            "CZ q18 q30",
+            "CZ q21 q30",
+            "CZ q24 q30",
+            "CZ q26 q30",
+            "CZ q29 q31",
+            "CZ q51 q31",
+            "CZ q13 q31",
+            "CZ q18 q31",
+            "CZ q21 q31",
+            "CZ q23 q31",
+            "CZ q25 q31",
+            "CZ q26 q31",
+            "CZ q27 q31",
+            "CZ q28 q31",
+            "CZ q49 q32",
+            "CZ q21 q32",
+            "CZ q27 q32",
+            "CZ q49 q33",
+            "CZ q14 q33",
+            "CZ q21 q33",
+            "CZ q25 q33",
+            "CZ q27 q33",
+            "CZ q32 q33",
+            "CZ q49 q34",
+            "CZ q51 q34",
+            "CZ q13 q34",
+            "CZ q18 q34",
+            "CZ q24 q34",
+            "CZ q31 q34",
+            "CZ q33 q34",
+            "CZ q49 q36",
+            "CZ q29 q36",
+            "CZ q14 q36",
+            "CZ q15 q36",
+            "CZ q23 q36",
+            "CZ q24 q36",
+            "CZ q26 q36",
+            "CZ q27 q36",
+            "CZ q31 q36",
+            "CZ q32 q36",
+            "CZ q33 q36",
+            "CZ q29 q37",
+            "CZ q13 q37",
+            "CZ q18 q37",
+            "CZ q25 q37",
+            "CZ q26 q37",
+            "CZ q27 q37",
+            "CZ q28 q37",
+            "CZ q31 q37",
+            "CZ q33 q37",
+            "CZ q49 q38",
+            "CZ q29 q38",
+            "CZ q51 q38",
+            "CZ q13 q38",
+            "CZ q15 q38",
+            "CZ q18 q38",
+            "CZ q21 q38",
+            "CZ q23 q38",
+            "CZ q24 q38",
+            "CZ q25 q38",
+            "CZ q26 q38",
+            "CZ q27 q38",
+            "CZ q28 q38",
+            "CZ q31 q38",
+            "CZ q34 q38",
+            "CZ q37 q38",
+            "CZ q49 q39",
+            "CZ q29 q39",
+            "CZ q51 q39",
+            "CZ q21 q39",
+            "CZ q23 q39",
+            "CZ q24 q39",
+            "CZ q31 q39",
+            "CZ q38 q39",
+            "CZ q49 q42",
+            "CZ q29 q42",
+            "CZ q51 q42",
+            "CZ q14 q42",
+            "CZ q15 q42",
+            "CZ q18 q42",
+            "CZ q21 q42",
+            "CZ q27 q42",
+            "CZ q28 q42",
+            "CZ q32 q42",
+            "CZ q37 q42",
+            "CZ q49 q43",
+            "CZ q29 q43",
+            "CZ q15 q43",
+            "CZ q18 q43",
+            "CZ q23 q43",
+            "CZ q26 q43",
+            "CZ q27 q43",
+            "CZ q32 q43",
+            "CZ q33 q43",
+            "CZ q36 q43",
+            "CZ q37 q43",
+            "CZ q38 q43",
+            "CZ q39 q43",
+            "CZ q49 q44",
+            "CZ q13 q44",
+            "CZ q14 q44",
+            "CZ q21 q44",
+            "CZ q23 q44",
+            "CZ q24 q44",
+            "CZ q25 q44",
+            "CZ q26 q44",
+            "CZ q38 q44",
+            "CZ q39 q44",
+            "CZ q43 q44",
+            "CZ q49 q45",
+            "CZ q51 q45",
+            "CZ q13 q45",
+            "CZ q15 q45",
+            "CZ q18 q45",
+            "CZ q21 q45",
+            "CZ q23 q45",
+            "CZ q24 q45",
+            "CZ q32 q45",
+            "CZ q34 q45",
+            "CZ q36 q45",
+            "CZ q42 q45",
+            "CZ q43 q45",
+            "CZ q44 q45",
+            "CZ q29 q46",
+            "CZ q14 q46",
+            "CZ q15 q46",
+            "CZ q24 q46",
+            "CZ q30 q46",
+            "CZ q34 q46",
+            "CZ q36 q46",
+            "CZ q37 q46",
+            "CZ q42 q46",
+            "CZ q43 q46",
+            "CZ q44 q46",
+            "CZ q14 q47",
+            "CZ q21 q47",
+            "CZ q23 q47",
+            "CZ q24 q47",
+            "CZ q26 q47",
+            "CZ q32 q47",
+            "CZ q33 q47",
+            "CZ q39 q47",
+            "CZ q44 q47",
+            "CZ q45 q47",
+            "CZ q46 q47",
+            "CZ q29 q48",
+            "CZ q51 q48",
+            "CZ q18 q48",
+            "CZ q21 q48",
+            "CZ q23 q48",
+            "CZ q26 q48",
+            "CZ q28 q48",
+            "CZ q30 q48",
+            "CZ q32 q48",
+            "CZ q36 q48",
+            "CZ q37 q48",
+            "CZ q38 q48",
+            "CZ q39 q48",
+            "CZ q42 q48",
+            "CZ q46 q48",
+            "CZ q47 q48",
+            "CZ q51 q50",
+            "CZ q14 q50",
+            "CZ q26 q50",
+            "CZ q30 q50",
+            "CZ q31 q50",
+            "CZ q34 q50",
+            "CZ q37 q50",
+            "CZ q42 q50",
+            "CZ q44 q50",
+            "CZ q47 q50",
+            "CZ q48 q50",
+            "CZ q49 q52",
+            "CZ q29 q52",
+            "CZ q51 q52",
+            "CZ q15 q52",
+            "CZ q21 q52",
+            "CZ q23 q52"
+          ]
+        },
+        {
+          "rank": 1819,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 23322,
+          "old": "CCZ q38 q58 q39",
+          "changed": false
+        },
+        {
+          "rank": 1817,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 23345,
+          "old": "CCZ q63 q25 q26",
+          "changed": false
+        },
+        {
+          "rank": 1878,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 23888,
+          "old": "CCZ q38 q43 q25",
+          "changed": false
+        },
+        {
+          "rank": 1909,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26081,
+          "old": "CCZ q43 q25 q26",
+          "changed": false
+        },
+        {
+          "rank": 1791,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26214,
+          "old": "CCZ q18 q50 q23",
+          "changed": false
+        },
+        {
+          "rank": 1789,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26236,
+          "old": "CCZ q39 q15 q54",
+          "changed": false
+        },
+        {
+          "rank": 1750,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26393,
+          "old": "CCZ q38 q15 q39",
+          "changed": false
+        },
+        {
+          "rank": 1751,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26546,
+          "old": "CCZ q59 q15 q38",
+          "changed": false
+        },
+        {
+          "rank": 1648,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26715,
+          "old": "CCZ q37 q53 q15",
+          "changed": false
+        },
+        {
+          "rank": 1649,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 26866,
+          "old": "CCZ q34 q53 q15",
+          "changed": false
+        },
+        {
+          "rank": 1879,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27057,
+          "old": "CCZ q61 q43 q18",
+          "changed": false
+        },
+        {
+          "rank": 1819,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27086,
+          "old": "CCZ q59 q23 q24",
+          "changed": false
+        },
+        {
+          "rank": 1649,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27114,
+          "old": "CCZ q33 q53 q15",
+          "changed": false
+        },
+        {
+          "rank": 1878,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27308,
+          "old": "CCZ q39 q43 q25",
+          "changed": false
+        },
+        {
+          "rank": 1818,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27337,
+          "old": "CCZ q63 q23 q24",
+          "changed": false
+        },
+        {
+          "rank": 1648,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27365,
+          "old": "CCZ q32 q53 q15",
+          "changed": false
+        },
+        {
+          "rank": 1759,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27569,
+          "old": "CCZ q37 q23 q24",
+          "changed": false
+        },
+        {
+          "rank": 1592,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27597,
+          "old": "CCZ q31 q53 q15",
+          "changed": false
+        },
+        {
+          "rank": 1820,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27822,
+          "old": "CCZ q61 q58 q18",
+          "changed": false
+        },
+        {
+          "rank": 1818,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27845,
+          "old": "CCZ q38 q25 q26",
+          "changed": false
+        },
+        {
+          "rank": 1759,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27874,
+          "old": "CCZ q37 q24 q42",
+          "changed": false
+        },
+        {
+          "rank": 1646,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 27908,
+          "old": "CCZ q31 q15 q32",
+          "changed": false
+        },
+        {
+          "rank": 1819,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28141,
+          "old": "CCZ q39 q58 q44",
+          "changed": false
+        },
+        {
+          "rank": 1817,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28164,
+          "old": "CCZ q59 q25 q26",
+          "changed": false
+        },
+        {
+          "rank": 1758,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28193,
+          "old": "CCZ q34 q24 q37",
+          "changed": false
+        },
+        {
+          "rank": 1645,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28227,
+          "old": "CCZ q30 q15 q31",
+          "changed": false
+        },
+        {
+          "rank": 2053,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28424,
+          "old": "CCZ q18 q45 q16 if b308",
+          "changed": false
+        },
+        {
+          "rank": 1700,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28475,
+          "old": "CCZ q33 q24 q34",
+          "changed": false
+        },
+        {
+          "rank": 1589,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28509,
+          "old": "CCZ q51 q15 q30",
+          "changed": false
+        },
+        {
+          "rank": 1817,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28779,
+          "old": "CCZ q39 q55 q45",
+          "changed": false
+        },
+        {
+          "rank": 1758,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28808,
+          "old": "CCZ q63 q26 q58",
+          "changed": false
+        },
+        {
+          "rank": 1700,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28837,
+          "old": "CCZ q33 q42 q34",
+          "changed": false
+        },
+        {
+          "rank": 1643,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 28877,
+          "old": "CCZ q51 q54 q30",
+          "changed": false
+        },
+        {
+          "rank": 1817,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29157,
+          "old": "CCZ q38 q55 q39",
+          "changed": false
+        },
+        {
+          "rank": 1758,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29186,
+          "old": "CCZ q37 q26 q58",
+          "changed": false
+        },
+        {
+          "rank": 1700,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29215,
+          "old": "CCZ q32 q42 q33",
+          "changed": false
+        },
+        {
+          "rank": 1643,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29255,
+          "old": "CCZ q29 q54 q50",
+          "changed": false
+        },
+        {
+          "rank": 1670,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29530,
+          "old": "CCZ q63 q44 q55",
+          "changed": false
+        },
+        {
+          "rank": 1612,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29559,
+          "old": "CCZ q33 q25 q26",
+          "changed": false
+        },
+        {
+          "rank": 1555,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29588,
+          "old": "CCZ q30 q24 q31",
+          "changed": false
+        },
+        {
+          "rank": 1446,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 29619,
+          "old": "CCZ q27 q15 q28",
+          "changed": false
+        },
+        {
+          "rank": 974,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 32691,
+          "old": "CCZ q16 q27 q28",
+          "changed": false
+        },
+        {
+          "rank": 973,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 32832,
+          "old": "CCZ q18 q27 q28",
+          "changed": false
+        },
+        {
+          "rank": 975,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 32982,
+          "old": "CCZ q26 q27 q18",
+          "changed": false
+        },
+        {
+          "rank": 975,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 33138,
+          "old": "CCZ q35 q27 q26",
+          "changed": false
+        },
+        {
+          "rank": 975,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 33299,
+          "old": "CCZ q37 q27 q28",
+          "changed": false
+        },
+        {
+          "rank": 975,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 33466,
+          "old": "CCZ q36 q27 q28",
+          "changed": false
+        },
+        {
+          "rank": 975,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 33635,
+          "old": "CCZ q24 q27 q28",
+          "changed": false
+        },
+        {
+          "rank": 666,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 33792,
+          "old": "CCZ q21 q46 q23",
+          "changed": false
+        },
+        {
+          "rank": 429,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 41494,
+          "old": "CCZ q32 q2 q1 if b318",
+          "changed": false
+        },
+        {
+          "rank": 426,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 41631,
+          "old": "CCZ q31 q3 q2 if b320",
+          "changed": false
+        },
+        {
+          "rank": 417,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 41759,
+          "old": "CCZ q29 q5 q4 if b319",
+          "changed": false
+        },
+        {
+          "rank": 404,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 41875,
+          "old": "CCZ q27 q7 q6 if b322",
+          "changed": false
+        },
+        {
+          "rank": 323,
+          "witness_samples": 8182,
+          "span_negative": true,
+          "line": 41955,
+          "old": "CCZ q19 q52 q57 if b321",
+          "changed": false
+        }
+      ],
+      "changed": 1
+    }
+  },
+  "allocation": {
+    "Q": 64,
+    "peak_live": 64,
+    "routing": [],
+    "allocations": [
+      {
+        "start": 0,
+        "logical": 0,
+        "physical": 0
+      },
+      {
+        "start": 0,
+        "logical": 1,
+        "physical": 1
+      },
+      {
+        "start": 0,
+        "logical": 2,
+        "physical": 2
+      },
+      {
+        "start": 0,
+        "logical": 3,
+        "physical": 3
+      },
+      {
+        "start": 0,
+        "logical": 4,
+        "physical": 4
+      },
+      {
+        "start": 0,
+        "logical": 5,
+        "physical": 5
+      },
+      {
+        "start": 0,
+        "logical": 6,
+        "physical": 6
+      },
+      {
+        "start": 0,
+        "logical": 7,
+        "physical": 7
+      },
+      {
+        "start": 0,
+        "logical": 8,
+        "physical": 8
+      },
+      {
+        "start": 0,
+        "logical": 9,
+        "physical": 9
+      },
+      {
+        "start": 0,
+        "logical": 10,
+        "physical": 10
+      },
+      {
+        "start": 0,
+        "logical": 11,
+        "physical": 11
+      },
+      {
+        "start": 0,
+        "logical": 12,
+        "physical": 12
+      },
+      {
+        "start": 0,
+        "logical": 13,
+        "physical": 13
+      },
+      {
+        "start": 0,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 0,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 0,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 0,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 0,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 0,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 0,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 0,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 43,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 44,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 48,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 50,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 52,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 54,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 56,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 58,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 60,
+        "logical": 30,
+        "physical": 30
+      },
+      {
+        "start": 62,
+        "logical": 31,
+        "physical": 31
+      },
+      {
+        "start": 64,
+        "logical": 32,
+        "physical": 32
+      },
+      {
+        "start": 66,
+        "logical": 33,
+        "physical": 33
+      },
+      {
+        "start": 68,
+        "logical": 34,
+        "physical": 34
+      },
+      {
+        "start": 70,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 72,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 74,
+        "logical": 37,
+        "physical": 37
+      },
+      {
+        "start": 76,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 78,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 80,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 82,
+        "logical": 41,
+        "physical": 41
+      },
+      {
+        "start": 88,
+        "logical": 42,
+        "physical": 42
+      },
+      {
+        "start": 94,
+        "logical": 43,
+        "physical": 43
+      },
+      {
+        "start": 96,
+        "logical": 44,
+        "physical": 44
+      },
+      {
+        "start": 100,
+        "logical": 45,
+        "physical": 45
+      },
+      {
+        "start": 122,
+        "logical": 46,
+        "physical": 46
+      },
+      {
+        "start": 259,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 273,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 286,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 301,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 322,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 353,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 376,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 395,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 418,
+        "logical": 30,
+        "physical": 30
+      },
+      {
+        "start": 449,
+        "logical": 31,
+        "physical": 31
+      },
+      {
+        "start": 482,
+        "logical": 32,
+        "physical": 32
+      },
+      {
+        "start": 513,
+        "logical": 33,
+        "physical": 33
+      },
+      {
+        "start": 538,
+        "logical": 34,
+        "physical": 34
+      },
+      {
+        "start": 581,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 636,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 687,
+        "logical": 37,
+        "physical": 37
+      },
+      {
+        "start": 728,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 769,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 834,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 879,
+        "logical": 42,
+        "physical": 42
+      },
+      {
+        "start": 934,
+        "logical": 43,
+        "physical": 43
+      },
+      {
+        "start": 991,
+        "logical": 44,
+        "physical": 44
+      },
+      {
+        "start": 1052,
+        "logical": 45,
+        "physical": 45
+      },
+      {
+        "start": 1117,
+        "logical": 46,
+        "physical": 46
+      },
+      {
+        "start": 1174,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 1231,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 1298,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 1363,
+        "logical": 50,
+        "physical": 50
+      },
+      {
+        "start": 1416,
+        "logical": 51,
+        "physical": 51
+      },
+      {
+        "start": 1481,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 1548,
+        "logical": 53,
+        "physical": 53
+      },
+      {
+        "start": 1627,
+        "logical": 54,
+        "physical": 54
+      },
+      {
+        "start": 1690,
+        "logical": 55,
+        "physical": 55
+      },
+      {
+        "start": 1789,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 1886,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 1987,
+        "logical": 58,
+        "physical": 58
+      },
+      {
+        "start": 2054,
+        "logical": 59,
+        "physical": 59
+      },
+      {
+        "start": 2379,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 2702,
+        "logical": 61,
+        "physical": 61
+      },
+      {
+        "start": 3082,
+        "logical": 62,
+        "physical": 62
+      },
+      {
+        "start": 3409,
+        "logical": 63,
+        "physical": 63
+      },
+      {
+        "start": 3838,
+        "logical": 58,
+        "physical": 58
+      },
+      {
+        "start": 4325,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 4780,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 5271,
+        "logical": 55,
+        "physical": 55
+      },
+      {
+        "start": 5696,
+        "logical": 54,
+        "physical": 54
+      },
+      {
+        "start": 6170,
+        "logical": 53,
+        "physical": 53
+      },
+      {
+        "start": 6602,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 7042,
+        "logical": 51,
+        "physical": 51
+      },
+      {
+        "start": 7455,
+        "logical": 50,
+        "physical": 50
+      },
+      {
+        "start": 7882,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 8285,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 8700,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 9124,
+        "logical": 46,
+        "physical": 46
+      },
+      {
+        "start": 9561,
+        "logical": 45,
+        "physical": 45
+      },
+      {
+        "start": 9961,
+        "logical": 44,
+        "physical": 44
+      },
+      {
+        "start": 10382,
+        "logical": 43,
+        "physical": 43
+      },
+      {
+        "start": 10878,
+        "logical": 42,
+        "physical": 42
+      },
+      {
+        "start": 11311,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 11823,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 12292,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 12790,
+        "logical": 37,
+        "physical": 37
+      },
+      {
+        "start": 13292,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 13774,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 14268,
+        "logical": 34,
+        "physical": 34
+      },
+      {
+        "start": 14732,
+        "logical": 33,
+        "physical": 33
+      },
+      {
+        "start": 15151,
+        "logical": 32,
+        "physical": 32
+      },
+      {
+        "start": 15637,
+        "logical": 31,
+        "physical": 31
+      },
+      {
+        "start": 16113,
+        "logical": 30,
+        "physical": 30
+      },
+      {
+        "start": 16592,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 17029,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 17558,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 17561,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 17564,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 17567,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 17570,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 17934,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 17937,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 17941,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 17943,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 17951,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 17962,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 17970,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 17978,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 17986,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 17994,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18003,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18012,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18020,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18022,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18030,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18037,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18044,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18051,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18058,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18064,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18070,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18076,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18160,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18264,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18300,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18336,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18372,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18412,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 18416,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 18422,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 18433,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 18459,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 18461,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 18463,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 18465,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 18467,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 18469,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 18489,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 18516,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 18596,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 18606,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 18623,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 18643,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 18657,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 18718,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 19112,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 19518,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 19539,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 19554,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 19573,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 19576,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 19584,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 19610,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 19615,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 19618,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 19631,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 19633,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 19665,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 19670,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 19675,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 19694,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 19696,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 19698,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 19732,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 19736,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 19746,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 19751,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 19756,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 19768,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 19773,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 19778,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 19781,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20081,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20097,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20102,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20107,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20124,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20129,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20134,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20146,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20149,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20151,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20190,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20208,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20213,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20218,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20235,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20240,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20245,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20255,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20257,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20259,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20300,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20318,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20323,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20328,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20345,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20350,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20353,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20355,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20357,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20359,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 20407,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20425,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20430,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20435,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20452,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20455,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20457,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20459,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20461,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20463,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 20509,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20527,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20532,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20537,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20552,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20554,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20556,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20558,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20560,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20562,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 20606,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20624,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20629,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20632,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20645,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20647,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20649,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20651,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20653,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20655,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 20699,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 20717,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20720,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20722,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 20734,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 20736,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 20738,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 20740,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 20742,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 20744,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 20796,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 21011,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 21011,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 21580,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 21580,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 21581,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 21747,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 22747,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 22749,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 22751,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 22753,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 22755,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 22794,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 22798,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 22803,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 22818,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 22823,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 22828,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 22833,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 22850,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 22855,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 22860,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 22865,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 22870,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 22897,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 22902,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 22907,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 22912,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 22917,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 22920,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 22980,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 23004,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23009,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23014,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23019,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23041,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23046,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23051,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23056,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 23073,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23078,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23083,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23088,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23093,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 23120,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23125,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23130,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23133,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23135,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 23191,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 23217,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23222,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23227,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23232,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23254,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23259,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23264,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23269,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 23286,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23291,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23296,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23301,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23306,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 23311,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 23338,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23341,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23343,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23345,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 23366,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23403,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 23425,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23430,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23435,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23452,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23457,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23462,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23467,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 23484,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23489,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23494,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23511,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23516,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23528,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23533,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23536,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 23538,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 23579,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23631,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 23654,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23659,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23664,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23681,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23686,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23691,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23696,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 23713,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23718,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23723,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23728,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23750,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23755,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23758,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23760,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 23811,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 23834,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23839,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23844,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 23861,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 23866,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23871,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23876,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 23893,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23898,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23903,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23908,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23913,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 23933,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 23935,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 23937,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 23953,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 23993,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 24012,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24017,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24029,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24034,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24039,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24044,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24061,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24066,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24071,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24088,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24093,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24096,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 24098,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 24122,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24171,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 24191,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24196,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24208,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24213,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24218,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24223,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24240,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24245,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24250,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24267,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24270,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24272,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 24315,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 24335,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24340,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24352,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24357,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24362,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24367,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24384,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24389,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24394,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24409,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24411,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24413,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 24460,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 24475,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24480,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24485,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24502,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24507,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24512,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24517,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24522,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24525,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 24571,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 24587,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24592,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24597,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24614,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24619,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24624,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24629,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24632,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24675,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 24678,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 24688,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 24704,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24709,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24714,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24719,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24741,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24746,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24749,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24751,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24788,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 24804,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24809,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24814,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24819,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24841,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24844,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24846,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24848,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24883,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 24902,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24907,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24912,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24917,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24937,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24939,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24941,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24943,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 24973,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 24977,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 24984,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 24991,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 24995,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 25006,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 25022,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25044,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25087,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25095,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25103,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25111,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25119,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25128,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25137,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25146,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25155,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25166,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25177,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25188,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25199,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25210,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25221,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25232,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25243,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25254,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25265,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25275,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25282,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25289,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25296,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25303,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25309,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25315,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25321,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25327,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25331,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25506,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25892,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 25972,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26052,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26132,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26214,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26218,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26225,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 26245,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 26249,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 26261,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 26277,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26299,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26366,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26394,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26399,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 26404,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 26421,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26425,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 26433,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26435,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 26437,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 26470,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26529,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 26557,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26562,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26567,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 26584,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26590,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26593,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 26595,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 26597,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 26627,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26677,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 26705,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26710,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26715,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 26732,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26738,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26743,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 26746,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 26748,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 26780,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26831,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 26847,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 26875,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 26880,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 26892,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 26898,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 26903,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 26908,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 26913,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 26916,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 26993,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27021,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27026,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 27038,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27044,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27049,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27054,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 27059,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 27064,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 27147,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27151,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27190,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27195,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 27208,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27213,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27218,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27223,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 27241,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27246,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27251,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 27267,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27269,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27271,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 27291,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27320,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27400,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27436,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27441,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 27454,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27459,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27464,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27469,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 27487,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27492,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27497,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 27515,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27518,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27520,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 27542,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27571,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27651,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27694,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27699,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 27712,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27717,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27722,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27727,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 27745,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27750,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27755,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 27760,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 27765,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 27803,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27871,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 27874,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 27889,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27934,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27944,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 27962,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 27967,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 27972,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 27977,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 27995,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28000,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28005,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 28022,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28027,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28038,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28040,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 28042,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 28079,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28108,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28142,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 28206,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 28248,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28253,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28258,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28276,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28281,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28286,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28291,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 28309,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28314,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28319,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 28336,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28342,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28354,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28357,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 28359,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 28398,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28427,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28461,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28525,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 28574,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28579,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28584,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28602,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28607,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28612,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28617,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 28635,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28640,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28645,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 28650,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 28655,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 28660,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 28709,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28743,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28795,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 28798,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28855,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 28860,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28870,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 28893,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 28898,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28903,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28908,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 28926,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28931,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28936,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 28953,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28958,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28963,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 28981,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 28984,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 28986,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 28988,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 29013,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29042,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29071,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29106,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 29111,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29184,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 29228,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29233,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29238,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29243,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 29266,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29271,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29276,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29281,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 29299,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29304,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29309,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 29326,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29331,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29337,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 29354,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29359,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29362,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 29364,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 29391,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29420,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29449,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29484,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29489,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29599,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 29603,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29608,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 29624,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 29629,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29634,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29639,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 29657,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29662,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29667,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 29684,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29689,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29695,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 29712,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29717,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 29722,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 29727,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 29730,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 29764,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29793,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29822,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29854,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 29930,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 29965,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 29999,
+        "logical": 40,
+        "physical": 40
+      },
+      {
+        "start": 30018,
+        "logical": 47,
+        "physical": 47
+      },
+      {
+        "start": 30018,
+        "logical": 48,
+        "physical": 48
+      },
+      {
+        "start": 30019,
+        "logical": 49,
+        "physical": 49
+      },
+      {
+        "start": 30064,
+        "logical": 52,
+        "physical": 52
+      },
+      {
+        "start": 30064,
+        "logical": 56,
+        "physical": 56
+      },
+      {
+        "start": 30161,
+        "logical": 57,
+        "physical": 57
+      },
+      {
+        "start": 30516,
+        "logical": 60,
+        "physical": 60
+      },
+      {
+        "start": 31787,
+        "logical": 14,
+        "physical": 14
+      },
+      {
+        "start": 32247,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32249,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32251,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32253,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 32291,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32295,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32298,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32300,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 32302,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 32304,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 32306,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 32308,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 32316,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 32318,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 32324,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 32325,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 32326,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 32328,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 32334,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 32337,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 32357,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32359,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 32361,
+        "logical": 37,
+        "physical": 37
+      },
+      {
+        "start": 32364,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 32390,
+        "logical": 37,
+        "physical": 37
+      },
+      {
+        "start": 32397,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 32419,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32423,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32433,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 32467,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32494,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32497,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32500,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32504,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 32520,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 32540,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32548,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 32589,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32593,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32639,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32693,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32696,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32699,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32731,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32736,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32739,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32753,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32755,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32786,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32791,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32796,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32816,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32818,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32820,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 32844,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 32875,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32878,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32880,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 32892,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32894,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 32896,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 32898,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 32900,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 32902,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 32931,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 32977,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33008,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33013,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33016,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33030,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33032,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33034,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33036,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33038,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33040,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 33069,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33120,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33151,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33156,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33161,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33177,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33179,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33181,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33183,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33185,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33187,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 33216,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33271,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33302,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33307,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33312,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33330,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33333,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33335,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33337,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33339,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33341,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 33372,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33427,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33458,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33463,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33468,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33486,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33491,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33494,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33496,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33498,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33500,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 33533,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33588,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33619,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33624,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33629,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33647,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33652,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33657,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33661,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33663,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33665,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 33700,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33754,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33783,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33788,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33793,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33811,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33816,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33821,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33827,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33830,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33832,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 33869,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33943,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33947,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 33958,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 33963,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 33968,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 33973,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 33978,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 33983,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 33986,
+        "logical": 39,
+        "physical": 39
+      },
+      {
+        "start": 34076,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 34078,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 34080,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 34082,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 34084,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 34086,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 34088,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 34090,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 34092,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 34094,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 34096,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 34098,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 34100,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 34102,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 34104,
+        "logical": 30,
+        "physical": 30
+      },
+      {
+        "start": 34106,
+        "logical": 31,
+        "physical": 31
+      },
+      {
+        "start": 34108,
+        "logical": 32,
+        "physical": 32
+      },
+      {
+        "start": 34110,
+        "logical": 33,
+        "physical": 33
+      },
+      {
+        "start": 34112,
+        "logical": 34,
+        "physical": 34
+      },
+      {
+        "start": 34114,
+        "logical": 35,
+        "physical": 35
+      },
+      {
+        "start": 34116,
+        "logical": 36,
+        "physical": 36
+      },
+      {
+        "start": 34118,
+        "logical": 37,
+        "physical": 37
+      },
+      {
+        "start": 34120,
+        "logical": 38,
+        "physical": 38
+      },
+      {
+        "start": 41566,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 41569,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 41578,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 41584,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 41681,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 41685,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 41688,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 41691,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 41694,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 41697,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 41700,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 41703,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 41706,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 41709,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 41712,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 41715,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 41718,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 41721,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 41724,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 41727,
+        "logical": 30,
+        "physical": 30
+      },
+      {
+        "start": 41730,
+        "logical": 31,
+        "physical": 31
+      },
+      {
+        "start": 41733,
+        "logical": 32,
+        "physical": 32
+      },
+      {
+        "start": 41821,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 41825,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 41828,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 41831,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 41834,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 41837,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 41840,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 41843,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 41846,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 41849,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 41852,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 41855,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 41858,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 41861,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 41864,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 41867,
+        "logical": 30,
+        "physical": 30
+      },
+      {
+        "start": 41870,
+        "logical": 31,
+        "physical": 31
+      },
+      {
+        "start": 41955,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 41959,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 41962,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 41965,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 41968,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 41971,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 41974,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 41977,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 41980,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 41983,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 41986,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 41989,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 41992,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 41995,
+        "logical": 28,
+        "physical": 28
+      },
+      {
+        "start": 41998,
+        "logical": 29,
+        "physical": 29
+      },
+      {
+        "start": 42077,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 42081,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 42084,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 42087,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 42090,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 42093,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 42096,
+        "logical": 21,
+        "physical": 21
+      },
+      {
+        "start": 42099,
+        "logical": 22,
+        "physical": 22
+      },
+      {
+        "start": 42102,
+        "logical": 23,
+        "physical": 23
+      },
+      {
+        "start": 42105,
+        "logical": 24,
+        "physical": 24
+      },
+      {
+        "start": 42108,
+        "logical": 25,
+        "physical": 25
+      },
+      {
+        "start": 42111,
+        "logical": 26,
+        "physical": 26
+      },
+      {
+        "start": 42114,
+        "logical": 27,
+        "physical": 27
+      },
+      {
+        "start": 42181,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 42185,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 42188,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 42191,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 42194,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 42230,
+        "logical": 15,
+        "physical": 15
+      },
+      {
+        "start": 42231,
+        "logical": 16,
+        "physical": 16
+      },
+      {
+        "start": 42232,
+        "logical": 17,
+        "physical": 17
+      },
+      {
+        "start": 42233,
+        "logical": 18,
+        "physical": 18
+      },
+      {
+        "start": 42234,
+        "logical": 19,
+        "physical": 19
+      },
+      {
+        "start": 42235,
+        "logical": 20,
+        "physical": 20
+      },
+      {
+        "start": 42236,
+        "logical": 21,
+        "physical": 21
+      }
+    ]
+  },
+  "dirty_controls": {
+    "saved_static_toffolis": 0,
+    "checks": [
+      {
+        "start": 24512,
+        "controls": [
+          47,
+          20,
+          19
+        ],
+        "target": 36,
+        "checks": [
+          {
+            "outer": 47,
+            "kernel_dimension": 1
+          },
+          {
+            "outer": 20,
+            "kernel_dimension": 1
+          },
+          {
+            "outer": 19,
+            "kernel_dimension": 1
+          }
+        ],
+        "changed": false
+      },
+      {
+        "start": 25745,
+        "controls": [
+          47,
+          20,
+          19
+        ],
+        "target": 36,
+        "checks": [
+          {
+            "outer": 47,
+            "kernel_dimension": 1
+          },
+          {
+            "outer": 20,
+            "kernel_dimension": 1
+          },
+          {
+            "outer": 19,
+            "kernel_dimension": 1
+          }
+        ],
+        "changed": false
+      }
+    ]
+  },
+  "cleanup_changes": [
+    {
+      "line": 246,
+      "old": "CCX q44 q21 q15",
+      "new": [
+        "CX q44 q15"
+      ],
+      "kind": "affine_product",
+      "conditional_depth": 0
+    },
+    {
+      "line": 18026,
+      "old": "CCX q21 q52 q57",
+      "new": [
+        "CX q21 q57"
+      ],
+      "kind": "affine_product",
+      "conditional_depth": 0
+    },
+    {
+      "line": 18053,
+      "old": "CCX q22 q52 q57",
+      "new": [
+        "CX q22 q57"
+      ],
+      "kind": "affine_product",
+      "conditional_depth": 0
+    },
+    {
+      "line": 18078,
+      "old": "CCX q21 q52 q57",
+      "new": [
+        "CX q21 q57"
+      ],
+      "kind": "affine_product",
+      "conditional_depth": 0
+    },
+    {
+      "line": 25333,
+      "old": "CCX q41 q0 q40",
+      "new": [],
+      "kind": "zero_product",
+      "conditional_depth": 0
+    },
+    {
+      "line": 41590,
+      "old": "CCX q16 q49 q52",
+      "new": [
+        "CX q16 q52"
+      ],
+      "kind": "affine_product",
+      "conditional_depth": 0
+    }
+  ],
+  "cleanup_log": "progress 11448 CCX 200 savings 1 seconds 0.59\nprogress 20151 CCX 400 savings 4 seconds 0.96\nprogress 23538 CCX 600 savings 4 seconds 1.16\nprogress 25212 CCX 800 savings 4 seconds 1.32\nprogress 28255 CCX 1000 savings 5 seconds 1.5\nprogress 32591 CCX 1200 savings 5 seconds 1.73\nprogress 41723 CCX 1400 savings 6 seconds 2.01\nremoved dead zero-HMR 5\nDONE 42237 -> 41249 changes 6 Counter({'affine_product': 5, 'zero_product': 1}) seconds 2.084838628768921\nQ 64 stats <km.OperationStatistics num_instructions=41226 num_toffoli_like=1498 num_t_like=1>\n"
+}

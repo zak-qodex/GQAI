@@ -1,0 +1,26 @@
+{
+  "id": "cosmorin/why-1-is-1-gap-analysis-across-6-competitions",
+  "id_no": 140789221,
+  "title": "Why #1 Is #1: Gap Analysis Across 6 Competitions",
+  "code_file": "why-1-is-1-gap-analysis-across-6-competitions.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "arc-prize-2026-arc-agi-2",
+    "arc-prize-2026-arc-agi-3",
+    "enveda-CASMI26-molecule-id-mass-spectra",
+    "gemma-4-developer-agent",
+    "google-verifiable-quantum-circuit-compilation",
+    "name-that-llm"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

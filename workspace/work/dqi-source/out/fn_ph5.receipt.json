@@ -1,0 +1,5384 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/fn_ph5.kmb",
+ "sha256": null,
+ "guard": 892,
+ "patches": [
+  "work/dqi-source/patches/prefix2.py",
+  "work/dqi-source/patches/prefix2rev.py",
+  "work/dqi-source/patches/hc5.py",
+  "work/dqi-source/patches/normcopy.py"
+ ],
+ "changed_files": [
+  "blocks/dqi/pro-q18-900/source/exp/new/a01/companion.py",
+  "blocks/dqi/pro-q18-900/source/exp/r-main/narrow240/frozen_chart.py",
+  "portable_builder/carry_hybrid.py",
+  "portable_builder/transform.py"
+ ],
+ "Q": 892,
+ "ops": 62909892,
+ "static_toffoli": 480446,
+ "bank": 5,
+ "seconds": 147.15878116397653,
+ "peak_rss_mib": 3370.33984375,
+ "alloc_hist_top": {
+  "887": 72,
+  "888": 1530,
+  "889": 134,
+  "890": 243,
+  "891": 12,
+  "892": 60
+ },
+ "stage_max_alloc": {},
+ "fn_counts": [
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse24_forward_partial",
+   "alloc": 861,
+   "n": 672
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<cached_inverse",
+   "alloc": 871,
+   "n": 540
+  },
+  {
+   "stage": "extract",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<cached_inverse",
+   "alloc": 877,
+   "n": 216
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "alloc": 880,
+   "n": 108
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 881,
+   "n": 37
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 882,
+   "n": 73
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 883,
+   "n": 182
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 880,
+   "n": 36
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<cached_inverse<inverse24_forward_partial",
+   "alloc": 880,
+   "n": 400
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<inverse24_forward_partial<external_extraction",
+   "alloc": 877,
+   "n": 1120
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse24",
+   "alloc": 861,
+   "n": 840
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<cached_inverse<inverse24",
+   "alloc": 880,
+   "n": 500
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<inverse24<forward_canonical",
+   "alloc": 877,
+   "n": 1400
+  },
+  {
+   "stage": "extract",
+   "fn": "multiplier<mul_xor99_zero<forward_canonical<jet_forward",
+   "alloc": 865,
+   "n": 1980
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<_shared<batch<maybe_batch",
+   "alloc": 864,
+   "n": 168
+  },
+  {
+   "stage": "extract",
+   "fn": "multiplier<mul24_xor99_zero<batch<maybe_batch",
+   "alloc": 864,
+   "n": 1188
+  },
+  {
+   "stage": "extract",
+   "fn": "multiplier<mul24_xor99_zero<external_mul_head<step_noL",
+   "alloc": 864,
+   "n": 2376
+  },
+  {
+   "stage": "extract",
+   "fn": "accumulator<chain_step<external_node_chain<external_node_chain",
+   "alloc": 864,
+   "n": 40452
+  },
+  {
+   "stage": "extract",
+   "fn": "and_flag<predicate<zero_flag24<external_node_chain",
+   "alloc": 887,
+   "n": 276
+  },
+  {
+   "stage": "extract",
+   "fn": "external_node_chain<external_node_chain<external_node_chain<use_chart_owner",
+   "alloc": 865,
+   "n": 288
+  },
+  {
+   "stage": "extract",
+   "fn": "zero_toggle<fresh_zero_flag<normalize_fwd<external_node_chain",
+   "alloc": 877,
+   "n": 132
+  },
+  {
+   "stage": "extract",
+   "fn": "normalize_fwd<external_node_chain<external_node_chain<external_node_chain",
+   "alloc": 866,
+   "n": 144
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 884,
+   "n": 360
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 887,
+   "n": 144
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse3_xor_noscratch<inverse3_noscratch<inverse_stream_noscratch",
+   "alloc": 890,
+   "n": 72
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_stream_noscratch",
+   "alloc": 890,
+   "n": 1008
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<scale_defer<normalize_fwd<external_node_chain",
+   "alloc": 890,
+   "n": 2520
+  },
+  {
+   "stage": "extract",
+   "fn": "correct_subfield<normalize_fwd<external_node_chain<external_node_chain",
+   "alloc": 878,
+   "n": 288
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<normalize_fwd<external_node_chain<external_node_chain",
+   "alloc": 878,
+   "n": 1008
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<scale_defer<normalize_fwd<external_node_chain",
+   "alloc": 879,
+   "n": 504
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<normalize_fwd<external_node_chain<external_node_chain",
+   "alloc": 866,
+   "n": 1008
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse24_forward_partial",
+   "alloc": 862,
+   "n": 42
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<cached_inverse",
+   "alloc": 872,
+   "n": 15
+  },
+  {
+   "stage": "extract",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<cached_inverse",
+   "alloc": 878,
+   "n": 6
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "alloc": 881,
+   "n": 3
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 884,
+   "n": 5
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<cached_inverse<inverse24_forward_partial",
+   "alloc": 881,
+   "n": 25
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<inverse24_forward_partial<external_extraction",
+   "alloc": 878,
+   "n": 70
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<step<extraction<extraction",
+   "alloc": 853,
+   "n": 2772
+  },
+  {
+   "stage": "extract",
+   "fn": "zero_toggle<extraction<extraction<extraction_companion",
+   "alloc": 865,
+   "n": 11
+  },
+  {
+   "stage": "extract",
+   "fn": "extraction<extraction<extraction_companion<decode",
+   "alloc": 854,
+   "n": 12
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse_initialized_flagfree12",
+   "alloc": 864,
+   "n": 30
+  },
+  {
+   "stage": "extract",
+   "fn": "inverse6_initialized17_retire_last<leaf_fast<cached_inverse<inverse_initialized_flagfree12",
+   "alloc": 871,
+   "n": 14
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<inverse6_initialized17_retire_last<leaf_fast<cached_inverse",
+   "alloc": 876,
+   "n": 20
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<inverse_initialized_flagfree12<normal_form",
+   "alloc": 872,
+   "n": 25
+  },
+  {
+   "stage": "extract",
+   "fn": "mul_xor0<scale_word<normal_form<extraction",
+   "alloc": 878,
+   "n": 84
+  },
+  {
+   "stage": "extract",
+   "fn": "rankone_xor<cached_inverse<inverse_initialized_flagfree12<controlled_inverse",
+   "alloc": 872,
+   "n": 25
+  },
+  {
+   "stage": "extract",
+   "fn": "controlled_inverse<extraction<extraction<extraction_companion",
+   "alloc": 866,
+   "n": 12
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<synthesize<decode<decode",
+   "alloc": 854,
+   "n": 1386
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<add_tail_a<add_tail<synthesize",
+   "alloc": 854,
+   "n": 1386
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<tail_inplace<synthesize<decode",
+   "alloc": 854,
+   "n": 126
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse_zero_cached12",
+   "alloc": 864,
+   "n": 15
+  },
+  {
+   "stage": "synthesis",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<inverse_zero_cached12",
+   "alloc": 870,
+   "n": 6
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "alloc": 873,
+   "n": 3
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 874,
+   "n": 2
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 875,
+   "n": 3
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 876,
+   "n": 7
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 873,
+   "n": 1
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<cached_inverse<inverse_zero_cached12<inverse_apply_safe",
+   "alloc": 873,
+   "n": 25
+  },
+  {
+   "stage": "synthesis",
+   "fn": "masked_update<divide<inverse_apply_safe<inverse_apply",
+   "alloc": 879,
+   "n": 12
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<masked_update<divide<inverse_apply_safe",
+   "alloc": 879,
+   "n": 42
+  },
+  {
+   "stage": "synthesis",
+   "fn": "zero_toggle<fresh_zero_flag<tail_inplace<synthesize",
+   "alloc": 866,
+   "n": 11
+  },
+  {
+   "stage": "synthesis",
+   "fn": "masked_update<multiply<tail_inplace<synthesize",
+   "alloc": 867,
+   "n": 12
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<masked_update<multiply<tail_inplace",
+   "alloc": 867,
+   "n": 42
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<multiply<tail_inplace<synthesize",
+   "alloc": 855,
+   "n": 42
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<deferred_multiply<multiply<tail_inplace",
+   "alloc": 867,
+   "n": 42
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse_zero_cached12",
+   "alloc": 865,
+   "n": 15
+  },
+  {
+   "stage": "synthesis",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<inverse_zero_cached12",
+   "alloc": 871,
+   "n": 6
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "alloc": 874,
+   "n": 3
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 877,
+   "n": 5
+  },
+  {
+   "stage": "synthesis",
+   "fn": "rankone_xor<cached_inverse<inverse_zero_cached12<tail_finish",
+   "alloc": 874,
+   "n": 25
+  },
+  {
+   "stage": "synthesis",
+   "fn": "term_correction_with_inverse<tail_finish<tail_inplace<synthesize",
+   "alloc": 869,
+   "n": 1
+  },
+  {
+   "stage": "synthesis",
+   "fn": "term_correction_with_inverse<tail_finish<tail_inplace<synthesize",
+   "alloc": 881,
+   "n": 1
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<term_correction_with_inverse<tail_finish<tail_inplace",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "synthesis",
+   "fn": "masked_update<tail_finish<tail_inplace<synthesize",
+   "alloc": 879,
+   "n": 24
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<masked_update<tail_finish<tail_inplace",
+   "alloc": 879,
+   "n": 84
+  },
+  {
+   "stage": "synthesis",
+   "fn": "tail_finish<tail_inplace<synthesize<decode",
+   "alloc": 854,
+   "n": 24
+  },
+  {
+   "stage": "synthesis",
+   "fn": "zero_flag<absorb_even<synthesize<decode",
+   "alloc": 877,
+   "n": 759
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<rank_affine<full_product<full_product",
+   "alloc": 879,
+   "n": 26208
+  },
+  {
+   "stage": "synthesis",
+   "fn": "controlled_linear_xor<absorb_even<synthesize<decode",
+   "alloc": 879,
+   "n": 32
+  },
+  {
+   "stage": "synthesis",
+   "fn": "mul_xor0<rank_affine<full_product<absorb_even",
+   "alloc": 879,
+   "n": 1470
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<dot_cache_core<convert_safe<decode",
+   "alloc": 842,
+   "n": 714
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<reduce<_bez_monic<bez",
+   "alloc": 842,
+   "n": 714
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_root_cached<root",
+   "alloc": 854,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<look_root_cached<root<root",
+   "alloc": 843,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 849,
+   "n": 165
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<look_root_cached<root",
+   "alloc": 855,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 858,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 859,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 860,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 861,
+   "n": 5
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 858,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 862,
+   "n": 300
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<root_pre_partial<root_pre",
+   "alloc": 868,
+   "n": 126
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<root_pre_partial<root_pre<look_root_cached",
+   "alloc": 868,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<root_pre_partial<root_pre<look_root_cached",
+   "alloc": 868,
+   "n": 210
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<shifted_conv<root_pre_partial<root_pre",
+   "alloc": 868,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 868,
+   "n": 6552
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<look_root_cached<root<root",
+   "alloc": 855,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "aligned<aligned<look_root_cached<root",
+   "alloc": 855,
+   "n": 192
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_solve<solve",
+   "alloc": 854,
+   "n": 22
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<pre_partial<partial<partial",
+   "alloc": 843,
+   "n": 120
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 855,
+   "n": 54
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 859,
+   "n": 18
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 860,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 861,
+   "n": 67
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 858,
+   "n": 9
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 1344
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<action<inverse_apply_safe<inverse_apply",
+   "alloc": 868,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<action<inverse_apply_safe<inverse_apply",
+   "alloc": 868,
+   "n": 336
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<cross<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 96
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<cross<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 336
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<shifted_conv<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 216
+  },
+  {
+   "stage": "convert",
+   "fn": "aligned<aligned<aligned<look_solve",
+   "alloc": 843,
+   "n": 1380
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_solve<solve",
+   "alloc": 855,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_solve<solve",
+   "alloc": 856,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "mask_word<payload_middle<middle<look_solve",
+   "alloc": 846,
+   "n": 8
+  },
+  {
+   "stage": "convert",
+   "fn": "mask_word<payload_middle<middle<look_solve",
+   "alloc": 858,
+   "n": 96
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<payload_middle<middle<look_solve",
+   "alloc": 869,
+   "n": 168
+  },
+  {
+   "stage": "convert",
+   "fn": "copy_flag<payload_middle<middle<look_solve",
+   "alloc": 869,
+   "n": 144
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<payload_middle<middle<look_solve",
+   "alloc": 881,
+   "n": 336
+  },
+  {
+   "stage": "convert",
+   "fn": "copy_flag<payload_middle<middle<look_solve",
+   "alloc": 881,
+   "n": 96
+  },
+  {
+   "stage": "convert",
+   "fn": "phase_classical_parity<erase_mask<payload_middle<middle",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "payload_middle<middle<look_solve<solve",
+   "alloc": 881,
+   "n": 78
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 881,
+   "n": 2982
+  },
+  {
+   "stage": "convert",
+   "fn": "phase_classical_parity<payload_middle<middle<look_solve",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "apply<choose<conv<<lambda>",
+   "alloc": 881,
+   "n": 2370
+  },
+  {
+   "stage": "convert",
+   "fn": "phase_classical_parity<erase_mask<payload_middle<middle",
+   "alloc": 845,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<look_solve<solve<solve",
+   "alloc": 843,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<shifted_conv<look_solve<solve",
+   "alloc": 855,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 855,
+   "n": 1134
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_solve<look_solve",
+   "alloc": 854,
+   "n": 33
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_solve<look_solve",
+   "alloc": 855,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<look_solve<look_solve",
+   "alloc": 856,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "payload_middle<middle<look_solve<look_solve",
+   "alloc": 881,
+   "n": 78
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<look_solve<look_solve<solve",
+   "alloc": 843,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<shifted_conv<look_solve<look_solve",
+   "alloc": 855,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_direct_solve<look_solve",
+   "alloc": 854,
+   "n": 44
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_pre<selected_pre<direct_pre",
+   "alloc": 843,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_product<shifted_product<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 72
+  },
+  {
+   "stage": "convert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 843,
+   "n": 528
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<first_inverse_with_t<inverse_zero<inverse_zero",
+   "alloc": 855,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<first_inverse_with_t",
+   "alloc": 858,
+   "n": 3
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 859,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 860,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 861,
+   "n": 5
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 858,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<first_inverse_with_t",
+   "alloc": 862,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<action<inverse_apply_safe",
+   "alloc": 874,
+   "n": 504
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_product<shifted_product<action<inverse_apply_safe",
+   "alloc": 874,
+   "n": 72
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 874,
+   "n": 2394
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<cross<action<inverse_apply_safe",
+   "alloc": 874,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<cross<action<inverse_apply_safe",
+   "alloc": 874,
+   "n": 126
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<shifted_conv<action<inverse_apply_safe",
+   "alloc": 874,
+   "n": 108
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_pre<selected_pre<direct_pre",
+   "alloc": 849,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 849,
+   "n": 432
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_direct_solve<look_solve",
+   "alloc": 860,
+   "n": 22
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 855,
+   "n": 45
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 861,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 864,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 865,
+   "n": 7
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 866,
+   "n": 9
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 867,
+   "n": 20
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 864,
+   "n": 7
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 868,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 860,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 849,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<first_inverse_with_t<inverse_zero<inverse_zero",
+   "alloc": 861,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<first_inverse_with_t",
+   "alloc": 864,
+   "n": 3
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 865,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 866,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 867,
+   "n": 5
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 864,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<first_inverse_with_t",
+   "alloc": 868,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<runops<action",
+   "alloc": 880,
+   "n": 504
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<runops<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 882
+  },
+  {
+   "stage": "convert",
+   "fn": "accumulate<convolution<runops<action",
+   "alloc": 868,
+   "n": 339
+  },
+  {
+   "stage": "convert",
+   "fn": "canonical_permute<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 855,
+   "n": 432
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 866,
+   "n": 22
+  },
+  {
+   "stage": "convert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 855,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 861,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 867,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 870,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 871,
+   "n": 13
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 872,
+   "n": 15
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 873,
+   "n": 32
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 870,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 874,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "accumulate<convolution<convolution<runops",
+   "alloc": 868,
+   "n": 99
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 867,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 856,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 862,
+   "n": 165
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 868,
+   "n": 66
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 871,
+   "n": 33
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 874,
+   "n": 55
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 875,
+   "n": 330
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<runops<action",
+   "alloc": 881,
+   "n": 420
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<runops<action<inverse_apply_safe",
+   "alloc": 869,
+   "n": 126
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor<rank_update<convolution_xor<<lambda>",
+   "alloc": 870,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "canonical_permute<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 856,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "q_post<q_post<root_child_post<q_post",
+   "alloc": 856,
+   "n": 240
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<q_post<q_post",
+   "alloc": 881,
+   "n": 420
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<q_post<q_post<root_child_post",
+   "alloc": 881,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<masked_products<q_post<q_post",
+   "alloc": 881,
+   "n": 420
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<dots<post_look<handoff_generic_solve",
+   "alloc": 856,
+   "n": 840
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<post_look<handoff_generic_solve",
+   "alloc": 881,
+   "n": 252
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<full_restore12",
+   "alloc": 869,
+   "n": 378
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<full_restore12<full_restore<post_look",
+   "alloc": 869,
+   "n": 126
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<q_post<q_post",
+   "alloc": 867,
+   "n": 33
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<inverse_from_t_and_retire<inverse_zero",
+   "alloc": 862,
+   "n": 5
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_from_t_and_retire",
+   "alloc": 869,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<post_look<handoff_generic_solve",
+   "alloc": 875,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<full_restore12",
+   "alloc": 863,
+   "n": 210
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<full_restore12<full_restore<post_look",
+   "alloc": 863,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 850,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<q_post<q_post",
+   "alloc": 861,
+   "n": 33
+  },
+  {
+   "stage": "convert",
+   "fn": "q_post<q_post<root_child_post<q_post",
+   "alloc": 850,
+   "n": 144
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 856,
+   "n": 75
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 862,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 865,
+   "n": 15
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 868,
+   "n": 25
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 869,
+   "n": 150
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<q_post<q_post",
+   "alloc": 875,
+   "n": 252
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<q_post<q_post<root_child_post",
+   "alloc": 875,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<masked_products<q_post<q_post",
+   "alloc": 875,
+   "n": 252
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 850,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<selected_dot<selected_dot",
+   "alloc": 862,
+   "n": 1512
+  },
+  {
+   "stage": "convert",
+   "fn": "selected_dot<selected_dot<selected_dot<direct_post",
+   "alloc": 862,
+   "n": 72
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<direct_post<direct_post",
+   "alloc": 875,
+   "n": 168
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 851,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<high_full_restore<direct_post<direct_post",
+   "alloc": 875,
+   "n": 72
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 875,
+   "n": 546
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<high_full_restore<direct_post<direct_post",
+   "alloc": 875,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<high_full_restore<direct_post<direct_post",
+   "alloc": 875,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<inverse_from_t_and_retire<inverse_zero",
+   "alloc": 856,
+   "n": 5
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_from_t_and_retire",
+   "alloc": 863,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<direct_post<direct_post",
+   "alloc": 869,
+   "n": 420
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 845,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<high_full_restore<direct_post<direct_post",
+   "alloc": 869,
+   "n": 180
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 869,
+   "n": 4032
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<high_full_restore<direct_post<direct_post",
+   "alloc": 869,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<high_full_restore<direct_post<direct_post",
+   "alloc": 869,
+   "n": 210
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<q_post<q_post",
+   "alloc": 855,
+   "n": 55
+  },
+  {
+   "stage": "convert",
+   "fn": "q_post<q_post<root_child_post<q_post",
+   "alloc": 844,
+   "n": 240
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 850,
+   "n": 135
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 856,
+   "n": 54
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 859,
+   "n": 27
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 862,
+   "n": 52
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 863,
+   "n": 270
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<q_post<q_post",
+   "alloc": 869,
+   "n": 420
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<q_post<q_post<root_child_post",
+   "alloc": 869,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<masked_products<q_post<q_post",
+   "alloc": 869,
+   "n": 420
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 844,
+   "n": 60
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<selected_dot<selected_dot",
+   "alloc": 856,
+   "n": 2772
+  },
+  {
+   "stage": "convert",
+   "fn": "selected_dot<selected_dot<selected_dot<direct_post",
+   "alloc": 856,
+   "n": 72
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<bottom_post<post<handoff_direct_solve",
+   "alloc": 844,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<bottom_post<post",
+   "alloc": 856,
+   "n": 22
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<bottom_post<post<handoff_direct_solve",
+   "alloc": 845,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<high_full_restore<bottom_post<post",
+   "alloc": 869,
+   "n": 72
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<high_full_restore<bottom_post<post",
+   "alloc": 869,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<high_full_restore<bottom_post<post",
+   "alloc": 869,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<q_post<q_post",
+   "alloc": 856,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "q_post<q_post<root_child_post<q_post",
+   "alloc": 845,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 851,
+   "n": 45
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 857,
+   "n": 18
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 860,
+   "n": 9
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 863,
+   "n": 17
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 864,
+   "n": 90
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<q_post<q_post",
+   "alloc": 870,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<q_post<q_post<root_child_post",
+   "alloc": 870,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<masked_products<q_post<q_post",
+   "alloc": 870,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<q_post<q_post",
+   "alloc": 857,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "q_post<q_post<root_child_post<q_post",
+   "alloc": 846,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 852,
+   "n": 15
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 858,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 861,
+   "n": 3
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 865,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<q_post<q_post",
+   "alloc": 871,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<q_post<q_post<root_child_post",
+   "alloc": 871,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<masked_products<q_post<q_post",
+   "alloc": 871,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<handoff_direct_solve",
+   "alloc": 845,
+   "n": 108
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<corr<fused",
+   "alloc": 881,
+   "n": 2268
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<handoff_direct_solve",
+   "alloc": 881,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<fused<bottom_post<post",
+   "alloc": 881,
+   "n": 336
+  },
+  {
+   "stage": "convert",
+   "fn": "flag_copy<fused<bottom_post<post",
+   "alloc": 881,
+   "n": 192
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<handoff_direct_solve",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "select_copy<fused<bottom_post<post",
+   "alloc": 881,
+   "n": 96
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<corr<fused",
+   "alloc": 869,
+   "n": 2100
+  },
+  {
+   "stage": "convert",
+   "fn": "flag_copy<fused<bottom_post<post",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "bottom_post<post<handoff_direct_solve<look_solve",
+   "alloc": 845,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<bottom_post<post",
+   "alloc": 870,
+   "n": 168
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<bottom_post<post<handoff_direct_solve",
+   "alloc": 846,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "bottom_post<post<handoff_direct_solve<look_solve",
+   "alloc": 846,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "aligned<handoff_direct_solve<look_solve<look_solve",
+   "alloc": 844,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<selected_dot<direct_post<direct_post",
+   "alloc": 856,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<selected_dot<direct_post<direct_post",
+   "alloc": 856,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 843,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<selected_dot<direct_post<direct_post",
+   "alloc": 855,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<selected_dot<direct_post<direct_post",
+   "alloc": 855,
+   "n": 168
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<direct_post<direct_post",
+   "alloc": 868,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<high_full_restore<direct_post<direct_post",
+   "alloc": 868,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<high_full_restore<direct_post<direct_post",
+   "alloc": 868,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<high_full_restore<direct_post<direct_post",
+   "alloc": 868,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<post<look_solve",
+   "alloc": 855,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<bottom_post<post<post",
+   "alloc": 844,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<bottom_post<post<post",
+   "alloc": 845,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<post",
+   "alloc": 844,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "zero_toggle<fresh_zero_flag<restore_root_keep<fused",
+   "alloc": 856,
+   "n": 11
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<root_pivot<restore_root_keep<fused",
+   "alloc": 857,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "root_pivot<restore_root_keep<fused<bottom_post",
+   "alloc": 857,
+   "n": 15
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<root_pivot<restore_root_keep<fused",
+   "alloc": 857,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 863,
+   "n": 75
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse6_init18<initialized19<inverse6_xor19",
+   "alloc": 869,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_init18",
+   "alloc": 872,
+   "n": 3
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 873,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 874,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 875,
+   "n": 5
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 872,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 875,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "root_child_post<fused<bottom_post<post",
+   "alloc": 857,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "make_gate<quotient_inverse<root_child_post<fused",
+   "alloc": 858,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "quotient_inverse<root_child_post<fused<bottom_post",
+   "alloc": 870,
+   "n": 3
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<quotient_inverse<root_child_post<fused",
+   "alloc": 881,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "make_gate<quotient_inverse<root_child_post<fused",
+   "alloc": 870,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<root_child_post<fused",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<root_child_post<fused<bottom_post",
+   "alloc": 881,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<masked_products<root_child_post<fused",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<root_pivot<fused<bottom_post",
+   "alloc": 869,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "root_pivot<fused<bottom_post<post",
+   "alloc": 869,
+   "n": 15
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<root_pivot<fused<bottom_post",
+   "alloc": 869,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<fused<bottom_post",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<post",
+   "alloc": 845,
+   "n": 168
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<post",
+   "alloc": 881,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post<post",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "convert",
+   "fn": "bottom_post<post<post<look_solve",
+   "alloc": 845,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<bottom_post<post<post",
+   "alloc": 846,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "bottom_post<post<post<look_solve",
+   "alloc": 846,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<post<direct_post<post",
+   "alloc": 845,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<selected_dot<selected_dot<post",
+   "alloc": 857,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<selected_dot<selected_dot<post",
+   "alloc": 857,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "post<direct_post<post<direct_post",
+   "alloc": 845,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 851,
+   "n": 30
+  },
+  {
+   "stage": "convert",
+   "fn": "inverse6_joint18_12extra<inverse6_init18<initialized19<inverse6_xor19",
+   "alloc": 857,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_init18",
+   "alloc": 860,
+   "n": 6
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 861,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 862,
+   "n": 4
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 863,
+   "n": 10
+  },
+  {
+   "stage": "convert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 860,
+   "n": 2
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<post<direct_post",
+   "alloc": 869,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<high_full_restore<post<direct_post",
+   "alloc": 869,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<high_full_restore<post<direct_post",
+   "alloc": 869,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<high_full_restore<post<direct_post",
+   "alloc": 869,
+   "n": 42
+  },
+  {
+   "stage": "convert",
+   "fn": "aligned<aligned<look_root_cached<root",
+   "alloc": 845,
+   "n": 192
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<look_root_cached<root<root",
+   "alloc": 845,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "gap_zero_action<look_root_cached<root<root",
+   "alloc": 845,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<root_action<gap_zero_action<look_root_cached",
+   "alloc": 869,
+   "n": 24
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<root_action<gap_zero_action<look_root_cached",
+   "alloc": 869,
+   "n": 168
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<scale<root_action<gap_zero_action",
+   "alloc": 869,
+   "n": 84
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<root_restore<root_action<gap_zero_action",
+   "alloc": 857,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<root_restore<root_action<gap_zero_action",
+   "alloc": 881,
+   "n": 36
+  },
+  {
+   "stage": "convert",
+   "fn": "pivot<root_restore<root_action<gap_zero_action",
+   "alloc": 869,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "selected<root_restore<root_action<gap_zero_action",
+   "alloc": 869,
+   "n": 12
+  },
+  {
+   "stage": "convert",
+   "fn": "gap_zero_action<look_root_cached<root<root",
+   "alloc": 857,
+   "n": 1
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<reduce<_bez_monic<bez",
+   "alloc": 845,
+   "n": 714
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<dot_cache_core<convert_safe<decode",
+   "alloc": 857,
+   "n": 672
+  },
+  {
+   "stage": "convert",
+   "fn": "accumulate<hankel_direct<forward<forward",
+   "alloc": 881,
+   "n": 252
+  },
+  {
+   "stage": "convert",
+   "fn": "accumulate_binary<accumulate<forward<forward",
+   "alloc": 881,
+   "n": 2610
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<forward<forward<forward",
+   "alloc": 857,
+   "n": 210
+  },
+  {
+   "stage": "convert",
+   "fn": "mul_xor0<rank_update<accumulate<forward",
+   "alloc": 881,
+   "n": 1470
+  },
+  {
+   "stage": "convert",
+   "fn": "accumulate<hankel_direct<forward<forward",
+   "alloc": 869,
+   "n": 99
+  },
+  {
+   "stage": "scan",
+   "fn": "zero_hold<scan<decode<decode",
+   "alloc": 880,
+   "n": 44275
+  },
+  {
+   "stage": "scan",
+   "fn": "scan<decode<decode",
+   "alloc": 880,
+   "n": 4025
+  },
+  {
+   "stage": "unconvert",
+   "fn": "quadratic_accumulate<cube_xor<hankel<hankel",
+   "alloc": 869,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor<rank_update<solve<solve",
+   "alloc": 870,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor<rank_update<solve<solve",
+   "alloc": 858,
+   "n": 2814
+  },
+  {
+   "stage": "unconvert",
+   "fn": "accumulate<hankel_direct<solve<solve",
+   "alloc": 869,
+   "n": 99
+  },
+  {
+   "stage": "unconvert",
+   "fn": "accumulate<hankel_direct<solve<solve",
+   "alloc": 881,
+   "n": 1071
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor<rank_update<solve<hankel",
+   "alloc": 858,
+   "n": 1386
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<reduce<_bez_monic<bez",
+   "alloc": 845,
+   "n": 714
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<look_root_cached<root<root",
+   "alloc": 845,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 851,
+   "n": 45
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<look_root_cached<root",
+   "alloc": 857,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 860,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 861,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 862,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 863,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 860,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 864,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "gap_zero_action<look_root_cached<root<root",
+   "alloc": 857,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<root_action<root_action<root_action",
+   "alloc": 869,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<root_action<root_action<root_action",
+   "alloc": 869,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<root_action<root_action",
+   "alloc": 869,
+   "n": 210
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<shifted_conv<root_action<root_action",
+   "alloc": 869,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 869,
+   "n": 2478
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<selected_dot<selected_dot",
+   "alloc": 869,
+   "n": 2604
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_dot<selected_dot<selected_dot<root_action",
+   "alloc": 869,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<look_root_cached<root<root",
+   "alloc": 857,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<look_root_cached<root",
+   "alloc": 857,
+   "n": 192
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<post<direct_post<post",
+   "alloc": 857,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "post<direct_post<post<direct_post",
+   "alloc": 857,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 863,
+   "n": 15
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse6_init18<initialized19<inverse6_xor19",
+   "alloc": 869,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_init18",
+   "alloc": 872,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 873,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 874,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 875,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<initialized19",
+   "alloc": 872,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 875,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<post<direct_post",
+   "alloc": 881,
+   "n": 168
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<cross<post<direct_post",
+   "alloc": 881,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<cross<post<direct_post",
+   "alloc": 881,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<shifted_conv<post<direct_post",
+   "alloc": 881,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 881,
+   "n": 2940
+  },
+  {
+   "stage": "unconvert",
+   "fn": "post<direct_post<post<direct_post",
+   "alloc": 869,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_dot<selected_dot<selected_dot<post",
+   "alloc": 869,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "root_child_post<q_post<q_post<post",
+   "alloc": 857,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "make_gate<quotient_inverse<root_child_post<q_post",
+   "alloc": 858,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "quotient_inverse<root_child_post<q_post<q_post",
+   "alloc": 870,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<quotient_inverse<root_child_post<q_post",
+   "alloc": 881,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "make_gate<quotient_inverse<root_child_post<q_post",
+   "alloc": 870,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<root_child_post<q_post<q_post",
+   "alloc": 881,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<masked_products<root_child_post<q_post",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<root_child_post<q_post",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<close_quotient_phase<root_child_post<q_post",
+   "alloc": 857,
+   "n": 144
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 844,
+   "n": 972
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 844,
+   "n": 72
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 850,
+   "n": 135
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 856,
+   "n": 18
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 859,
+   "n": 9
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 860,
+   "n": 4
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 861,
+   "n": 7
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 862,
+   "n": 17
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 859,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 863,
+   "n": 90
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<action<inverse_apply_safe",
+   "alloc": 869,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<cross<action<inverse_apply_safe",
+   "alloc": 869,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<cross<action<inverse_apply_safe",
+   "alloc": 869,
+   "n": 126
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<shifted_conv<action<inverse_apply_safe",
+   "alloc": 869,
+   "n": 108
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<selected_dot<selected_dot",
+   "alloc": 856,
+   "n": 3276
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_dot<selected_dot<selected_dot<direct_post",
+   "alloc": 856,
+   "n": 72
+  },
+  {
+   "stage": "unconvert",
+   "fn": "q_post<root_child_post<q_post<q_post",
+   "alloc": 844,
+   "n": 144
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<q_post<root_child_post<q_post",
+   "alloc": 856,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<masked_products<q_post<root_child_post",
+   "alloc": 856,
+   "n": 252
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<prefix<q_post<root_child_post",
+   "alloc": 856,
+   "n": 18
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<prefix",
+   "alloc": 859,
+   "n": 9
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 860,
+   "n": 4
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 861,
+   "n": 7
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 862,
+   "n": 17
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 859,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<q_post<root_child_post",
+   "alloc": 869,
+   "n": 252
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 869,
+   "n": 90
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 852,
+   "n": 567
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 852,
+   "n": 189
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 843,
+   "n": 324
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_direct_solve<look_solve",
+   "alloc": 855,
+   "n": 66
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_direct_solve<look_solve",
+   "alloc": 856,
+   "n": 11
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 845,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 857,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 863,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<action<inverse_apply_safe",
+   "alloc": 870,
+   "n": 168
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<cross<action<inverse_apply_safe",
+   "alloc": 870,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<cross<action<inverse_apply_safe",
+   "alloc": 870,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<shifted_conv<action<inverse_apply_safe",
+   "alloc": 870,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 870,
+   "n": 1008
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<selected_dot<selected_dot",
+   "alloc": 857,
+   "n": 924
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_dot<selected_dot<selected_dot<direct_post",
+   "alloc": 857,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "q_post<root_child_post<q_post<q_post",
+   "alloc": 845,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<q_post<root_child_post<q_post",
+   "alloc": 857,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<masked_products<q_post<root_child_post",
+   "alloc": 857,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<prefix<q_post<root_child_post",
+   "alloc": 857,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<prefix",
+   "alloc": 860,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 863,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<q_post<root_child_post",
+   "alloc": 870,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 870,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 853,
+   "n": 378
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 853,
+   "n": 126
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 845,
+   "n": 132
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_direct_solve<look_solve",
+   "alloc": 857,
+   "n": 22
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 846,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 852,
+   "n": 15
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<first_inverse_with_t<inverse_zero<inverse_apply_safe",
+   "alloc": 858,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<first_inverse_with_t",
+   "alloc": 861,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 862,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 863,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 864,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<first_inverse_with_t<inverse_zero",
+   "alloc": 861,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<first_inverse_with_t",
+   "alloc": 865,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<action<inverse_apply_safe",
+   "alloc": 877,
+   "n": 1008
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<cross<action<inverse_apply_safe",
+   "alloc": 877,
+   "n": 72
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<cross<action<inverse_apply_safe",
+   "alloc": 877,
+   "n": 252
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<shifted_conv<action<inverse_apply_safe",
+   "alloc": 877,
+   "n": 216
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 877,
+   "n": 2142
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<selected_dot<selected_dot",
+   "alloc": 864,
+   "n": 3780
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_dot<selected_dot<selected_dot<direct_post",
+   "alloc": 864,
+   "n": 144
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<direct_post<direct_post<post",
+   "alloc": 852,
+   "n": 132
+  },
+  {
+   "stage": "unconvert",
+   "fn": "q_post<root_child_post<q_post<q_post",
+   "alloc": 852,
+   "n": 288
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<q_post<root_child_post<q_post",
+   "alloc": 864,
+   "n": 72
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<masked_products<q_post<root_child_post",
+   "alloc": 864,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 858,
+   "n": 270
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<prefix<q_post<root_child_post",
+   "alloc": 864,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<prefix",
+   "alloc": 867,
+   "n": 18
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 868,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 869,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 870,
+   "n": 35
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 867,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<q_post<root_child_post",
+   "alloc": 877,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 877,
+   "n": 180
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 860,
+   "n": 1134
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 860,
+   "n": 378
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 851,
+   "n": 540
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_direct_solve<look_solve",
+   "alloc": 863,
+   "n": 121
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 864,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 867,
+   "n": 15
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 868,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 869,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 870,
+   "n": 29
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 867,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 871,
+   "n": 150
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 863,
+   "n": 11
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 852,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_keep18<inverse_zero_cached<inverse_zero<inverse_apply_safe",
+   "alloc": 864,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_keep18<inverse_zero_cached",
+   "alloc": 867,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_keep18<inverse_zero_cached<inverse_zero",
+   "alloc": 871,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_keep18<inverse_zero_cached<inverse_zero",
+   "alloc": 872,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_keep18<inverse_zero_cached<inverse_zero",
+   "alloc": 873,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_keep18<inverse_zero_cached<inverse_zero",
+   "alloc": 870,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero_cached",
+   "alloc": 874,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<runops<action",
+   "alloc": 880,
+   "n": 462
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<runops<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 168
+  },
+  {
+   "stage": "unconvert",
+   "fn": "accumulate<convolution<action<inverse_apply_safe",
+   "alloc": 868,
+   "n": 339
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<action<inverse_apply_safe",
+   "alloc": 880,
+   "n": 336
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<dots<post_look<handoff_generic_solve",
+   "alloc": 855,
+   "n": 840
+  },
+  {
+   "stage": "unconvert",
+   "fn": "q_post<root_child_post<q_post<q_post",
+   "alloc": 855,
+   "n": 192
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<q_post<root_child_post<q_post",
+   "alloc": 867,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<masked_products<q_post<root_child_post",
+   "alloc": 867,
+   "n": 420
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 861,
+   "n": 195
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<prefix<q_post<root_child_post",
+   "alloc": 867,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<prefix",
+   "alloc": 870,
+   "n": 18
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 871,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 872,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<q_post",
+   "alloc": 873,
+   "n": 25
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<q_post<root_child_post",
+   "alloc": 880,
+   "n": 420
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 880,
+   "n": 210
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 863,
+   "n": 1134
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 863,
+   "n": 378
+  },
+  {
+   "stage": "unconvert",
+   "fn": "canonical_permute<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 854,
+   "n": 216
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 866,
+   "n": 55
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 855,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<inverse_zero<inverse_zero",
+   "alloc": 867,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 870,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 871,
+   "n": 4
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 872,
+   "n": 8
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<inverse_zero",
+   "alloc": 873,
+   "n": 20
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 874,
+   "n": 120
+  },
+  {
+   "stage": "unconvert",
+   "fn": "accumulate<convolution<convolution<action",
+   "alloc": 868,
+   "n": 99
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor<rank_update<convolution_xor<<lambda>",
+   "alloc": 869,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "canonical_permute<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 855,
+   "n": 240
+  },
+  {
+   "stage": "unconvert",
+   "fn": "q_post<root_child_post<base_case<handoff_generic_solve",
+   "alloc": 855,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<q_post<root_child_post<base_case",
+   "alloc": 867,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<prefix<base_case<handoff_generic_solve",
+   "alloc": 867,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<base_case",
+   "alloc": 871,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<base_case",
+   "alloc": 872,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<base_case",
+   "alloc": 873,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<prefix<base_case",
+   "alloc": 870,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<base_case<handoff_generic_solve",
+   "alloc": 880,
+   "n": 126
+  },
+  {
+   "stage": "unconvert",
+   "fn": "erase_normpair<base_case<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 869,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 864,
+   "n": 189
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 864,
+   "n": 63
+  },
+  {
+   "stage": "unconvert",
+   "fn": "canonical_permute<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 856,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<full_restore12",
+   "alloc": 868,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<full_restore12<full_restore<plain",
+   "alloc": 868,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<plain<pre<handoff_generic_solve",
+   "alloc": 856,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<plain<pre",
+   "alloc": 868,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 862,
+   "n": 15
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair<plain",
+   "alloc": 868,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_known_zero<inverse_normpair_known_zero",
+   "alloc": 871,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 872,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 873,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 874,
+   "n": 4
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 871,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<triple_square_phase<close_heads<plain",
+   "alloc": 880,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "receive_reverse_gap<receive<handoff_generic_solve<handoff_direct_solve",
+   "alloc": 856,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "clear_flag<receive_reverse_gap<receive<handoff_generic_solve",
+   "alloc": 865,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<full_restore12",
+   "alloc": 867,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<full_restore12<full_restore<plain",
+   "alloc": 867,
+   "n": 126
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<plain<pre<handoff_generic_solve",
+   "alloc": 855,
+   "n": 756
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<plain<pre",
+   "alloc": 867,
+   "n": 252
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair<plain",
+   "alloc": 867,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_known_zero<inverse_normpair_known_zero",
+   "alloc": 870,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 870,
+   "n": 22
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 879,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<triple_square_phase<close_heads<plain",
+   "alloc": 879,
+   "n": 1008
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 862,
+   "n": 378
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 862,
+   "n": 126
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 854,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<cached_pair_from_w",
+   "alloc": 867,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 876,
+   "n": 180
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<triple_square_phase<close_heads<plain",
+   "alloc": 876,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 859,
+   "n": 1134
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 859,
+   "n": 378
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rotate<handoff_generic_solve<handoff_direct_solve<look_solve",
+   "alloc": 851,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "receive_reverse_gap<receive<handoff_direct_solve<look_solve",
+   "alloc": 853,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "clear_flag<receive_reverse_gap<receive<handoff_direct_solve",
+   "alloc": 862,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 852,
+   "n": 540
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<high_full_restore<handed<handed",
+   "alloc": 876,
+   "n": 216
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 876,
+   "n": 2142
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<high_full_restore<handed<handed",
+   "alloc": 876,
+   "n": 72
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<high_full_restore<handed<handed",
+   "alloc": 876,
+   "n": 252
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<handed<handed<direct_pre",
+   "alloc": 852,
+   "n": 72
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_product<shifted_product<handed<handed",
+   "alloc": 864,
+   "n": 144
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 864,
+   "n": 3780
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<handed<handed",
+   "alloc": 864,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair<handed",
+   "alloc": 864,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_known_zero<inverse_normpair_known_zero",
+   "alloc": 867,
+   "n": 15
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 868,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 869,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 867,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<handed",
+   "alloc": 876,
+   "n": 110
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<handed",
+   "alloc": 877,
+   "n": 5
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<triple_square_phase<close_heads<handed",
+   "alloc": 877,
+   "n": 2520
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<handed<handed<direct_pre",
+   "alloc": 851,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<handed",
+   "alloc": 870,
+   "n": 22
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<handed",
+   "alloc": 871,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<triple_square_phase<close_heads<handed",
+   "alloc": 871,
+   "n": 504
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<handed<handed<direct_pre",
+   "alloc": 845,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "receive_reverse_gap<receive<handoff_direct_solve<look_solve",
+   "alloc": 847,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "clear_flag<receive_reverse_gap<receive<handoff_direct_solve",
+   "alloc": 856,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<aligned<handoff_direct_solve",
+   "alloc": 846,
+   "n": 132
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<high_full_restore<handed<direct_pre",
+   "alloc": 870,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<high_full_restore<handed<direct_pre",
+   "alloc": 870,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<high_full_restore<handed<direct_pre",
+   "alloc": 870,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mask_word<payload_middle<middle<fuse",
+   "alloc": 846,
+   "n": 8
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mask_word<payload_middle<middle<fuse",
+   "alloc": 858,
+   "n": 96
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<payload_middle<middle<fuse",
+   "alloc": 869,
+   "n": 168
+  },
+  {
+   "stage": "unconvert",
+   "fn": "copy_flag<payload_middle<middle<fuse",
+   "alloc": 869,
+   "n": 144
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<payload_middle<middle<fuse",
+   "alloc": 881,
+   "n": 336
+  },
+  {
+   "stage": "unconvert",
+   "fn": "copy_flag<payload_middle<middle<fuse",
+   "alloc": 881,
+   "n": 96
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<erase_mask<payload_middle<middle",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "payload_middle<middle<fuse<handed",
+   "alloc": 881,
+   "n": 156
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<payload_middle<middle<fuse",
+   "alloc": 869,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "apply<choose<conv<<lambda>",
+   "alloc": 881,
+   "n": 2370
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<erase_mask<payload_middle<middle",
+   "alloc": 845,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<handed<direct_pre<handoff_direct_solve",
+   "alloc": 843,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 849,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero_normpair<handed<direct_pre",
+   "alloc": 855,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero_normpair",
+   "alloc": 858,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero_normpair<handed",
+   "alloc": 859,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero_normpair<handed",
+   "alloc": 860,
+   "n": 4
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero_normpair<handed",
+   "alloc": 861,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero_normpair<handed",
+   "alloc": 858,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero_normpair",
+   "alloc": 868,
+   "n": 60
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<handed<direct_pre",
+   "alloc": 880,
+   "n": 168
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<direct_pre",
+   "alloc": 868,
+   "n": 44
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<direct_pre",
+   "alloc": 869,
+   "n": 2
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<triple_square_phase<close_heads<handed",
+   "alloc": 869,
+   "n": 2520
+  },
+  {
+   "stage": "unconvert",
+   "fn": "character<ordinary<phase_inverse6<erase_normpair",
+   "alloc": 851,
+   "n": 945
+  },
+  {
+   "stage": "unconvert",
+   "fn": "cubic_phase<character<ordinary<phase_inverse6",
+   "alloc": 851,
+   "n": 315
+  },
+  {
+   "stage": "unconvert",
+   "fn": "receive_reverse_gap<receive<handoff_direct_solve<look_solve",
+   "alloc": 845,
+   "n": 4
+  },
+  {
+   "stage": "unconvert",
+   "fn": "clear_flag<receive_reverse_gap<receive<handoff_direct_solve",
+   "alloc": 854,
+   "n": 40
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<high_full_restore<handed<handed",
+   "alloc": 868,
+   "n": 108
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 868,
+   "n": 2436
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<high_full_restore<handed<handed",
+   "alloc": 868,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<high_full_restore<handed<handed",
+   "alloc": 868,
+   "n": 126
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<handed<handed<direct_pre",
+   "alloc": 844,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<shifted_product<handed<handed",
+   "alloc": 856,
+   "n": 96
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<shifted_product<handed<handed",
+   "alloc": 856,
+   "n": 336
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale_before_inverse<handed<handed",
+   "alloc": 856,
+   "n": 252
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair<handed",
+   "alloc": 856,
+   "n": 18
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_known_zero<inverse_normpair_known_zero",
+   "alloc": 859,
+   "n": 9
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 860,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 861,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 862,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_known_zero<inverse_normpair_known_zero<inverse_zero_normpair",
+   "alloc": 859,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish",
+   "alloc": 868,
+   "n": 90
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<handed",
+   "alloc": 868,
+   "n": 66
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected_partial<close_heads<handed<handed",
+   "alloc": 869,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<handed<handed<direct_pre",
+   "alloc": 843,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<high_full_restore<handed<direct_pre",
+   "alloc": 868,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<high_full_restore<handed<direct_pre",
+   "alloc": 868,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<high_full_restore<handed<direct_pre",
+   "alloc": 868,
+   "n": 42
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<fuse<handed",
+   "alloc": 855,
+   "n": 11
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<fuse<handed",
+   "alloc": 856,
+   "n": 11
+  },
+  {
+   "stage": "unconvert",
+   "fn": "clear_flag<finish_reverse_gap<handoff_direct_solve<look_solve",
+   "alloc": 852,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "zero_toggle<fresh_zero_flag<look_root_cached<root",
+   "alloc": 854,
+   "n": 11
+  },
+  {
+   "stage": "unconvert",
+   "fn": "aligned<aligned<look_root_cached<root",
+   "alloc": 843,
+   "n": 192
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<look_root_cached<root<root",
+   "alloc": 843,
+   "n": 24
+  },
+  {
+   "stage": "unconvert",
+   "fn": "inverse6_joint18_12extra<inverse_zero<look_root_cached<root",
+   "alloc": 855,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse_zero",
+   "alloc": 858,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 859,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse_zero<look_root_cached",
+   "alloc": 858,
+   "n": 1
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_zero",
+   "alloc": 862,
+   "n": 30
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<root_restore<root_action<root_action",
+   "alloc": 856,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<root_restore<root_action<root_action",
+   "alloc": 880,
+   "n": 36
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<rank_update<conv<<lambda>",
+   "alloc": 880,
+   "n": 714
+  },
+  {
+   "stage": "unconvert",
+   "fn": "pivot<root_restore<root_action<root_action",
+   "alloc": 868,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<root_restore<root_action<root_action",
+   "alloc": 868,
+   "n": 12
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<shifted_product<root_action<root_action",
+   "alloc": 868,
+   "n": 48
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<shifted_product<root_action<root_action",
+   "alloc": 868,
+   "n": 168
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<scale<root_action<root_action",
+   "alloc": 868,
+   "n": 84
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_inverse12_virtual_nonzero<phase_inverse12_virtual<look_root_cached<root",
+   "alloc": 855,
+   "n": 6
+  },
+  {
+   "stage": "unconvert",
+   "fn": "rankone_xor<inverse3_virtual<phase_inverse12_virtual_nonzero<phase_inverse12_virtual",
+   "alloc": 858,
+   "n": 3
+  },
+  {
+   "stage": "unconvert",
+   "fn": "phase_classical_parity<phase_inverse12_virtual_nonzero<phase_inverse12_virtual<look_root_cached",
+   "alloc": 858,
+   "n": 96
+  },
+  {
+   "stage": "unconvert",
+   "fn": "clear_flag<look_root_cached<root<root",
+   "alloc": 852,
+   "n": 10
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<reduce<_bez_monic<bez",
+   "alloc": 842,
+   "n": 714
+  },
+  {
+   "stage": "unconvert",
+   "fn": "mul_xor0<dot_cache_core<convert_safe<decode",
+   "alloc": 842,
+   "n": 714
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "zero_flag<absorb_virtual_one<choose<undo",
+   "alloc": 865,
+   "n": 23
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "multiplier<mul24_xor99_zero<multiply_forward99<divide_retained_u",
+   "alloc": 867,
+   "n": 99
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 855,
+   "n": 42
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 861,
+   "n": 15
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "inverse6_init19<inverse6_xor19<inverse_initialized<inverse_initialized",
+   "alloc": 867,
+   "n": 6
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_init19<inverse6_xor19",
+   "alloc": 870,
+   "n": 3
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse6_init19<inverse6_xor19<inverse_initialized",
+   "alloc": 874,
+   "n": 10
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_initialized",
+   "alloc": 873,
+   "n": 30
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<divide_retained_u<absorb_virtual_one<choose",
+   "alloc": 879,
+   "n": 84
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<rank_affine<low_product<low_product",
+   "alloc": 867,
+   "n": 1428
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 860,
+   "n": 45
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_inverse12_virtual_nonzero<phase_inverse12_virtual<divide_retained_u<absorb_virtual_one",
+   "alloc": 866,
+   "n": 6
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse3_virtual<phase_inverse12_virtual_nonzero<phase_inverse12_virtual",
+   "alloc": 869,
+   "n": 9
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_classical_parity<phase_inverse12_virtual_nonzero<phase_inverse12_virtual<divide_retained_u",
+   "alloc": 869,
+   "n": 96
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<absorb_virtual_one<choose<undo",
+   "alloc": 854,
+   "n": 42
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "zero_flag<absorb_even_low_crt<choose<undo",
+   "alloc": 877,
+   "n": 736
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "controlled_linear_xor<absorb_even_low_crt<choose<undo",
+   "alloc": 855,
+   "n": 32
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "multiplier<mul24_xor99_zero<multiply_forward99<divide_fused",
+   "alloc": 879,
+   "n": 3168
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 867,
+   "n": 1344
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<divide_fused<absorb_even_low_crt<choose",
+   "alloc": 879,
+   "n": 2688
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 873,
+   "n": 480
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "retained_prefix<inverse6_retained19<divide_fused<absorb_even_low_crt",
+   "alloc": 879,
+   "n": 192
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "inverse3_inplace<retained_prefix<inverse6_retained19<divide_fused",
+   "alloc": 879,
+   "n": 96
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "inverse6_retained19<divide_fused<absorb_even_low_crt<choose",
+   "alloc": 881,
+   "n": 320
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<divide_fused",
+   "alloc": 881,
+   "n": 1920
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<rebuild<divide_fused<absorb_even_low_crt",
+   "alloc": 879,
+   "n": 384
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<rank_affine<low_product<low_product",
+   "alloc": 879,
+   "n": 23184
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<after<divide_fused<absorb_even_low_crt",
+   "alloc": 879,
+   "n": 1344
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "_fixed_phase<phase_inverse6_quad4<divide_fused<absorb_even_low_crt",
+   "alloc": 876,
+   "n": 8064
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "_ordinary<phase_inverse6_quad4<divide_fused<absorb_even_low_crt",
+   "alloc": 876,
+   "n": 8064
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "_zero_phase<phase_inverse6_quad4<divide_fused<absorb_even_low_crt",
+   "alloc": 876,
+   "n": 128
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "accumulate<low_product<after<divide_fused",
+   "alloc": 879,
+   "n": 252
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "tail_finish<tail_inplace<undo<decode",
+   "alloc": 854,
+   "n": 24
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse_zero_cached12",
+   "alloc": 864,
+   "n": 30
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<cached_inverse<inverse_zero_cached12",
+   "alloc": 870,
+   "n": 12
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "alloc": 873,
+   "n": 6
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 874,
+   "n": 2
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 875,
+   "n": 4
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 876,
+   "n": 10
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "alloc": 873,
+   "n": 2
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<cached_inverse<inverse_zero_cached12<tail_finish",
+   "alloc": 873,
+   "n": 25
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "masked_update<reverse_masked_multiply<tail_finish<tail_inplace",
+   "alloc": 879,
+   "n": 24
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<masked_update<reverse_masked_multiply<tail_finish",
+   "alloc": 879,
+   "n": 84
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_masked_product<reverse_masked_multiply<tail_finish<tail_inplace",
+   "alloc": 868,
+   "n": 24
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "zero_toggle<fresh_zero_flag<term_correction_with_inverse<tail_finish",
+   "alloc": 879,
+   "n": 11
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "term_correction_with_inverse<tail_finish<tail_inplace<undo",
+   "alloc": 869,
+   "n": 1
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "term_correction_with_inverse<tail_finish<tail_inplace<undo",
+   "alloc": 881,
+   "n": 1
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<term_correction_with_inverse<tail_finish<tail_inplace",
+   "alloc": 881,
+   "n": 84
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 861,
+   "n": 15
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_inverse12_virtual_nonzero<phase_inverse12_virtual<erase<tail_finish",
+   "alloc": 867,
+   "n": 6
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse3_virtual<phase_inverse12_virtual_nonzero<phase_inverse12_virtual",
+   "alloc": 870,
+   "n": 3
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_classical_parity<phase_inverse12_virtual_nonzero<phase_inverse12_virtual<erase",
+   "alloc": 870,
+   "n": 96
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse_initialized_flagfree12",
+   "alloc": 865,
+   "n": 15
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "inverse6_initialized17_retire_last<leaf_fast<cached_inverse<inverse_initialized_flagfree12",
+   "alloc": 872,
+   "n": 7
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<inverse6_initialized17_retire_last<leaf_fast<cached_inverse",
+   "alloc": 877,
+   "n": 10
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<cached_inverse<inverse_initialized_flagfree12<tail_inplace",
+   "alloc": 873,
+   "n": 25
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<deferred_multiply<reverse_deferred_multiply<divide",
+   "alloc": 879,
+   "n": 42
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<divide<tail_inplace<undo",
+   "alloc": 867,
+   "n": 42
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "masked_update<reverse_masked_multiply<divide<tail_inplace",
+   "alloc": 879,
+   "n": 12
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<masked_update<reverse_masked_multiply<divide",
+   "alloc": 879,
+   "n": 42
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_masked_product<reverse_masked_multiply<divide<tail_inplace",
+   "alloc": 868,
+   "n": 12
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_inverse12_virtual_nonzero<phase_inverse12_virtual<erase<tail_inplace",
+   "alloc": 866,
+   "n": 6
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_classical_parity<phase_inverse12_virtual_nonzero<phase_inverse12_virtual<erase",
+   "alloc": 869,
+   "n": 192
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<tail_inplace<undo<decode",
+   "alloc": 854,
+   "n": 126
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rankone_xor<cached_inverse<inverse_zero_cached12<inverse_apply_safe",
+   "alloc": 873,
+   "n": 25
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "masked_update<reverse_masked_multiply<multiply<inverse_apply_safe",
+   "alloc": 879,
+   "n": 12
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<masked_update<reverse_masked_multiply<multiply",
+   "alloc": 879,
+   "n": 42
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_masked_product<reverse_masked_multiply<multiply<inverse_apply_safe",
+   "alloc": 868,
+   "n": 12
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "phase_inverse12_virtual_nonzero<phase_inverse12_virtual<erase<inverse_apply_safe",
+   "alloc": 866,
+   "n": 6
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<add_tail_a<add_tail<undo",
+   "alloc": 854,
+   "n": 1386
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "mul_xor0<undo<decode<decode",
+   "alloc": 854,
+   "n": 1386
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<raw_cache<cached_inverse<inverse_initialized_flagfree12",
+   "alloc": 852,
+   "n": 15
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_initialized17_retire_last<leaf_fast<cached_inverse<inverse_initialized_flagfree12",
+   "alloc": 859,
+   "n": 7
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_initialized17_retire_last<leaf_fast<cached_inverse",
+   "alloc": 864,
+   "n": 10
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<cached_inverse<inverse_initialized_flagfree12<controlled_inverse",
+   "alloc": 860,
+   "n": 25
+  },
+  {
+   "stage": "unextract",
+   "fn": "controlled_inverse<extraction_companion<decode<decode",
+   "alloc": 854,
+   "n": 12
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 848,
+   "n": 15
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_inverse12_virtual_nonzero<phase_inverse12_virtual<controlled_inverse<extraction_companion",
+   "alloc": 854,
+   "n": 6
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_virtual<phase_inverse12_virtual_nonzero<phase_inverse12_virtual",
+   "alloc": 857,
+   "n": 3
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_classical_parity<phase_inverse12_virtual_nonzero<phase_inverse12_virtual<controlled_inverse",
+   "alloc": 857,
+   "n": 96
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<step<extraction_companion<decode",
+   "alloc": 866,
+   "n": 2772
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 872,
+   "n": 195
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch<chosen",
+   "alloc": 878,
+   "n": 6
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_init18",
+   "alloc": 881,
+   "n": 3
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 882,
+   "n": 1
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 883,
+   "n": 2
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 884,
+   "n": 5
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 881,
+   "n": 1
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse12_keep_norm",
+   "alloc": 878,
+   "n": 30
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<scale_defer<extraction_companion<decode",
+   "alloc": 884,
+   "n": 126
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch<chosen",
+   "alloc": 884,
+   "n": 6
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_init18",
+   "alloc": 887,
+   "n": 3
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 888,
+   "n": 1
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 889,
+   "n": 2
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 890,
+   "n": 5
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "alloc": 887,
+   "n": 1
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_classical_parity<linear_inverse_character<extraction_companion<decode",
+   "alloc": 878,
+   "n": 1080
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<linear_inverse_character<extraction_companion",
+   "alloc": 876,
+   "n": 252
+  },
+  {
+   "stage": "unextract",
+   "fn": "extraction_companion<decode<decode",
+   "alloc": 854,
+   "n": 12
+  },
+  {
+   "stage": "unextract",
+   "fn": "zero_toggle<extraction_companion<decode<decode",
+   "alloc": 865,
+   "n": 11
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<scalar_step<scalar_step<extraction_companion",
+   "alloc": 854,
+   "n": 1344
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor",
+   "alloc": 853,
+   "n": 84
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor",
+   "alloc": 859,
+   "n": 60
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_initialized17_retire_last<inverse6_initialized18<inverse12_keep_norm<inverse_inplace_reverse19",
+   "alloc": 866,
+   "n": 14
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_initialized17_retire_last<inverse6_initialized18<inverse12_keep_norm",
+   "alloc": 871,
+   "n": 20
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse12_keep_norm",
+   "alloc": 877,
+   "n": 60
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_inplace_reverse19",
+   "alloc": 880,
+   "n": 168
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_partial_inverse6<erase_N_cache<inverse_inplace_reverse19<inverse24_reverse19",
+   "alloc": 865,
+   "n": 12
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_virtual<phase_partial_inverse6<erase_N_cache",
+   "alloc": 868,
+   "n": 6
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_partial_inverse6<erase_N_cache<inverse_inplace_reverse19<inverse24_reverse19",
+   "alloc": 869,
+   "n": 10
+  },
+  {
+   "stage": "unextract",
+   "fn": "accumulator<chain_step<external_node_chain<use_chart_owner",
+   "alloc": 889,
+   "n": 40452
+  },
+  {
+   "stage": "unextract",
+   "fn": "multiplier<mul24_xor99_zero<external_mul_head<step_noL_rev",
+   "alloc": 889,
+   "n": 2376
+  },
+  {
+   "stage": "unextract",
+   "fn": "mcx_dirty<zero_toggle<normalize_first_half<external_node_chain",
+   "alloc": 890,
+   "n": 480
+  },
+  {
+   "stage": "unextract",
+   "fn": "normalize_first_half<external_node_chain<use_chart_owner<external_extraction",
+   "alloc": 890,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "mcx_dirty<zero_toggle<paired_source<source",
+   "alloc": 891,
+   "n": 384
+  },
+  {
+   "stage": "unextract",
+   "fn": "paired_source<source<normalize_first_half<external_node_chain",
+   "alloc": 891,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "mcx_dirty<zero_toggle<paired_source<paired_source",
+   "alloc": 892,
+   "n": 96
+  },
+  {
+   "stage": "unextract",
+   "fn": "paired_source<paired_source<source<normalize_first_half",
+   "alloc": 892,
+   "n": 72
+  },
+  {
+   "stage": "unextract",
+   "fn": "permutation3<paired_source<paired_source<paired_source",
+   "alloc": 892,
+   "n": 48
+  },
+  {
+   "stage": "unextract",
+   "fn": "scale_many<apply<paired_source<paired_source",
+   "alloc": 892,
+   "n": 168
+  },
+  {
+   "stage": "unextract",
+   "fn": "scale_many<apply<apply<paired_source",
+   "alloc": 892,
+   "n": 336
+  },
+  {
+   "stage": "unextract",
+   "fn": "controlled_linear<apply<paired_source<source",
+   "alloc": 892,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<apply",
+   "alloc": 892,
+   "n": 1872
+  },
+  {
+   "stage": "unextract",
+   "fn": "norm_scale3<apply<scale_many<apply",
+   "alloc": 892,
+   "n": 480
+  },
+  {
+   "stage": "unextract",
+   "fn": "scale_many<apply<apply<apply",
+   "alloc": 892,
+   "n": 672
+  },
+  {
+   "stage": "unextract",
+   "fn": "controlled_linear<apply<apply<<lambda>",
+   "alloc": 892,
+   "n": 288
+  },
+  {
+   "stage": "unextract",
+   "fn": "controlled_linear<apply<<lambda><normalize_first_half",
+   "alloc": 892,
+   "n": 288
+  },
+  {
+   "stage": "unextract",
+   "fn": "norm_scale3<apply<paired_source<scale_many",
+   "alloc": 892,
+   "n": 240
+  },
+  {
+   "stage": "unextract",
+   "fn": "norm_scale3<apply<apply<scale_many",
+   "alloc": 892,
+   "n": 240
+  },
+  {
+   "stage": "unextract",
+   "fn": "controlled_linear<apply<scale_many<apply",
+   "alloc": 892,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "correct_subfield<normalize_first_half<external_node_chain<use_chart_owner",
+   "alloc": 892,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<normalize_first_half<external_node_chain<use_chart_owner",
+   "alloc": 892,
+   "n": 504
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<scale_defer<finish_partial_chart<external_node_chain",
+   "alloc": 890,
+   "n": 2520
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 884,
+   "n": 540
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 887,
+   "n": 72
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_xor_noscratch<inverse3_noscratch<inverse_stream_noscratch",
+   "alloc": 890,
+   "n": 36
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse_stream_noscratch",
+   "alloc": 890,
+   "n": 504
+  },
+  {
+   "stage": "unextract",
+   "fn": "retained_prefix<inverse6_consume20_12<chosen<chosen",
+   "alloc": 892,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse3_inplace<retained_prefix<inverse6_consume20_12<chosen",
+   "alloc": 892,
+   "n": 72
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_consume20_12<chosen<chosen<stream_nonzero",
+   "alloc": 892,
+   "n": 264
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_classical_parity<linear_inverse_character<finish_partial_chart<external_node_chain",
+   "alloc": 886,
+   "n": 12960
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<rebuild<linear_inverse_character<finish_partial_chart",
+   "alloc": 884,
+   "n": 288
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<linear_inverse_character<finish_partial_chart",
+   "alloc": 888,
+   "n": 6048
+  },
+  {
+   "stage": "unextract",
+   "fn": "correct_subfield<finish_partial_chart<external_node_chain<use_chart_owner",
+   "alloc": 878,
+   "n": 288
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<finish_partial_chart<external_node_chain<use_chart_owner",
+   "alloc": 878,
+   "n": 1008
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<scale_defer<finish_partial_chart<external_node_chain",
+   "alloc": 878,
+   "n": 1512
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<finish_partial_chart<external_node_chain<use_chart_owner",
+   "alloc": 866,
+   "n": 1008
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_nonzero_consume16<stream_nonzero<chosen<stream",
+   "alloc": 884,
+   "n": 72
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_nonzero_consume16<stream_nonzero",
+   "alloc": 887,
+   "n": 36
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_nonzero_consume16<stream_nonzero<chosen<stream",
+   "alloc": 888,
+   "n": 96
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_classical_parity<linear_inverse_character<finish_partial_chart<external_node_chain",
+   "alloc": 878,
+   "n": 12960
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<linear_inverse_character<finish_partial_chart",
+   "alloc": 876,
+   "n": 3024
+  },
+  {
+   "stage": "unextract",
+   "fn": "finish_partial_chart<external_node_chain<use_chart_owner<external_extraction",
+   "alloc": 866,
+   "n": 144
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_and<finish_partial_chart<external_node_chain<use_chart_owner",
+   "alloc": 875,
+   "n": 120
+  },
+  {
+   "stage": "unextract",
+   "fn": "external_node_chain<use_chart_owner<external_extraction<extraction_companion",
+   "alloc": 865,
+   "n": 288
+  },
+  {
+   "stage": "unextract",
+   "fn": "previous_pole<external_node_chain<use_chart_owner<external_extraction",
+   "alloc": 889,
+   "n": 264
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_and<predicate<clean_zero_phase24<external_node_chain",
+   "alloc": 887,
+   "n": 242
+  },
+  {
+   "stage": "unextract",
+   "fn": "multiplier<mul24_xor99_zero<external_mul_head<external_scalar_step",
+   "alloc": 865,
+   "n": 21780
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 853,
+   "n": 420
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 859,
+   "n": 150
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_initialized17_retire_last<initialized19<inverse12_keep_partial_norm<inverse12_keep_partial_norm",
+   "alloc": 866,
+   "n": 70
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_initialized17_retire_last<initialized19<inverse12_keep_partial_norm",
+   "alloc": 871,
+   "n": 100
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse12_keep_partial_norm",
+   "alloc": 877,
+   "n": 300
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse24_reverse_partial",
+   "alloc": 889,
+   "n": 840
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<erase_norm_with_partial<erase_norm_with_partial",
+   "alloc": 863,
+   "n": 2520
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_and<predicate<clean_zero_phase24<external_node_chain",
+   "alloc": 886,
+   "n": 22
+  },
+  {
+   "stage": "unextract",
+   "fn": "multiplier<mul24_xor99_zero<external_mul_head<external_scalar_step",
+   "alloc": 864,
+   "n": 792
+  },
+  {
+   "stage": "unextract",
+   "fn": "mul_xor0<_shared<unbatch<external_node_chain",
+   "alloc": 864,
+   "n": 168
+  },
+  {
+   "stage": "unextract",
+   "fn": "multiplier<mul24_xor99_zero<unbatch<external_node_chain",
+   "alloc": 864,
+   "n": 1188
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 852,
+   "n": 1050
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<norm_xor_noscratch",
+   "alloc": 858,
+   "n": 375
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_initialized17_retire_last<initialized19<inverse12_keep_partial_norm<inverse12_keep_partial_norm",
+   "alloc": 865,
+   "n": 35
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_initialized17_retire_last<initialized19<inverse12_keep_partial_norm",
+   "alloc": 870,
+   "n": 50
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse12_keep_partial_norm",
+   "alloc": 876,
+   "n": 150
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<inverse24_reverse_partial",
+   "alloc": 888,
+   "n": 420
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<erase_norm_with_partial<erase_norm_with_partial",
+   "alloc": 862,
+   "n": 1260
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<inverse6_zero18_plan<start_inverse_kept",
+   "alloc": 864,
+   "n": 120
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "alloc": 867,
+   "n": 60
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<inverse6_zero18_plan",
+   "alloc": 868,
+   "n": 20
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<inverse6_zero18_plan",
+   "alloc": 869,
+   "n": 40
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<inverse6_zero18_plan",
+   "alloc": 870,
+   "n": 100
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<inverse6_joint18_12extra<inverse6_fixed18<inverse6_zero18_plan",
+   "alloc": 867,
+   "n": 20
+  },
+  {
+   "stage": "unextract",
+   "fn": "multiplier<mul_xor99_zero<reverse_canonical<jet_reverse",
+   "alloc": 889,
+   "n": 1980
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<finish_inverse",
+   "alloc": 877,
+   "n": 600
+  },
+  {
+   "stage": "unextract",
+   "fn": "rankone_xor<tensor_xor_noscratch<mul_xor_noscratch<scale_halves",
+   "alloc": 889,
+   "n": 3360
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<erase_inverse_kept<reverse_canonical",
+   "alloc": 862,
+   "n": 5040
+  }
+ ],
+ "fn_max_alloc": [],
+ "live_at_peak": [],
+ "mark_sites": [],
+ "peak_sites": []
+}

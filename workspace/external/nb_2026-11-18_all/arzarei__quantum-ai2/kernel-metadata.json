@@ -1,0 +1,43 @@
+{
+  "id": "arzarei/quantum-ai2",
+  "id_no": 141581216,
+  "title": "quantum-Ai2",
+  "code_file": "quantum-ai2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "busyaprime/33-qcc-v8-members",
+    "avazaku/gauge-prox-numerical-checkpoints",
+    "heliosli/qcc-circuits-live",
+    "somejoint/qcc-our-chemistry-b143-c60-xor2",
+    "dmitriigluzdov/vqcc-femoco-public-factorization",
+    "manwithacat/vqcc-apache-public-circuits"
+  ],
+  "kernel_sources": [
+    "saddamaditya/narrowed-877q-dqi-and-progressive-r10-chemistry",
+    "dungluongtuan/22-34-lb-reproducible-best-of-public-portfolio",
+    "evgendvorkin/google-quantum-ai-deep-eda-with-analogies",
+    "deleted/141365149",
+    "leoprovorov/the-unbearable-lightness-of-quantum-circuits",
+    "prvsiyan/verifier-guided-quantum-circuit-optimization",
+    "avazaku/gauge-prox-sign-copy-qrom",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit",
+    "heliosli/quantum-ai-v1",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "busyaprime/lb-25-33133-grimoire-33-every-gate-a-pixel",
+    "alexchilton/24-94-lb-verified-three-task-portfolio",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:9a6bcfda6d03b2cd9aa347ee8c1bae62043328ed0f4afe9bda014e4f8bbf9435",
+  "machine_shape": "NvidiaTeslaT4"
+}

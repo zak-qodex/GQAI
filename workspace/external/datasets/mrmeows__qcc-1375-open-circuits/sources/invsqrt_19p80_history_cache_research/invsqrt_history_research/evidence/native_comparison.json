@@ -1,0 +1,42 @@
+{
+  "status": "PAIRED_NATIVE_DIAGNOSTIC_PASS",
+  "not_official_full_domain_verification": true,
+  "rows": [
+    {
+      "label": "recovered_baseline",
+      "sha256": "8233989943672908a385bcc7c45b5808ad2ecc28ea7bc9f6f8d91a149ff5d780",
+      "num_qubits": 63,
+      "static_toffolis": 1447,
+      "diagnostic_mean_toffolis": 1367.9950714111328,
+      "distinct_inputs": 4096,
+      "trials_per_input": 32,
+      "total_trials": 131072,
+      "errors": {
+        "value": 0,
+        "scratch": 0,
+        "phase_tolerance": 0
+      }
+    },
+    {
+      "label": "new_rejected_candidate",
+      "sha256": "a5c447ef6fd3e2fd61a7b5302ea21c1762d4bdd7bc628d8c7b3991a216bad253",
+      "num_qubits": 64,
+      "static_toffolis": 1440,
+      "diagnostic_mean_toffolis": 1361.0145263671875,
+      "distinct_inputs": 4096,
+      "trials_per_input": 32,
+      "total_trials": 131072,
+      "errors": {
+        "value": 0,
+        "scratch": 0,
+        "phase_tolerance": 0
+      }
+    }
+  ],
+  "exact_phase_differences": 0,
+  "native_and_official_files_unchanged": {
+    "source/baseline/official/kickmix/kickmix.so": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+    "source/baseline/official/invsqrt/verify_submission_invsqrt.py": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a"
+  },
+  "seconds": 0.8883709189999536
+}

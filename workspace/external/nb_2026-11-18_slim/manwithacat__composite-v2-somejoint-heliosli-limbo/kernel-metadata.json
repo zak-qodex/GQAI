@@ -1,0 +1,26 @@
+{
+  "id": "manwithacat/composite-v2-somejoint-heliosli-limbo",
+  "id_no": 141071119,
+  "title": "Composite v2 SomeJoint Heliosli Limbo",
+  "code_file": "composite-v2-somejoint-heliosli-limbo.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "manwithacat/limbo2-c120-chemistry-weights"
+  ],
+  "kernel_sources": [
+    "heliosli/quantum-ai-v1",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

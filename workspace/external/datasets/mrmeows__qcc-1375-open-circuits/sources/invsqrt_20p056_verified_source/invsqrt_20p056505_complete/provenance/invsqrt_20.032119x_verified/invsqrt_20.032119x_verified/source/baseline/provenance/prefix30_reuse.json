@@ -1,0 +1,17 @@
+{
+  "status": "VERIFIED_PREFIX_REUSED",
+  "stages": 30,
+  "source_archive": "invsqrt_verified_10805633_balanced63.zip",
+  "source_archive_sha256": "58d01f618d1367f37c168c280e960b3fd21f7339fe4326c64b8fe281ccc447a7",
+  "archive_manifest_all_files_verified": true,
+  "previous_reproduction_sha256": "ac1b2a88055b4cc85562b2de60e22b25d7de3f81535178bd629bcd025fcd87b2",
+  "selected_boundary_kmb_sha256": "6cc13199244541497d811db88c1069941088e3e69897f62d873738e910cfa6d6",
+  "selected_boundary_kmx_sha256": "3e819ba1c67e981468942facd7b52ed0e1245965cfbfac21d669546618121fc0",
+  "canonical_stage02_sha256": "301f4866faf4fe9422319a192ee7455aebc9c75ec9950fdecbc0b100f5f45844",
+  "explanation": "All30 inherited stages and both selected boundary hashes are unchanged. Only the new suffix will be replayed.",
+  "additional_checked_prefix_reference_files": {
+    "overlap71_rank9.kmx": "a2f1270a735f8ab208cc0a323a8eb692a4dc1723b6a287868fed0ab98eec6070",
+    "balanced_native.kmx": "392d294e7b9552e16db59625836d632353d42597b81410be9c07255748c81053",
+    "balanced_native.kmb": "85053d56c736ed1ef47dc6fdb4a3def2c6dbf44c14d528b8e5dfcba2f1d90af2"
+  }
+}

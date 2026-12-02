@@ -1,0 +1,26 @@
+{
+  "id": "manwithacat/ahmed-v3-10-55-a-credited-replication",
+  "id_no": 140778282,
+  "title": "Ahmed v3 10.55: A Credited Replication",
+  "code_file": "ahmed-v3-10-55-a-credited-replication.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "education"
+  ],
+  "dataset_sources": [
+    "ahmedberatozer/df-thc-group-compression-factorization",
+    "kozykappa/quantum-ai-dataset"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

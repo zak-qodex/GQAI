@@ -1,0 +1,19 @@
+{
+  "status": "unknown",
+  "elapsed_seconds": 300.0134035650003,
+  "and_nodes": 7,
+  "targets": [
+    72,
+    63,
+    71,
+    68
+  ],
+  "truth": [
+    "0x32a2e357",
+    "0xfe191fc3",
+    "0xe6be0cd",
+    "0xc32f122b"
+  ],
+  "source": "gate/curvature_table.json; coarse address x<<3",
+  "seed": 92
+}

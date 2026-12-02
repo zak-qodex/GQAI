@@ -1,0 +1,33 @@
+{
+  "official": {
+    "status": "PASS",
+    "score": 107615.29054199396,
+    "toffoli_equivalent": 1708.179214952285,
+    "toffoli_count": 1389.0927911034698,
+    "max_toffoli_count": 1475,
+    "t_count": 1.0,
+    "rotation_count": 44.0,
+    "rotation_eps": 1.8534217822524296e-13,
+    "num_qubits": 63,
+    "reaction_depth": 785,
+    "num_ops": 41468,
+    "verified_shots": 200540928,
+    "worst_error_over_tolerance": 0.9996626562985852,
+    "worst_x": 60,
+    "circuit_sha256": "30b3cf3c9c4caa02b15c96425650f4632a8cbd5976cc1fcbce387d3c5a5a8db7"
+  },
+  "ratio": 19.298133374360912,
+  "previous_cost": 107930.33247729407,
+  "cost_reduction_percent": 0.29189378747292993,
+  "removed_unconditional_toffolis": 5,
+  "targets": {
+    "24": 86532.25958333333,
+    "26": 79875.93192307692
+  },
+  "remaining_reduction_percent": {
+    "24": 19.59111094016286,
+    "26": 25.77641009861188
+  },
+  "new_lookup_toffolis": 186,
+  "new_curvature_core_toffolis": 8
+}

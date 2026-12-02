@@ -1,0 +1,29 @@
+{
+  "id": "anglolodorf/qcc-agentic-qwen-sota-portfolio",
+  "id_no": 142293852,
+  "title": "QCC Agentic Qwen SOTA Portfolio",
+  "code_file": "qcc-agentic-qwen-sota-portfolio.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "heliosli/qcc-circuits-live",
+    "sigmaborov/qcc-frozen-public-v70-portfolio",
+    "yoyobar/qcc-local-sota-20261031"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen2.5-coder/Transformers/3b-instruct/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:9a6bcfda6d03b2cd9aa347ee8c1bae62043328ed0f4afe9bda014e4f8bbf9435",
+  "machine_shape": "NvidiaTeslaT4"
+}

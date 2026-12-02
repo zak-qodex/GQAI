@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "npz_byte_identical_to_8p489364": true,
+  "npz_sha256": "a84cf33a0be090758b39b3bee4f08569552a21d75dd1447cfd7247f3fbc2c9f6",
+  "npz_fields_changed_vs_8p533391": [
+    "W",
+    "H2_I"
+  ],
+  "angle_words_identical": true,
+  "protected_npy_entries_byte_identical": {
+    "H1_I": true,
+    "Hsym_lower": true,
+    "tree_edges": true
+  },
+  "original_official_files_unchanged": true,
+  "official_files": {
+    "official/dfthcsos/FeMoCo76o113e.fcidump": {
+      "sha256": "e5a48af746fd075026dec9e8f5df2d363802a121e8c53af9a0b984bde695e1bd",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/FeMoCo76o113e.fixed_shifts.npz": {
+      "sha256": "7b7facf63fe35a9d9d3d00787ffdb700c863fa845fe4724d7f7c54778151cd87",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/SCORING_README.md": {
+      "sha256": "c2228569f96e58e118419bc32be2be9e33d6abffb8117cb0b91e1fc25b2a0230",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/verify.py": {
+      "sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/__init__.py": {
+      "sha256": "81915e324cc0cade67f52a54b7a51991fd96abaea94d1f8a4d423dae20e57348",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/example_submission/angle_k_reference_circuit.py": {
+      "sha256": "8daccdca69f2d718b0176cd9281803df84a988ea5ac6c167fbb02e461ac2b371",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/scoreinfra/circuits.py": {
+      "sha256": "fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/scoreinfra/costs_prepare.py": {
+      "sha256": "7f1e190c42fc5325f3e6689fbbef51f95b0cb12f1c828cda92b6c088e72206da",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/scoreinfra/dfthc_math.py": {
+      "sha256": "ae82898d47a7a86b96378fb906e0f8a9f46003065cf19c7c09952a123b5b5af8",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/scoreinfra/reference.py": {
+      "sha256": "a2d5a63191d655729e29f0fde1e85fe4630bf896a91a63bb894d8d7daf71ed39",
+      "equal_original_archive": true
+    },
+    "official/dfthcsos/scoreinfra/__init__.py": {
+      "sha256": "be90e0d503d5c20dcac0102af638b9a4ccad0341daa5baa5d49216a259e4516f",
+      "equal_original_archive": true
+    },
+    "official/kickmix/kickmix.so": {
+      "sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+      "equal_original_archive": true
+    },
+    "official/kickmix/LICENSE.txt": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "equal_original_archive": true
+    }
+  },
+  "circuit_files_identical_to_8p533391": {
+    "angle_k_0.kmb": true,
+    "angle_k_1.kmb": true,
+    "angle_k_10.kmb": true,
+    "angle_k_11.kmb": true,
+    "angle_k_12.kmb": true,
+    "angle_k_13.kmb": true,
+    "angle_k_14.kmb": true,
+    "angle_k_15.kmb": true,
+    "angle_k_16.kmb": true,
+    "angle_k_17.kmb": true,
+    "angle_k_18.kmb": true,
+    "angle_k_2.kmb": true,
+    "angle_k_3.kmb": true,
+    "angle_k_4.kmb": true,
+    "angle_k_5.kmb": true,
+    "angle_k_6.kmb": true,
+    "angle_k_7.kmb": true,
+    "angle_k_8.kmb": true,
+    "angle_k_9.kmb": true
+  }
+}

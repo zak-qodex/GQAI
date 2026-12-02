@@ -1,0 +1,68 @@
+{
+  "changed": 2,
+  "records": [
+    {
+      "first": 24470,
+      "stop": 24482,
+      "controls": [
+        58,
+        52
+      ],
+      "target": 40,
+      "reads": [
+        {
+          "line": 24479,
+          "old": "CZ q40 q44 if b341",
+          "extra": "CCZ q58 q52 q44 if b341"
+        },
+        {
+          "line": 24480,
+          "old": "CX q40 q44",
+          "extra": "CCX q58 q52 q44"
+        }
+      ],
+      "original_expected_toffolis": 2.0,
+      "new_expected_toffolis": 1.5,
+      "expected_mean_saving": 0.5,
+      "condition_depth": 0,
+      "proof": "Exact Toffoli conjugation identities; unchanged controls; paired gates in the same classical scope; no other use or write of the product target.",
+      "pass": 0,
+      "old_segment_sha256": "998dd3c167f92e487c8e88b3e67d865c0eea432dc87e7eada64a9d5746440239"
+    },
+    {
+      "first": 25707,
+      "stop": 25719,
+      "controls": [
+        58,
+        52
+      ],
+      "target": 40,
+      "reads": [
+        {
+          "line": 25716,
+          "old": "CZ q40 q44 if b341",
+          "extra": "CCZ q58 q52 q44 if b341"
+        },
+        {
+          "line": 25717,
+          "old": "CX q40 q44",
+          "extra": "CCX q58 q52 q44"
+        }
+      ],
+      "original_expected_toffolis": 2.0,
+      "new_expected_toffolis": 1.5,
+      "expected_mean_saving": 0.5,
+      "condition_depth": 0,
+      "proof": "Exact Toffoli conjugation identities; unchanged controls; paired gates in the same classical scope; no other use or write of the product target.",
+      "pass": 0,
+      "old_segment_sha256": "998dd3c167f92e487c8e88b3e67d865c0eea432dc87e7eada64a9d5746440239"
+    }
+  ],
+  "expected_mean_saving": 1.0,
+  "proof_scope": "Universal operator identities, independent of legal-domain arithmetic; random measurement predicates retain their existing scopes.",
+  "Q": 64,
+  "static_toffolis": 1492,
+  "fine_rotations": 44,
+  "source_sha256": "f8b362a34e0f9e563463e378d5499841eba288cc736b9e50eec362a6ddc85419",
+  "circuit_sha256": "7d0dd75e80c6582780f435602f5299daeaebd415285e41cd3fd9c273fed4a632"
+}

@@ -1,0 +1,222 @@
+{
+  "status": "EXACT_ALL_LEGAL_ALL_NORM_BRANCHES_AND_ALL_OTHER_HMR_PHASES_PASS",
+  "official_verifier": false,
+  "source": "/workspace/scratch/250710674cb0/deliverables/invsqrt20_phase7_graynorm_guard/compiler/partial3_front38_retained_phase7.kmx",
+  "source_sha256": "24391190a63197aa03ca3710f5f4f3a431807de6783c82292f3a284e51195cf6",
+  "source_interval": [
+    46232,
+    46732
+  ],
+  "replacement_interval": [
+    46232,
+    46594
+  ],
+  "all_legal_inputs": 3133452,
+  "independent_norm_outcome_assignments": 32,
+  "all_other_HMR_outcomes": "independent symbolic variables",
+  "all_new_helper_HMR_repairs_Clifford": true,
+  "only_original_independent_norm_outcomes_select_nonlinear_phase_corrections": true,
+  "Q": 63,
+  "static_toffolis": 1417,
+  "T": 1,
+  "rotations": 41,
+  "all_fine_angles_unchanged": true,
+  "exact_expected_Toffoli_saving": 2.5,
+  "branches": [
+    {
+      "norm_assignment": 0,
+      "old_toffoli": 1,
+      "new_toffoli": 1,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 1,
+      "old_toffoli": 15,
+      "new_toffoli": 9,
+      "saving": 6
+    },
+    {
+      "norm_assignment": 2,
+      "old_toffoli": 14,
+      "new_toffoli": 8,
+      "saving": 6
+    },
+    {
+      "norm_assignment": 3,
+      "old_toffoli": 15,
+      "new_toffoli": 10,
+      "saving": 5
+    },
+    {
+      "norm_assignment": 4,
+      "old_toffoli": 7,
+      "new_toffoli": 7,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 5,
+      "old_toffoli": 15,
+      "new_toffoli": 10,
+      "saving": 5
+    },
+    {
+      "norm_assignment": 6,
+      "old_toffoli": 12,
+      "new_toffoli": 10,
+      "saving": 2
+    },
+    {
+      "norm_assignment": 7,
+      "old_toffoli": 15,
+      "new_toffoli": 11,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 8,
+      "old_toffoli": 4,
+      "new_toffoli": 4,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 9,
+      "old_toffoli": 15,
+      "new_toffoli": 10,
+      "saving": 5
+    },
+    {
+      "norm_assignment": 10,
+      "old_toffoli": 14,
+      "new_toffoli": 10,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 11,
+      "old_toffoli": 15,
+      "new_toffoli": 11,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 12,
+      "old_toffoli": 10,
+      "new_toffoli": 10,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 13,
+      "old_toffoli": 15,
+      "new_toffoli": 11,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 14,
+      "old_toffoli": 12,
+      "new_toffoli": 12,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 15,
+      "old_toffoli": 15,
+      "new_toffoli": 12,
+      "saving": 3
+    },
+    {
+      "norm_assignment": 16,
+      "old_toffoli": 8,
+      "new_toffoli": 8,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 17,
+      "old_toffoli": 15,
+      "new_toffoli": 10,
+      "saving": 5
+    },
+    {
+      "norm_assignment": 18,
+      "old_toffoli": 14,
+      "new_toffoli": 10,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 19,
+      "old_toffoli": 15,
+      "new_toffoli": 11,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 20,
+      "old_toffoli": 14,
+      "new_toffoli": 14,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 21,
+      "old_toffoli": 15,
+      "new_toffoli": 11,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 22,
+      "old_toffoli": 12,
+      "new_toffoli": 12,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 23,
+      "old_toffoli": 15,
+      "new_toffoli": 12,
+      "saving": 3
+    },
+    {
+      "norm_assignment": 24,
+      "old_toffoli": 11,
+      "new_toffoli": 11,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 25,
+      "old_toffoli": 15,
+      "new_toffoli": 11,
+      "saving": 4
+    },
+    {
+      "norm_assignment": 26,
+      "old_toffoli": 14,
+      "new_toffoli": 12,
+      "saving": 2
+    },
+    {
+      "norm_assignment": 27,
+      "old_toffoli": 15,
+      "new_toffoli": 12,
+      "saving": 3
+    },
+    {
+      "norm_assignment": 28,
+      "old_toffoli": 17,
+      "new_toffoli": 17,
+      "saving": 0
+    },
+    {
+      "norm_assignment": 29,
+      "old_toffoli": 15,
+      "new_toffoli": 12,
+      "saving": 3
+    },
+    {
+      "norm_assignment": 30,
+      "old_toffoli": 12,
+      "new_toffoli": 14,
+      "saving": -2
+    },
+    {
+      "norm_assignment": 31,
+      "old_toffoli": 15,
+      "new_toffoli": 13,
+      "saving": 2
+    }
+  ],
+  "kmx_sha256": "7c6cc340796268ce698cdac3671e6f9be3e007727e72913999f200bff3c9b1a0",
+  "kmb_sha256": "e6122d2ac7ec6c5b198e39a543f728cd0070465fd997765f58a7d364c1a77145",
+  "seconds": 2.1015520750006544
+}

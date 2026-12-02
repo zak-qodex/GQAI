@@ -1,0 +1,10 @@
+PROPOSAL 17575 CCX start 0 events 321 depth 0
+PROPOSAL 19529 CCX start 18631 events 20 depth 0
+PROPOSAL 19566 CCX start 19530 events 7 depth 0
+PROPOSAL 24480 CSWAP start 24224 events 57 depth 0
+PROPOSAL 24533 CCX start 24524 events 5 depth 0
+PROPOSAL 24839 CCX start 24593 events 111 depth 0
+PROPOSAL 25802 CCX start 25793 events 5 depth 0
+SELECTED 7 7
+DONE {"status": "EXACT_FULL_DOMAIN_HISTORY_PHASE_PASS", "probes": 1333, "proposed": 7, "accepted": 7, "Q": 64, "static_toffolis": 1440, "fine": 41, "mean_saving": 7, "source_sha256": "a0bfeaf07676c5a8fd407a89b3aa95b9d3268b2487c5f8716e494cbf15d165d4", "sha256": "a5c447ef6fd3e2fd61a7b5302ea21c1762d4bdd7bc628d8c7b3991a216bad253", "proof_seconds": 2.0651540750000095}
+BYTE_IDENTICAL_REBUILD; rejected on total cost, not an official verifier PASS

@@ -1,0 +1,208 @@
+{
+  "status": "EXACT_FULL_DOMAIN_PASS",
+  "full_domain_inputs": 3133452,
+  "records": [
+    {
+      "status": "EXACT_FULL_DOMAIN_PASS",
+      "which": "long",
+      "full_domain_inputs": 3133452,
+      "start": 18663,
+      "stop": 19106,
+      "reference_block": [
+        18831,
+        19275
+      ],
+      "sampled_boundary_candidates": [
+        18663
+      ],
+      "physical_mapping": {
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "17": 17,
+        "18": 18,
+        "19": 19,
+        "20": 20,
+        "21": 21,
+        "23": 23,
+        "24": 24,
+        "25": 25,
+        "26": 26,
+        "27": 27,
+        "28": 28,
+        "29": 29,
+        "30": 30,
+        "31": 31,
+        "32": 32,
+        "33": 33,
+        "34": 34,
+        "35": 35,
+        "36": 36,
+        "37": 37,
+        "38": 38,
+        "39": 39,
+        "40": 40,
+        "42": 42,
+        "43": 43,
+        "44": 44,
+        "45": 45,
+        "46": 46,
+        "47": 47,
+        "48": 48,
+        "49": 49,
+        "50": 50,
+        "51": 51,
+        "52": 52,
+        "53": 53,
+        "54": 54,
+        "55": 55,
+        "56": 56,
+        "57": 57,
+        "58": 58,
+        "59": 59,
+        "60": 61,
+        "61": 62,
+        "62": 63,
+        "63": 60
+      },
+      "in_place_target": 47,
+      "original_target": 60,
+      "removed_classical_bit": 338,
+      "removed_repair_index": 31062,
+      "all_endpoint_wires_equal_after_role_swap": true,
+      "retained_measurement_phase_identical": true,
+      "removed_measurement_and_sole_repair_cancel": true,
+      "no_new_measurements": true,
+      "extra_unconditional_toffolis": 0,
+      "source_sha256": "f855ef97efd51fa173bcd4d8d3f97228d4d9147560c0a708d0212ff7baca9d62",
+      "output_sha256": "712e7e08c56bf063de3e1f9538c3b740e0fc2ea4a3a117dc6c1488bcf9dd5abf"
+    },
+    {
+      "status": "EXACT_FULL_DOMAIN_PASS",
+      "which": "leaf",
+      "full_domain_inputs": 3133452,
+      "start": 19095,
+      "stop": 19116,
+      "reference_block": [
+        19275,
+        19297
+      ],
+      "sampled_boundary_candidates": [
+        19095
+      ],
+      "physical_mapping": {
+        "17": 17,
+        "18": 18,
+        "19": 19,
+        "20": 20,
+        "21": 21,
+        "35": 35,
+        "40": 40,
+        "48": 48,
+        "49": 49,
+        "52": 52,
+        "57": 57,
+        "47": 60
+      },
+      "in_place_target": 17,
+      "original_target": 60,
+      "removed_classical_bit": 334,
+      "removed_repair_index": 31047,
+      "all_endpoint_wires_equal_after_role_swap": true,
+      "retained_measurement_phase_identical": true,
+      "removed_measurement_and_sole_repair_cancel": true,
+      "no_new_measurements": true,
+      "extra_unconditional_toffolis": 2,
+      "source_sha256": "712e7e08c56bf063de3e1f9538c3b740e0fc2ea4a3a117dc6c1488bcf9dd5abf",
+      "output_sha256": "f3d4c8c966b86916d09178eda643575534dc7ec7903602d0b7656177248352e3"
+    },
+    {
+      "status": "EXACT_FULL_DOMAIN_PASS",
+      "which": "short2",
+      "full_domain_inputs": 3133452,
+      "start": 19145,
+      "stop": 19156,
+      "reference_block": [
+        19315,
+        19327
+      ],
+      "sampled_boundary_candidates": [
+        19145
+      ],
+      "physical_mapping": {
+        "17": 60,
+        "19": 19,
+        "20": 20,
+        "21": 21,
+        "35": 35,
+        "40": 40,
+        "48": 48,
+        "49": 49,
+        "52": 52,
+        "56": 56,
+        "60": 61,
+        "18": 18
+      },
+      "in_place_target": 19,
+      "original_target": 18,
+      "removed_classical_bit": 336,
+      "removed_repair_index": 31060,
+      "all_endpoint_wires_equal_after_role_swap": true,
+      "retained_measurement_phase_identical": true,
+      "removed_measurement_and_sole_repair_cancel": true,
+      "no_new_measurements": true,
+      "extra_unconditional_toffolis": 1,
+      "source_sha256": "f3d4c8c966b86916d09178eda643575534dc7ec7903602d0b7656177248352e3",
+      "output_sha256": "81b8a745c8819e61b827acfe0b4bcfb87c71c8ae8d0618402cb16c5881b2c47a"
+    },
+    {
+      "status": "EXACT_FULL_DOMAIN_PASS",
+      "full_domain_inputs": 3133452,
+      "start": 19202,
+      "stop": 19206,
+      "old_gates": [
+        "CCX q35 q17 q18",
+        "CX q18 q49",
+        "HMR q18 b0",
+        "CZ q35 q17 if b0"
+      ],
+      "new_gates": [
+        "CCX q35 q17 q49"
+      ],
+      "removed_measurement_phase_coefficient_zero": true,
+      "removed_random_bit_overwritten_at": 19236,
+      "overwrite_unconditional_depth_zero": true,
+      "all_endpoints_equal": true,
+      "extra_toffolis": 0,
+      "source_sha256": "81b8a745c8819e61b827acfe0b4bcfb87c71c8ae8d0618402cb16c5881b2c47a",
+      "output_sha256": "de24be9b6e238d61e416139a36a81929c27e85ad8591739fe4da34c9c756a05c"
+    }
+  ],
+  "source_sha256": "f855ef97efd51fa173bcd4d8d3f97228d4d9147560c0a708d0212ff7baca9d62",
+  "output_sha256": "900aa6423fedd920f47966a20caeed1c858db0f3ee0675be6d38b59fd5a726cc",
+  "Q": 64,
+  "remaining_intervals_above63": [
+    [
+      19195,
+      19199,
+      64
+    ],
+    [
+      19230,
+      19234,
+      64
+    ],
+    [
+      19243,
+      19249,
+      64
+    ]
+  ],
+  "old_static_toffolis": 1480,
+  "new_static_toffolis": 1483,
+  "extra_unconditional_toffolis": 3,
+  "no_new_measurements": true,
+  "kmb_sha256": "ea4b34116eeed1dec4a37c17c86101cb8d78469ac18fda215f0a489885a886d6",
+  "T": 1,
+  "fine": 44
+}

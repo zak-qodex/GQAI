@@ -1,0 +1,26 @@
+{
+  "id": "maoxin123/lb-24-94-chem-weight-refit-on-syed-loaders",
+  "id_no": 143001391,
+  "title": "LB 24.94 | Chem weight refit on Syed loaders",
+  "code_file": "lb-24-94-chem-weight-refit-on-syed-loaders.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "syed3000/vqcc-own-circuit-portfolio"
+  ],
+  "kernel_sources": [
+    "daifanhao/lb-24-94096-c44-and-exact-dqi-product-reuse",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

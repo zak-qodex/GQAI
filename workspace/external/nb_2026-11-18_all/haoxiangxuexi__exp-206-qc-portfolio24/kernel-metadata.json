@@ -1,0 +1,41 @@
+{
+  "id": "haoxiangxuexi/exp-206-qc-portfolio24",
+  "id_no": 142410877,
+  "title": "exp-206-qc-portfolio24",
+  "code_file": "exp-206-qc-portfolio24.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mrmeows/qcc-1375-open-circuits",
+    "alexchilton/qcc-schur-dqi-rebuild",
+    "alexchilton/qcc-llm-gauge",
+    "alexchilton/uncompute-dqi-port",
+    "ahmedberatozer/vqcc-v8-components"
+  ],
+  "kernel_sources": [
+    "mrmeows/21-0-circuits-let-s-all-reach-the-plateau",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "manwithacat/vqcc-quantum-voodoo",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "leotang09/vqcc-t7421-submission",
+    "isabe11am00re/qcc-v49-submission",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "matousakura/best-of-public-portfolio-vqcc-24-0x-class",
+    "heliosli/quantum-ai-v1",
+    "manwithacat/the-real-150k-was-the-friends-we-made",
+    "manwithacat/vqcc-hedge-wizardry-notebook"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

@@ -1,0 +1,23 @@
+Next Page Token = CfDJ8FwkkMkekkBCtzoFDl4Vj7gYk8EcbV-enJXSuY4lcp6CIfa0Pg6o_W0hMBJbriUPUwUe73Tz4YZZX-_5SHFRt1Xmbmtx_3Grre_FcfZGDgic8oaLwoqANkYPulT1cm4-UPiOp0wo-8dzy2RdGOlY7aXlkIX_OqIiVnc
+name                                                     size  creationDate                
+-------------------------------------------------  ----------  --------------------------  
+kickmix/LICENSE.txt                                     11358  2026-10-22 17:40:15.057000  
+kickmix/kickmix.so                                    3220392  2026-10-22 17:40:15.125000  
+sample_submission/dfthcsos/angle_k_0.kmb              1671932  2026-10-22 17:40:15.051000  
+sample_submission/dfthcsos/angle_k_1.kmb              1662896  2026-10-22 17:40:15.066000  
+sample_submission/dfthcsos/angle_k_2.kmb              1665821  2026-10-22 17:40:15.052000  
+sample_submission/dfthcsos/angle_k_3.kmb              1666802  2026-10-22 17:40:15.035000  
+sample_submission/dfthcsos/angle_k_4.kmb              1954082  2026-10-22 17:40:15.095000  
+sample_submission/dfthcsos/angle_k_5.kmb              1948583  2026-10-22 17:40:15.043000  
+sample_submission/dfthcsos/angle_k_6.kmb              1947980  2026-10-22 17:40:14.988000  
+sample_submission/dfthcsos/angle_k_7.kmb              1968527  2026-10-22 17:40:15.165000  
+sample_submission/dfthcsos/angle_k_8.kmb              1957124  2026-10-22 17:40:15.005000  
+sample_submission/dfthcsos/angle_k_9.kmb              1953830  2026-10-22 17:40:15.118000  
+sample_submission/dfthcsos/submission.npz             4537436  2026-10-22 17:40:15.106000  
+sample_submission/dqi.kmb                           886118180  2026-10-22 17:40:32.604000  
+sample_submission/invsqrt.kmb                          579721  2026-10-22 17:40:15.053000  
+verifiable_circuit_compilation.pdf                    1092999  2026-10-22 17:40:12.824000  
+verifiers/LICENSE.txt                                   11358  2026-10-22 17:40:12.570000  
+verifiers/dfthcsos/FeMoCo76o113e.fcidump            128128348  2026-10-22 17:40:16.354000  
+verifiers/dfthcsos/FeMoCo76o113e.fixed_shifts.npz       61028  2026-10-22 17:40:12.643000  
+verifiers/dfthcsos/SCORING_README.md                    22477  2026-10-22 17:40:12.630000  

@@ -1,0 +1,173 @@
+{
+  "device": "mps",
+  "status": "PASS",
+  "scope": "SyedV2 306/292-AND actual loader streams with exact Isabe65ec words. All1363 addresses x2 reachable incoming words x15 streams, every independent HMR phase coefficient. Flat guarded CZ blocks are exactly expanded, original canonical hashes retained. Address/scratch restored, reset only on zero, sign-copy words satisfy bit7==bit6. Narrow reachable forward/reverse proof, not arbitrary-target XOR, generic quantum or DQI proof. New native SDK parity and full original native chemistry remain NOT RUN.",
+  "basis_trajectories": 40890,
+  "phase_method": "Every HMR event has its own formal variable; final phase coefficient of each must vanish. All classical gates are measurement independent; only single-bit-conditioned CZ allowed.",
+  "batches": [
+    {
+      "batch": 0,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 1,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 2,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 3,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 4,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 5,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 6,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 7,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 8,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 9,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 10,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 11,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 12,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 13,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    },
+    {
+      "batch": 14,
+      "value_failures": 0,
+      "phase_failures": 0,
+      "first_value_counterexample": null
+    }
+  ],
+  "seconds": 101.94301391602494,
+  "preregistration": {
+    "case_count": 40890,
+    "addresses": 1363,
+    "reachable_inputs_per_address": 2,
+    "measurement_method": "Independent formal coefficient for every HMR event",
+    "salt": null,
+    "seed": null,
+    "device": "mps",
+    "fallback": false,
+    "implementation_sha256": "38f33a66d5298902de5d871304cfaece271d936e3b42689bb94330b3acda0fcf",
+    "binary_members": {
+      "dfthcsos/angle_k_0.kmb": "956dc0b494a85b72aacc830b45e10e52a65a11454207fb76072b43c050016f8e",
+      "dfthcsos/angle_k_1.kmb": "cf0291d59ba246eb2bbf61f56b7128a69bdca36d740f2bf8487fe4b0fa77c88c",
+      "dfthcsos/angle_k_10.kmb": "8c31a64784c3d0ecb6bf71c5e67a4f27bdf63ce0f4dd4e213ff4ee20029d9ba9",
+      "dfthcsos/angle_k_11.kmb": "402ebdf216abae95c91ae2aee37078a2bbb13ef59bf0db66f4af9f057161e310",
+      "dfthcsos/angle_k_12.kmb": "7707330d587dfc5609e3f2b7ebca3dfacf64afb77d462050457671e80bcc168c",
+      "dfthcsos/angle_k_13.kmb": "451cc5acbe1bbefd0affef3622a7e611eb7d3cd784c6d26a59d7312354f91c39",
+      "dfthcsos/angle_k_14.kmb": "c36fef91c85080a9b686c8c81d995c0569fead3f79960673d7d26ccce9dd3217",
+      "dfthcsos/angle_k_2.kmb": "7d2038cea60c2a9484d51e4ea60521e254dd4c3e2f29133ed62a101a3d088557",
+      "dfthcsos/angle_k_3.kmb": "9937a233c65981c29aa923f2821819dac54faac17a55d1dfc06353bff09ba681",
+      "dfthcsos/angle_k_4.kmb": "063aa910bb8e3f3cd4864762ea4accecc4f043ddf6ab8d55dc3461a858af88fb",
+      "dfthcsos/angle_k_5.kmb": "b381c166926b4196ab26e1a428bf8d530ce18af86453a5c9cb8824a8f0980c99",
+      "dfthcsos/angle_k_6.kmb": "6dd19bf59ca80deacf851f42eeee3d785d8334346642bb94e22c99904060010c",
+      "dfthcsos/angle_k_7.kmb": "2375754fa132843532bf075b56bf9a4d3ab877cedbb8cc22777a59867cd850f8",
+      "dfthcsos/angle_k_8.kmb": "5708aea25df768f3c58daa759af70c5e4cadeb38b7e3680d67e93312cba5607e",
+      "dfthcsos/angle_k_9.kmb": "f1f1cc1cbe2ad7d74a425888bdee3780956c2ba555b12e5f00b2aaf71b6c7cc1",
+      "dfthcsos/submission.npz": "65ec5b26ed58ff7f52793de21c8cca95c84a06ba33279732f934bdcdf5178036"
+    },
+    "canonical_streams": {
+      "0": "40c96d8bb9924da5540c52a6c43c68bc20382aa46e36ca7e872c55d5a280066c",
+      "1": "d8fd33c9b3065df36a8cac764ad197cdc821b623d9ceb3b60d212cb3fe2ee2a8",
+      "2": "3055909535dfe38d45924b542a25b5e11df50997f486c9f43af6514b904c2e59",
+      "3": "0953d7dc3906ee1dd9bc3cf7fe2b297707ca0f7eaaa1797e95b1f6ba6d386e93",
+      "4": "6d21c51981efbaa772262a2b09e4dec5dc3050692b4b54290a78e95d375f8c00",
+      "5": "9b0e25f2bbf99bb0c17d63acfd6be44fe300d9bdb97da45abbda37186279480f",
+      "6": "5eddaef644bf26459a35a05e739f9cbddbb6c4752ad3752e6bb3398dcb3cdf55",
+      "7": "83e765bd59a8a9731019674eed2372d23fd903e92b696e05715fda412cfc916b",
+      "8": "0f15bb76e71e823582cc3b95ec10e032feb2356efdc9e94e4cce275b7a61237a",
+      "9": "c256501f48219050b1a766d3d147c251da2b2a9686fe648007cb77e7a1feafce",
+      "10": "e566ed569218b7eb3bab1bc8758d2003836e36a745a0565a12be245473481392",
+      "11": "9169ca15f57fdf4430dac273df2484011e1f1c4ca623c44f8919438003354e70",
+      "12": "81c31fc49bf1245dcb709cdd3412f995be0ce9ff04b5567e4877d583e3e6c07d",
+      "13": "70706447f2509cdc231c399a84d6ceb6658c667a8c85ca15ba980a7a549eae97",
+      "14": "dd13a75dabdc87be029aa7b2c93849e879497f7ffad7576b1184529b0468192b"
+    },
+    "normalized_streams": {
+      "0": "90df466d1e4d94c2dec0b3724d97f8f9b13e1d27494e987701d489810195b109",
+      "1": "6767038c5d2c84ca15cf41378243e3da06a8943e0b36083e6c33debdfdb8603a",
+      "2": "f181e5bb384c1e211a0cf7fe8eda4e5e50e923a10f0d129032226ab4c204564c",
+      "3": "b24b3cd0f250c470b9f2b3612e47463dfb8b9c433036790d5e3fe845589d114f",
+      "4": "1af61f97b4afe75055ba61e7306ee17d76ff2224cdceed24135ab8787ee83aaa",
+      "5": "edecdadd16309ad71b9735fe5d91cc0e39893eebffc39cc86e19fa0d68fc3ced",
+      "6": "5fff7f7c2f9e9b21a221bc19ac0ea831c2695ad96d347e0c96b79315ef703152",
+      "7": "eb65e09942869fb9b5e2b45a5c84986c902be7fe8b150bd2cf8c62b6a9b7472e",
+      "8": "e22ca83019802e38976bd81dc6d0fc85165065cb6e4af103067838f2e0dfb7ae",
+      "9": "e7d64ac93ca0699934f37df4a4798244d1f5c8015d5c2ce6e1dcf76cf963f31b",
+      "10": "3a7291d34d8fdcf7bc902845a5cf81e50698a7cc34bccf2046a76b5b36193f50",
+      "11": "036651c6824745cd9a2559e37aece6fbfc5ae9a0fb4f4027c30c55c9e633c0ed",
+      "12": "2b7a55dd24aaa243b8f66da4d584c46d060418991e11f49fb108e227aaabe8ba",
+      "13": "4e3d517040e6fb2afce87dbe5d8f1eefcae372bbe1443ba34b4c56dc352d8848",
+      "14": "5af151a8c7cf83f3e4635c48cda6351f2561c9cd0bb07bc96abf25eb8a85b6ac"
+    },
+    "normalization": "Only flat guarded diagonal CZ blocks are expanded to CZ-if-bit for the unchanged formal-phase MPS engine; original text also saved.",
+    "normalization_reader_sha256": "dc7e9c15642ca581a6e4ec2c4708dabc6a575a181394676b19830856fe1eba83",
+    "negative_control": {
+      "batch": 4,
+      "line_index": 1730,
+      "removed": "CZ q61 q10 if b0",
+      "rule": "First single-bit-conditioned CZ in batch4, chosen before either MPS run"
+    },
+    "native_chemistry_attempts": 0,
+    "native_sdk_parity": "PENDING"
+  }
+}

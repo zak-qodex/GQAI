@@ -1,0 +1,23 @@
+{
+  "id": "hayatohikawa/qcc-c8-milestone-public-repro-lb-28-066",
+  "id_no": 145247751,
+  "title": "QCC C8 Milestone Public Repro LB 28.066",
+  "code_file": "qcc-c8-milestone-public-repro-lb-28-066.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "hayatohikawa/qcc-c8-milestone-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

@@ -1,0 +1,2 @@
+candidate blocks 34 toffolis inside 68
+hits 0

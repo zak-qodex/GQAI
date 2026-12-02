@@ -1,0 +1,1153 @@
+# ---- [markdown]
+# The Real $150,000 Was the Friends We Made Along the Way
+
+The best published circuits and compatible [Hedge Wizardry](https://www.kaggle.com/datasets/manwithacat/vqcc-hedge-wizardry) refinements, checked with the official verifiers and assembled into a submission on each manual run. The base frontier comes from [VQCC public circuits (Apache-2.0)](https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits); every selected circuit and adaptation is credited to its source. Code cells are hidden; how it works is at the end. New to the chemistry task? Start with the [chemistry primer](https://www.kaggle.com/code/manwithacat/vqcc-chemistry-primer-df-thc-task-explained).
+# ---- [code] (5367 chars)
+def rank_cost(r):
+    # Cost used to rank a manifest row within its task (lower is better); None if unscored. A DQI cost at one salt is
+    # one draw of its sampled failures (one or two phase errors move R from 1.19126 to 1.19673 / 1.20139), so DQI
+    # ranks by dqi_expected_cost (mean over a 48-draw sweep) when known, else dqi_zero_failure_cost (R floor x Q^2 x
+    # mean Toffolis), else local_task_score (older manifests). invsqrt and chemistry rank by local_task_score.
+    keys = ("dqi_expected_cost", "dqi_zero_failure_cost", "local_task_score") if r.get("task") == "dqi" \
+        else ("local_task_score",)
+    for k in keys:
+        try:
+            v = float(r.get(k) or "nan")
+        except ValueError:
+            continue
+        if v == v:
+            return v
+    return None
+
+def rank_basis(r):
+    # Which column rank_cost used, for the tables
+    if r.get("task") != "dqi":
+        return "default salt"
+    return ("expected (48 draws)" if r.get("dqi_expected_cost") else
+            "zero-failure" if r.get("dqi_zero_failure_cost") else "default salt")
+
+# Tie rule: rows within REL_TIE (relative) of the task's cheapest ranking cost are a tie, and the tie goes to the
+# earliest public circuit (the original). A byte-different copy of a circuit changes the verifier's measurement
+# draw, so it can come out a hair cheaper by noise alone; it should not displace the original's designer.
+import datetime as _dt
+REL_TIE = 1e-5
+
+def public_when(r):
+    # First non-empty, readable public_since / first_known / release_date as UTC (date only = 00:00 UTC); else None
+    for k in ("public_since", "first_known", "release_date"):
+        s = (r.get(k) or "").strip()
+        if not s:
+            continue
+        try:
+            d = _dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        return d.replace(tzinfo=_dt.timezone.utc) if d.tzinfo is None else d.astimezone(_dt.timezone.utc)
+    return None
+
+def rank_order(rows):
+    # Scored rows of one task: first the pick, by a replay in public order (earliest first; missing dates last,
+    # then lowest cost, then sha256) in which a later row takes the pick only by beating it by more than REL_TIE
+    # (so a tie never moves the pick, however other rows move the cheapest); then the rest of the tie group
+    # (cost <= cheapest x (1 + REL_TIE)) in public order; then the others by cost, then sha256
+    scored = [(rank_cost(r), r) for r in rows]
+    scored = [(c, r) for c, r in scored if c is not None]
+    if not scored:
+        return []
+    limit = min(c for c, _ in scored) * (1 + REL_TIE)
+    far = _dt.datetime.max.replace(tzinfo=_dt.timezone.utc)
+    def tie_key(cr):
+        w = public_when(cr[1])
+        return (w is None, w or far, cr[0], cr[1].get("sha256") or cr[1].get("sha12") or "")
+    by_time = sorted(scored, key=tie_key)
+    pick = by_time[0]
+    for cr in by_time[1:]:
+        if pick[0] > cr[0] * (1 + REL_TIE):
+            pick = cr
+    tied = [pick] + [cr for cr in by_time if cr is not pick and cr[0] <= limit]
+    rest = sorted((cr for cr in scored if cr[0] > limit),
+                  key=lambda cr: (cr[0], cr[1].get("sha256") or cr[1].get("sha12") or ""))
+    return [r for _, r in tied + rest]
+
+def pick_best(rows_for_task):
+    # The row to use for a task: rank_order()[0], or None if no row is scored
+    order = rank_order(rows_for_task)
+    return order[0] if order else None
+
+
+import csv, glob, hashlib, json, shutil, sys, time, zipfile
+from math import prod
+from pathlib import Path
+
+T0 = time.monotonic()
+import numpy as np
+import pandas as pd
+from IPython.display import HTML, display
+
+TASK_NAMES = {"invsqrt": "Inverse square root", "dqi": "DQI decoder", "chemistry": "Chemistry (dfthcsos)"}
+
+def show(df, height=None):
+    # A scrollable HTML table: readable on the notebook page, with live links
+    html = df.to_html(index=False, render_links=True, escape=True, float_format=lambda x: f"{x:,.6g}")
+    style = f"max-height:{height}px;overflow:auto;" if height else "overflow:auto;"
+    display(HTML(f'<div style="{style}">{html}</div>'))
+
+INPUT = Path("/kaggle/input")
+WORK = Path("/kaggle/working")
+SUB = Path("/tmp/submission")   # assembled here; only submission.zip and check.json go to Output
+WHEEL_GLOB = "kickmix-*-manylinux*x86_64*.whl"
+# Organisers' reference costs (the score is the geometric mean of reference / ours over the three tasks)
+REFERENCE = {"invsqrt": 2076774.233715282, "dqi": 24439463583672.93, "chemistry": 3355599588.3155375}
+VERIFIER_TASK = {"invsqrt": "invsqrt", "dqi": "dqi", "chemistry": "dfthcsos"}
+
+def find(pattern, root=INPUT):
+    hits = sorted(Path(p) for p in glob.glob(f"{root}/**/{pattern}", recursive=True))  # follows symlinked mounts
+    if not hits:
+        raise FileNotFoundError(f"{pattern} not found under {root}")
+    return hits
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while block := f.read(1 << 20):
+            h.update(block)
+    return h.hexdigest()
+
+def family_sha256(directory):
+    # The dataset's chemistry family hash: SHA-256 of sorted '<relative path>\t<file sha256>\n' lines
+    files = sorted(p for p in Path(directory).rglob("*") if p.is_file())
+    text = "".join(f"{p.relative_to(directory).as_posix()}\t{sha256(p)}\n" for p in files)
+    return hashlib.sha256(text.encode()).hexdigest()
+# ---- [code] (4700 chars)
+EXPECTED_MANIFEST = '8757770f69ed1c77c5972884680d24cfcfaf927fbf0dd318837545b4b12e79c9'
+_m = find("manifest.csv")[0]
+assert sha256(_m) == EXPECTED_MANIFEST, (
+    f"mounted manifest {sha256(_m)[:16]} is not the expected {EXPECTED_MANIFEST[:16]}: the circuits "
+    f"dataset version is stale (still processing?); rerun after it is ready")
+manifest = find("manifest.csv")[0]
+DATA = manifest.parent
+rows = list(csv.DictReader(open(manifest, newline="")))
+print(f"manifest: {manifest} ({len(rows)} circuits, sha256 {sha256(manifest)[:16]}...)")
+
+picks = {}
+for task in REFERENCE:
+    scored = rank_order([r for r in rows if r["task"] == task])  # tie group first, original first
+    picks[task] = scored[0]
+    best_cost = min(rank_cost(r) for r in scored)
+    ties = [r["sha12"] for r in scored[1:] if rank_cost(r) <= best_cost * (1 + REL_TIE)]
+    print(f"{task:9} {len(scored):2} candidates; picked {scored[0]['sha12']} "
+          f"ranking cost {rank_cost(scored[0]):.6e} ({rank_basis(scored[0])}); "
+          f"default-salt cost {float(scored[0]['local_task_score']):.6e}"
+          + (f"; ties within noise, earlier public kept: {', '.join(ties)}" if ties else ""))
+
+# Chemistry: a verified assembly of public parts replaces the best single family only if it is cheaper
+ASSEMBLY = None
+best_json = DATA / "parts" / "assembly_best.json"
+if best_json.is_file():
+    a = json.loads(best_json.read_text())
+    single = float(picks["chemistry"]["local_task_score"])
+    print(f"parts/assembly_best.json: verified {a['verified_cost']:.6e} ({a['verify_date']}) "
+          f"vs best single family {picks['chemistry']['sha12']} {single:.6e}")
+    if a.get("verified_status") == "PASS" and float(a["verified_cost"]) < single:
+        ASSEMBLY = a
+
+shutil.rmtree(SUB, ignore_errors=True)
+SUB.mkdir(parents=True)
+for task, r in picks.items():
+    if task == "chemistry" and ASSEMBLY:
+        fam = SUB / "dfthcsos"
+        fam.mkdir()
+        files = [(ASSEMBLY["npz"]["dataset_path"], ASSEMBLY["npz"]["sha256"], "submission.npz")]
+        files += [(s["dataset_path"], s["file_sha256"], f"angle_k_{s['slot']}.kmb") for s in ASSEMBLY["slots"]]
+        for path, digest, name in files:
+            assert sha256(DATA / path) == digest, f"{path} does not match parts/assembly_best.json"
+            shutil.copyfile(DATA / path, fam / name)
+        authors = sorted({s["author"] for s in ASSEMBLY["slots"]})
+        picks["chemistry"] = {
+            "task": "chemistry", "sha12": "assembled", "sha256": family_sha256(fam),
+            "qubits": ASSEMBLY["qubits"], "local_task_score": str(ASSEMBLY["verified_cost"]),
+            "author": "assembled: loaders " + ", ".join(authors) + "; weights " + ASSEMBLY["npz"]["author"],
+            "notebook_title": "assembly of public chemistry parts (parts/assembly_best.json)",
+            # link the base notebook (the weights' source family), as the headline table does; the
+            # parts and their authors are listed in the chemistry section
+            "source_notebook_url": ASSEMBLY["npz"].get("notebook") or
+                                   "https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits",
+            "source_notebook_version": ASSEMBLY["npz"].get("notebook_version", ""),
+            "release_date": ASSEMBLY["verify_date"],
+            "core_author": ASSEMBLY["word_table_origin"]["author"],
+            "change_summary": f"cheapest public circuit per angle loader with the best weights on word table "
+                              f"{ASSEMBLY['table_key']}", "also_found_in": ""}
+        print(f"chemistry: assembled from {len(files)} dataset files, every SHA-256 checked")
+    elif task == "chemistry":
+        src = DATA / "circuits" / "chemistry" / r["sha12"]
+        assert family_sha256(src) == r["sha256"], f"chemistry family {r['sha12']} does not match the manifest"
+        shutil.copytree(src, SUB / "dfthcsos")
+    else:
+        src = DATA / "circuits" / task / f"{r['sha12']}.kmb"
+        assert sha256(src) == r["sha256"], f"{task} {r['sha12']} does not match the manifest"
+        shutil.copyfile(src, SUB / f"{task}.kmb")
+print("assembled and hash-checked:", sorted(p.name for p in SUB.iterdir()))
+
+pd.set_option("display.max_colwidth", 80)
+display(pd.DataFrame([{"task": t, "candidates": sum(1 for x in rows if x["task"] == t and x["local_task_score"]),
+                       "picked": r["sha12"], "qubits": r.get("qubits"),
+                       "ranking cost": rank_cost(r), "ranked by": rank_basis(r),
+                       "local cost (default salt)": float(r["local_task_score"]), "author": r["author"],
+                       "sha256 checked": True} for t, r in picks.items()]).set_index("task"))
+# ---- [code] (4194 chars)
+HW_VERSIONS = {'HW-01': 1, 'HW-03': 2, 'HW-04': 3, 'HW-05': 4, 'HW-06': 5, 'HW-07': 7, 'HW-08': 8, 'HW-09': 10, 'HW-10': 11, 'HW-11': 12, 'HW-12': 13, 'HW-13': 14, 'HW-14': 15}
+
+hedge_csvs = find('entries.csv')
+assert len(hedge_csvs) == 1, f'expected one Hedge Wizardry entries.csv, got {len(hedge_csvs)}'
+HW_CSV = hedge_csvs[0]
+HW_DIR = HW_CSV.parent
+HW = list(csv.DictReader(open(HW_CSV, newline='')))
+assert len({e['id'] for e in HW}) == len(HW), 'duplicate Hedge Wizardry IDs'
+HEDGE_SELECTED, HEDGE_DECISIONS = {}, []
+unknown = sorted(e['id'] for e in HW if e['id'] not in HW_VERSIONS)
+if unknown:
+    print('Hedge entries awaiting source-version review:', ', '.join(unknown))
+
+for task in REFERENCE:
+    candidates = []
+    for entry in HW:
+        if entry['task'] != task or entry['id'] not in HW_VERSIONS or entry.get('gates_missed', '').strip():
+            continue
+        price = (entry.get('draws_mean_cost_candidate') if task == 'dqi'
+                 else entry.get('local_task_score'))
+        if not price:  # never rank a sampled DQI circuit by one lucky default-salt draw
+            continue
+        price = float(price)
+        if price > 0:
+            candidates.append((price, entry))
+    if not candidates:
+        continue
+    price, entry = min(candidates, key=lambda item: (item[0], item[1]['id']))
+    base = picks[task]
+    base_price = rank_cost(base)
+    decision = {'task': task, 'entry': entry['id'], 'candidate_sha256': entry['candidate_sha256'],
+                'base_sha256': base['sha256'], 'candidate_rank_cost': price,
+                'base_rank_cost': base_price,
+                'basis': '48-draw mean' if task == 'dqi' else 'default-salt verifier',
+                'selected': price < base_price * (1 - REL_TIE)}
+    HEDGE_DECISIONS.append(decision)
+    if not decision['selected']:
+        pass  # base stays ahead; recorded in hedge_blend_used.json (2026-11-01: no section in the page)
+        continue
+    src = HW_DIR / entry['dataset_path']
+    digest = family_sha256(src) if task == 'chemistry' else sha256(src)
+    assert digest == entry['candidate_sha256'], f"{entry['id']}: source bytes differ from entries.csv"
+    if task == 'chemistry':
+        shutil.rmtree(SUB / 'dfthcsos')
+        shutil.copytree(src, SUB / 'dfthcsos')
+        ASSEMBLY = None
+    else:
+        shutil.copyfile(src, SUB / f'{task}.kmb')
+    version = HW_VERSIONS[entry['id']]
+    url = f'https://www.kaggle.com/code/manwithacat/vqcc-hedge-wizardry-notebook/version/{version}'
+    selected = {'task': task, 'entry': entry['id'], 'candidate_sha256': digest,
+                'base_sha256': base['sha256'], 'candidate_rank_cost': price,
+                'base_rank_cost': base_price, 'basis': decision['basis'], 'source_notebook_url': url}
+    HEDGE_SELECTED[task] = selected
+    picks[task] = {
+        'task': task, 'sha12': entry['candidate_sha12'], 'sha256': digest,
+        'qubits': entry['qubits'], 'local_task_score': entry['local_task_score'],
+        'dqi_expected_cost': entry.get('draws_mean_cost_candidate', '') if task == 'dqi' else '',
+        'dqi_zero_failure_cost': '',
+        'author': f"James Barlow ({entry['id']}), adapting {entry['base_author']} {entry['base_sha256'][:12]}",
+        'notebook_title': f"VQCC Hedge Wizardry {entry['id']}: {entry['title']}",
+        'source_notebook_url': url, 'source_notebook_version': str(version),
+        'release_date': entry['date'], 'core_author': entry['base_author'],
+        'core_design': entry['base_lineage'], 'change_summary': entry['card_summary'],
+        'also_found_in': ''}
+    print(f"{task}: selected {entry['id']} {digest[:12]} at {price:.6e} vs base "
+          f"{base['sha12']} at {base_price:.6e} ({decision['basis']}); source SHA checked")
+
+hedge_receipt = {'schema': 'vqcc-friends-hedge-blend-v1',
+                 'entries_sha256': sha256(HW_CSV), 'entries': len(HW),
+                 'unknown_version_entries': unknown, 'decisions': HEDGE_DECISIONS,
+                 'selected': HEDGE_SELECTED}
+(WORK / 'hedge_blend_used.json').write_text(json.dumps(hedge_receipt, indent=2) + '\n')
+# Decisions are saved in hedge_blend_used.json; the page only prints a line when an entry is selected.
+# ---- [code] (720 chars)
+tool_dirs = [Path(p).parent for root in ("/kaggle/usr/lib", "/kaggle/input")
+             for p in sorted(glob.glob(f"{root}/**/kickmix_tools.py", recursive=True))]
+assert tool_dirs, "attach the kickmix_tools utility script"
+sys.path.insert(0, str(tool_dirs[0]))
+import kickmix_tools as kt
+print("kickmix_tools", kt.__version__, "from", tool_dirs[0])
+
+wheel_dir = find(WHEEL_GLOB)[0].parent
+FORK_DIR = kt.install(str(wheel_dir), target="/tmp/kickmix_fork")
+FORK_PROVENANCE = kt.provenance()
+print("fork provenance:", FORK_PROVENANCE)
+ENGINE_DIR = kt.install_engine()  # wheel from kickmix-engine-wheels, checked against its SHA256SUMS
+print("kickmix-engine:", ENGINE_DIR)
+print("competition data:", kt.competition_dir())
+# ---- [code] (9096 chars)
+# Verification reuse: a pick whose exact bytes already have an official-verifier PASS is not re-verified here; the
+# receipt says which report each task relies on. Picks verified here run on kickmix-engine (all three tasks since
+# kickmix-tools v5, 2026-11-03). FORCE_FULL_VERIFY = True (builder: --force-verify) skips reuse
+# and runs the unchanged official verifier on the fork for all three.
+FORCE_FULL_VERIFY = False
+# REUSE_VERIFIED = False (builder: --no-reuse) verifies every pick this run on the default builds (engine timing runs)
+REUSE_VERIFIED = True
+ENGINE_TASKS = ("invsqrt", "dqi", "chemistry")
+
+def verify_build(task):
+    return "fork" if FORCE_FULL_VERIFY or task not in ENGINE_TASKS else "engine"
+
+BUILD_LABEL = {"engine": "kickmix-engine (official verifier file, engine simulator)",
+               "fork": "official verifier (kickmix fork)"}
+
+def _num(x):
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    return v if v == v else None
+
+def reuse_record(task, pick, hedge_selected=None, hedge_entries=(), assembly=None):
+    # The earlier official-verifier PASS for these exact bytes, or None. Sources: the Hedge Wizardry entry that
+    # replaced the pick (its recorded verifier gate, candidate SHA-256 matched); the chemistry parts assembly
+    # (parts/assembly_best.json, verified locally; every file hash-checked when assembled); else the manifest row's
+    # local official-verifier report (local_report_sha256; the file's SHA-256 was checked when it was copied).
+    hw = (hedge_selected or {}).get(task)
+    if hw:
+        e = next((x for x in hedge_entries if x.get("id") == hw["entry"]), None)
+        text = " ".join(((e or {}).get("verifier_result") or "").split())
+        if e and e.get("candidate_sha256") == pick["sha256"] and "verifier PASS" in text \
+                and _num(e.get("local_task_score")):
+            return {"source": f"Hedge Wizardry {e['id']} entry gate", "date": e.get("date", ""),
+                    "report": text[:140], "score": _num(e["local_task_score"]), "qubits": _num(e.get("qubits")),
+                    "toffoli_count": _num(e.get("toffoli_mean")), "metrics": None}
+        return None
+    if task == "chemistry" and assembly:
+        if assembly.get("verified_status") == "PASS" and assembly.get("verifier_report_sha256") \
+                and _num(assembly.get("verified_cost")):
+            return {"source": "parts/assembly_best.json (local official verifier, default salt)",
+                    "date": assembly.get("verify_date", ""),
+                    "report": "report sha256 " + assembly["verifier_report_sha256"][:16] + "…",
+                    "score": _num(assembly["verified_cost"]), "qubits": _num(assembly.get("qubits")),
+                    "toffoli_count": _num(assembly.get("toffoli")), "metrics": None}
+        return None
+    tier = pick.get("local_score_tier") or ""
+    if pick.get("local_report_sha256") and tier.startswith("local official verifier") \
+            and
+...[truncated]...
+eep, or the
+# zero-failure cost); gm is this run's single default-salt draw (2026-10-31: the grader uses its own hidden draw).
+ratios_exp = dict(ratios, dqi=REFERENCE["dqi"] / rank_cost(picks["dqi"]))
+gm_exp = prod(ratios_exp.values()) ** (1 / 3)
+zf = picks['dqi'].get('dqi_zero_failure_cost')  # best case: no failed DQI shots in a draw
+gm_zero = prod(dict(ratios, dqi=REFERENCE['dqi'] / float(zf)).values()) ** (1 / 3) if zf else None
+# Error bounds (2026-11-01). Only DQI's cost depends on the draw: cost = R(k) x Q^2 x Toffolis, k the failed
+# shots of the draw. The pick's 48-draw expected cost over its zero-failure cost is E[R(k)] / R(0); with k
+# Poisson(lam) that fixes lam, so every file with a 48-draw sweep gets a measured final-draw risk.
+R_K = [1.19126, 1.19673, 1.20139, 1.20558, 1.20946, 1.21311, 1.21657]  # R(k), 102,400 shots (verifier)
+def _pois(lam):
+    from math import exp, factorial
+    p = [exp(-lam) * lam ** k / factorial(k) for k in range(len(R_K))]
+    p[-1] += 1 - sum(p)
+    return p
+DQI_RISK = None
+ec = picks['dqi'].get('dqi_expected_cost')
+if zf and ec and float(ec) >= float(zf):
+    target = float(ec) / float(zf)
+    lo, hi = 0.0, 10.0
+    for _ in range(80):  # E[R(k)]/R(0) rises with lam: bisect
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if sum(q * r / R_K[0] for q, r in zip(_pois(mid), R_K)) < target else (lo, mid)
+    lam = (lo + hi) / 2
+    pk = _pois(lam)
+    gm_k = lambda k: prod(dict(ratios, dqi=REFERENCE['dqi'] / (float(zf) * R_K[k] / R_K[0])).values()) ** (1 / 3)
+    DQI_RISK = {"failures_per_draw": lam, "p_none": pk[0], "p_one_or_more": 1 - pk[0],
+                "p_two_or_more": 1 - pk[0] - pk[1], "gm_lucky": gm_k(0), "gm_one": gm_k(1), "gm_two": gm_k(2),
+                "basis": "Poisson fit to the 48-draw expected cost / zero-failure cost (manifest)"}
+print(f"expected geometric mean: {gm_exp:.5f} (DQI {rank_basis(picks['dqi'])}); "
+      f"this run's single default-salt draw: {gm:.5f}")
+checks.to_csv(WORK / "checks.csv")
+# ---- [code] (1060 chars)
+members = [("invsqrt.kmb", SUB / "invsqrt.kmb"), ("dqi.kmb", SUB / "dqi.kmb")]
+members += [(f"dfthcsos/{p.relative_to(SUB / 'dfthcsos').as_posix()}", p)
+            for p in sorted((SUB / "dfthcsos").rglob("*")) if p.is_file()]
+with zipfile.ZipFile(WORK / "submission.zip", "w", zipfile.ZIP_DEFLATED) as z:
+    for name, path in members:
+        z.write(path, name)
+(WORK / "check.json").write_text(json.dumps({
+    "manifest_sha256": sha256(manifest), "submission_sha256": sha256(WORK / "submission.zip"),
+    "geometric_mean_local": gm, "fork": FORK_PROVENANCE,
+    "picks": {t: {k: picks[t][k] for k in ("sha256", "author", "notebook_title", "source_notebook_url",
+                                            "release_date", "local_task_score")} for t in picks},
+    "hedge_blend": globals().get("HEDGE_SELECTED", {}),
+    "chemistry_assembly": ASSEMBLY, "verification": VERIFICATION,
+    "results": {t: r["result"] for t, r in results.items()}}, indent=1, default=str))
+shutil.rmtree(SUB)
+print("wrote", WORK / "submission.zip", "and", WORK / "check.json")
+# ---- [code] (11457 chars)
+LINEAGE_NOTES = {'bce2948ff24e': ("yoyobar's 62-qubit circuit (mrmeows / busyaprime lineage, Ahmed Berat Özer's phase patch)", 'Ehan Mallick: two 3-to-2 AND merges, −2 Toffolis'), 'e3928244a1c1': ("SomeJoint's 892-qubit DQI decoder with flag carry", 'busyaprime: exact product caching and flag rewrites (using our HW-07 ladder); yoyobar: lead-product reuse, −0.46%'), '3aac21436c28': ("Lera's (9, 143, 40) chemistry table and 128-qubit loader emitter; SomeJoint's weights", 'ours (HW-12, HW-13): all 15 angle loaders rebuilt from a systematic GF(2) kernel-relation search with block designs and a layout search, 16,071 → 15,787 Toffolis, −1.8% chemistry'), 'b94b469b148a': ("Lera's (9, 143, 40) chemistry table and 128-qubit loader emitter; sigmaborov's weights", 'ours (HW-12): all 15 angle loaders rebuilt from a systematic GF(2) kernel-relation search, −1.3%')}
+
+# The page's headline: this run's portfolio and the top public circuits per task, from manifest.csv.
+from datetime import datetime, timedelta, timezone
+import html as _html
+
+NOW = datetime.now(timezone.utc)
+def _when(r):
+    s = r.get("public_since") or r.get("release_date") or r.get("first_seen") or ""
+    try:
+        return datetime.fromisoformat(s if len(s) > 10 else s + " 12:00").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+def _a(text, url):
+    t = _html.escape(str(text))
+    return f'<a href="{_html.escape(url)}" target="_blank">{t}</a>' if url else t
+
+all_pass = all(r["result"]["status"] == "PASS" for r in results.values())
+n_reused = sum(1 for r in results.values() if r.get("reused"))
+n_engine = sum(1 for r in results.values() if not r.get("reused") and r.get("build") == "engine")
+n_official = len(results) - n_reused - n_engine
+_how = ([f"{n_official} official verifier run here"] if n_official else []) + (
+    [f"{n_engine} kickmix-engine run here"] if n_engine else []) + (
+    [f"{n_reused} earlier official-verifier report(s) for the exact bytes, named in the receipt"]
+    if n_reused else [])
+badge = ('<span style="color:#cf222e;font-weight:600">VERIFICATION FAILED</span>' if not all_pass else
+         f'<span style="color:#1a7f37;font-weight:600">all three PASS ({"; ".join(_how)})</span>')
+def _b(v, label, p=None, strong=False):
+    w = "700" if strong else "400"
+    return (f'<span style="font-weight:{w}">{v:.5f}</span> <span style="color:#52514e">{label}'
+            + (f', {p:.0%}' if p is not None else '') + '</span>')
+if DQI_RISK:  # error bounds: unlucky / expected / lucky (only DQI depends on the draw)
+    parts = []
+    if DQI_RISK["p_two_or_more"] >= 0.05:
+        parts.append(_b(DQI_RISK["gm_two"], "2 failed DQI shots", DQI_RISK["p_two_or_more"]))
+    parts.append(_b(DQI_RISK["gm_one"], "≥1 failed DQI shot" if DQI_RISK["p_two_or_more"] < 0.05 else "1 failed DQI shot", DQI_RISK["p_one_or_more"] if DQI_RISK["p_two_or_more"] < 0.05 else DQI_RISK["p_one_or_more"] - DQI_RISK["p_two_or_more"]))
+    parts.append(_b(gm_exp, "expected", strong=True))
+    pa
+...[truncated]...
+nd top[0].get("tie") else
+            f"; lead over the next: {top[1]['cost'] / top[0]['cost'] - 1:.3%}" if len(top) > 1 else "")
+    out.append(f'<h4 style="margin:14px 0 4px">{TASK_NAMES[task]}: '
+               f'{REFERENCE[task] / top[0]["cost"]:.4f}× cheaper than the reference{lead}</h4>')
+    out.append('<table style="border-collapse:collapse"><tr style="color:#52514e;text-align:left">'
+               '<th>#</th><th>circuit</th><th>published by</th><th>× cheaper</th><th>cost</th>'
+               '<th>qubits</th><th>released</th><th></th></tr>')
+    for i, t in enumerate(top, 1):
+        new = (t["when"] is not None and NOW - t["when"] < timedelta(hours=24))
+        tags = ("<b>in this submission</b> " if t["picked"] else
+                "tie (within noise; later copy) " if t.get("tie") else "") + (
+            '<span style="background:#fff3b0;padding:0 4px">NEW</span>' if new else "")
+        weight = "font-weight:600;" if t["picked"] else ""
+        when = ("—" if t["when"] is None else
+                f"{t['when']:%d %b}" if t.get("date_only") else f"{t['when']:%d %b %H:%M} UTC")
+        out.append(f'<tr style="{weight}border-top:1px solid #e8e7e2"><td>{i}</td>'
+                   f'<td><code>{_html.escape(t["label"])}</code></td><td>{_a(t["author"], t["url"])}</td>'
+                   f'<td>{REFERENCE[task] / t["cost"]:.4f}</td><td>{t["cost"]:.6g}</td><td>{t["qubits"]}</td>'
+                   f'<td>{when}</td><td>{tags}</td></tr>')
+    out.append("</table>")
+out.append('</div><div style="color:#52514e;margin-top:8px;font-size:13px">24 h / 7 days: how much '
+           'cheaper the best public circuit is now than it was then (— = no change)'
+           + ('; * the dataset is younger than 7 days, so this is since its first day of circuits'
+              if SHORT else '') + '. DQI is ranked by its '
+           '48-draw expected cost, so a lucky single draw cannot win. NEW = released in the last 24 hours.'
+           '</div></div>')
+display(HTML("".join(out)))
+# ---- [code] (6325 chars)
+WALL = time.monotonic() - T0
+receipt = pd.DataFrame([{
+    "task": TASK_NAMES[t], "circuit": picks[t]["sha12"], "sha256": picks[t]["sha256"][:16] + "…",
+    "published by": picks[t]["author"], "version": picks[t]["source_notebook_version"],
+    "verdict": results[t]["result"]["status"], "verification": VERIFICATION[t],
+    "times cheaper than reference": REFERENCE[t] / results[t]["result"]["score"],
+    "link": picks[t]["source_notebook_url"]} for t in REFERENCE])
+show(receipt)
+CHEM_PARTS = None
+if ASSEMBLY:
+    print("Chemistry was assembled from public parts: each angle loader, the weights and the word table's origin")
+    CHEM_PARTS = pd.DataFrame(
+        [{"part": f"angle loader {s['slot']}", "file": s["dataset_path"], "sha256": s["file_sha256"][:16] + "…",
+          "published by": s["author"], "version": s.get("notebook_version", ""),
+          "Toffolis per shot": s.get("toffoli_per_shot_source"), "link": s["notebook"]} for s in ASSEMBLY["slots"]]
+        + [{"part": "weights (submission.npz)", "file": ASSEMBLY["npz"]["dataset_path"],
+            "sha256": ASSEMBLY["npz"]["sha256"][:16] + "…", "published by": ASSEMBLY["npz"]["author"],
+            "version": ASSEMBLY["npz"].get("notebook_version", ""), "Toffolis per shot": None,
+            "link": ASSEMBLY["npz"]["notebook"]},
+           {"part": f"word table {ASSEMBLY['table_key']} (origin)", "file": "parts/word_tables.csv",
+            "sha256": "", "published by": ASSEMBLY["word_table_origin"]["author"], "version": "",
+            "Toffolis per shot": None, "link": ASSEMBLY["word_table_origin"]["notebook"]}])
+    show(CHEM_PARTS)
+# G3 compares this run's verifier with the source record, so it covers only the picks verified this run; a
+# reused pick's cost IS its source record (named in the 'verification' column above).
+ran = [t for t in REFERENCE if not results[t].get("reused")]
+rel = {t: abs(results[t]["result"]["score"] / float(picks[t]["local_task_score"]) - 1) for t in ran}
+G3_NAME = f"G3 every cost verified this run within 1e-9 of its source record ({len(ran)}/3 verified this run)"
+GATES = {
+    "G1 every file matches its listed SHA-256": True,  # asserted when the files were assembled
+    "G2 all three passed (this run: kickmix-engine or the official verifier; or an earlier official-verifier report for the exact bytes)":
+        all(r["result"]["status"] == "PASS" for r in results.values()),
+    G3_NAME: max(rel.values(), default=0.0) <= 1e-9,
+    "G4 notebook wall time under 2 hours": WALL <= 7200,
+}
+show(pd.DataFrame([{"gate": g, "result": "pass" if ok else "FAIL"} for g, ok in GATES.items()]))
+# G3: each cost reproduced exactly at the default salt (the local verifier seeds every shot from the file's
+# SHA-256). This run's default-salt GM is one DQI draw; the grader draws with its own salt, so the headline's
+# error bounds (expected, lucky, unlucky) are the fair summary, not this single draw.
+
+# Headroom: how close each pick is to the verifier's pass/fail limits (from this run
+...[truncated]...
+get("phase_errors") or 0) > 0})
+ch = results["chemistry"]["result"].get("metrics", {})
+for key, lim in (("error_1", E1_MAX), ("error_2", E2_MAX)):
+    if key in ch:
+        m = (lim - ch[key]) * 1000
+        head.append({"task": TASK_NAMES["chemistry"], "check": f"{key} (must stay ≤ 20 mHa)",
+                     "value": f"{ch[key] * 1000:.5f} mHa", "margin": f"{m:.5f} mHa", "tight": m < 0.01})
+if "E_gap" in ch:
+    m = ch["E_gap"] - GAP_FLOOR
+    head.append({"task": TASK_NAMES["chemistry"], "check": "E_gap (must stay above 3.914898)",
+                 "value": f"{ch['E_gap']:.7f}", "margin": f"{m:.2e}", "tight": m < 1e-4})
+hd = pd.DataFrame(head)
+hd["status"] = ["tight" if t else "comfortable" for t in hd.pop("tight")]
+# Headroom: how close each pick is to failing the verifier; 'tight' means a tiny change in the file, the
+# verifier or floating point could flip it.
+show(hd)
+
+# DQI final-salt risk: measured from the pick's 48-draw sweep (DQI_RISK, verify cell) and shown in the
+# headline's error bounds; a DQI Salt Check output covering this file is kept in receipt.json when attached.
+SALT = None
+for f in sorted(glob.glob(f"{INPUT}/**/dqi_salt_check_summary_*.csv", recursive=True)):
+    for r in csv.DictReader(open(f, newline="")):
+        if r.get("circuit") == picks["dqi"]["sha12"]:
+            SALT = dict(r, file=Path(f).name)
+if not GATES[G3_NAME]:
+    print("G3 failed: this run's verifier disagrees with a source record, so treat the local score with care.")
+(WORK / "receipt.json").write_text(json.dumps({
+    "gates": GATES, "verification": VERIFICATION, "geometric_mean_local": gm, "headroom": head, "dqi_salt_check": SALT, "dqi_risk": DQI_RISK, "wall_seconds": WALL, "relative_cost_difference": rel,
+    "submission_sha256": sha256(WORK / "submission.zip"), "manifest_sha256": sha256(manifest),
+    "rows": receipt.to_dict(orient="records"),
+    "chemistry_parts": CHEM_PARTS.to_dict(orient="records") if CHEM_PARTS is not None else None},
+    indent=1, default=str))
+# ---- [markdown]
+## How the public frontier developed
+
+Each point is a public circuit, placed by release time and how many times cheaper it is than the reference (higher is better). The staircase is the frontier: numbered markers are records, darker = later. The second chart shows where each gain came from (left = fewer qubits, down = fewer Toffolis; chemistry plots Toffolis against λ_eff). Every step is listed below and saved as `frontier_steps.csv`.
+# ---- [code] (26821 chars)
+from datetime import datetime, timezone
+import warnings
+# Safety net for chart text: names can carry emoji the chart font lacks (place_label also strips them)
+warnings.filterwarnings("ignore", message=r"Glyph \d+ .* missing from font")
+
+def parse_when(s):
+    # 'YYYY-MM-DD', 'YYYY-MM-DD HH:MM[:SS]' or ISO with offset -> naive UTC datetime; None if blank or unreadable
+    s = (s or "").strip()
+    if not s:
+        return None
+    try:
+        d = datetime.fromisoformat(s if len(s) > 10 else s + " 12:00")
+    except ValueError:
+        return None
+    return d.astimezone(timezone.utc).replace(tzinfo=None) if d.tzinfo else d
+
+def released(r):
+    # When the circuit became public: public_since, falling back to release_date then first_seen (legacy rows)
+    return (parse_when(r.get("public_since")) or parse_when(r.get("release_date"))
+            or parse_when(r.get("first_seen")))
+
+def chart_cost(r):
+    # The cost the charts rank by: as the portfolio ranking (DQI: expected over 48 draws, else zero-failure, else the
+    # default-salt score, because one DQI draw is luck; other tasks: the default-salt score)
+    keys = ("dqi_expected_cost", "dqi_zero_failure_cost", "local_task_score") if r.get("task") == "dqi"             else ("local_task_score",)
+    for k in keys:
+        try:
+            return float(r[k])
+        except (KeyError, TypeError, ValueError):
+            continue
+    return None
+
+def frontier_of(rows, task):
+    # (every scored row of the task in public order, the rows that set a public record)
+    rs = sorted((r for r in rows if r["task"] == task and chart_cost(r) and released(r)),
+                key=lambda r: (released(r), chart_cost(r)))
+    # A record must beat the previous one by more than the tie threshold (1e-5 relative, as REL_TIE in the ranking
+    # rule): a republished copy that differs only by draw noise (e.g. 2366b67cf072, yoyobar's 67482db6c538 with
+    # cancelling Clifford gates removed) is not a new record, and the original keeps the credit.
+    steps, best = [], None
+    for r in rs:
+        c = chart_cost(r)
+        if best is None or c < best * (1 - 1e-5):
+            steps.append(r)
+            best = c
+    return rs, steps
+
+def late_marks(rs):
+    # Late disclosures: [(row, first_known, public)] for rows marked disclosure=late with a dated first_known
+    # earlier than their public time. Drawn as a hollow marker at first_known joined by a dotted line to the public
+    # point, so a hidden lead shows without rewriting the public history.
+    out = []
+    for r in rs:
+        fk, pub = parse_when(r.get("first_known")), released(r)
+        if (r.get("disclosure") or "") == "late" and fk and pub and fk < pub:
+            out.append((r, fk, pub))
+    return out
+
+def date_locator(lo, hi, mdates):
+    # About five ticks from the plotted span; fixed Day/Hour locators (AutoDateLocator warns on some spans)
+    span_h = max((hi - lo).total_seconds() / 3600, 1)
+    return (mdates.DayLocator(interval=max(1, round(span_h / 
+...[truncated]...
+and repaints only each panel's upper layers, in the order Axes.draw uses, then the title.
+    # Animated artists are left out of canvas.draw() (matplotlib's blitting rule); set_visible would not do:
+    # the inset-zoom indicator draws even when hidden. The title is still empty here, so it is not in it.
+    upper = {ax: [c for c in ax.get_children() if c.get_zorder() >= 2] for ax in axes}
+    for c in [c for cs in upper.values() for c in cs]:
+        c.set_animated(True)
+    fig.canvas.draw()
+    background = fig.canvas.copy_from_bbox(fig.bbox)
+    renderer = fig.canvas.get_renderer()
+    size = fig.canvas.get_width_height()
+    images = []
+    for k in range(len(events) + HOLD):  # the last record held for HOLD more frames
+        frame(k)
+        fig.canvas.restore_region(background)
+        for ax in axes:
+            for c in sorted(upper[ax], key=lambda c: c.get_zorder()):  # stable, as Axes.draw sorts
+                if c.get_visible():
+                    c.draw(renderer)
+        title.draw(renderer)
+        images.append(Image.frombuffer("RGBA", size, bytes(fig.canvas.buffer_rgba()), "raw", "RGBA", 0, 1)
+                      .convert("RGB"))  # opaque: RGB quantises to the GIF palette better (as PillowWriter)
+    gif = WORK / "frontier_path.gif"
+    images[0].save(gif, save_all=True, append_images=images[1:], duration=400, loop=0)  # 2.5 frames/s
+    plt.close(fig)
+    b64 = base64.b64encode(gif.read_bytes()).decode()
+    display(HTML(f'<img src="data:image/gif;base64,{b64}" alt="DQI and chemistry frontier paths replayed '
+                 f'in public order" style="max-width:100%">'))
+    print(f"frontier_path.gif: {len(events)} records, {gif.stat().st_size / 1e6:.2f} MB (Output tab)")
+except Exception as e:  # the static charts above carry the same information
+    plt.close("all")
+    print(f"animation skipped ({type(e).__name__}: {e})")
+
+steps_df = pd.DataFrame(step_rows)
+show(steps_df, height=420)
+steps_df.to_csv(WORK / "frontier_steps.csv", index=False)
+# ---- [markdown]
+## Public-circuits dataset frontier
+
+This short summary is generated from this run's public-circuits dataset history. It also names any Hedge Wizardry overlay selected for the assembled portfolio. Its percentages compare task costs, not portfolio-score changes or leaderboard scores. The bounded fact packet is saved in the Output tab for independent review.
+# ---- [code] (5974 chars)
+#!/usr/bin/env python3
+# Copyright 2026 James Barlow
+# SPDX-License-Identifier: Apache-2.0
+"""Build a bounded, source-linked fact packet from a completed Friends run.
+
+This is read-only: it never calls an LLM or changes the verifier, circuit picks,
+or notebook. The packet is the proposed interface for optional commentary.
+
+Usage: python3 scripts/friends_commentary_facts.py OUTPUT_DIR --out PACKET.json
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+from collections import defaultdict
+from datetime import datetime, timedelta
+from pathlib import Path
+
+
+def read_time(value: str) -> datetime | None:
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return None
+
+
+def short_record(row: dict, previous: dict | None) -> dict:
+    ratio = float(row["times cheaper than reference"])
+    prior_ratio = float(previous["times cheaper than reference"]) if previous else None
+    return {
+        "task": row["task"],
+        "public_since_utc": row["public since"],
+        "sha12": row["circuit"],
+        "author": row["published by"],
+        "source_notebook": row["link"],
+        "qubits": int(row["qubits"]),
+        "ratio_to_reference": ratio,
+        "previous_sha12": previous["circuit"] if previous else None,
+        "task_cost_reduction_pct_vs_previous": round(100 * (1 - prior_ratio / ratio), 6) if prior_ratio else None,
+        "source_change_summary": row["what this file changes"].strip() or None,
+    }
+
+
+def build_packet(output_dir: Path) -> dict:
+    check = json.loads((output_dir / "check.json").read_text())
+    rows = list(csv.DictReader((output_dir / "frontier_steps.csv").open(newline="")))
+    by_task: dict[str, list[dict]] = defaultdict(list)
+    for row in rows:
+        by_task[row["task"]].append(row)
+    latest = max((t for row in rows if (t := read_time(row["public since"]))), default=None)
+    cutoff = latest - timedelta(hours=24) if latest else None
+    records = []
+    recent = []
+    omitted = 0
+    for task, history in by_task.items():
+        if not history:
+            continue
+        records.append(short_record(history[-1], history[-2] if len(history) > 1 else None))
+        task_recent = []
+        for previous, row in zip([None, *history[:-1]], history):
+            when = read_time(row["public since"])
+            if cutoff and when and when >= cutoff:
+                task_recent.append(short_record(row, previous))
+        omitted += max(0, len(task_recent) - 2)
+        recent.extend(task_recent[-2:])
+    recent.sort(key=lambda x: (x["public_since_utc"], x["task"], x["sha12"]))
+    return {
+        "schema": "friends-frontier-commentary-facts-v1",
+        "manifest_sha256": check["manifest_sha256"],
+        "source_output": output_dir.name,
+        "latest_public_step_utc": latest.isoformat() if latest else None,
+        "recent_window": "24 hours before the latest public frontier step, not the notebook run time",
+        "recent_step_limit_per_task": 2,
+        "recent_steps_omitted": omitted,
+        "current_portfolio": {
+            task: {"sha12": pick["sha256"][:12], "author": pick["author"], "source_notebook": pick["source_notebook_url"]}
+            for task, pick in check["picks"].items()
+        },
+        "hedge_blend": check.get("hedge_blend", {}),
+        "current_frontier_records": records,
+        "recent_frontier_steps": recent,
+        "commentary_boundaries": [
+            "The source_change_summary is provenance text, not an independently proved mechanism.",
+            "Task cost reductions are computed from the two verified ratio-to-reference values; do not call them portfolio GM gains.",
+            "The portfolio score in check.json is local/hosted notebook arithmetic, not a competition leaderboard score.",
+            "Every factual claim in generated prose must point to a SHA-12 or source notebook in this packet.",
+        ],
+    }
+
+
+def render_summary(packet: dict) -> str:
+    lines = ["### Public-circuits dataset frontier", ""]
+    stamp = packet["latest_public_step_utc"]
+    lines.append(f"Latest recorded dataset step: {stamp} UTC. This summary comes from the "
+                 "attached public-circuits dataset and its verified cost records.")
+    lines.extend(["", "| Task | Current public record | Previous record | Task cost reduction |", "| --- | --- | --- | ---: |"])
+    for r in packet["current_frontier_records"]:
+        gain = r["task_cost_reduction_pct_vs_previous"]
+        gain_label = f"{gain:.3f}%" if gain is not None else "—"
+        lines.append(f"| {r['task']} | [{r['author']} `{r['sha12']}`]({r['source_notebook']}) "
+                     f"({r['public_since_utc']} UTC) | `{r['previous_sha12'] or '—'}` | {gain_label} |")
+    lines.extend(["", "These percentages compare each task with its previous public record. "
+                  "They are not changes in the portfolio geometric mean or observed leaderboard scores."])
+    for task, selected in packet.get("hedge_blend", {}).items():
+        gain = 100 * (1 - selected["candidate_rank_cost"] / selected["base_rank_cost"])
+        lines.extend(["", f"The blend selects [{selected['entry']} `{selected['candidate_sha256'][:12]}`]"
+                      f"({selected['source_notebook_url']}) for {task}: {gain:.4f}% lower task cost than "
+                      f"`{selected['base_sha256'][:12]}` on {selected['basis']}. The official verifier "
+                      "checks the selected circuit in this run."])
+    return "\n".join(lines) + "\n"
+
+
+
+
+from IPython.display import Markdown, display
+
+commentary_dir = Path('/kaggle/working')
+commentary_packet = build_packet(commentary_dir)
+commentary_text = render_summary(commentary_packet)
+(commentary_dir / 'frontier_commentary_facts.json').write_text(
+    json.dumps(commentary_packet, indent=2, ensure_ascii=False) + '\n')
+(commentary_dir / 'frontier_commentary.md').write_text(commentary_text)
+display(Markdown(commentary_text))
+# ---- [markdown]
+## New circuits in the dataset (latest day)
+
+Every circuit added to the public-circuits dataset on its latest day, whether or not it set a record, with its
+standing against the task's current pick. Costs are local official-verifier task costs (DQI: the ranking cost
+named in the basis column); percentages compare task costs only.
+# ---- [code] (2024 chars)
+import pandas as pd
+from IPython.display import display, HTML
+import html as _html
+
+_days = sorted({(r.get('first_seen') or '')[:10] for r in rows if r.get('first_seen')})
+_latest = _days[-1] if _days else None
+_task_names = {'invsqrt': 'Inverse square root', 'dqi': 'DQI decoder', 'dfthcsos': 'Chemistry (dfthcsos)',
+               'chemistry': 'Chemistry (dfthcsos)'}
+_new = []
+for r in rows:
+    if not _latest or (r.get('first_seen') or '')[:10] != _latest:
+        continue
+    t = r.get('task')
+    c = rank_cost(r)
+    _order = rank_order([x for x in rows if x.get('task') == t])  # the dataset's pick, before any Hedge overlay
+    pk = _order[0] if _order else None
+    pc = rank_cost(pk) if pk else None
+    if pk and r.get('sha256') == pk.get('sha256'):
+        standing = 'current pick'
+    elif c is None or pc is None:
+        standing = 'unscored'
+    else:
+        d = c / pc - 1
+        standing = 'tie with pick' if abs(d) <= REL_TIE else (f'{d:+.3%} vs pick' if d > 0 else f'beats pick by {-d:.3%}')
+    url = r.get('source_notebook_url') or ''
+    ver = r.get('source_notebook_version') or ''
+    who = _html.escape(r.get('author') or 'unknown')
+    link = f'<a href="{_html.escape(url)}">{who}</a>' + (f' v{_html.escape(str(ver))}' if ver else '') if url else who
+    _new.append({'Task': _task_names.get(t, t), 'Circuit': f'<code>{_html.escape(r.get("sha12") or r.get("sha256", "")[:12])}</code>',
+                 'Source': link, 'Public': (r.get('public_since') or r.get('release_date') or '')[:16],
+                 'Qubits': r.get('qubits') or '',
+                 'Task cost': f'{c:,.2f}' if c is not None else 'unscored',
+                 'Basis': rank_basis(r) if t == 'dqi' else 'default salt',
+                 'Standing': standing})
+if not _new:
+    print('No new circuits in the latest dataset release.')
+else:
+    _df = pd.DataFrame(_new).sort_values(['Task', 'Public'])
+    display(HTML(f'<p>{len(_df)} circuits first seen on {_latest} (UTC).</p>' + _df.to_html(index=False, escape=False)))
+# ---- [markdown]
+## Chemistry: progress on the current word table
+
+New to the chemistry task? The [VQCC chemistry primer](https://www.kaggle.com/code/manwithacat/vqcc-chemistry-primer-df-thc-task-explained) explains the factorization, the angle loaders (QROM lookup tables), word tables and the cost model in one place. This section shows only where the current word table stands; every table's history and per-loader data are in the dataset's `parts/` folder.
+# ---- [code] (18816 chars)
+# Copyright 2026 James Barlow
+# SPDX-License-Identifier: Apache-2.0
+# AI-assisted (Claude, Anthropic), under the repository owner's direction.
+# Chemistry word tables: stable labels, lineage and frontier forensics (2026-10-31).
+#
+# A word table is the 8-bit angle data the angle loaders k (ANGLE_k QROMs) write; it splits into one block of words per
+# angle loader. The parts ledger's T00, T01, ... labels are ranks (cheapest family first) and change between versions;
+# the W-labels here are stable: W01, W02, ... in order of first public appearance (first_release, ties by table_sha256),
+# assigned once in scripts/chem_word_table_registry.json, never reused or renumbered.
+#
+# Pure functions of parts rows (dicts of strings, as csv.DictReader gives) and the registry; standard library only.
+# scripts/chem_parts_ledger.py imports this module to write the label and lineage columns, and
+# scripts/build_friends_composite_notebook.py embeds this file's text in the notebook (so no __future__ import, no
+# top-level side effects, and every helper name starts with wt_ to stay clear of the notebook's own names).
+import json as _wt_json
+
+WT_FORMAT = "W{:02d}"
+WT_SCHEME = ("W-labels: one per distinct word table (table_sha256), numbered W01, W02, ... in order of first public "
+             "appearance (first_release; a date alone counts as 00:00; ties by table_sha256). Assigned once, never "
+             "reused or renumbered; new tables are appended.")
+
+
+def wt_when(s):
+    # Sort key of a release string: 'YYYY-MM-DD' counts as 00:00 (as release_key in chem_parts_ledger.py)
+    s = (s or "").strip()
+    if not s:
+        return "9999-99-99 99:99"
+    return s + " 00:00" if len(s) == 10 else s[:16]
+
+
+def wt_blocks(t):
+    # Block hashes of a word_tables.csv row, one per angle loader k
+    return [b for b in (t.get("block_words_sha256") or "").split(";") if b]
+
+
+def wt_shape(t):
+    return tuple(str(t.get(c, "")) for c in ("rows", "J", "brot", "slots"))
+
+
+def wt_num(label):
+    return int(str(label)[1:])
+
+
+def wt_describe(e):
+    rbc = ", ".join(str(e.get(c, "?")) for c in ("R", "B", "C"))
+    return (f"{e.get('first_author') or '?'}, first public {e.get('first_release') or '?'}; (R, B, C) = ({rbc}); "
+            f"J = {e.get('J')}, brot = {e.get('brot')}, {e.get('rows')} rows, {e.get('slots')} angle loaders")
+
+
+def wt_assign(registry, tables, shapes=None, today=""):
+    # New registry: the old entries unchanged, then every table not yet in it, numbered on in order of first public
+    # appearance. tables: word_tables.csv rows; shapes: {table_sha256: {'R','B','C'}} of each table's first family.
+    reg = {"scheme": WT_SCHEME, "tables": [dict(e) for e in (registry or {}).get("tables", [])]}
+    known = {e["table_sha256"] for e in reg["tables"]}
+    n = max((wt_num(e["label"]) for e in reg["tables"]), default=0)
+    new = {t["table_sha256"]: t for t in tables if t["table_sha256"] not in known}
+    for sha in sorted(new, key=lambda s: (wt_when(new[s].get("first_release"
+...[truncated]...
+IND_COL)]
+        if pts:
+            ax.scatter(xs([p[0] for p in pts]), ys([p[0] for p in pts]), s=52, zorder=4,
+                       color=KIND_COL.get(kind, MUTED), edgecolors="white", linewidths=1.4,
+                       label=kind if kind != "first record" else "first circuit on the table")
+    if cur["from"] > min(xs(on)):
+        ax.axvline(cur["from"], color=MUTED, ls=":", lw=1)
+        ax.text(cur["from"], 0.02, f" {lab} takes the frontier", transform=ax.get_xaxis_transform(),
+                fontsize=8.5, color=MUTED)
+    for r in tsteps[:-1]:
+        ax.annotate(r["author"], (released(r), ys([r])[0]), xytext=(6, -12), textcoords="offset points",
+                    fontsize=8, color=MUTED)
+    ax.annotate(f"now: {best['author']}\n{ref / chart_cost(best):.4f}×", (released(best), ys([best])[0]),
+                xytext=(-8, 10), textcoords="offset points", ha="right", fontsize=9, color=INK)
+    ax.set_title(f"Chemistry on {lab}: times cheaper than the reference (higher is better)", loc="left")
+    ax.set_ylabel("× cheaper than reference")
+    ax.grid(axis="y", color="#e8e7e2", lw=0.8)
+    loc = date_locator(min(xs(on)), t_end, mdates)
+    ax.xaxis.set_major_locator(loc)
+    ax.xaxis.set_major_formatter(mdates.ConciseDateFormatter(loc))
+    ax.legend(loc="lower right", frameon=False, fontsize=8.5)
+    fig.tight_layout()
+    plt.show()
+    lin = pd.DataFrame([{"released (UTC)": f"{rec['when']:%Y-%m-%d %H:%M}", "circuit": rec["circuit"],
+                         "published by": rec["author"], "what changed": rec["kind"], "detail": rec["detail"],
+                         "× reference": round(ref / rec["cost"], 6),
+                         "cheaper than the record before": gain(rec["cost_before"], rec["cost"]) if rec["cost_before"] else ""}
+                        for rec in trecs])
+    lin.to_csv(WORK / "chemistry_current_table.csv", index=False)
+    print(f"Records on {lab} (also saved as chemistry_current_table.csv):")
+    show(lin.iloc[::-1], height=300)
+# ---- [markdown]
+### How the frontier moved between word tables
+
+The best public chemistry cost over time, coloured by the word table that held it (stable labels W01, W02, … by first public appearance); numbered markers are the switches, listed on the right.
+# ---- [code] (5877 chars)
+# Best public chemistry cost over time, coloured by the word table that held it; each switch between tables is
+# numbered and listed on the right. From manifest.csv and parts/: a new dataset version redraws it.
+from datetime import timedelta
+if not (DATA / "parts" / "word_table_blocks.csv").is_file():
+    print("this dataset version has no stable word-table labels (parts/word_table_blocks.csv): chart skipped")
+else:
+    t_by_lab = {t["stable_label"]: t for t in wt_tables}
+    recs = wt_frontier(chem_steps, fam_by_sha, t_by_key, lab_by_key, released, chart_cost)
+    spells, switches = wt_held(recs), wt_switches(recs)
+    cur = spells[-1]
+    labs = list(dict.fromkeys(s["label"] for s in spells))
+    HUES = ["#eda100", "#1baf7a", "#eb6834", BLUE]  # the latest four tables; the house blue is the current
+    OLD = ["#b8b7b0", "#8c8a85"]
+    col = {lab: (HUES[len(HUES) - len(labs) + i] if i >= len(labs) - len(HUES)
+                 else OLD[i % 2]) for i, lab in enumerate(labs)}
+    fig, (ax, side) = plt.subplots(1, 2, figsize=(15, 5.6), gridspec_kw={"width_ratios": [2.1, 1]})
+    t_now = max(released(r) for r in rows if r["task"] == "chemistry" and released(r))
+    # The last few switches are small and close together: they get a magnified inset (upper right is empty,
+    # because cost only falls)
+    z0 = switches[max(0, len(switches) - 4)]["when"] - timedelta(hours=3) if len(switches) > 4 else None
+    inset = ax.inset_axes([0.40, 0.40, 0.58, 0.55]) if z0 else None
+
+    def draw_path(a, numbers):
+        for s in spells:
+            sr = [r for r in recs if r["label"] == s["label"] and s["from"] <= r["when"] and
+                  (s["to"] is None or r["when"] < s["to"])]
+            xs = [r["when"] for r in sr] + [s["to"] or t_now]
+            ys = [r["cost"] / 1e6 for r in sr] + [sr[-1]["cost"] / 1e6]
+            a.step(xs, ys, where="post", color=col[s["label"]], lw=2.2, zorder=3)
+            a.scatter([r["when"] for r in sr], [r["cost"] / 1e6 for r in sr], s=14, color=col[s["label"]],
+                      zorder=4, linewidths=0)
+        for i, r in enumerate(switches, 1):
+            prev = recs[recs.index(r) - 1]
+            a.plot([r["when"], r["when"]], [prev["cost"] / 1e6, r["cost"] / 1e6], color=col[r["label"]],
+                   lw=2.2, zorder=3)
+            a.scatter([r["when"]], [r["cost"] / 1e6], s=95, color=col[r["label"]], edgecolors="white",
+                      linewidths=1.5, zorder=5)
+            if numbers(r):
+                a.annotate(str(i), (r["when"], r["cost"] / 1e6), xytext=(0, 10), textcoords="offset points",
+                           ha="center", fontsize=8.5, color=INK, fontweight="bold", zorder=6)
+        a.grid(axis="y", color="#e8e7e2", lw=0.8)
+
+    draw_path(ax, lambda r: z0 is None or r["when"] < z0)
+    first = spells[0]
+    ax.annotate(first["label"], (first["from"], recs[0]["cost"] / 1e6), xytext=(4, 8), textcoords="offset points",
+                fontsize=8.5, color=MUTED)
+    end_ax = inset if inset is not None else ax
+    if inset is not None:
+        draw_path(inset, lambda r: r["when"] >= z0)
+        zr = [r for r in recs if r["when"] >= z0] + [recs[recs.index(r) - 1] for r in recs[1:] if r["when"] >= z0][:1]
+        lo, hi = min(r["cost"] for r in zr) / 1e6, max(r["cost"] for r in zr) / 1e6
+        inset.set_xlim(z0, t_now + (t_now - z0) * 0.04)
+        inset.set_ylim(lo - 0.12 * (hi - lo), hi + 0.12 * (hi - lo))
+        inset.tick_params(labelsize=7.5)
+        iloc = date_locator(z0, t_now, mdates)
+        inset.xaxis.set_major_locator(iloc)
+        inset.xaxis.set_major_formatter(mdates.ConciseDateFormatter(iloc))
+        for s_ in ("top", "right"):
+            inset.spines[s_].set_visible(True)
+        inset.set_title(f"from {z0:%d %b %H:%M} magnified", fontsize=8, color=MUTED, loc="left",
+                        fontweight="normal")
+        ind = ax.indicate_inset_zoom(inset, edgecolor=MUTED, alpha=0.6)
+        for c in (ind[1] if isinstance(ind, tuple) else getattr(ind, "connectors", None)) or []:
+            c.set(alpha=0.3, lw=0.6)
+    end_ax.annotate(f"now: {cur['label']}, cost {recs[-1]['cost'] / 1e6:.2f}M", (recs[-1]["when"], recs[-1]["cost"] / 1e6),
+                    xytext=(-8, -16), textcoords="offset points", ha="right", fontsize=8.5, color=INK)
+    ax.set_title("Best public chemistry cost, coloured by the word table that held it", loc="left", pad=18)
+    ax.text(0, 1.02, f"{len(recs)} records on {len(labs)} word tables; numbered markers are the switches "
+            f"listed on the right", transform=ax.transAxes, fontsize=9, color=MUTED)
+    ax.set_ylabel("cost, millions (lower is better)")
+    ax.grid(axis="y", color="#e8e7e2", lw=0.8)
+    loc = date_locator(recs[0]["when"], t_now, mdates)
+    ax.xaxis.set_major_locator(loc)
+    ax.xaxis.set_major_formatter(mdates.ConciseDateFormatter(loc))
+    side.axis("off")
+    side.set_title("Switches between word tables", loc="left", pad=18)
+    y = 0.97
+    for i, r in enumerate(switches, 1):
+        gain = r["cost"] / r["cost_before"] - 1
+        head = f"{i}.  {r['from_label']} → {r['label']}   {r['when']:%d %b %H:%M}   {gain:+.2%}"
+        kind = r["kind"] + (f" ({len(r['changed_loaders'])} of {t_by_lab[r['label']]['slots']} blocks new)"
+                            if r["kind"].endswith("same shape") else "")
+        body = (f"{kind}; {r['author']}\ncost {r['cost_before'] / 1e6:.2f}M → {r['cost'] / 1e6:.2f}M")
+        side.scatter([0.015], [y - 0.012], s=60, color=col[r["label"]], transform=side.transAxes,
+                     clip_on=False)
+        side.text(0.05, y, head, transform=side.transAxes, fontsize=9, color=INK, va="top",
+                  fontweight="bold")
+        side.text(0.05, y - 0.045, body, transform=side.transAxes, fontsize=8.2, color=MUTED, va="top",
+                  linespacing=1.25)
+        y -= 0.122
+    fig.tight_layout()
+    plt.show()
+# ---- [markdown]
+## What didn't work
+
+Negative results are part of the frontier: a measured dead end, with its numbers and the condition that would reopen it, saves everyone else the day it cost. [VQCC Negative Results](https://www.kaggle.com/datasets/manwithacat/vqcc-chemistry-negative-results) collects them for all three tasks, ours and those others have reported, each credited and linked to its evidence. Check it before starting an idea, and please share your own: post them in the discussion (or comment on the dataset) and we will add them with credit.
+# ---- [markdown]
+## Context: the leaderboard versus the public frontier
+
+*Secondary analysis, for motivation; not frontier work.* The history charts above follow the **public-circuits dataset**. This run's selected portfolio may also include a public Hedge Wizardry refinement, recorded separately. The Kaggle leaderboard holds teams' own submissions, most of them never published. The chart compares the dataset frontier with the leaderboard over time, using aggregate snapshots in `leaderboard/leaderboard_summary.csv` (counts and scores only, no team names).
+# ---- [code] (7847 chars)
+THRESHOLDS = (26, 25, 24, 23, 22.5)
+RANKS = {'score_1st': 1, 'score_10th': 10, 'score_50th': 50, 'score_100th': 100}
+
+def _tcol(t: float) -> str:
+    return "teams_ge_" + str(t).replace(".", "_")
+
+
+def interpolate_rank(row: dict, gm: float) -> int | None:
+    """Approximate rank of a score `gm` on a snapshot from its aggregate columns only (no full leaderboard):
+    piecewise-linear in the number of teams at or above a score, through the known (score, teams at or above) points
+    (the ranked scores, medal lines, thresholds and the median), then 1 + that count. None if gm is below every known
+    point (the rank is then only bounded)."""
+    def f(x):
+        try:
+            return float(x)
+        except (TypeError, ValueError):
+            return None
+    n = f(row.get("teams"))
+    pts = []
+    for col, k in RANKS.items():
+        if f(row.get(col)) is not None:
+            pts.append((f(row[col]), k))
+    for medal in ("gold", "silver", "bronze"):
+        if f(row.get(f"score_{medal}")) is not None and f(row.get(f"{medal}_rank")) is not None:
+            pts.append((f(row[f"score_{medal}"]), f(row[f"{medal}_rank"])))
+    for th in THRESHOLDS:
+        if f(row.get(_tcol(th))) is not None:
+            pts.append((float(th), f(row[_tcol(th)])))
+    if f(row.get("median")) is not None and n:
+        pts.append((f(row["median"]), n / 2))
+    if not pts:
+        return None
+    pts.sort(key=lambda p: (-p[0], p[1]))
+    # enforce monotone counts (a lower score never has fewer teams at or above it)
+    mono, hi = [], 0.0
+    for s, c in pts:
+        hi = max(hi, c)
+        mono.append((s, hi))
+    if gm > mono[0][0]:
+        return 1
+    for (s_hi, c_hi), (s_lo, c_lo) in zip(mono, mono[1:]):
+        if s_lo <= gm <= s_hi:
+            if gm in (s_hi, s_lo):  # on a known point: it ties the teams there, ranked with them
+                return max(1, round(c_hi if gm == s_hi else c_lo))
+            c = c_hi + (c_lo - c_hi) * (s_hi - gm) / (s_hi - s_lo)  # teams strictly above gm, interpolated
+            return max(1, round(c) + 1)
+    if gm == mono[-1][0]:
+        return max(1, round(mono[-1][1]))
+    return None
+
+
+
+# From leaderboard/leaderboard_summary.csv (aggregates per leaderboard snapshot) and manifest.csv: a new dataset
+# version redraws it with no notebook change. Older dataset versions without the file skip the section.
+import matplotlib.dates as mdates
+import matplotlib.pyplot as plt
+from matplotlib.transforms import blended_transform_factory
+BLUE, INK, MUTED = "#2a78d6", "#0b0b0b", "#52514e"
+lb_path = DATA / "leaderboard" / "leaderboard_summary.csv"
+if not lb_path.is_file():
+    print("This dataset version has no leaderboard/leaderboard_summary.csv: leaderboard comparison skipped.")
+else:
+    lb = pd.read_csv(lb_path)
+    lb["t"] = pd.to_datetime(lb["snapshot_utc"])
+    lb = lb.sort_values("t").reset_index(drop=True)
+    last = lb.iloc[-1]
+
+    # The public frontier GM over time: best single public circuit per task as each one became public
+...[truncated]...
+=(-10, 0), textcoords="offset points", ha="right",
+                va="center", fontsize=9, color=INK)
+    below = lb[lb["median"] < lo]
+    if len(below):
+        ax.text(0.01, 0.02, f"median team below the axis until {below['t'].iloc[-1]:%d %b %H:%M}",
+                transform=ax.transAxes, fontsize=8, color=MUTED)
+    ax.set_ylim(lo, hi)
+    ax.set_xlim(lb["t"].iloc[0] - pd.Timedelta(hours=3), pd.Timestamp(t1) + pd.Timedelta(hours=2))
+    ax.set_ylabel("leaderboard score (geometric mean; higher is better)")
+    ax.grid(axis="y", color="#e8e7e2", lw=0.8)
+    loc = date_locator(lb["t"].iloc[0].to_pydatetime(), t1, mdates)
+    ax.xaxis.set_major_locator(loc)
+    ax.xaxis.set_major_formatter(mdates.ConciseDateFormatter(loc))
+    ax.legend(loc="lower right", fontsize=8.5, frameon=False)
+    ax.set_title(f"The leaderboard and the public frontier ({len(lb)} snapshots, {int(last['teams']):,} teams now)",
+                 loc="left")
+    fig.tight_layout()
+    plt.show()
+
+    n = (int(last["frontier_rank"]) if pd.notna(last.get("frontier_rank")) and pd.notna(last.get("frontier_gm"))
+         and abs(float(last["frontier_gm"]) - gm_exp) < 5e-6 else interpolate_rank(last.to_dict(), gm_exp))
+    when = f"{last['t']:%d %b %Y %H:%M} UTC"
+    place = f"about #{n:,}" if n else "below the median team"
+    display(HTML(
+        f'<p style="font-size:14px">The best public portfolio (GM {gm_exp:.5f}) would place <b>{place} of '
+        f'{int(last["teams"]):,} teams</b> on the leaderboard of {when}.</p>'
+        '<p style="color:#52514e">How to read it: the gap shows how far the leading teams are ahead of anything '
+        'published. The leaderboard scores use the hosted DQI draw; the frontier GM is the expected cost from '
+        'our local verification (DQI at its expected cost), so a difference of about 0.15% (one DQI failure more '
+        'or less) is draw noise, not ground gained or lost.</p>'))
+    lb.drop(columns="t").to_csv(WORK / "leaderboard_summary.csv", index=False)
+# ---- [markdown]
+## Credits
+
+The base circuits are credited public work under Apache 2.0. A selected Hedge Wizardry refinement credits both its base author and James Barlow's change. The first table names the exact files used in this blend. The second table lists every circuit in the separate public-circuits dataset; it is saved as `credits.csv` (and `credits.parquet`) in the Output tab.
+# ---- [code] (1835 chars)
+# Everything here comes from manifest.csv, so a new dataset version updates the credits with no notebook change.
+COLS = {"task": "task", "sha12": "circuit", "qubits": "qubits", "local_task_score": "local cost",
+        "author": "published by", "notebook_title": "notebook", "source_notebook_version": "version",
+        "release_date": "date", "core_author": "core design by", "core_design": "core design",
+        "change_summary": "what this file changes", "source_notebook_url": "link"}
+
+def credit_table(records):
+    df = pd.DataFrame([{COLS[k]: r.get(k, "") for k in COLS} for r in records])
+    df["local cost"] = pd.to_numeric(df["local cost"], errors="coerce")
+    df["also used in"] = [len([u for u in (r.get("also_found_in") or "").split(";") if u]) for r in records]
+    return df
+
+print("The circuits in this submission:")
+picked = credit_table([picks[t] for t in ("invsqrt", "dqi", "chemistry")])
+picked["task"] = picked["task"].map(TASK_NAMES)
+show(picked)
+if CHEM_PARTS is not None:
+    print("The chemistry entry is an assembly; its parts and their authors:")
+    show(CHEM_PARTS)
+
+ranked = sorted((r for r in rows if rank_cost(r) is not None),
+                key=lambda r: (list(REFERENCE).index(r["task"]), rank_cost(r)))
+everything = credit_table(ranked)
+print(f"Every public circuit in the dataset ({len(everything)}), cheapest first within each task:")
+show(everything, height=420)
+everything.to_csv(WORK / "credits.csv", index=False)
+try:
+    everything.to_parquet(WORK / "credits.parquet", index=False)
+except Exception as ex:  # parquet needs pyarrow or fastparquet
+    print("credits.parquet not written:", ex)
+print("Tooling: kickmix and the official verifiers by Google Quantum AI (their own terms); the kickmix fork, "
+      "kickmix_tools and the circuits dataset by manwithacat, AI-assisted (Claude).")
+# ---- [markdown]
+## How this notebook works
+
+> **A compilation, not a method.** It adds no circuits of its own. For analysis, use the dataset [VQCC public circuits (Apache-2.0)](https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits): every public circuit, its local score, credits and, for chemistry, the factorization and its metrics.
+
+- **Selection.** Start with the cheapest public circuit per task from `manifest.csv`, then consider hash-checked Hedge Wizardry entries from the attached `entries.csv`. invsqrt and chemistry rank by `local_task_score` (official verifier, default salt). DQI ranks by `dqi_expected_cost`, the mean over a 48-draw salt sweep (else the zero-failure cost for base rows); a Hedge DQI entry without a matched-draw mean is not selected. Its cost R × Q² × Toffolis depends on how many sampled shots fail, and one draw is luck. Costs within 1e-5 relative are a tie: in public order, a later circuit takes a task only by beating the current pick by more than that, so the original keeps it against copies that differ by noise.
+- **Chemistry from parts.** When `parts/assembly_best.json` lists a cheaper verified combination of public angle loaders and weights than any single published entry, it is built from the dataset files and every part's author is credited.
+- **Checks.** Every file is checked against its listed SHA-256, then verified at full official settings: the competition's own verifier code run by our Rust [kickmix-engine](https://github.com/manwithacat/kickmix-engine) (from the [engine wheels dataset](https://www.kaggle.com/datasets/manwithacat/kickmix-engine-wheels)), which reproduces the official verifier's results field for field (status, cost and every metric, checked on PASS and FAIL controls), installed offline via [`kickmix_tools`](https://www.kaggle.com/code/manwithacat/kickmix-tools); the kickmix fork that loads the circuits comes from the [fork wheels dataset](https://www.kaggle.com/datasets/manwithacat/kickmix-fork-wheels). Setting `FORCE_FULL_VERIFY = True` runs the unchanged official verifier on all three. A pick whose exact bytes already have an official-verifier PASS (the dataset's local report, the parts assembly's, or a Hedge Wizardry entry's verifier gate) is not verified again; the receipt names the report each task relies on and its date. Output includes `submission.zip`, `check.json`, `checks.csv`, and the Hedge decision receipt.
+- **The official score** comes from Kaggle's grader with its own DQI draw; ours is a preview. The [salt-check notebook](https://www.kaggle.com/code/manwithacat/dqi-salt-check-public-frontier) measures how far DQI moves between draws.
+- **Updates.** Run a new notebook version after the public dataset changes to refresh the picks, charts, credits and commentary. Automatic reruns are currently off; Kaggle scheduling is a separate notebook setting.

@@ -1,0 +1,26 @@
+{
+  "protected_raw_NPY_sha256": {
+    "H1_I.npy": "7d330c793cc3f69fa3e8fde6fb92fb0beb228b988263c87a129b482d1b5cc6e5",
+    "Hsym_lower.npy": "36ccc4a1c76660ca82a2ba2c6dc6802e8f26b8bf5dbcbc610479e9ba8279f11b",
+    "tree_edges.npy": "e5715b7e43e456271a966711075f6f18f80f4f1a64d49de8e2c536c0f17ebb26"
+  },
+  "protected_raw_NPY_byte_identical_to_reference": true,
+  "submission_npz_sha256": "0d74e281b4d510ee4567bf8e5a476bd64f1d351e3f269f44173b6965f90bd9c6",
+  "raw_NPZ_identical_to_recovered_tuned_RouteA": true,
+  "changed_relative_to_original_R10": [
+    "W",
+    "H2_I",
+    "angle_words"
+  ],
+  "unchanged_relative_to_original_R10": [
+    "U",
+    "H1_I",
+    "Hsym_lower",
+    "tree_edges",
+    "brot"
+  ],
+  "changed_one_body_words_relative_to_original_R10": 2781,
+  "two_body_angle_words_byte_identical_to_original_R10": true,
+  "official_report_candidate_hashes_match_packaged_files": true,
+  "official_native_binary_sha256": "a4cfa552b242d6625239f2a1d03b92c9cff54efcfa019ac7af3eba75d8064a7d"
+}

@@ -1,0 +1,128 @@
+{
+  "fixtures": [
+    {
+      "shape": [
+        4,
+        400,
+        128,
+        8
+      ],
+      "stats": {
+        "T": 520,
+        "Q": 115
+      },
+      "budget": {
+        "R": 4,
+        "B": 400,
+        "C": 128,
+        "brot": 8,
+        "V": 1600,
+        "angle_rows": 1676,
+        "effective_rank_upper": 512,
+        "fixed_T": 17341,
+        "Q": 440,
+        "T_budget": 37101,
+        "lambda_req": 24.21344970731002,
+        "ratio_at_47p68": 4.3111744197167985,
+        "inner_temp": 321,
+        "outer_temp": 96,
+        "persistent": 87,
+        "angle_T_per_call_bound": 520,
+        "angle_T_bound": 19760,
+        "angle_width": 115,
+        "angle_temporary": 72,
+        "lowbits": 5,
+        "J": 4,
+        "K": 19,
+        "high_cache": 46,
+        "low_cache_computations": 26,
+        "lookup_method": "paired_universal",
+        "status": "RESOURCE_SCREEN_ONLY"
+      },
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 1676,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 72,
+        "all_HMR_assignments": "2^72",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 520,
+        "Q": 115
+      },
+      "native_T": 520.0,
+      "missing_phase_correction_rejected": true,
+      "chemistry_PASS": false
+    },
+    {
+      "shape": [
+        65,
+        60,
+        30,
+        8
+      ],
+      "stats": {
+        "T": 3963,
+        "Q": 54
+      },
+      "budget": {
+        "R": 65,
+        "B": 60,
+        "C": 30,
+        "brot": 8,
+        "V": 3900,
+        "angle_rows": 3976,
+        "effective_rank_upper": 1950,
+        "fixed_T": 8194,
+        "Q": 663,
+        "T_budget": 158788,
+        "lambda_req": 3.7546006677429187,
+        "ratio_at_47p68": 0.6685019503907416,
+        "inner_temp": 543,
+        "outer_temp": 185,
+        "persistent": 88,
+        "angle_T_per_call_bound": 3963,
+        "angle_T_bound": 150594,
+        "angle_width": 55,
+        "angle_temporary": 11,
+        "lowbits": null,
+        "J": 4,
+        "K": 19,
+        "high_cache": 0,
+        "low_cache_computations": 3963,
+        "lookup_method": "prefix_ANF_DFS",
+        "status": "RESOURCE_SCREEN_ONLY"
+      },
+      "proof": {
+        "status": "PASS",
+        "all_addresses": 3976,
+        "arbitrary_target_bits": 32,
+        "all_target_assignments": "2^32",
+        "independent_HMR_outcomes": 3963,
+        "all_HMR_assignments": "2^3963",
+        "zero_phase_for_every_outcome": true,
+        "all_scratch_zero": true,
+        "CCX_unconditional": true,
+        "CCX": 3963,
+        "Q": 54
+      },
+      "native_T": 3963.0,
+      "missing_phase_correction_rejected": true,
+      "chemistry_PASS": false
+    }
+  ],
+  "canonical_gauge_tests": [
+    {
+      "brot": 7,
+      "rows": 1036,
+      "max_decoded_signed_vector_difference": 8.326672684688674e-16
+    },
+    {
+      "brot": 8,
+      "rows": 1036,
+      "max_decoded_signed_vector_difference": 7.494005416219807e-16
+    }
+  ]
+}

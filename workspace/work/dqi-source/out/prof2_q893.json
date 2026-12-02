@@ -1,0 +1,317 @@
+{
+ "file": "/home/zbradshaw/dqi-source/q893.kmx",
+ "shots": 2048,
+ "seed": 11,
+ "mean_total": 407445.31640625,
+ "value_errors": 0,
+ "phase_errors": 0,
+ "rows": [
+  {
+   "stage": "mask_projection",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "initial",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "extract",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "extract/inverse24 norm",
+   "static": 1974,
+   "mean": 1974.0,
+   "segments": 47
+  },
+  {
+   "stage": "extract/(gap)",
+   "static": 51797,
+   "mean": 51797.0,
+   "segments": 309
+  },
+  {
+   "stage": "extract/inverse24 scalar",
+   "static": 2726,
+   "mean": 2726.0,
+   "segments": 47
+  },
+  {
+   "stage": "extract/inverse24 products",
+   "static": 3290,
+   "mean": 3290.0,
+   "segments": 47
+  },
+  {
+   "stage": "extract/multiply v",
+   "static": 2970,
+   "mean": 2970.0,
+   "segments": 30
+  },
+  {
+   "stage": "extract/inverse12 norm",
+   "static": 690,
+   "mean": 690.0,
+   "segments": 46
+  },
+  {
+   "stage": "extract/inverse12 scalar",
+   "static": 782,
+   "mean": 782.0,
+   "segments": 46
+  },
+  {
+   "stage": "extract/inverse12 products",
+   "static": 1150,
+   "mean": 1150.0,
+   "segments": 46
+  },
+  {
+   "stage": "synthesis",
+   "static": 2856,
+   "mean": 2856.0,
+   "segments": 1
+  },
+  {
+   "stage": "synthesis/inverse12 norm",
+   "static": 30,
+   "mean": 30.0,
+   "segments": 2
+  },
+  {
+   "stage": "synthesis/(gap)",
+   "static": 29295,
+   "mean": 29295.0,
+   "segments": 6
+  },
+  {
+   "stage": "synthesis/inverse12 scalar",
+   "static": 36,
+   "mean": 36.0,
+   "segments": 2
+  },
+  {
+   "stage": "synthesis/inverse12 products",
+   "static": 50,
+   "mean": 50.0,
+   "segments": 2
+  },
+  {
+   "stage": "convert",
+   "static": 1439,
+   "mean": 1439.0,
+   "segments": 1
+  },
+  {
+   "stage": "convert/head_pivot",
+   "static": 744,
+   "mean": 744.0,
+   "segments": 62
+  },
+  {
+   "stage": "convert/(gap)",
+   "static": 55197,
+   "mean": 55064.9990234375,
+   "segments": 76
+  },
+  {
+   "stage": "convert/aligned_route",
+   "static": 3012,
+   "mean": 3012.0,
+   "segments": 26
+  },
+  {
+   "stage": "convert/full_head_product_stream",
+   "static": 588,
+   "mean": 588.0,
+   "segments": 4
+  },
+  {
+   "stage": "scan",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "scan/gf_iadd",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 8050
+  },
+  {
+   "stage": "scan/(gap)",
+   "static": 44275,
+   "mean": 44264.18798828125,
+   "segments": 8050
+  },
+  {
+   "stage": "unconvert",
+   "static": 6150,
+   "mean": 6150.0,
+   "segments": 1
+  },
+  {
+   "stage": "unconvert/head_pivot",
+   "static": 600,
+   "mean": 600.0,
+   "segments": 50
+  },
+  {
+   "stage": "unconvert/(gap)",
+   "static": 67053,
+   "mean": 52001.72900390625,
+   "segments": 74
+  },
+  {
+   "stage": "unconvert/aligned_route",
+   "static": 3024,
+   "mean": 3024.0,
+   "segments": 24
+  },
+  {
+   "stage": "unconvert/full_head_product_stream",
+   "static": 588,
+   "mean": 588.0,
+   "segments": 4
+  },
+  {
+   "stage": "unsynthesis",
+   "static": 54674,
+   "mean": 38456.017578125,
+   "segments": 1
+  },
+  {
+   "stage": "unsynthesis/inverse12 norm",
+   "static": 45,
+   "mean": 45.0,
+   "segments": 3
+  },
+  {
+   "stage": "unsynthesis/(gap)",
+   "static": 3714,
+   "mean": 3449.984375,
+   "segments": 9
+  },
+  {
+   "stage": "unsynthesis/inverse12 scalar",
+   "static": 53,
+   "mean": 53.0,
+   "segments": 3
+  },
+  {
+   "stage": "unsynthesis/inverse12 products",
+   "static": 75,
+   "mean": 75.0,
+   "segments": 3
+  },
+  {
+   "stage": "unextract",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "unextract/inverse12 norm",
+   "static": 15,
+   "mean": 15.0,
+   "segments": 1
+  },
+  {
+   "stage": "unextract/(gap)",
+   "static": 56818,
+   "mean": 51590.3876953125,
+   "segments": 205
+  },
+  {
+   "stage": "unextract/inverse12 scalar",
+   "static": 17,
+   "mean": 17.0,
+   "segments": 1
+  },
+  {
+   "stage": "unextract/inverse12 products",
+   "static": 25,
+   "mean": 25.0,
+   "segments": 1
+  },
+  {
+   "stage": "unextract/companion_normalize",
+   "static": 6314,
+   "mean": 6314.0,
+   "segments": 11
+  },
+  {
+   "stage": "unextract/companion_fused_chart",
+   "static": 40236,
+   "mean": 9224.8212890625,
+   "segments": 11
+  },
+  {
+   "stage": "unextract/companion_return",
+   "static": 21780,
+   "mean": 21780.0,
+   "segments": 11
+  },
+  {
+   "stage": "unextract/reverse norm",
+   "static": 1260,
+   "mean": 1260.0,
+   "segments": 30
+  },
+  {
+   "stage": "unextract/reverse start inverse with flag",
+   "static": 990,
+   "mean": 990.0,
+   "segments": 30
+  },
+  {
+   "stage": "unextract/reverse multiply v",
+   "static": 2970,
+   "mean": 2970.0,
+   "segments": 30
+  },
+  {
+   "stage": "unextract/reverse finish inverse",
+   "static": 900,
+   "mean": 900.0,
+   "segments": 30
+  },
+  {
+   "stage": "unextract/reverse scale v",
+   "static": 2520,
+   "mean": 2520.0,
+   "segments": 30
+  },
+  {
+   "stage": "unextract/reverse scale u",
+   "static": 2520,
+   "mean": 2520.0,
+   "segments": 30
+  },
+  {
+   "stage": "unextract/reverse cached phase inverse",
+   "static": 7560,
+   "mean": 118.189453125,
+   "segments": 30
+  },
+  {
+   "stage": "uninitial",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  },
+  {
+   "stage": "restore_masks",
+   "static": 0,
+   "mean": 0.0,
+   "segments": 1
+  }
+ ],
+ "seconds": 32.95458269119263
+}

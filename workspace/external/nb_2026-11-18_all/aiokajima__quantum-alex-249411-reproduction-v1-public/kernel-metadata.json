@@ -1,0 +1,53 @@
+{
+  "id": "aiokajima/quantum-alex-249411-reproduction-v1-public",
+  "id_no": 143159557,
+  "title": "Quantum Alex 249411 Reproduction V1 (Public)",
+  "code_file": "quantum-alex-249411-reproduction-v1-public.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "mrmeows/qcc-1375-open-circuits",
+    "alexchilton/qcc-schur-dqi-rebuild",
+    "alexchilton/qcc-llm-gauge",
+    "alexchilton/uncompute-dqi-port",
+    "ahmedberatozer/vqcc-v8-components"
+  ],
+  "kernel_sources": [
+    "mrmeows/21-0-circuits-let-s-all-reach-the-plateau",
+    "kirilltym/quantum-circuits-exact-gauge-5-word-qrom",
+    "manwithacat/vqcc-quantum-voodoo",
+    "isabe11am00re/qcc-v49-submission",
+    "syed3000/vqcc-24-43-portfolio",
+    "ayodejiibrahimlateef/vqcc-24-56308-local",
+    "kirilltym/quantum-circuits-four-loaders-eight-toffolis",
+    "somejoint/quantum-circuits-24-65-local-gm-chem-refit",
+    "alexahern/vqcc-v41-portfolio-24-69-local-21-21-65-11-10-91",
+    "matousakura/best-of-public-portfolio-vqcc-24-0x-class",
+    "leotang09/vqcc-t7421-submission",
+    "malachiwmoody/vqcc-lb-24-7928-public-parts-our-refits",
+    "maoxin123/lb-24-798-pi-gauge-loaders-refit-chem-weights",
+    "atakanaldemir/qcc-gap-3-residue-repair-and-c43-native-compiler",
+    "syed3000/vqcc-own-circuit-portfolio-notebook",
+    "isabe11am00re/qcc-v66s33w-submission",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "daifanhao/lb-24-94096-c44-and-exact-dqi-product-reuse",
+    "dmitriigluzdov/quantum-circuit-compilation-from-source",
+    "maoxin123/lb-24-94-chem-weight-refit-on-syed-loaders",
+    "manwithacat/the-real-150k-was-the-friends-we-made",
+    "ahmedberatozer/quantum-ai-df-thc-group-compression",
+    "kirilltym/quantum-circuits-pi-gauge-weight-refinement",
+    "yoyobar/lb-22-99-invsqrt-101-62-qubits",
+    "heliosli/the-dataset-is-public-now-enjoy"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

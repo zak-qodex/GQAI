@@ -1,0 +1,16 @@
+{
+  "status": "DETERMINISTIC_FULL_DOMAIN_PHASE_AND_CLEAN_STATE_PASS",
+  "not_an_official_64_shot_run": true,
+  "input_min": 1,
+  "input_max": 3133452,
+  "legal_inputs": 3133452,
+  "hmr_outcomes": "all zero; random phase coefficients audited separately",
+  "restored_input_and_zero_scratch": true,
+  "fine_rotations": 41,
+  "minimum_margin_2m64_turn_units": 47884702,
+  "minimum_margin_x": 3763,
+  "worst_error_over_tolerance": 0.9994474012355407,
+  "worst_x": 161,
+  "circuit_sha256": "a5c447ef6fd3e2fd61a7b5302ea21c1762d4bdd7bc628d8c7b3991a216bad253",
+  "elapsed_seconds": 3.8202477719999024
+}

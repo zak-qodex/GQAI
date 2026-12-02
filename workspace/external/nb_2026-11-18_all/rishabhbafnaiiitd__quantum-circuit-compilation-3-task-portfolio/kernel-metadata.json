@@ -1,0 +1,26 @@
+{
+  "id": "rishabhbafnaiiitd/quantum-circuit-compilation-3-task-portfolio",
+  "id_no": 141972972,
+  "title": "Quantum Circuit Compilation: 3-Task Portfolio",
+  "code_file": "quantum-circuit-compilation-3-task-portfolio.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "optimization"
+  ],
+  "dataset_sources": [
+    "yoyobar/qcc-local-sota-20261031",
+    "isabe11am00re/qcc-v96mxfu1mxf-circuits"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

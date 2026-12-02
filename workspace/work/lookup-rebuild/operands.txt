@@ -1,0 +1,169 @@
+﻿0 line 269 t 24 tgt0 | A: x1 x4 x7 | B: x1 x3 x5 1
+1 line 285 t 25 tgt0 | A: w24 | B: x0 x1 x2 x4 x5 x6
+2 line 302 t 26 tgt0 | A: x2 x6 1 w24 w25 | B: x2 x3 x4 x6 1 w24 w25
+3 line 322 t 27 tgt0 | A: x0 x1 x2 x4 x5 1 w25 | B: x2 x4 x6 x7 1 w24 w25
+4 line 348 t 28 tgt0 | A: x1 x2 x3 x5 x6 w25 w27 | B: x0 x2 x4 1 w25 w26 w27
+5 line 372 t 29 tgt0 | A: x0 x7 1 w26 w27 w28 | B: x0 x1 x3 1 w24 w28
+6 line 393 t 22 tgt0 | A: x1 x3 x5 w25 w27 w28 w29 | B: x6 x7 w24 w29
+7 line 425 t 30 tgt0 | A: x0 x1 x2 x3 x4 x6 x7 1 w24 w25 w26 w28 | B: x0 x1 x2 x4 x6 w22 w24 w26 w27 w28 w29
+8 line 469 t 31 tgt0 | A: x0 x1 x2 x4 x6 x7 1 w25 w26 w29 w30 | B: x0 x1 x3 x4 x5 x7 w22 w24 w25 w26 w29 w30
+9 line 512 t 32 tgt0 | A: x1 x2 x4 x5 x6 x7 1 w24 w25 w27 w28 w29 w31 | B: x0 x1 x4 w22 w24 w25 w29 w30 w31
+10 line 549 t 33 tgt0 | A: x0 x3 x4 x5 x6 1 w24 w25 w32 | B: x1 x4 x5 x7 1 w22 w27 w31
+11 line 590 t 34 tgt0 | A: x0 x2 x6 x7 1 w25 w27 w28 w29 w30 w31 w32 w33 | B: x0 x1 x2 1 w22 w24 w25 w26 w27 w28 w29 w31 w33
+12 line 633 t 35 tgt0 | A: x0 x1 x2 x6 x7 w22 w24 w25 w28 w29 w34 | B: x3 w25 w28 w29 w30 w31 w32 w33
+13 line 673 t 36 tgt0 | A: x0 x2 x7 1 w24 w25 w26 w27 w28 w29 w32 w33 w34 | B: x0 x4 x6 x7 1 w24 w25 w26 w31 w34
+14 line 716 t 37 tgt0 | A: x1 x2 x3 x6 w22 w24 w25 w29 w33 w34 w35 w36 | B: x0 x1 x2 x4 w24 w28 w31 w32 w34 w36
+15 line 761 t 38 tgt0 | A: x0 x2 x3 x4 x5 x6 x7 1 w22 w24 w25 w27 w28 w31 w35 w37 | B: x1 x4 1 w24 w25 w26 w27 w31 w34
+16 line 807 t 39 tgt0 | A: x1 x5 x7 w24 w29 w31 w33 w34 w37 | B: x0 x1 x2 x6 x7 w22 w26 w27 w29 w30 w31 w34 w36 w37
+17 line 853 t 40 tgt0 | A: w32 | B: x0 x3 x4 x5 x6 x7 1 w22 w25 w26 w28 w31 w34 w39
+18 line 903 t 41 tgt0 | A: x0 x3 x6 x7 w24 w33 w34 w35 w36 w37 w38 w39 | B: x1 x3 x5 x7 1 w22 w24 w26 w27 w29 w34 w35 w38 w39 w40
+19 line 956 t 42 tgt0 | A: x0 x2 x7 w27 w28 w29 w30 w31 w32 w34 w36 w37 | B: x0 x3 x6 1 w22 w25 w26 w28 w30 w31 w35 w36 w37 w38 w39 w41
+20 line 1010 t 43 tgt0 | A: x2 x4 x7 w24 w25 w26 w29 w30 w34 w35 w36 w38 w39 w42 | B: x7 1 w22 w24 w27 w29 w30 w31 w37 w38 w39 w41 w42
+21 line 1068 t 44 tgt0 | A: x0 x1 x2 x4 x5 x6 x7 w25 w26 w27 w28 w33 w34 w38 w39 w40 w41 w43 | B: x2 x3 x7 w22 w26 w28 w30 w31 w32 w34 w36 w38 w39 w41 w43
+22 line 1131 t 45 tgt0 | A: x0 x2 x3 x6 w22 w27 w29 w30 w31 w33 w37 w39 w40 w42 w43 | B: x0 x1 x2 x3 x4 x5 1 w22 w24 w29 w30 w33 w34 w36 w41 w43 w44
+23 line 1198 t 46 tgt0 | A: x6 x7 1 w22 w24 w26 w27 w28 w29 w30 w33 w34 w35 w37 w41 w42 w44 w45 | B: x0 x1 x2 x5 x7 1 w22 w25 w26 w28 w30 w32 w33 w36 w37 w38 w39 w40 w44
+24 line 1266 t 47 tgt0 | A: x3 x4 x7 1 w25 w28 w29 w34 w37 w38 w40 w41 w43 w44 w45 | B: x1 x2 x4 x5 x6 1 w24 w27 w29 w32 w33 w34 w35 w39 w40 w41 w45 w46
+25 line 1330 t 48 tgt0 | A: x5 x6 x7 1 w24 w25 w26 w27 w30 w32 w33 w35 w36 w39 w40 w41 w43 w45 | B: x0 x2 x4 x7 1 w22 w24 w27 w32 w39 w40 w41 w42 w46 w47
+26 line 1403 t 49 tgt0 | A: x0 x1 x4 1 w25 w26 w29 w30 w31 w32 w34 w36 w39 w40 w41 w47 | B: x1 x2 x3 x5 x6 x7 1 w22 w24 w25 w26 w27 w28 w31 w35 w36 w37 w39 w41 w42 w43 w44 w45 w46 w47 w48
+27 line 1479 t 50 tgt0 | A: x0 x1 x7 1 w27 w30 w34 w36 w37 w41 w44 w46 w47 w48 w49 | B: x0 x3 x4 1 w22 w27 w28 w29 w31 w32 w33 w34 w37 w39 w40 w42 w43 w46 w47 w48 w49
+28 line 1553 t 51 tgt0 | A: x2 x4 x5 x6 1 w22 w26 w27 w30 w31 w33 w37 w38 w40 w43 w44 w45 w47 | B: x3 x4 x6 x7 1 w25 w28 w32 w34 w35 w36 w37 w38 w39 w40 w41 w42 w43 w45 w46 w47 w49
+29 line 1627 t 52 tgt0 | A: x0 x1 x3 x6 x7 1 w22 w26 w28 w29 w33 w37 w38 w39 w40 w41 w42 w46 w49 w51 | B: x1 x2 x3 x4 w24 w26 w30 w33 w34 w36 w39 w42 w44 w46 w50 w51
+30 line 1690 t 53 tgt0 | A: x1 x7 1 w26 w28 w35 w39 w40 w41 w42 w43 w46 w52 | B: x0 x1 x3 x5 1 w24 w25 w26 w34 w36 w37 w38 w40 w44 w49 w51
+31 line 1750 t 54 tgt0 | A: x0 x5 x7 w22 w24 w25 w28 w30 w35 w37 w38 w47 w49 w50 w52 | B: x2 x4 x6 1 w22 w24 w26 w28 w30 w34 w36 w39 w40 w45 w49 w51 w53
+32 line 1819 t 55 tgt0 | A: w22 | B: x0 x1 x2 x3 x5 x7 w31 w34 w37 w39 w43 w46 w47 w50 w52 w53
+33 line 1896 t 55 tgt+ | A: x0 x1 x2 1 w22 w24 w25 w29 w32 w33 w36 w41 w42 w45 w47 w48 w51 w54 | B: x0 x1 x3 x6 x7 w25 w26 w27 w28 w31 w32 w35 w36 w37 w38 w39 w41 w42 w43 w44 w46 w50 w51
+34 line 1976 t 55 tgt+ | A: x5 1 w27 w31 w32 w33 w34 w35 w36 w37 w38 w39 w41 w42 w43 w44 w45 w48 w49 w50 w51 w52 w54 | B: x1 x2 x3 w25 w27 w29 w30 w35 w36 w38 w40 w42 w43 w44 w46 w48 w49 w50
+35 line 2046 t 55 tgt+ | A: x0 x4 x7 1 w26 w27 w30 w35 w37 w40 w42 w43 w46 w47 w49 w53 | B: x1 w22 w24 w26 w27 w28 w33 w35 w38 w39 w41 w42 w43 w44 w45 w50
+36 line 2134 t 56 tgt0 | A: x0 x2 x5 x6 1 w22 w24 w27 w30 w31 w32 w35 w37 w40 w41 w44 w45 w46 w49 w53 w54 | B: x0 x4 x5 x6 w25 w26 w27 w28 w29 w31 w32 w34 w36 w40 w41 w42 w46 w48 w53 w55
+37 line 2209 t 56 tgt+ | A: x2 x3 x4 w24 w26 w27 w29 w30 w31 w33 w36 w37 w38 w39 w45 w46 w47 w48 w51 w54 | B: x1 x4 x6 w22 w25 w26 w27 w34 w35 w37 w39 w40 w42 w43 w46 w47 w51
+38 line 2283 t 56 tgt+ | A: x1 x2 x4 x5 x7 w24 w26 w27 w32 w35 w36 w37 w39 w41 w43 w46 w48 w49 w51 w53 w54 w55 | B: x1 x3 x5 x7 w26 w29 w30 w31 w32 w35 w37 w41 w42 w43 w45 w46 w50 w52
+39 line 2361 t 56 tgt+ | A: w31 | B: x1 x3 x5 x6 x7 w22 w24 w26 w30 w33 w36 w37 w39 w40 w42 w44 w45 w50 w51 w52
+40 line 2466 t 57 tgt0 | A: x0 x1 x2 x4 x6 1 w22 w27 w28 w29 w35 w36 w39 w40 w42 w43 w44 w48 w49 w51 w52 w53 w54 w55 w56 | B: x0 x1 x2 x3 w28 w29 w32 w33 w35 w36 w37 w40 w41 w44 w45 w47 w48 w50 w51 w53 w55
+41 line 2552 t 57 tgt+ | A: x0 x1 x3 x6 w27 w28 w32 w33 w34 w35 w38 w41 w43 w45 w46 w47 w51 w52 w54 w55 | B: x0 x1 x5 x6 w26 w27 w28 w32 w33 w34 w35 w39 w40 w41 w44 w46 w47 w48 w49 w50 w52 w53 w54
+42 line 2630 t 57 tgt+ | A: x2 x3 x4 x7 1 w22 w25 w26 w27 w28 w29 w30 w31 w33 w35 w36 w38 w39 w42 w43 w44 w46 w51 w52 w54 w55 | B: x0 x2 x4 x7 w27 w31 w32 w37 w42 w51 w52 w54
+43 line 2706 t 57 tgt+ | A: x6 x7 1 w22 w24 w25 w27 w29 w31 w32 w33 w36 w37 w39 w41 w42 w43 w47 w48 w49 w50 w52 w54 w55 w56 | B: x1 x2 x3 x4 x5 w22 w30 w32 w33 w34 w35 w41 w42 w45 w48 w52
+44 line 2817 t 58 tgt0 | A: x2 x4 x6 x7 1 w24 w25 w29 w30 w33 w35 w37 w42 w43 w44 w45 w47 w48 w49 w51 w52 w54 w55 w57 | B: x0 x1 x2 x4 x5 x7 w22 w24 w26 w28 w30 w32 w34 w37 w38 w39 w40 w42 w43 w45 w46 w51 w53 w55 w56
+45 line 2898 t 58 tgt+ | A: x3 w22 w24 w26 w29 w31 w32 w34 w36 w37 w39 w40 w46 w47 w50 w53 w54 w57 | B: x4 x5 x6 x7 w26 w28 w29 w34 w35 w36 w37 w46 w47 w52 w53 w56
+46 line 2972 t 58 tgt+ | A: x0 x1 x5 x6 x7 1 w26 w27 w35 w36 w37 w40 w41 w42 w46 w47 w54 | B: x1 x2 x4 x6 w25 w26 w28 w31 w32 w33 w35 w37 w39 w41 w42 w43 w44 w45 w46 w47 w48 w49 w50 w51 w53
+47 line 3042 t 58 tgt+ | A: x2 x4 x7 1 w22 w25 w26 w28 w30 w34 w36 w40 w43 w45 w47 w49 w55 | B: x1 x2 x4 x5 w24 w27 w32 w33 w38 w46 w47 w48 w49 w52
+48 line 3129 t 59 tgt0 | A: x0 x3 x7 w25 w26 w29 w30 w31 w33 w34 w36 w37 w39 w41 w45 w48 w52 w54 | B: x6 x7 w24 w25 w28 w29 w32 w33 w35 w37 w39 w46 w48 w49 w50 w51 w52 w56
+49 line 3212 t 59 tgt+ | A: w37 | B: x0 x1 x2 x4 w22 w24 w25 w28 w29 w31 w34 w35 w36 w38 w39 w40 w42 w43 w44 w46 w47 w48 w49 w50 w51 w52 w53
+50 line 3298 t 59 tgt+ | A: w32 | B: x1 x4 x6 x7 w28 w29 w31 w33 w34 w35 w37 w44 w45 w46 w47 w48 w51 w52 w56
+51 line 3382 t 59 tgt+ | A: x0 x1 x2 x5 x6 1 w22 w24 w26 w28 w29 w30 w37 w39 w44 w47 w48 w49 w51 w52 w53 w54 | B: x4 x5 x6 x7 w24 w25 w26 w27 w29 w30 w33 w34 w38 w39 w42 w43 w44 w46 w47 w48 w49 w50 w51 w52 w55
+52 line 3490 t 60 tgt0 | A: x0 x7 1 w22 w24 w26 w27 w28 w29 w32 w34 w35 w36 w37 w46 w48 w49 w52 w54 w55 w56 w57 w58 | B: x1 x4 w22 w25 w26 w29 w30 w31 w32 w37 w39 w42 w47 w48 w49 w52 w55
+53 line 3566 t 60 tgt+ | A: w37 | B: x0 x1 x2 x3 w22 w27 w28 w33 w34 w35 w36 w38 w39 w44 w45 w47 w48 w51 w53 w54 w55 w57
+54 line 3650 t 60 tgt+ | A: x1 x2 x3 x4 x5 x7 w24 w26 w27 w29 w30 w32 w36 w37 w39 w40 w43 w44 w45 w46 w47 w48 w49 w50 w51 w54 w56 w58 w59 | B: x0 x2 x5 x7 w26 w27 w28 w29 w30 w31 w33 w34 w36 w41 w46 w47 w51 w52
+55 line 3739 t 60 tgt+ | A: x4 x7 w22 w24 w26 w27 w29 w30 w32 w33 w37 w38 w44 w45 w46 w49 w50 w54 w55 w56 w57 w58 w59 | B: x0 x1 x2 x6 x7 w24 w25 w26 w27 w28 w33 w34 w36 w40 w43 w45 w46 w47 w48 w49 w51
+56 line 3875 t 51 tgt+ | A: x2 x5 x7 w24 w25 w26 w28 w30 w31 w32 w34 w36 w38 w39 w40 w41 w42 w44 w47 w49 w50 w52 w57 w59 w60 | B: x0 x4 x6 w25 w26 w27 w28 w30 w32 w34 w36 w41 w43 w44 w48 w50 w52 w53 w57 w58
+57 line 3956 t 51 tgt+ | A: x1 x2 x3 x4 x6 x7 w24 w25 w27 w28 w31 w32 w33 w38 w44 w46 w48 w55 w56 w57 w59 w60 | B: x1 x4 x5 x6 x7 w25 w32 w33 w35 w36 w38 w39 w42 w44 w46 w47 w55
+58 line 4028 t 51 tgt+ | A: x3 x4 x6 w25 w28 w29 w30 w34 w35 w37 w41 w47 w49 w50 w52 w59 w60 | B: x0 x1 x2 x6 w24 w26 w28 w29 w33 w34 w39 w40 w41 w42 w46 w49 w52 w55
+59 line 4104 t 51 tgt+ | A: x0 x3 x4 x5 x6 x7 w24 w25 w26 w27 w28 w29 w30 w31 w32 w33 w38 w39 w41 w43 w44 w48 w49 w50 w53 w56 | B: x2 x3 x6 w26 w27 w30 w31 w32 w38 w40 w41 w43 w47 w49 w50 w52 w53
+60 line 4219 t 45 tgt+ | A: x0 x1 x2 x3 x5 x6 x7 w22 w25 w29 w34 w35 w38 w41 w42 w48 w49 w51 w52 w57 w58 w60 | B: x1 x3 x6 x7 w22 w24 w27 w29 w30 w36 w40 w41 w43 w47 w48 w49 w52 w55 w56 w57 w59
+61 line 4310 t 45 tgt+ | A: x3 x4 w24 w26 w27 w28 w29 w31 w32 w33 w34 w36 w37 w38 w41 w42 w43 w44 w46 w47 w50 w51 w52 w55 w56 w58 | B: x0 x2 x3 x5 x6 x7 w27 w28 w31 w33 w34 w35 w37 w38 w41 w42 w43 w44 w50 w52 w55 w56 w59
+62 line 4399 t 45 tgt+ | A: x1 x3 x5 x7 w24 w27 w29 w30 w34 w35 w38 w40 w43 w46 w49 w50 w51 w52 w56 w57 w58 | B: x0 x4 x5 w22 w24 w25 w28 w31 w32 w33 w34 w36 w38 w43 w44 w46 w50 w55 w56 w59
+63 line 4476 t 45 tgt+ | A: x0 x1 x5 x6 x7 w22 w26 w27 w30 w34 w35 w36 w37 w39 w40 w41 w42 w43 w44 w48 w57 w58 w60 | B: x2 x3 x4 x6 w24 w26 w31 w32 w33 w34 w39 w41 w44 w46 w51
+64 line 4570 t 42 tgt+ | A: x1 x2 x6 w24 w25 w27 w29 w32 w35 w37 w38 w39 w40 w41 w47 w48 w49 w55 w56 w57 w58 | B: x2 x4 x6 w24 w25 w26 w28 w29 w31 w33 w35 w37 w38 w40 w43 w49 w50 w52 w55 w57 w59
+65 line 4656 t 42 tgt+ | A: x0 x1 x2 x3 x7 w24 w25 w30 w31 w32 w34 w35 w36 w40 w41 w43 w45 w49 w50 w52 w56 w58 | B: x1 x2 x4 x6 x7 w24 w26 w27 w28 w30 w31 w33 w34 w37 w40 w41 w43 w44 w45 w48 w49 w51
+66 line 4746 t 42 tgt+ | A: x2 x4 x5 x6 w22 w24 w25 w27 w28 w36 w38 w44 w45 w46 w48 w50 w51 w55 w56 w57 w59 w60 | B: x1 x4 x5 x7 w22 w24 w26 w27 w30 w31 w33 w34 w38 w39 w40 w43 w44 w45 w47 w49 w50 w51 w52 w55 w59
+67 line 4829 t 42 tgt+ | A: x0 x1 x6 w25 w29 w31 w32 w33 w34 w35 w36 w37 w41 w43 w47 w56 w59 | B: x3 x5 w24 w28 w29 w31 w32 w33 w37 w43 w45 w46 w47 w48 w49 w50 w51 w52 w55 w56
+68 line 4951 t 61 tgt+ | A: w26 | B: x0 x1 x2 x3 x4 x5 x6 x7 w22 w24 w25 w28 w29 w30 w33 w34 w35 w36 w37 w39 w40 w41 w43 w46 w48 w49 w50 w51 w57
+69 line 5048 t 61 tgt+ | A: x0 x3 x5 x6 w22 w25 w28 w30 w31 w32 w33 w36 w37 w38 w39 w40 w41 w46 w48 w50 w55 w57 w58 w59 | B: x0 x1 x4 x5 x6 x7 w22 w24 w27 w28 w29 w30 w31 w33 w34 w35 w37 w39 w43 w44 w47 w49 w57 w58 w60
+70 line 5138 t 61 tgt+ | A: x0 x1 x5 x6 w22 w28 w29 w30 w31 w34 w37 w39 w41 w42 w43 w45 w49 w50 w51 w55 w56 w60 | B: x2 x3 x4 x7 w24 w25 w26 w27 w31 w32 w33 w34 w36 w37 w42 w44 w45 w46 w47 w48 w56 w58
+71 line 5232 t 25 tgt+ | A: x0 x2 x3 x6 x7 w22 w26 w27 w29 w37 w40 w44 w45 w49 w50 w51 w55 w57 w58 | B: x1 x2 x3 x6 w24 w31 w37 w39 w42 w43 w44 w46 w48
+72 line 5310 t 25 tgt+ | A: x0 x1 x3 x7 w22 w26 w27 w29 w30 w31 w34 w35 w36 w37 w38 w39 w40 w41 w43 w44 w45 w55 w57 w58 w59 | B: x0 x1 x4 x5 x7 w22 w26 w28 w29 w32 w33 w36 w37 w38 w40 w43 w44 w45 w46 w51 w57 w60 w61
+73 line 5403 t 25 tgt+ | A: x0 x2 x4 x7 w27 w28 w29 w30 w31 w33 w34 w36 w37 w38 w42 w47 w48 w49 w50 w51 w55 w58 w59 | B: x0 x1 x6 w24 w26 w29 w30 w31 w32 w34 w35 w38 w39 w41 w42 w43 w45 w46 w48 w50 w55 w56 w60
+74 line 5490 t 25 tgt+ | A: x0 x1 x2 x3 x6 w22 w24 w26 w30 w31 w33 w35 w36 w39 w41 w42 w43 w44 w45 w46 w47 w59 w61 | B: x1 x3 x5 x6 x7 w22 w24 w26 w28 w31 w34 w35 w39 w42 w44 w45 w48 w49 w50 w55
+75 line 5589 t 32 tgt+ | A: x0 x1 x2 x6 w22 w24 w26 w27 w29 w31 w35 w36 w37 w38 w40 w45 w47 w49 w50 w55 w59 w60 w61 | B: x2 x3 x4 x5 x6 w22 w24 w25 w26 w34 w35 w36 w37 w39 w40 w41 w43 w46 w49 w55 w57 w58
+76 line 5672 t 32 tgt+ | A: x0 x1 x2 w22 w24 w28 w33 w35 w36 w39 w40 w41 w42 w43 w47 w48 w49 w50 w51 w55 w56 w58 w59 w61 | B: x0 x2 w26 w28 w29 w34 w36 w37 w40 w42 w43 w45 w46 w48 w49 w51
+77 line 5755 t 32 tgt+ | A: x1 x3 x4 x5 x7 w26 w28 w29 w30 w31 w33 w35 w37 w38 w40 w42 w46 w47 w48 w49 w55 w56 w57 | B: x0 x6 x7 w22 w25 w30 w35 w36 w38 w39 w41 w42 w43 w44 w46 w47 w48 w49 w51 w56 w58
+78 line 5841 t 32 tgt+ | A: x1 x2 x3 x4 x6 w25 w26 w28 w30 w34 w37 w38 w39 w40 w41 w42 w43 w44 w45 w47 w49 w50 w56 w58 w60 w61 | B: x1 x2 x4 x5 x7 w28 w30 w31 w35 w36 w38 w39 w40 w43 w44 w46 w48 w58
+79 line 5937 t 44 tgt+ | A: x0 x1 x2 x5 x7 w22 w24 w27 w28 w33 w36 w37 w40 w42 w45 w48 w50 w60 | B: x1 x3 x4 x6 w25 w26 w27 w30 w33 w38 w39 w40 w41 w46 w47 w48 w57 w58 w59
+80 line 6011 t 44 tgt+ | A: x4 x5 x7 w24 w28 w30 w32 w34 w35 w36 w38 w39 w40 w46 w48 w50 w57 w58 w60 w61 | B: x1 x4 x6 w26 w27 w28 w32 w34 w36 w38 w39 w41 w42 w43 w45 w48 w49 w55 w58
+81 line 6091 t 44 tgt+ | A: x0 x1 x3 x7 w22 w24 w25 w27 w30 w33 w34 w37 w38 w39 w41 w45 w48 w51 w57 w58 w60 | B: x0 x7 w25 w26 w29 w32 w33 w35 w36 w38 w40 w41 w42 w43 w45 w46 w48 w49 w55 w56 w57 w59
+82 line 6169 t 44 tgt+ | A: x0 x5 x6 w22 w25 w26 w27 w32 w35 w36 w38 w41 w45 w46 w47 w50 w55 w57 w58 | B: x2 x3 x4 x5 x7 w22 w24 w25 w26 w30 w33 w41 w42 w43 w47 w49 w56 w57
+83 line 6260 t 27 tgt+ | A: x3 x5 w25 w26 w36 w37 w39 w42 w43 w45 w47 w48 w51 w57 w58 | B: x0 x1 x2 x5 x6 w22 w24 w25 w28 w29 w30 w31 w33 w34 w36 w39 w41 w51 w55
+84 line 6336 t 27 tgt+ | A: x0 x1 x4 x7 w24 w25 w26 w28 w29 w30 w31 w33 w34 w35 w37 w38 w42 w44 w46 w47 w55 w58 | B: x2 x3 x4 x6 w28 w29 w31 w32 w34 w36 w37 w39 w41 w45 w46 w47 w49 w51 w55 w59 w60 w61
+85 line 6418 t 27 tgt+ | A: w32 | B: x2 x4 x5 x6 x7 w31 w33 w34 w37 w38 w40 w41 w44 w47 w50 w51 w59
+86 line 6497 t 27 tgt+ | A: x0 x1 w25 w26 w28 w29 w33 w34 w36 w37 w38 w41 w42 w43 w44 w45 w47 w49 w50 w55 w58 w59 w60 | B: x0 x3 x6 w24 w26 w29 w31 w34 w36 w38 w40 w41 w42 w44 w45 w46 w47 w48 w56 w59
+87 line 6592 t 22 tgt+ | A: x5 x6 w26 w28 w29 w34 w35 w36 w38 w42 w44 w46 w48 w49 w50 w56 w58 w59 w60 | B: x6 w27 w33 w34 w35 w37 w39 w40 w42 w45 w46 w47 w49 w50 w57 w58 w61
+88 line 6670 t 22 tgt+ | A: x2 x4 x5 w24 w25 w26 w27 w28 w29 w30 w31 w37 w41 w42 w47 w48 w49 w55 w61 | B: x1 x3 x5 w25 w26 w27 w28 w29 w31 w32 w33 w34 w35 w36 w37 w38 w39 w41 w42 w47 w48 w55 w57 w59
+89 line 6752 t 22 tgt+ | A: x0 x2 x4 x5 x6 w24 w28 w29 w30 w31 w32 w33 w35 w37 w38 w41 w42 w44 w46 w47 w49 w56 w57 w59 | B: x1 x3 x6 x7 w25 w26 w30 w31 w33 w34 w35 w36 w38 w39 w41 w49 w55 w58
+90 line 6841 t 22 tgt+ | A: x0 x1 x2 x3 x4 x7 w25 w26 w27 w33 w34 w35 w36 w38 w40 w41 w42 w43 w44 w45 w46 w49 w50 w51 w57 w58 w60 | B: x0 x2 x4 x5 x6 x7 w25 w27 w29 w34 w35 w37 w38 w41 w43 w45 w48 w49 w55 w56 w58
+91 line 6961 t 54 tgt+ | A: x1 x2 x4 x5 w26 w29 w30 w32 w33 w34 w37 w39 w41 w44 w45 w46 w47 w48 w51 w56 w59 | B: x0 x1 x3 x4 x5 w22 w24 w25 w26 w27 w28 w32 w33 w37 w38 w39 w40 w41 w42 w46 w47 w48 w51 w55 w56 w57
+92 line 7049 t 54 tgt+ | A: x4 x5 x6 w22 w24 w26 w27 w31 w33 w37 w39 w41 w43 w47 w50 w51 w56 w58 w60 w61 | B: x1 x7 w22 w25 w26 w29 w30 w31 w32 w34 w35 w38 w39 w40 w41 w43 w45 w47 w48 w49 w50 w55 w57
+93 line 7139 t 54 tgt+ | A: x2 x3 x4 x7 w24 w27 w29 w30 w31 w32 w33 w35 w36 w39 w40 w41 w42 w44 w47 w48 w51 w56 w59 w60 w61 | B: x0 x1 x2 x4 w22 w24 w25 w27 w28 w31 w32 w34 w35 w36 w38 w39 w40 w42 w43 w44 w45 w47 w48 w51
+94 line 7248 t 53 tgt+ | A: x0 x6 w22 w28 w29 w31 w32 w34 w35 w38 w39 w41 w42 w44 w46 w48 w49 w51 w54 w56 w57 w58 w59 w60 w61 | B: x0 x3 x4 x5 w24 w25 w27 w30 w34 w36 w37 w38 w41 w43 w45 w50 w54 w55 w56 w59
+95 line 7342 t 53 tgt+ | A: x0 x1 x3 x4 x5 x6 w24 w26 w29 w30 w31 w32 w36 w38 w43 w46 w47 w48 w49 w55 w61 | B: x0 x2 x5 x7 w24 w25 w26 w30 w31 w37 w38 w39 w40 w42 w43 w44 w46 w47 w49 w54 w56 w58 w59
+96 line 7423 t 53 tgt+ | A: w34 | B: x1 x3 x4 w22 w24 w25 w26 w27 w28 w29 w30 w32 w33 w36 w37 w38 w42 w44 w47 w48 w54
+97 line 7524 t 38 tgt+ | A: x1 x3 x4 x6 x7 w25 w27 w30 w32 w33 w35 w36 w37 w44 w45 w49 w51 w57 w58 | B: x0 x1 x2 x6 x7 w24 w25 w27 w29 w31 w32 w34 w35 w36 w40 w45 w46 w49 w53 w54 w57 w60
+98 line 7609 t 38 tgt+ | A: x2 x5 x6 w22 w25 w26 w27 w28 w30 w31 w32 w34 w35 w37 w39 w41 w42 w43 w44 w45 w47 w51 w54 w55 w57 w58 w59 | B: x1 x2 x4 x5 w27 w29 w30 w35 w36 w39 w45 w48 w49 w51 w53 w54 w55 w57 w61
+99 line 7699 t 38 tgt+ | A: x1 x3 x4 x5 x6 x7 w24 w26 w27 w28 w29 w31 w32 w35 w37 w41 w42 w43 w44 w48 w49 w53 w56 w58 w59 w61 | B: x0 x1 x4 x5 x6 x7 w24 w26 w27 w28 w33 w36 w39 w41 w42 w44 w47 w51 w53 w56 w60
+100 line 7780 t 38 tgt+ | A: x1 x3 x4 w22 w25 w29 w32 w34 w35 w37 w39 w40 w42 w46 w53 w55 w56 w58 w60 w61 | B: x0 x2 x5 w22 w27 w30 w39 w42 w43 w45 w46 w48 w51 w53 w54 w57
+101 line 7887 t 33 tgt+ | A: x0 x1 x4 x5 x6 x7 w22 w25 w26 w27 w29 w30 w34 w35 w37 w38 w40 w45 w47 w51 w53 w55 w59 w60 | B: x0 x1 x2 x5 x6 w24 w25 w26 w35 w37 w38 w40 w41 w42 w45 w46 w48 w51 w55 w56 w57 w58 w59
+102 line 7970 t 33 tgt+ | A: x1 x2 x7 w22 w24 w26 w30 w31 w32 w35 w38 w40 w45 w47 w48 w49 w51 w54 w55 w57 w58 w59 w60 w61 | B: x1 x4 x5 w25 w28 w30 w32 w34 w35 w39 w43 w45 w46 w48 w58
+103 line 8043 t 33 tgt+ | A: x0 x5 w24 w31 w32 w37 w38 w40 w41 w42 w46 w47 w48 w56 w57 w59 w60 w61 | B: x6 x7 w24 w25 w26 w27 w30 w36 w37 w40 w43 w46 w49 w51 w53 w55 w57 w59
+104 line 8118 t 33 tgt+ | A: x1 x2 x4 x5 x6 w26 w27 w28 w31 w34 w35 w37 w39 w40 w41 w42 w44 w45 w46 w48 w49 w51 w58 w59 w60 w61 | B: x0 x3 x4 x7 w22 w24 w28 w29 w30 w34 w38 w41 w44 w46 w47
+105 line 8226 t 52 tgt+ | A: x0 x1 x3 x4 x6 x7 w24 w26 w27 w28 w30 w31 w32 w34 w35 w37 w38 w40 w41 w42 w43 w45 w47 w54 w55 w56 w60 | B: x0 x3 x6 w22 w25 w29 w30 w31 w32 w33 w34 w36 w41 w43 w46 w47 w48 w49 w58
+106 line 8301 t 52 tgt+ | A: x0 x2 x3 x4 w22 w24 w26 w29 w32 w34 w36 w37 w43 w45 w46 w48 w49 w51 w57 w61 | B: x3 x7 w29 w33 w36 w40 w44 w46 w47 w56 w58 w59
+107 line 8378 t 52 tgt+ | A: x2 x4 x6 w22 w24 w25 w26 w28 w33 w36 w38 w39 w40 w41 w42 w43 w44 w49 w54 w57 w58 w60 | B: x1 x4 x6 x7 w24 w25 w27 w28 w29 w30 w31 w35 w36 w39 w40 w42 w43 w44 w45 w46 w48 w54 w55 w57 w59
+108 line 8495 t 37 tgt+ | A: x0 x1 x2 x3 x4 x5 x7 w29 w30 w31 w32 w35 w36 w38 w41 w44 w46 w51 w52 w53 w55 w58 w60 w61 | B: x0 x1 x6 w22 w24 w25 w26 w27 w29 w30 w31 w38 w40 w41 w42 w45 w46 w48 w49 w52 w53 w57 w59
+109 line 8584 t 37 tgt+ | A: x0 x1 x2 x3 x5 x6 x7 w22 w25 w30 w31 w35 w36 w38 w39 w40 w41 w44 w45 w47 w51 w53 w56 w57 w59 w60 w61 | B: x0 x1 x2 x4 x6 x7 w22 w26 w30 w32 w33 w34 w35 w36 w44 w48 w56 w57
+110 line 8673 t 37 tgt+ | A: x1 x2 x4 x5 x7 w24 w25 w26 w29 w30 w32 w33 w34 w36 w38 w39 w42 w44 w45 w48 w51 w52 w56 w57 w59 | B: x1 x3 x5 x7 w24 w25 w31 w38 w39 w40 w42 w46 w47 w49 w51 w52 w54 w55 w56 w57 w60
+111 line 8762 t 37 tgt+ | A: x0 x4 x5 x6 x7 w22 w24 w25 w26 w29 w30 w32 w34 w43 w45 w47 w49 w51 w55 w56 w57 w58 | B: x1 x2 x3 x4 w22 w24 w25 w26 w30 w34 w38 w39 w40 w41 w42 w43 w44 w45 w46 w47 w49 w51 w56
+112 line 8877 t 39 tgt+ | A: x0 x2 x7 w22 w26 w27 w29 w32 w34 w35 w38 w41 w43 w46 w47 w48 w49 w52 w54 w56 w57 w61 | B: x0 x1 x4 w22 w24 w26 w27 w28 w29 w30 w32 w34 w35 w36 w37 w41 w43 w47 w48 w49 w51 w52 w54 w58 w59 w60
+113 line 8972 t 39 tgt+ | A: x0 x2 x3 x4 x6 w22 w25 w27 w28 w30 w32 w34 w35 w36 w37 w43 w44 w45 w46 w47 w48 w49 w53 w54 w57 w59 w60 w61 | B: x1 x2 x3 x4 x6 x7 w24 w25 w27 w28 w29 w30 w33 w35 w36 w44 w48 w52 w53 w55 w56 w59
+114 line 9072 t 39 tgt+ | A: x1 x2 x3 x4 x5 x6 x7 w24 w25 w33 w34 w35 w37 w38 w40 w41 w43 w45 w46 w49 w52 w53 w55 w56 w57 w60 w61 | B: x0 x2 x3 x4 x5 x6 x7 w22 w24 w25 w27 w28 w31 w32 w36 w38 w40 w41 w43 w45 w48 w49 w51 w54 w56 w58
+115 line 9173 t 39 tgt+ | A: x0 x1 x2 x3 x4 x6 x7 w22 w24 w25 w27 w31 w32 w33 w34 w35 w36 w37 w41 w43 w44 w45 w46 w48 w51 w52 w53 w54 w55 w56 w57 w59 | B: x2 x5 x6 w28 w29 w32 w33 w34 w35 w38 w40 w41 w43 w46 w47 w49 w55 w56
+116 line 9287 t 49 tgt+ | A: x0 x1 x5 x6 w24 w26 w27 w28 w29 w33 w34 w36 w39 w42 w43 w46 w51 w54 w55 w57 w58 w59 w60 | B: x3 x4 x7 w24 w28 w32 w36 w37 w39 w40 w41 w42 w43 w46 w48 w54 w56 w57 w58 w59
+117 line 9373 t 49 tgt+ | A: x0 x1 x3 x4 x6 x7 w24 w27 w29 w32 w34 w35 w36 w43 w44 w46 w51 w52 w53 w54 w55 w56 w58 w59 w60 | B: x1 x2 x4 x7 w22 w25 w27 w28 w33 w34 w35 w38 w40 w41 w43 w46 w47 w52 w54 w58
+118 line 9461 t 49 tgt+ | A: x0 x4 x5 x7 w24 w26 w29 w30 w31 w32 w35 w38 w39 w40 w41 w42 w44 w48 w51 w54 w56 w58 w59 w60 w61 | B: x3 w24 w26 w30 w31 w32 w33 w34 w35 w37 w38 w42 w43 w44 w45 w51 w53 w54 w58 w59
+119 line 9540 t 49 tgt+ | A: x0 x1 x3 x7 w25 w26 w27 w29 w30 w33 w38 w40 w45 w46 w48 w52 w54 w56 w57 w59 w61 | B: x1 x5 w24 w26 w27 w28 w30 w32 w35 w36 w40 w41 w42 w55 w58
+120 line 9645 t 24 tgt+ | A: x4 x5 x7 w27 w28 w31 w33 w35 w36 w37 w40 w42 w48 w49 w54 w57 w61 | B: x0 x1 x3 x4 x5 x6 w22 w26 w27 w28 w29 w30 w32 w33 w34 w35 w37 w40 w44 w46 w47 w48 w51 w52 w53 w54 w55 w56
+121 line 9738 t 24 tgt+ | A: x0 x1 x2 x4 x6 x7 w22 w27 w30 w31 w32 w34 w36 w37 w38 w39 w40 w41 w43 w45 w46 w47 w49 w51 w52 w53 w56 w57 w60 w61 | B: x0 x5 x7 w30 w31 w33 w35 w36 w40 w42 w44 w45 w46 w47 w48 w49 w52 w57 w58 w59
+122 line 9827 t 24 tgt+ | A: x0 x3 x4 x5 x6 w22 w26 w27 w30 w32 w33 w39 w40 w42 w43 w47 w49 w52 w56 w57 w58 w60 | B: x0 x3 x5 w28 w30 w32 w33 w34 w35 w36 w38 w44 w45 w46 w49 w52 w53 w56 w57 w59
+123 line 9905 t 24 tgt+ | A: x1 x3 x4 x5 x7 w22 w27 w32 w34 w36 w37 w40 w43 w46 w48 w56 w59 w60 w61 | B: x3 x4 x5 w22 w25 w26 w31 w33 w35 w36 w40 w41 w43 w46 w47 w51 w53 w55 w56
+124 line 10006 t 46 tgt+ | A: w22 | B: x0 x1 x2 x3 x4 x5 x6 x7 w24 w28 w30 w31 w36 w37 w38 w39 w41 w44 w47 w48 w49 w51 w52 w53 w56 w58
+125 line 10089 t 46 tgt+ | A: x2 x4 w24 w25 w30 w31 w33 w34 w35 w36 w38 w40 w43 w44 w45 w47 w51 w52 w53 w54 w55 w56 w57 w60 w61 | B: x1 x2 x3 x6 x7 w24 w27 w29 w30 w31 w33 w39 w40 w42 w53 w54
+126 line 10169 t 46 tgt+ | A: x0 x5 x6 w24 w27 w29 w34 w37 w40 w44 w45 w47 w52 w53 w57 w59 w61 | B: x1 x3 x6 x7 w22 w24 w26 w27 w28 w29 w33 w34 w37 w38 w40 w41 w42 w45 w47 w48 w49 w51 w52 w53 w54
+127 line 10258 t 46 tgt+ | A: x1 x2 x5 w22 w28 w29 w32 w34 w36 w37 w38 w39 w40 w42 w43 w47 w48 w49 w52 w54 w55 w56 w57 w58 w60 | B: x2 x4 x6 w24 w25 w29 w30 w31 w32 w35 w36 w37 w39 w40 w42 w44 w45 w47 w48 w49 w51 w52 w53 w54 w58
+128 line 10379 t 50 tgt+ | A: x1 x2 x3 x4 x5 x7 w22 w24 w25 w26 w30 w33 w34 w38 w41 w42 w44 w48 w49 w52 w54 w55 w56 w57 w58 w60 w61 | B: x1 x4 x6 x7 w25 w26 w27 w28 w30 w31 w32 w34 w35 w36 w38 w40 w43 w44 w47 w48 w49 w51 w53 w54 w59
+129 line 10469 t 50 tgt+ | A: w27 | B: x0 x2 x3 x5 x6 x7 w22 w24 w25 w26 w30 w32 w34 w36 w39 w40 w41 w51 w52 w55 w56 w59
+130 line 10548 t 50 tgt+ | A: x0 x3 x5 x7 w31 w33 w36 w37 w38 w39 w41 w45 w46 w53 w55 w56 w60 w61 | B: x3 x5 w24 w25 w27 w28 w30 w31 w34 w35 w36 w37 w38 w41 w45 w48 w51 w52 w54 w55 w56 w57 w59
+131 line 10633 t 50 tgt+ | A: w26 | B: x0 x1 x2 x3 x4 x5 x7 w24 w25 w27 w28 w32 w34 w36 w39 w40 w42 w47 w48 w49 w52 w56
+132 line 10752 t 48 tgt+ | A: x0 x1 x2 x3 x4 x5 x7 w27 w28 w29 w36 w37 w40 w41 w43 w44 w45 w46 w49 w50 w51 w55 w56 w57 w61 | B: x0 x1 w22 w24 w25 w29 w30 w32 w33 w35 w37 w41 w42 w43 w45 w46 w47 w49 w50 w51 w54 w58 w60
+133 line 10853 t 48 tgt+ | A: x1 x2 x3 x7 w22 w26 w28 w31 w32 w33 w35 w36 w37 w38 w41 w42 w43 w44 w45 w49 w50 w52 w55 w56 w57 w58 w59 w61 | B: x0 x3 x4 x7 w22 w24 w25 w27 w29 w30 w31 w34 w36 w40 w41 w42 w43 w44 w45 w46 w47 w49 w51 w52 w53 w57 w58 w60
+134 line 10954 t 48 tgt+ | A: w24 | B: x0 x1 x3 x4 x6 w22 w25 w27 w28 w31 w32 w34 w35 w36 w37 w38 w40 w42 w43 w44 w45 w46 w49 w51 w52 w56 w60
+135 line 11047 t 48 tgt+ | A: x1 x2 x3 x5 x7 w24 w25 w29 w30 w31 w32 w34 w37 w38 w39 w41 w42 w43 w44 w45 w46 w47 w49 w51 w52 w55 w58 w59 | B: x3 x6 w24 w26 w30 w32 w33 w36 w38 w39 w44 w45 w47 w49 w51 w52 w54 w56 w58 w60
+136 line 11165 t 31 tgt+ | A: x1 x3 x4 x5 w22 w24 w25 w26 w28 w29 w30 w32 w33 w34 w37 w45 w48 w50 w51 w53 w57 w58 | B: x1 w24 w25 w26 w27 w29 w32 w33 w34 w35 w37 w38 w39 w41 w42 w43 w44 w45 w46 w48 w50 w51 w52 w54 w56 w59
+137 line 11259 t 31 tgt+ | A: x0 x1 x2 x3 x7 w22 w24 w28 w29 w33 w34 w37 w39 w40 w45 w46 w49 w51 w53 w56 w58 w59 w60 | B: x1 x2 x3 x5 x6 w22 w24 w25 w30 w33 w34 w36 w39 w40 w41 w42 w43 w45 w46 w48 w50 w51 w53 w55 w56 w57
+138 line 11358 t 31 tgt+ | A: x2 x3 x5 w22 w25 w28 w29 w30 w32 w33 w34 w35 w37 w38 w39 w40 w41 w42 w43 w48 w50 w51 w52 w55 w58 w61 | B: x0 x3 x5 w22 w25 w26 w27 w28 w29 w32 w33 w34 w35 w36 w39 w41 w42 w43 w44 w45 w46 w48 w50 w52 w53 w54 w57
+139 line 11445 t 31 tgt+ | A: x0 x2 x4 w25 w26 w28 w32 w33 w39 w40 w41 w45 w48 w49 w50 w57 w58 w59 w60 w61 | B: x0 x2 x3 x6 x7 w22 w24 w34 w37 w39 w42 w43 w46 w50 w52 w54 w57
+140 line 11549 t 29 tgt+ | A: x1 x2 x3 w22 w25 w26 w32 w34 w36 w37 w38 w40 w41 w42 w43 w44 w45 w51 w55 w56 w60 | B: x0 x3 x6 x7 w22 w25 w27 w30 w31 w32 w37 w38 w41 w42 w43 w45 w49 w51 w52 w53 w54 w56 w61
+141 line 11645 t 29 tgt+ | A: x1 x4 x6 x7 w22 w24 w26 w27 w28 w30 w31 w33 w34 w35 w36 w37 w38 w39 w40 w43 w45 w49 w50 w51 w53 w54 w56 w57 w59 | B: x1 x2 x4 x5 x7 w22 w24 w25 w26 w28 w30 w32 w33 w34 w36 w40 w42 w43 w46 w47 w48 w49 w50 w52 w57 w58
+142 line 11734 t 29 tgt+ | A: x0 x1 x3 x5 w25 w26 w28 w30 w31 w37 w38 w41 w46 w47 w53 w56 w57 w60 | B: x1 x6 x7 w24 w28 w31 w33 w35 w37 w43 w44 w45 w46 w48 w49 w50 w51 w56 w61
+143 line 11815 t 29 tgt+ | A: x0 x3 x4 x7 w22 w24 w26 w28 w31 w33 w34 w36 w37 w38 w40 w42 w44 w45 w46 w47 w49 w51 w52 w56 w57 w59 | B: x0 x1 x4 w24 w26 w30 w31 w34 w36 w39 w40 w43 w44 w45 w46 w48 w49 w50 w51 w56 w58
+144 line 11932 t 26 tgt+ | A: x1 x5 w27 w29 w31 w33 w34 w35 w37 w39 w41 w43 w46 w47 w48 w51 w52 w53 w54 w55 w60 | B: x0 x1 x2 x4 x7 w22 w24 w28 w29 w30 w32 w34 w35 w36 w37 w38 w40 w42 w43 w44 w48 w49 w50 w51 w52 w54 w57 w58 w59
+145 line 12021 t 26 tgt+ | A: x0 x2 x3 x4 x7 w22 w28 w29 w30 w31 w34 w35 w37 w41 w42 w44 w47 w48 w49 w52 w53 w56 w57 w58 w59 w60 | B: x0 x2 x4 x6 x7 w27 w28 w29 w34 w35 w40 w42 w45 w52 w55 w57
+146 line 12102 t 26 tgt+ | A: w32 | B: x0 x1 x5 x6 x7 w22 w25 w27 w28 w29 w30 w40 w43 w45 w46 w48 w49 w50 w52 w55 w56 w58 w61
+147 line 12185 t 26 tgt+ | A: x0 x1 x4 x5 w24 w25 w28 w31 w34 w36 w40 w43 w44 w45 w48 w50 w51 w54 w55 w56 w57 w58 w59 w61 | B: x0 x2 w25 w29 w31 w32 w33 w38 w39 w40 w41 w42 w43 w44 w46 w48 w49 w50 w51 w52
+148 line 12292 t 28 tgt+ | A: x2 x4 w24 w30 w32 w34 w35 w37 w41 w42 w46 w47 w48 w49 w50 w52 w54 w56 w57 w61 | B: x1 x2 x6 w24 w26 w31 w32 w34 w35 w36 w37 w39 w41 w42 w44 w45 w47 w48 w51 w52 w54 w55 w57 w60
+149 line 12375 t 28 tgt+ | A: x1 x2 x3 x4 x5 x6 w22 w26 w35 w36 w37 w41 w43 w45 w46 w49 w51 w53 w54 w58 w59 w60 | B: x2 x3 x4 x7 w22 w24 w25 w26 w27 w32 w35 w37 w38 w39 w41 w42 w50 w52 w54 w56
+150 line 12458 t 28 tgt+ | A: x2 x3 x6 w22 w25 w30 w31 w34 w36 w37 w39 w40 w41 w42 w45 w46 w49 w50 w52 w53 w54 w55 w57 w58 w60 | B: x2 x6 w22 w26 w27 w29 w30 w32 w35 w37 w38 w42 w43 w44 w47 w48 w49 w50 w53
+151 line 12547 t 28 tgt+ | A: x1 x2 x4 x6 x7 w24 w27 w29 w30 w32 w35 w36 w37 w39 w40 w48 w49 w51 w52 w54 w55 w57 w58 w59 w60 | B: x2 x4 x6 w25 w26 w27 w29 w30 w33 w34 w37 w38 w39 w42 w43 w44 w46 w48 w49 w51 w52 w54 w55
+152 line 12652 t 30 tgt+ | A: x2 x3 x4 x5 x6 w22 w24 w26 w31 w32 w40 w41 w42 w51 w55 w59 w61 | B: x2 x4 x6 w25 w27 w28 w29 w31 w33 w35 w38 w41 w42 w44 w45 w47 w49 w50 w52 w55 w57
+153 line 12728 t 30 tgt+ | A: x0 x1 x2 x3 x4 x6 x7 w27 w28 w29 w35 w41 w42 w43 w45 w51 w54 w55 w57 w60 w61 | B: x3 x4 x6 w22 w24 w27 w31 w33 w34 w35 w36 w38 w41 w42 w43 w48 w49 w50 w53 w58
+154 line 12804 t 30 tgt+ | A: x2 x3 x4 x6 x7 w22 w25 w28 w34 w41 w47 w49 w52 w54 w57 w58 w60 w61 | B: x0 x1 x2 x4 w22 w26 w28 w31 w33 w34 w35 w39 w40 w41 w42 w45 w47 w48 w56 w59
+155 line 12880 t 30 tgt+ | A: w22 | B: x0 x3 x4 x5 x7 w24 w28 w31 w32 w34 w36 w38 w39 w41 w44 w45 w47 w48 w49 w50 w52 w55
+156 line 12985 t 47 tgt+ | A: x4 x6 x7 w22 w25 w27 w29 w31 w33 w37 w39 w40 w41 w44 w48 w49 w52 w54 w55 w58 w59 | B: x1 x2 x3 x5 x7 w26 w28 w32 w33 w34 w37 w38 w40 w42 w44 w45 w46 w48 w49 w53 w54 w56 w57 w60 w61
+157 line 13067 t 47 tgt+ | A: x1 x2 x3 x7 w26 w27 w30 w33 w35 w37 w39 w44 w48 w50 w53 w54 w57 w58 w59 | B: x3 w24 w26 w29 w30 w31 w32 w34 w35 w37 w38 w39 w40 w44 w50 w53 w55 w56 w60 w61
+158 line 13148 t 47 tgt+ | A: x2 x3 x4 x6 w22 w24 w26 w29 w32 w34 w36 w37 w38 w40 w43 w45 w46 w49 w50 w52 w54 w55 w61 | B: x0 x1 x3 x4 x5 x6 w24 w25 w28 w29 w34 w35 w37 w40 w41 w46 w50 w51 w53 w54 w55 w58
+159 line 13238 t 47 tgt+ | A: x0 x1 x2 x4 x7 w22 w24 w26 w31 w32 w34 w36 w37 w38 w40 w45 w46 w49 w51 w52 w54 w55 w58 w59 | B: x1 x4 x6 x7 w24 w27 w28 w29 w30 w31 w32 w33 w34 w35 w37 w39 w40 w41 w42 w43 w48 w54 w56 w60
+160 line 13358 t 36 tgt+ | A: x1 x2 x3 x4 w24 w26 w27 w28 w30 w31 w33 w37 w39 w40 w42 w45 w46 w47 w51 w54 w55 w57 w61 | B: x1 x2 x5 w22 w24 w26 w27 w29 w30 w32 w34 w37 w39 w42 w45 w46 w49 w50 w51 w55 w56 w59 w60
+161 line 13445 t 36 tgt+ | A: x4 x7 w22 w24 w26 w30 w31 w34 w35 w39 w41 w44 w46 w48 w49 w50 w53 w54 w56 w57 w60 w61 | B: x1 x2 x5 x7 w22 w24 w25 w27 w31 w32 w34 w35 w40 w42 w47 w49 w51 w52 w53 w54 w57
+162 line 13536 t 36 tgt+ | A: x0 x1 x2 x3 x4 w22 w24 w25 w26 w27 w28 w29 w30 w31 w32 w33 w37 w38 w40 w42 w44 w46 w49 w52 w53 w55 w56 w57 w58 | B: x0 x1 x5 w25 w26 w28 w30 w33 w35 w38 w39 w41 w46 w47 w48 w50 w51 w52 w53 w56 w57 w59
+163 line 13622 t 36 tgt+ | A: w24 | B: x5 x6 x7 w22 w26 w28 w32 w34 w39 w40 w42 w44 w45 w46 w47 w51 w55 w59
+164 line 13699 t 36 tgt+ | A: x1 x2 x4 x7 w28 w29 w30 w31 w33 w35 w38 w40 w42 w48 w50 w54 w55 w57 w59 w60 | B: x1 x3 x6 x7 w24 w25 w27 w28 w31 w32 w33 w34 w38 w41 w44 w45 w46 w47 w50 w53 w55 w56
+165 line 13803 t 43 tgt+ | A: x0 x1 x4 x5 x6 x7 w26 w27 w29 w30 w31 w35 w38 w39 w41 w44 w45 w47 w50 w51 w53 w55 w57 | B: x0 x3 x7 w25 w27 w28 w29 w30 w31 w32 w35 w36 w40 w41 w42 w45 w49 w52 w54 w56
+166 line 13888 t 43 tgt+ | A: x0 x2 x3 x4 x5 x6 x7 w25 w27 w28 w29 w32 w38 w39 w40 w41 w44 w46 w47 w50 w53 w59 w60 | B: x0 x1 x3 x5 w22 w25 w26 w27 w28 w29 w35 w37 w38 w39 w41 w42 w45 w50 w53 w54 w55 w61
+167 line 13973 t 43 tgt+ | A: x0 x1 x7 w22 w26 w30 w31 w32 w33 w34 w39 w40 w41 w42 w49 w50 w52 w53 w56 w57 w58 | B: x3 x5 x6 x7 w24 w25 w27 w29 w30 w31 w32 w34 w35 w40 w42 w46 w48 w49 w51 w52 w56 w59
+168 line 14060 t 43 tgt+ | A: x6 x7 w22 w25 w28 w29 w31 w34 w35 w36 w37 w38 w41 w44 w45 w46 w48 w49 w51 w52 w53 w57 w61 | B: x0 x1 x2 x3 x4 x7 w22 w25 w27 w28 w30 w32 w33 w37 w39 w40 w41 w46 w47 w49 w50 w51 w54 w55

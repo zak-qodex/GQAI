@@ -1,0 +1,9 @@
+{
+  "source_kmx_sha256": "5e966ecd06b85e90a7ab0d4bef1b0acfad30c5652a00bf81c9f414da87dc333f",
+  "selected_kmx_sha256": "4b3dba48c147a211399d226c2907a6f984da301843affa09fe8d3c983d56b230",
+  "selected_kmb_sha256": "0766a111a76f241aa57fbbed466436d743be13436943ddb0628c291ca07d67d6",
+  "official_kickmix_sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+  "official_verifier_sha256": "ddef520dec6b68d1cf0a6f328ddd36d79eb84570b9192cf3f7acaf073f06733a",
+  "upstream_archive_sha256": "d12bc07d0b585720a11eaac5ab6cefba76be23c117fcab0d6d48ee6ea01abdce",
+  "rewrite_count": 2
+}

@@ -1,0 +1,53 @@
+# ---- [markdown]
+24.43 public portfolio (Apache-2.0). Fusion: the invsqrt lineage mrmeows → busyaprime → yoyobar, plus our deferred fan-in lookup and our own edit rounds (98,843.84). DQI: our decoder (C1 lineage) with ports of SomeJoint’s narrow return and flag carry (Ali Haydar Özdağ’s idea), plus our measurement-based clean-up and product caching (Q 891). Chemistry: marculera’s DF-THC pipeline and Özer’s progressive rounding, plus our loader compiler, lattice-aware rounding and our own C=39 table (314,740,179). Verified with manwithacat’s kickmix-engine. Thanks to everyone whose public work this builds on.
+# ---- [markdown]
+## Methods by task (all numbers measured with the kickmix-engine verifier)
+
+**Score 24.43209** = geometric mean of reference/cost ratios: invsqrt **21.01×**, DQI **~65.1×**, chemistry **10.66×**.
+
+### 1. Fusion (inverse square root): 98,843.84 = 62 qubits × 1,594.26 Toffoli-eq
+Base: the public invsqrt lineage (mrmeows → busyaprime → yoyobar): an 8-bit semi-log table, degree-2 Horner evaluation, and a two-pass phase with 41 rotations.
+Our changes:
+- **Deferred fan-in lookup:** coefficient decoding with algebraic 3-product decodes (169 ANDs).
+- **Measurement-based uncomputation** of adder carries: the pre-/post-low add and subtract, Q-row carries and the R_hi un-ripple are erased by X-measurement plus a conditional CZ instead of reverse ripples.
+- **Carry-save merges** in the reverse decoders and R-rows, **ancilla-free top-of-ripple steps** (T gates count ¼ here), and pruning of the S1 helpers.
+
+### 2. DQI (Reed–Solomon decoding, GF(2¹²), 70 syndromes): 891 qubits, ~396.9k mean Toffolis
+Base: our C1 decoder lineage (built with GPT-6 Astra on SomeJoint's kit): a retained-head chain, a block-Wronskian telescoped prefix jump, and SomeJoint's **narrow return** (single-pass reverse node).
+Our changes:
+- **Flag carry** (ported from SomeJoint's 892-qubit line; idea by Ali Haydar Özdağ): pole flags are X-measured on the way forward, rebuilt on the way back (flag AND zero-test) and repaid with a CZ. Width 902 → 891.
+- **Measurement-based erasure** of recompute steps and flag uncomputes, plus **conditionally clean AND ladders** (Khattar & Gidney, 2024).
+- **Exact product caching:** repeated products are kept on wires proven idle and reused as CNOTs. One rare high-weight error class is handled approximately, with a small, priced failure rate.
+
+### 3. Chemistry (DF-THC, FeMoCo): 314,740,179 = λ_eff 47.0519 × 15,629 Toffolis × 428 qubits
+Base: marculera's DF-THC pipeline (compact groups) and Özer's progressive rounding idea.
+Our changes:
+- **A 9 × 143 × 39 table** (one column fewer than the public C = 40 tables) from our own continuous fit.
+- **Lattice-aware rounding:** Babai-style nearest-plane rounding with lazy code commitment and a sign-mixing penalty, then an augmented-Lagrangian refit that spends the 20 mHa error budget on λ.
+- **Our loader compiler:** engineered-overlap product selection with exact linear-matroid-parity choice, a cap-4 zero-recomputation schedule, sign-duplicate bit-7 borrowing and coded bit 0. **296 ANDs per coded batch** (308 uncoded).
+
+### What did NOT work (measured, so you can skip it)
+- **7-bit angles:** rounding noise grows ~1.72× per bit removed, and our rounding is already near the lattice optimum (an exact closest-vector search gains only 0.875× in squared noise at 8 bits).
+- **Other loader address splits:** the best verified results were 6/5 = 418, 5/6 = 445 and 3/4/4 = 731 ANDs, all above the 4/7 incumbent at 296.
+- **The DQI key-equation / in-place Hankel route:** ~14× over budget.
+- **DQI and invsqrt clean-slate architectures:** no design beat the incumbents on paper.
+
+Built with AI agents (Claude Code, Claude Science, GPT-6 Astra, Gemini Argon) and verified with manwithacat's Rust kickmix-engine. Apache-2.0. Feedback and improvements are welcome. If you build on this, please keep the credit chain.
+# ---- [code] (717 chars)
+import os, zipfile, hashlib
+base = None
+for root, _, files in os.walk('/kaggle/input'):
+    if 'dqi.kmb' in files and 'invsqrt.kmb' in files and 'dfthcsos__submission.npz' in files:
+        base = root; break
+assert base, 'dataset files not found'
+out = '/kaggle/working/submission.zip'
+with zipfile.ZipFile(out, 'w', zipfile.ZIP_STORED) as z:
+    for f in sorted(os.listdir(base)):
+        if f.endswith(('.kmb', '.npz')):
+            z.write(os.path.join(base, f), f.replace('__', '/'))
+with zipfile.ZipFile(out) as z:
+    names = z.namelist()
+    for n in names:
+        print(hashlib.sha256(z.read(n)).hexdigest(), n)
+assert len(names) == 18 and 'dfthcsos/submission.npz' in names
+print('OK', len(names), 'files')

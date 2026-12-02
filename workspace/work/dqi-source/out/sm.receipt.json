@@ -1,0 +1,442 @@
+{
+ "output": "/mnt/c/Users/Dr. Bradshaw/desktop/code/kaggle/work/dqi-source/out/sm.kmb",
+ "sha256": null,
+ "guard": 892,
+ "patches": [
+  "work/dqi-source/patches/prefix2.py",
+  "work/dqi-source/patches/carry6.py"
+ ],
+ "changed_files": [
+  "blocks/dqi/pro-q18-900/source/exp/r-main/narrow240/frozen_chart.py",
+  "portable_builder/transform.py"
+ ],
+ "Q": 892,
+ "ops": 63152375,
+ "static_toffoli": 482149,
+ "bank": 6,
+ "seconds": 112.71455099497689,
+ "peak_rss_mib": 3342.515625,
+ "alloc_hist_top": {
+  "887": 44,
+  "888": 1493,
+  "889": 181,
+  "890": 101,
+  "891": 11,
+  "892": 55
+ },
+ "stage_max_alloc": {
+  "(pre)": 840,
+  "extract": 888,
+  "synthesis": 881,
+  "convert": 881,
+  "scan": 880,
+  "unconvert": 881,
+  "unsynthesis": 888,
+  "unextract": 892
+ },
+ "fn_max_alloc": [
+  {
+   "stage": "unextract",
+   "fn": "paired_source<paired_source<source",
+   "max": 892
+  },
+  {
+   "stage": "unextract",
+   "fn": "retained_prefix<inverse6_consume20_12<chosen",
+   "max": 892
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_consume20_12<chosen<chosen",
+   "max": 892
+  },
+  {
+   "stage": "unextract",
+   "fn": "paired_source<source<normalize_first_half",
+   "max": 891
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_joint18_12extra<inverse6_init18<inverse_stream_noscratch",
+   "max": 890
+  },
+  {
+   "stage": "unextract",
+   "fn": "normalize_first_half<external_node_chain<use_chart_owner",
+   "max": 890
+  },
+  {
+   "stage": "unextract",
+   "fn": "scale_defer<finish_partial_chart<external_node_chain",
+   "max": 890
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse_stream_noscratch<chosen<chosen",
+   "max": 890
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse_stream_noscratch<inverse_stream_narrow<inverse_stream_noscratch",
+   "max": 890
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse3_noscratch<inverse_stream_noscratch<inverse_stream_narrow",
+   "max": 890
+  },
+  {
+   "stage": "unextract",
+   "fn": "external_node_chain<use_chart_owner<external_extraction",
+   "max": 889
+  },
+  {
+   "stage": "unextract",
+   "fn": "previous_pole<external_node_chain<use_chart_owner",
+   "max": 889
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse24_reverse_partial<external_extraction<extraction_companion",
+   "max": 889
+  },
+  {
+   "stage": "unextract",
+   "fn": "reverse_canonical<jet_reverse<external_ordinary_node",
+   "max": 889
+  },
+  {
+   "stage": "unextract",
+   "fn": "scale_halves<reverse_canonical<jet_reverse",
+   "max": 889
+  },
+  {
+   "stage": "extract",
+   "fn": "inverse6_initialized17_retire_last<leaf_fast<cached_inverse",
+   "max": 888
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "reclaim<absorb_virtual_one<choose",
+   "max": 888
+  },
+  {
+   "stage": "unextract",
+   "fn": "_ordinary<phase_inverse6_quad4<linear_inverse_character",
+   "max": 888
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse6_nonzero_consume16<stream_nonzero<chosen",
+   "max": 888
+  },
+  {
+   "stage": "extract",
+   "fn": "and_flag<predicate<zero_flag24",
+   "max": 887
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse3_virtual<inverse6_joint18_12extra<inverse6_init18",
+   "max": 887
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse3_virtual<inverse6_nonzero_consume16<stream_nonzero",
+   "max": 887
+  },
+  {
+   "stage": "unextract",
+   "fn": "phase_and<predicate<clean_zero_phase24",
+   "max": 887
+  },
+  {
+   "stage": "unextract",
+   "fn": "keep<linear_inverse_character<finish_partial_chart",
+   "max": 886
+  },
+  {
+   "stage": "extract",
+   "fn": "inverse6_joint18_12extra<inverse6_fixed18<cached_inverse",
+   "max": 884
+  },
+  {
+   "stage": "extract",
+   "fn": "cached_inverse<stream<normalize",
+   "max": 884
+  },
+  {
+   "stage": "unextract",
+   "fn": "scale_defer<extraction_companion<decode",
+   "max": 884
+  },
+  {
+   "stage": "unextract",
+   "fn": "linear_inverse_character<finish_partial_chart<external_node_chain",
+   "max": 884
+  },
+  {
+   "stage": "unextract",
+   "fn": "rebuild<linear_inverse_character<finish_partial_chart",
+   "max": 884
+  },
+  {
+   "stage": "extract",
+   "fn": "inverse3_virtual<inverse6_joint18_12extra<inverse6_fixed18",
+   "max": 881
+  },
+  {
+   "stage": "extract",
+   "fn": "cached_inverse<cached_inverse<inverse24_forward_partial",
+   "max": 881
+  },
+  {
+   "stage": "synthesis",
+   "fn": "term_correction_with_inverse<tail_finish<tail_inplace",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "payload_middle<middle<look_solve",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "scale<runops<action",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "scale<q_post<q_post",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<q_post<q_post",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "scale<post_look<handoff_generic_solve",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "corr<fused<bottom_post",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "fused<bottom_post<post",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "quotient_inverse<root_child_post<fused",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "scale<root_child_post<fused",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "masked_products<root_child_post<fused",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "scale<fused<bottom_post",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "shifted_pair<root_restore<root_action",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "hankel_direct<forward<forward",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "forward<forward<forward",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "forward<forward<hankel",
+   "max": 881
+  },
+  {
+   "stage": "convert",
+   "fn": "forward<hankel<dot_cache_core",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "hankel_direct<solve<solve",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale<post<direct_post",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "selected<cross<post",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<shifted_conv<post",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "quotient_inverse<root_child_post<q_post",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "masked_products<root_child_post<q_post",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale<root_child_post<q_post",
+   "max": 881
+  },
+  {
+   "stage": "unconvert",
+   "fn": "payload_middle<middle<fuse",
+   "max": 881
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "divide_fused<absorb_even_low_crt<choose",
+   "max": 881
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "inverse6_retained19<divide_fused<absorb_even_low_crt",
+   "max": 881
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "term_correction_with_inverse<tail_finish<tail_inplace",
+   "max": 881
+  },
+  {
+   "stage": "extract",
+   "fn": "cached_inverse<cached_inverse<inverse24",
+   "max": 880
+  },
+  {
+   "stage": "scan",
+   "fn": "zero_hold<scan<decode",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale<action<inverse_apply_safe",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale_before_inverse<q_post<root_child_post",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "finish<q_post<root_child_post",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale<runops<action",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale_before_inverse<base_case<handoff_generic_solve",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "finish<base_case<handoff_generic_solve",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "finish<inverse_normpair_known_zero<inverse_zero_normpair",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "scale<handed<direct_pre",
+   "max": 880
+  },
+  {
+   "stage": "unconvert",
+   "fn": "shifted_pair<root_restore<root_action",
+   "max": 880
+  },
+  {
+   "stage": "unextract",
+   "fn": "inverse_inplace_reverse19<inverse24_reverse19<external_extraction",
+   "max": 880
+  },
+  {
+   "stage": "extract",
+   "fn": "scale_defer<normalize<external_node_chain",
+   "max": 879
+  },
+  {
+   "stage": "synthesis",
+   "fn": "masked_update<divide<inverse_apply_safe",
+   "max": 879
+  },
+  {
+   "stage": "synthesis",
+   "fn": "masked_update<tail_finish<tail_inplace",
+   "max": 879
+  },
+  {
+   "stage": "synthesis",
+   "fn": "absorb_even<synthesize<decode",
+   "max": 879
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "divide_retained_u<absorb_virtual_one<choose",
+   "max": 879
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "multiply_forward99<divide_fused<absorb_even_low_crt",
+   "max": 879
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "retained_prefix<inverse6_retained19<divide_fused",
+   "max": 879
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "rebuild<divide_fused<absorb_even_low_crt",
+   "max": 879
+  },
+  {
+   "stage": "unsynthesis",
+   "fn": "masked_update<reverse_masked_multiply<tail_finish",
+   "max": 879
+  }
+ ],
+ "live_at_peak": [],
+ "mark_sites": [],
+ "peak_sites": []
+}

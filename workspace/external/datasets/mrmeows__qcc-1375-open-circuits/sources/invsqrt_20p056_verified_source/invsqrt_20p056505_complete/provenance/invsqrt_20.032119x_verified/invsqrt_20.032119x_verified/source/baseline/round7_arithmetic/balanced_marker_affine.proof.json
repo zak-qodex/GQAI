@@ -1,0 +1,25 @@
+{
+  "status": "EXACT_FULL_DOMAIN_MARKER_IDENTITY_PASS",
+  "legal_inputs": 3133452,
+  "source": "round7_arithmetic/balanced63_joint16.kmx",
+  "source_sha256": "4119c65945247c8aea66d9b5bf1a8839442c46d554421791868cee5d7576ec51",
+  "instruction": 252,
+  "old_gate": "CCX q41 q24 q2",
+  "new_gates": [
+    "CX q22 q2",
+    "CX q24 q2",
+    "CX q41 q2"
+  ],
+  "flags": {
+    "F": "q22=[e>0]",
+    "G": "q24=[e>=2]",
+    "b0": "q41=e mod2"
+  },
+  "identity": "F=G OR b0, hence G*b0=F XOR G XOR b0",
+  "all_control_identity_bits_match": true,
+  "all_output_bits_equal": true,
+  "changed_measurements": false,
+  "changed_phase_operations": false,
+  "saved_unconditional_toffolis": 1,
+  "added_qubits": 0
+}

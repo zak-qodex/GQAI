@@ -1,0 +1,386 @@
+[
+ {
+  "line": 26955,
+  "text": "CCZ q18 q23 q26",
+  "cond": true,
+  "frac": 0.0003342426605971093,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 26974,
+  "text": "CCZ q18 q23 q45",
+  "cond": true,
+  "frac": 0.00016254703545269989,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 26991,
+  "text": "CCZ q18 q23 q46",
+  "cond": true,
+  "frac": 8.255006512519314e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27019,
+  "text": "CCZ q18 q23 q48",
+  "cond": true,
+  "frac": 1.968010573216589e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27030,
+  "text": "CCZ q18 q23 q52",
+  "cond": true,
+  "frac": 8.82945284199875e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27039,
+  "text": "CCZ q18 q23 q55",
+  "cond": true,
+  "frac": 5.638084344890768e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27046,
+  "text": "CCZ q18 q23 q56",
+  "cond": true,
+  "frac": 2.872231647397184e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27051,
+  "text": "CCZ q18 q23 q58",
+  "cond": true,
+  "frac": 1.1701684489395933e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27527,
+  "text": "CCZ q27 q23 q26",
+  "cond": true,
+  "frac": 0.00032722164990347174,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27546,
+  "text": "CCZ q27 q23 q45",
+  "cond": true,
+  "frac": 0.00015478137210973711,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27563,
+  "text": "CCZ q27 q23 q46",
+  "cond": true,
+  "frac": 7.989059137760315e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27591,
+  "text": "CCZ q27 q23 q48",
+  "cond": true,
+  "frac": 2.116941103081628e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27602,
+  "text": "CCZ q27 q23 q52",
+  "cond": true,
+  "frac": 1.0318758140649142e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27611,
+  "text": "CCZ q27 q23 q55",
+  "cond": true,
+  "frac": 4.042400096336777e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27618,
+  "text": "CCZ q27 q23 q56",
+  "cond": true,
+  "frac": 2.765852697493584e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27623,
+  "text": "CCZ q27 q23 q58",
+  "cond": true,
+  "frac": 2.3403368978791865e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27941,
+  "text": "CCZ q18 q21 q20",
+  "cond": true,
+  "frac": 0.020891442834718176,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 27972,
+  "text": "CCZ q18 q21 q22",
+  "cond": true,
+  "frac": 0.010454391301776231,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28001,
+  "text": "CCZ q18 q21 q29",
+  "cond": true,
+  "frac": 0.00522320644026673,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28028,
+  "text": "CCZ q18 q21 q30",
+  "cond": true,
+  "frac": 0.0025769236824647918,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28053,
+  "text": "CCZ q18 q21 q31",
+  "cond": true,
+  "frac": 0.0013082483259144655,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28076,
+  "text": "CCZ q18 q21 q25",
+  "cond": true,
+  "frac": 0.0006386992152212108,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28097,
+  "text": "CCZ q18 q21 q26",
+  "cond": true,
+  "frac": 0.00032956198680135094,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28116,
+  "text": "CCZ q18 q21 q45",
+  "cond": true,
+  "frac": 0.00016414271970125388,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28133,
+  "text": "CCZ q18 q21 q46",
+  "cond": true,
+  "frac": 8.020972822731394e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28148,
+  "text": "CCZ q18 q21 q47",
+  "cond": true,
+  "frac": 4.2977095761054155e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28161,
+  "text": "CCZ q18 q21 q48",
+  "cond": true,
+  "frac": 2.1701305780334275e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28172,
+  "text": "CCZ q18 q21 q52",
+  "cond": true,
+  "frac": 9.786863391131145e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28181,
+  "text": "CCZ q18 q21 q55",
+  "cond": true,
+  "frac": 4.574294845854774e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28188,
+  "text": "CCZ q18 q21 q56",
+  "cond": true,
+  "frac": 1.595684248553991e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28193,
+  "text": "CCZ q18 q21 q58",
+  "cond": true,
+  "frac": 1.382926348746792e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28406,
+  "text": "CCZ q27 q21 q16",
+  "cond": true,
+  "frac": 0.16677634336401728,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28478,
+  "text": "CCZ q27 q21 q19",
+  "cond": true,
+  "frac": 0.04162342362353085,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28511,
+  "text": "CCZ q27 q21 q20",
+  "cond": true,
+  "frac": 0.02078676594801303,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28542,
+  "text": "CCZ q27 q21 q22",
+  "cond": true,
+  "frac": 0.010478432944454445,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28571,
+  "text": "CCZ q27 q21 q29",
+  "cond": true,
+  "frac": 0.005180122965555772,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28598,
+  "text": "CCZ q27 q21 q30",
+  "cond": true,
+  "frac": 0.002599688777744162,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28623,
+  "text": "CCZ q27 q21 q31",
+  "cond": true,
+  "frac": 0.001300908178371117,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28646,
+  "text": "CCZ q27 q21 q25",
+  "cond": true,
+  "frac": 0.0006418905837183188,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28667,
+  "text": "CCZ q27 q21 q26",
+  "cond": true,
+  "frac": 0.0003277535446529897,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28686,
+  "text": "CCZ q27 q21 q45",
+  "cond": true,
+  "frac": 0.00016627029869932585,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28703,
+  "text": "CCZ q27 q21 q46",
+  "cond": true,
+  "frac": 7.999697032750675e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28718,
+  "text": "CCZ q27 q21 q47",
+  "cond": true,
+  "frac": 4.3508990510572154e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28731,
+  "text": "CCZ q27 q21 q48",
+  "cond": true,
+  "frac": 2.1594926830430678e-05,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28742,
+  "text": "CCZ q27 q21 q52",
+  "cond": true,
+  "frac": 9.893242341034743e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28751,
+  "text": "CCZ q27 q21 q55",
+  "cond": true,
+  "frac": 4.999810645469172e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28758,
+  "text": "CCZ q27 q21 q56",
+  "cond": true,
+  "frac": 2.978610597300783e-06,
+  "span": [],
+  "form": null
+ },
+ {
+  "line": 28763,
+  "text": "CCZ q27 q21 q58",
+  "cond": true,
+  "frac": 1.4893052986503915e-06,
+  "span": [],
+  "form": null
+ }
+]

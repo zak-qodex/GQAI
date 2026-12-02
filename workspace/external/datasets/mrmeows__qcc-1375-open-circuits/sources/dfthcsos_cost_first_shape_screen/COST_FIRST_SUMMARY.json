@@ -1,0 +1,60 @@
+{
+  "status": "COST_FIRST_SCREEN_COMPLETE_NO_NEW_SHAPE_PASS",
+  "reference_cost": 395271006.94,
+  "enumeration": 10954,
+  "rank_not_excluded": 7826,
+  "fit_outcomes": "shape_search/results/fit_outcomes.json",
+  "accepted": {
+    "status": "OFFICIAL_PASS",
+    "ratio": 8.539035218878453,
+    "cost": 392971747.07709813,
+    "T": 19484.0,
+    "Q": 423,
+    "lambda_eff": 47.68072379411247,
+    "metrics": {
+      "error_1": 0.019985098452011008,
+      "error_2": 0.019830493429974356,
+      "Lambda": 292.3152281583812,
+      "E_SOS": -22144.188264025826,
+      "E_gap": 3.9149140258268744,
+      "lambda_eff": 47.68072379411247,
+      "gap_in_domain": true
+    },
+    "margins": {
+      "error_1_Ha": 1.4901547988992181e-05,
+      "error_2_Ha": 0.00016950657002564457,
+      "gap_Ha": 1.602582687443288e-05
+    },
+    "comparison_cost": 395271006.94,
+    "cost_reduction": 0.00581692009414414,
+    "change": "Compatible combination only: saved 8.533391 lookup circuits + saved 8.489364 NPZ; no new shape fit",
+    "fallback_preserved": "/mnt/data/dfthcsos_8p483753_submission.zip"
+  },
+  "workspace": {
+    "status": "CONTRACT_PREFLIGHT_ONLY",
+    "shared_temporary_formula": "max(outer_temp,inner_temp,angle_temp)",
+    "scratch_lifetime": "All non-selection/non-word qubits begin and end each ANGLE call in zero",
+    "borrow_304": {
+      "angle_width": 347,
+      "global_Q_if_cap_were_ignored": 423,
+      "angles_within_cap": false
+    },
+    "current": {
+      "Q": 423,
+      "angle_width": 128,
+      "address": 11,
+      "targets": 32,
+      "max_legal_scratch": 85,
+      "actual_scratch": 85,
+      "additional_scratch_without_changing_layout": 0
+    },
+    "pair_sharing": {
+      "already_joint_word_count": 4,
+      "forward_calls": 19,
+      "reverse_calls": 19,
+      "actual_lookup_T": 10412,
+      "new_saving_established": 0,
+      "reason": "Four words already share one oracle; workspace is reset at each call and 128 total ANGLE qubits remain mandatory"
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "release": 1,
+  "dataset_id": "ahoirg/qcc-reproducible-circuit-assets",
+  "reused_assets": {
+    "invsqrt.kmb": {
+      "filename": "invsqrt.kmb",
+      "sha256": "bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47",
+      "bytes": 468731,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_0.kmb": {
+      "sha256": "7615e1de30d649f2a7879a8777f3a1e01cb23571855c0b939311bd246fcb7888",
+      "bytes": 448672,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_1.kmb": {
+      "sha256": "479428337b217282a1610aff6215f75969a8cabd998038754f2ce092e792bb32",
+      "bytes": 453738,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_10.kmb": {
+      "sha256": "060166e7ca6943721e1cab87a9b934a71eaf092cea9045c02c96f428678df632",
+      "bytes": 397365,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_11.kmb": {
+      "sha256": "85885ff299d55b8652ab5beceadbf4e4cc88f9388e72cc5001b224e5ea34ff16",
+      "bytes": 405306,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_12.kmb": {
+      "sha256": "cd3d2bb21237be6be99373e71adffbb4025e4ee93a02245aa2f9193ea612ab63",
+      "bytes": 401695,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_13.kmb": {
+      "sha256": "48591664f9c1a36ce6cb66f30a990a91b8adf90016eafcd68ea8b5fe00048ce4",
+      "bytes": 402912,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_14.kmb": {
+      "sha256": "98d4e052ae22b6ead0433d7d42d60bfb63b5b3d636f23f0c4ab609b046816034",
+      "bytes": 402020,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_2.kmb": {
+      "sha256": "efffc9fe71bef7d6a9f99b7fde50f4e5ed2cc96a088c635d196007cc344702bb",
+      "bytes": 451766,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_3.kmb": {
+      "sha256": "4de9a7772ac0a9b4daa2d4c7687afd93534d9066712c67edb8e8c6898109e438",
+      "bytes": 452880,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_4.kmb": {
+      "sha256": "8679e02d02a6f11d411bb5a8493cfd53271af30893c842b42d19382f6fb2257c",
+      "bytes": 399688,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_5.kmb": {
+      "sha256": "08777eccd6125ac9abcd02c6c0c7cc03c619f6f53a48d036fbe47458fb341b4d",
+      "bytes": 400270,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_6.kmb": {
+      "sha256": "603fcc2806caa7c9fb017d7feb1114653182f150a2c70f3512b6d28ea5b2ac08",
+      "bytes": 403806,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_7.kmb": {
+      "sha256": "63fbfab71c18cc185edca1d6052ae0dc7116ae4968a0c07c2114fdd63860e509",
+      "bytes": 398378,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_8.kmb": {
+      "sha256": "5304aec3dc8a078ba2edf5876036acd7bb238ce39154396d1db80b09dafeeba4",
+      "bytes": 405764,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "angle_k_9.kmb": {
+      "sha256": "811f8864ba26f3059408b4f41af9e26877861eada9747d2a80523ddd450e4432",
+      "bytes": 401146,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    },
+    "submission.npz": {
+      "sha256": "b139832950bf0dad0ebbad67d2d903240ff5db26d5a7231d7075a75a3a395fe5",
+      "bytes": 2050388,
+      "source_dataset": "ahmedberatozer/vqcc-v18-portfolio",
+      "source_dataset_version": 1,
+      "change": "Unmodified bytes"
+    }
+  },
+  "files": {
+    "angle_k_0.kmb": {
+      "sha256": "7615e1de30d649f2a7879a8777f3a1e01cb23571855c0b939311bd246fcb7888",
+      "bytes": 448672
+    },
+    "angle_k_1.kmb": {
+      "sha256": "479428337b217282a1610aff6215f75969a8cabd998038754f2ce092e792bb32",
+      "bytes": 453738
+    },
+    "angle_k_10.kmb": {
+      "sha256": "060166e7ca6943721e1cab87a9b934a71eaf092cea9045c02c96f428678df632",
+      "bytes": 397365
+    },
+    "angle_k_11.kmb": {
+      "sha256": "85885ff299d55b8652ab5beceadbf4e4cc88f9388e72cc5001b224e5ea34ff16",
+      "bytes": 405306
+    },
+    "angle_k_12.kmb": {
+      "sha256": "cd3d2bb21237be6be99373e71adffbb4025e4ee93a02245aa2f9193ea612ab63",
+      "bytes": 401695
+    },
+    "angle_k_13.kmb": {
+      "sha256": "48591664f9c1a36ce6cb66f30a990a91b8adf90016eafcd68ea8b5fe00048ce4",
+      "bytes": 402912
+    },
+    "angle_k_14.kmb": {
+      "sha256": "98d4e052ae22b6ead0433d7d42d60bfb63b5b3d636f23f0c4ab609b046816034",
+      "bytes": 402020
+    },
+    "angle_k_2.kmb": {
+      "sha256": "efffc9fe71bef7d6a9f99b7fde50f4e5ed2cc96a088c635d196007cc344702bb",
+      "bytes": 451766
+    },
+    "angle_k_3.kmb": {
+      "sha256": "4de9a7772ac0a9b4daa2d4c7687afd93534d9066712c67edb8e8c6898109e438",
+      "bytes": 452880
+    },
+    "angle_k_4.kmb": {
+      "sha256": "8679e02d02a6f11d411bb5a8493cfd53271af30893c842b42d19382f6fb2257c",
+      "bytes": 399688
+    },
+    "angle_k_5.kmb": {
+      "sha256": "08777eccd6125ac9abcd02c6c0c7cc03c619f6f53a48d036fbe47458fb341b4d",
+      "bytes": 400270
+    },
+    "angle_k_6.kmb": {
+      "sha256": "603fcc2806caa7c9fb017d7feb1114653182f150a2c70f3512b6d28ea5b2ac08",
+      "bytes": 403806
+    },
+    "angle_k_7.kmb": {
+      "sha256": "63fbfab71c18cc185edca1d6052ae0dc7116ae4968a0c07c2114fdd63860e509",
+      "bytes": 398378
+    },
+    "angle_k_8.kmb": {
+      "sha256": "5304aec3dc8a078ba2edf5876036acd7bb238ce39154396d1db80b09dafeeba4",
+      "bytes": 405764
+    },
+    "angle_k_9.kmb": {
+      "sha256": "811f8864ba26f3059408b4f41af9e26877861eada9747d2a80523ddd450e4432",
+      "bytes": 401146
+    },
+    "build_dqi.py": {
+      "sha256": "80c39449bff91743b43d63e46e39a6e39ca40b46e252b9fff2f52acc56cacd8a",
+      "bytes": 5835
+    },
+    "CREDITS.md": {
+      "sha256": "a8869c3a6527fb858b810031488d0dd0ee315540786b814e3bd33d6c002449f9",
+      "bytes": 9095
+    },
+    "dqi-source-bundle.json": {
+      "sha256": "a7f22360aa7d1f5137b8cd2c6525e7eb05f826a031fcd751ce56f388aee5fafe",
+      "bytes": 1462938
+    },
+    "invsqrt.kmb": {
+      "sha256": "bce2948ff24e20fe59666d131f7fc4316a905103937272c52fdd39d494b6fe47",
+      "bytes": 468731
+    },
+    "LICENSE-SomeJoint.txt": {
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "bytes": 11560
+    },
+    "NOTICE.md": {
+      "sha256": "fc2ba2bf5e6452e2fe234c0052479d16e1a14d29e924ca00ba8fbe1749a1a0bc",
+      "bytes": 681
+    },
+    "README.md": {
+      "sha256": "e00c4a37a022ec841388b544ced815cbfabfc234e1beb8456c8d85e2f427a76e",
+      "bytes": 901
+    },
+    "submission.npz": {
+      "sha256": "b139832950bf0dad0ebbad67d2d903240ff5db26d5a7231d7075a75a3a395fe5",
+      "bytes": 2050388
+    },
+    "UPSTREAM-OZER-CREDITS.md": {
+      "sha256": "6c3cd4c840ce091334c5be6339dac2d58bad063707b3c6b5c8f26ef7474c1bf5",
+      "bytes": 1585
+    }
+  }
+}

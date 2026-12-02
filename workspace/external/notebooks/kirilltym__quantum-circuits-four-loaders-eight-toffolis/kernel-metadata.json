@@ -1,0 +1,23 @@
+{
+  "id": "kirilltym/quantum-circuits-four-loaders-eight-toffolis",
+  "id_no": 140276022,
+  "title": "Quantum Circuits | Four Loaders, Eight Toffolis",
+  "code_file": "quantum-circuits-four-loaders-eight-toffolis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "kawh1111/qcomp-harvest-v32"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

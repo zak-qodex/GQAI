@@ -1,0 +1,31 @@
+{
+  "id": "asteriospanoras/qcc-28-20041-lb-what-works-what-fails-and-why",
+  "id_no": 144447426,
+  "title": "QCC 28.20041 | lb + What Works, What Fails and Why",
+  "code_file": "qcc-28-20041-lb-what-works-what-fails-and-why.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "marculera/dfthc-c44-build",
+    "asteriospanoras/qcc-circuit-atlas",
+    "junmiaotiao/qcc-frontier-20261118w",
+    "manwithacat/vqcc-apache-public-circuits"
+  ],
+  "kernel_sources": [
+    "koushikrudra/qcc-v54-best-verified",
+    "balramsrinivasan/vqcc-28-10-gf24-closings-in-syed-v13-dqi",
+    "pramitdas/qcc-public-frontier-28-1277-verified-portfolio",
+    "maoxin123/qcc-v27-a-44-qubit-invsqrt-on-the-28-09-frontier"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

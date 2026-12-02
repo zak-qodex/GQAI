@@ -1,0 +1,4 @@
+ANALYZED 892 peak 63
+WINDOWS 2 phase-first 0
+SELECTED 0 expected_mean 0
+RESULT {"status": "EXACT_FULL_DOMAIN_PASS", "full_domain_inputs": 3133452, "source_sha256": "78c7b496685e95b1c0dd1ca94f04c263101a2d6f68e683d1b88de33701812325", "kmb_sha256": "13e7e5276d27cde50405099e7f307b4d71d8f92c76c7b7e23302a178b0d0aa94", "text_sha256": "83fa37fa100a7bcd422497452a7c70e211c8a0b160c1cfedf39bb0b74a50e265", "Q": 63, "static_toffolis": 1480, "T": 1, "fine": 44, "candidate_windows": 0, "cache_count": 0, "phase_first_count": 0, "expected_mean_saving": 0, "seconds": 4.797293473000082}

@@ -1,0 +1,25 @@
+{
+  "id": "malachiwmoody/vqcc-lb-24-7928-public-parts-our-refits",
+  "id_no": 142835591,
+  "title": "VQCC LB 24.7928: Public Parts, Our Refits",
+  "code_file": "vqcc-lb-24-7928-public-parts-our-refits.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "malachiwmoody/vqcc-lb-24-7928-public-circuits"
+  ],
+  "kernel_sources": [
+    "kirilltym/quantum-circuits-pi-gauge-weight-refinement"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

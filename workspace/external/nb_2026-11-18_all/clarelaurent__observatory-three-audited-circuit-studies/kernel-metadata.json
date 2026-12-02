@@ -1,0 +1,27 @@
+{
+  "id": "clarelaurent/observatory-three-audited-circuit-studies",
+  "id_no": 141773584,
+  "title": "Observatory - Three Audited Circuit Studies",
+  "code_file": "observatory-three-audited-circuit-studies.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "ahmedberatozer/vqcc-v23-portfolio"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation",
+    "molecular-lookup-lab",
+    "quantum-compilation-observatory",
+    "reciprocal-root-workshop",
+    "syndrome-forge"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}

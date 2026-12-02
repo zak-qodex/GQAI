@@ -1,0 +1,21 @@
+{
+  "status": "ALL_LEGAL_INPUT_BOUNDARIES_MATCH",
+  "legal_inputs": 3133452,
+  "blocks": [
+    {
+      "source_line_zero_based": 27939,
+      "legal_inputs": 3133452,
+      "all_wires_matched": 63
+    },
+    {
+      "source_line_zero_based": 29213,
+      "legal_inputs": 3133452,
+      "all_wires_matched": 63
+    }
+  ],
+  "input_restored": true,
+  "scratch_cleared": true,
+  "measurement_branch": "all old HMR outcomes set to zero, for this supplementary basis check only",
+  "all_quantum_branches_covered_by_universal_local_proof": true,
+  "seconds": 1.682528198
+}

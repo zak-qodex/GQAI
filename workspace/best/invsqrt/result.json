@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "score": 98162.49374109186,
+  "toffoli_equivalent": 1583.266028082127,
+  "toffoli_count": 1284.800214328319,
+  "max_toffoli_count": 1464,
+  "t_count": 14.49995945964706,
+  "rotation_count": 41.0,
+  "rotation_eps": 2.434041480874084e-13,
+  "num_qubits": 62,
+  "reaction_depth": 750,
+  "num_ops": 47124,
+  "verified_shots": 200540928,
+  "worst_error_over_tolerance": 0.9993237694056958,
+  "worst_x": 161,
+  "circuit_sha256": "9c58e0fb3dd8afaa34b114e596b7e34ee02796e00de237fbfd8a9d84c6049435",
+  "wall_clock_seconds": 113.3,
+  "file_bytes": 468505,
+  "agent": "lazy-audit",
+  "note": "t1 minus 104 fixup lines guarded by outcomes of HMRs of provably-|0> qubits (b415-b418), idea from syed3000; Toffolis unchanged, expected T 20.5->14.5",
+  "salt": "local-cert-v1"
+}

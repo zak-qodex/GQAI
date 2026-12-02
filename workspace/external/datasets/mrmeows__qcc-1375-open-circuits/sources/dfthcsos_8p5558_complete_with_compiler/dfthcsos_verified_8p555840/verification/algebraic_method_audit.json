@@ -1,0 +1,28 @@
+{
+  "status": "SEARCH_ALGORITHM_REVIEW_NOT_A_CHEMISTRY_SCORE",
+  "source_file": "algebraic_pair_basis.py",
+  "source_sha256": "97e9f43206ebd37359d6984a42f76121d496c19d405006d3362b015e78e68073",
+  "field": "GF(256), irreducible polynomial 0x11b, XOR addition",
+  "matrix": "M = sum_i w_i (a_i b_i^T + b_i a_i^T)",
+  "deletion": "x=M^-1 a_i; y=M^-1 b_i; d=1+w_i b_i^T x; M_new^-1=M^-1+(w_i/d)(x y^T+y x^T)",
+  "reason": "An invertible alternating matrix has alternating inverse. The rank-two Woodbury core has off-diagonal entry 1/w_i+b_i^T M^-1 a_i and zero diagonal. The determinant ratio is d^2; d=0 deletions are skipped.",
+  "independent_review": {
+    "agent": "/root/chem_quantization",
+    "result": "CORRECT",
+    "checks": [
+      "characteristic-two Woodbury coefficient",
+      "determinant ratio",
+      "binary outer-entry scaling",
+      "table multiplication and division"
+    ]
+  },
+  "acceptance_checks": [
+    "selected original GF(2) column pairs are independent",
+    "selected basis exactly reconstructs all high-row tensor coefficients",
+    "saved native circuit exactly reproduces every legal lookup row",
+    "symbolic proof covers arbitrary targets and every independent HMR outcome",
+    "native per-address arbitrary-target sampling"
+  ],
+  "failure_interpretation": "A failed random finite-field trial or failed planner span is not a universal impossibility certificate.",
+  "portable_rebuild": "certificate_rebuild.rebuild_family(frozen_family, output, native_shots=1); caller configures and validates pinned official runtime first"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design",
+  "id_no": 145222530,
+  "title": "Fiat-Shamir Quantum Subroutine Spacetime Co-Design",
+  "code_file": "fiat-shamir-quantum-subroutine-spacetime-co-design.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "optimization",
+    "physics",
+    "chemistry",
+    "mathematics",
+    "computer science"
+  ],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "rdaccel/qcc-27-31216-reproduction-ahoirg"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "machine_shape": "NvidiaTeslaT4"
+}

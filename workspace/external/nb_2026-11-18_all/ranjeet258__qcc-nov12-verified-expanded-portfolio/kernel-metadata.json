@@ -1,0 +1,32 @@
+{
+  "id": "ranjeet258/qcc-nov12-verified-expanded-portfolio",
+  "id_no": 144569928,
+  "title": "qcc-nov12-verified-expanded-portfolio",
+  "code_file": "qcc-nov12-verified-expanded-portfolio.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "marculera/dfthc-c44-build"
+  ],
+  "kernel_sources": [
+    "atakanaldemir/qcc-terminal-readout-and-phase-folds",
+    "manwithacat/vqcc-hedge-wizardry-notebook",
+    "",
+    "kirilltym/quantum-circuits-retained-product-audit",
+    "heliosli/the-dataset-is-public-now-enjoy",
+    "alexchilton/24-94-lb-verified-three-task-portfolio",
+    "sheroleg/quantum-circuits-from-zero-1-sqrt-x-explained",
+    "ozertuu/quantum-ai-fast-runner-starter-notebook"
+  ],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None"
+}

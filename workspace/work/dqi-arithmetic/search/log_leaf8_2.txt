@@ -1,0 +1,7 @@
+q=8 seed 2 costed 17 step 6
+q=8 seed 2 costed 16 step 43
+q=8 seed 2 costed 15 step 679
+q=8 seed 2 costed 14 step 827
+q=8 seed 2 costed 13 step 1994
+q=8 seed 2 costed 12 step 9159
+FINAL 12 [(7, 359, 54), (192, 197, 24), (4, 16, 9), (4, 336, 14), (3, 448, 37), (3, 328, 3), (2, 170, 5), (7, 288, 48), (1, 184, 2), (24, 198, 4), (1, 129, 47), (256, 262, 56)]

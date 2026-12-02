@@ -1,0 +1,26 @@
+{
+  "id": "cosmorin/quantum-rudrabhaskar-r113-reproduction-lb-11-66988",
+  "id_no": 140878442,
+  "title": "Quantum Rudrabhaskar R113 Reproduction LB 11 66988",
+  "code_file": "quantum-rudrabhaskar-r113-reproduction-lb-11-66988.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "physics",
+    "optimization"
+  ],
+  "dataset_sources": [
+    "rudrabhaskar/quantum-compilation-r113-verified-checkpoint"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "google-verifiable-quantum-circuit-compilation"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:17b2fc7f27c25c6c2fd4230ec8e66097ab2b89fc88e1e4d6f338b72e1ee0bc3e",
+  "machine_shape": "None"
+}
