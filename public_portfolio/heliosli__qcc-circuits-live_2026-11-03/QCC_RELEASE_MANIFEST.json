@@ -1,0 +1,121 @@
+{
+ "portfolio": "v60_syed43c39",
+ "salt": "notebook-verification",
+ "reference_costs": {
+  "invsqrt": 2076774.233715282,
+  "dfthcsos": 3355599588.3155375,
+  "dqi": 24439463583672.93
+ },
+ "files": [
+  {
+   "file": "dfthcsos/angle_k_0.kmb",
+   "stored_as": "dfthcsos__angle_k_0.kmb",
+   "sha256": "4a36b0ac45b9a8e4f17432cb5e286ad65caa857f917224fe03c8408ed8fa5dba",
+   "bytes": 422928
+  },
+  {
+   "file": "dfthcsos/angle_k_1.kmb",
+   "stored_as": "dfthcsos__angle_k_1.kmb",
+   "sha256": "bbc28b4baea41dff7bf59b261d9a598747539f674d36e1832cd66dada5be7a7e",
+   "bytes": 429281
+  },
+  {
+   "file": "dfthcsos/angle_k_10.kmb",
+   "stored_as": "dfthcsos__angle_k_10.kmb",
+   "sha256": "1a14d784cb6a5d7d1449167fa2fb5cdc7b882859f3fafcf56672628a64f937a9",
+   "bytes": 390064
+  },
+  {
+   "file": "dfthcsos/angle_k_11.kmb",
+   "stored_as": "dfthcsos__angle_k_11.kmb",
+   "sha256": "c6ffbf85a22a68f160d4e712372dfd30f80636462e1f164c06432eb2d49a992b",
+   "bytes": 393690
+  },
+  {
+   "file": "dfthcsos/angle_k_12.kmb",
+   "stored_as": "dfthcsos__angle_k_12.kmb",
+   "sha256": "5b36d1be799757dbbcb9e7d30d0872e8cbfad3a9eb776c27443d031d5267820e",
+   "bytes": 391379
+  },
+  {
+   "file": "dfthcsos/angle_k_13.kmb",
+   "stored_as": "dfthcsos__angle_k_13.kmb",
+   "sha256": "c25eaafd56b4ff8f4d00e81167ee7838734a514d52b352ee6d29a031c250d547",
+   "bytes": 390053
+  },
+  {
+   "file": "dfthcsos/angle_k_14.kmb",
+   "stored_as": "dfthcsos__angle_k_14.kmb",
+   "sha256": "ddccaebdc9002bbadfa65f5f36919fdcd7baac1d180c5a6652dd98b68a0b86a7",
+   "bytes": 389054
+  },
+  {
+   "file": "dfthcsos/angle_k_2.kmb",
+   "stored_as": "dfthcsos__angle_k_2.kmb",
+   "sha256": "52e614dc11c5eef46efb3a99341dc2b254a99cd40136e17cff89318b4556a775",
+   "bytes": 423575
+  },
+  {
+   "file": "dfthcsos/angle_k_3.kmb",
+   "stored_as": "dfthcsos__angle_k_3.kmb",
+   "sha256": "32ce174fe7ccb0135a73c8c10a8c1d6eb6fd725aa421b40c909a8fd2bd4aa688",
+   "bytes": 423389
+  },
+  {
+   "file": "dfthcsos/angle_k_4.kmb",
+   "stored_as": "dfthcsos__angle_k_4.kmb",
+   "sha256": "3c5a44e003a8e1f050bfc7002fb5d4d1ceef1a27003e5c53fcf9b0e903db94ff",
+   "bytes": 395988
+  },
+  {
+   "file": "dfthcsos/angle_k_5.kmb",
+   "stored_as": "dfthcsos__angle_k_5.kmb",
+   "sha256": "d89cbee12b3d3710361f52a70d1360b03f2ed846b77ee0c211244cdb0f1613d0",
+   "bytes": 393222
+  },
+  {
+   "file": "dfthcsos/angle_k_6.kmb",
+   "stored_as": "dfthcsos__angle_k_6.kmb",
+   "sha256": "bfa84a01afd8c67e322d5deee93e5009e6721b81bc056151c753cb1bc4212fb6",
+   "bytes": 391137
+  },
+  {
+   "file": "dfthcsos/angle_k_7.kmb",
+   "stored_as": "dfthcsos__angle_k_7.kmb",
+   "sha256": "9f1d2c2c498136436b1455fb7759076b4bc6d81f336d81d6c2d7cb7e12fa7f4a",
+   "bytes": 392572
+  },
+  {
+   "file": "dfthcsos/angle_k_8.kmb",
+   "stored_as": "dfthcsos__angle_k_8.kmb",
+   "sha256": "e5c6071047b8dc63f0b59a1476eb65d296935e81dc941ae79f90d4c4f05d9c0f",
+   "bytes": 391801
+  },
+  {
+   "file": "dfthcsos/angle_k_9.kmb",
+   "stored_as": "dfthcsos__angle_k_9.kmb",
+   "sha256": "f363d7142ed1c6c0ba75cdc3abad01a33d5e33c1c77da4e6102fb8d4a936d988",
+   "bytes": 387907
+  },
+  {
+   "file": "dfthcsos/submission.npz",
+   "stored_as": "dfthcsos__submission.npz",
+   "sha256": "3b627109c90e5cf222adcfdcaa56519531e2518e1426ef303c27e4658f87636a",
+   "bytes": 2022588
+  },
+  {
+   "file": "dqi.kmb",
+   "stored_as": "dqi.kmb.xz",
+   "sha256": "fc3ba81614e1016f7fbc6c58bc229243fc0c26aa5de601caef7d280e7d14dad9",
+   "bytes": 529710482
+  },
+  {
+   "file": "invsqrt.kmb",
+   "stored_as": "invsqrt.kmb",
+   "sha256": "04900d11e23105aeef5cdeed2c41648017d96941057d37ed4b63b3100d184838",
+   "bytes": 472679
+  }
+ ],
+ "extras": [],
+ "local_metric": {}
+}

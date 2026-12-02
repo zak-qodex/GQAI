@@ -30,3 +30,4 @@ only a baseline, and no verifier reads it. To make an equivalent one, run
 - `kickmix/`: the circuit simulator/format library (`kickmix.so`, Linux)
 - `verifiers/invsqrt`, `verifiers/dqi`, `verifiers/dfthcsos`: the verifier for each benchmark, plus a reference circuit
 - `sample_submission/`: example submission layout (`invsqrt.kmb`, `dfthcsos/`)
+- `public_portfolio/`: other competitors' public circuits behind the ~24.4 geometric-mean portfolio (not part of the Kaggle download; see its README)
